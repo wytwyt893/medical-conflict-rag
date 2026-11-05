@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/07_acceptance_and_replay"
+stage = "1.5.6"
+title = "夜间验收与跨批次重放"
+purpose = "汇总已完成工程结果和历史缓存检查，非独立医学成绩。"
+results = "artifacts/runs/01_baseline/07_acceptance_and_replay"
+entrypoints = []
+configs = []
+shared_entrypoints = ["scripts/check_project.py", "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"]
+depends_on = ["01_baseline/04_pipeline_qa", "01_baseline/05_citation_transport"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

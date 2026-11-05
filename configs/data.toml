@@ -1,0 +1,111 @@
+schema_version = 1
+
+[import]
+root = "data"
+manifest = "data/manifest.json"
+manifest_sha256 = "2d0f41ea052fd485f05c5b4bf47e98b56d3e76844b0f4affc186a0be8cdbb8fa"
+policy = "local_development_and_historical_regression_not_unseen_test"
+question_normalization = "NFKC + whitespace collapse + casefold; count differences from other historical normalizers are not data changes"
+original_files_modified = false
+official_labels_modified = false
+upload_authorized = false
+
+[prepared.cpgqa_engineering_v1]
+root = "artifacts/data/prepared/cpgqa_engineering_v1"
+manifest_sha256 = "02c2bc08edcf938bf2c04d2f0f85467096d1d60dd16af87e8e35359d4de2cca0"
+status = "cpu_data_checks_passed"
+use = "historical_engineering_regression_not_unseen_benchmark"
+questions = 1097
+corpus_records = 190
+selection_policy = "all_questions_and_all_corpus_in_original_order"
+new_train_test_split_created = false
+
+[datasets.beir_nfcorpus]
+metadata = "data/beir_nfcorpus/dataset.json"
+corpus = "data/beir_nfcorpus/rag/corpus.jsonl"
+corpus_records = 3633
+sft_files = []
+rag_query_label_and_audit_files = ["data/beir_nfcorpus/rag/queries_test.jsonl", "data/beir_nfcorpus/rag/qrels_test.jsonl"]
+
+[datasets.beir_scifact]
+metadata = "data/beir_scifact/dataset.json"
+corpus = "data/beir_scifact/rag/corpus.jsonl"
+corpus_records = 5183
+sft_files = []
+rag_query_label_and_audit_files = ["data/beir_scifact/rag/queries_test.jsonl", "data/beir_scifact/rag/qrels_test.jsonl"]
+
+[datasets.beir_trec_covid]
+metadata = "data/beir_trec_covid/dataset.json"
+corpus = "data/beir_trec_covid/rag/corpus.jsonl"
+corpus_records = 171332
+sft_files = []
+rag_query_label_and_audit_files = ["data/beir_trec_covid/rag/queries_test.jsonl", "data/beir_trec_covid/rag/qrels_test.jsonl"]
+
+[datasets.bioasq14b]
+metadata = "data/bioasq14b/dataset.json"
+corpus = "data/bioasq14b/rag/corpus.jsonl"
+corpus_records = 67784
+sft_files = ["data/bioasq14b/sft/round2/train.jsonl", "data/bioasq14b/sft/round2/validation.jsonl"]
+rag_query_label_and_audit_files = ["data/bioasq14b/rag/queries_train.jsonl", "data/bioasq14b/rag/retrieval_gold_train.jsonl", "data/bioasq14b/rag/qa_labels_train.jsonl", "data/bioasq14b/rag/queries_eval.jsonl", "data/bioasq14b/rag/retrieval_gold_eval.jsonl", "data/bioasq14b/rag/qa_labels_eval.jsonl", "data/bioasq14b/rag/excluded_queries.jsonl"]
+
+[datasets.client_eval]
+metadata = "data/client_eval/dataset.json"
+corpus = "data/client_eval/rag/corpus.jsonl"
+corpus_records = 40736
+sft_files = []
+rag_query_label_and_audit_files = ["data/client_eval/rag/queries_screened.jsonl", "data/client_eval/rag/queries_full.jsonl", "data/client_eval/rag/eval_labels.jsonl", "data/client_eval/rag/identical_text_groups.jsonl"]
+redistribution = "not_authorized"
+
+[datasets.cmedqa2]
+metadata = "data/cmedqa2/dataset.json"
+corpus = "data/cmedqa2/rag/corpus.jsonl"
+corpus_records = 196673
+sft_files = ["data/cmedqa2/sft/round3/train.jsonl", "data/cmedqa2/sft/round3/validation.jsonl"]
+rag_query_label_and_audit_files = ["data/cmedqa2/rag/queries_train.jsonl", "data/cmedqa2/rag/eval_labels_train.jsonl", "data/cmedqa2/rag/queries_eval.jsonl", "data/cmedqa2/rag/eval_labels_eval.jsonl"]
+
+[datasets.cmedteb]
+metadata = "data/cmedteb/dataset.json"
+corpus = "data/cmedteb/rag/corpus.jsonl"
+corpus_records = 228674
+sft_files = ["data/cmedteb/sft/round3/train.jsonl", "data/cmedteb/sft/round3/validation.jsonl"]
+rag_query_label_and_audit_files = ["data/cmedteb/rag/queries_train.jsonl", "data/cmedteb/rag/eval_labels_train.jsonl", "data/cmedteb/rag/queries_eval.jsonl", "data/cmedteb/rag/eval_labels_eval.jsonl"]
+
+[datasets.cpgqa]
+metadata = "data/cpgqa/dataset.json"
+corpus = "data/cpgqa/rag/corpus.jsonl"
+corpus_records = 190
+sft_files = ["data/cpgqa/sft/round2/train.jsonl", "data/cpgqa/sft/round2/validation.jsonl"]
+rag_query_label_and_audit_files = ["data/cpgqa/rag/queries.jsonl", "data/cpgqa/rag/eval_labels.jsonl", "data/cpgqa/rag/duplicate_question_groups.jsonl"]
+
+[datasets.rankzephyr]
+metadata = "data/rankzephyr/dataset.json"
+sft_files = ["data/rankzephyr/sft/round1/train.jsonl", "data/rankzephyr/sft/round1/validation.jsonl", "data/rankzephyr/sft/round2/replay.jsonl", "data/rankzephyr/sft/round3/replay.jsonl"]
+rag_query_label_and_audit_files = []
+
+[datasets.webmedqa]
+metadata = "data/webmedqa/dataset.json"
+corpus = "data/webmedqa/rag/corpus.jsonl"
+corpus_records = 191046
+sft_files = ["data/webmedqa/sft/round3/train.jsonl", "data/webmedqa/sft/round3/validation.jsonl"]
+rag_query_label_and_audit_files = ["data/webmedqa/rag/queries_train.jsonl", "data/webmedqa/rag/eval_labels_train.jsonl", "data/webmedqa/rag/queries_eval.jsonl", "data/webmedqa/rag/eval_labels_eval.jsonl"]
+
+[training_rounds.round1]
+train = "data/rankzephyr/sft/round1/train.jsonl"
+validation = "data/rankzephyr/sft/round1/validation.jsonl"
+train_records = 35327
+validation_records = 3926
+question_overlap = 2774
+
+[training_rounds.round2]
+train = "data/training_rounds/round2/train.jsonl"
+validation = "data/training_rounds/round2/validation.medical.jsonl"
+train_records = 9170
+validation_records = 328
+question_overlap = 0
+
+[training_rounds.round3]
+train = "data/training_rounds/round3/train.jsonl"
+validation = "data/training_rounds/round3/validation.medical.jsonl"
+train_records = 19248
+validation_records = 1385
+question_overlap = 0

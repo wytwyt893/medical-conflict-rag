@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/05_citation_transport"
+stage = "1.5.3–1.5.4"
+title = "引用长度诊断与短编号回归"
+purpose = "复用完整问答运行器，测试输出预算和短引用ID；不改写原失败预测。"
+results = "artifacts/runs/01_baseline/05_citation_transport"
+entrypoints = ["experiments/01_baseline/05_citation_transport/citation_alias_probe.py", "experiments/01_baseline/05_citation_transport/compare_citation_transport.py", "experiments/01_baseline/05_citation_transport/replay_answer_budget.py"]
+configs = ["experiments/01_baseline/05_citation_transport/regression_B_short_ids.toml", "experiments/01_baseline/05_citation_transport/smoke_A_short_ids.toml"]
+shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py", "experiments/01_baseline/04_pipeline_qa/audit_smoke.py", "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"]
+depends_on = ["01_baseline/04_pipeline_qa"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

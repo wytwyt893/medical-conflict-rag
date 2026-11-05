@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/06_conflict_provenance"
+stage = "2.3–2.4"
+title = "结构原文溯源与claim冲突接口草案"
+purpose = "检查原文锚点/版本身份及外部冲突登记，未实现自动临床冲突识别。"
+results = "artifacts/runs/02_research/06_conflict_provenance"
+entrypoints = ["experiments/02_research/06_conflict_provenance/claim_conflict_contract.py", "experiments/02_research/06_conflict_provenance/structure_contract.py"]
+configs = []
+shared_entrypoints = []
+depends_on = ["01_baseline/02_data_and_cpu_interfaces"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/03_setr_order"
+stage = "2.2"
+title = "SetR候选顺序敏感性诊断"
+purpose = "固定10题候选，二轮/三轮各40次顺序诊断；不是新方法或独立泛化。"
+results = "artifacts/runs/02_research/03_setr_order"
+entrypoints = ["experiments/02_research/03_setr_order/selection_order_probe.py"]
+configs = []
+shared_entrypoints = []
+depends_on = ["01_baseline/01_assets_and_environment", "01_baseline/04_pipeline_qa"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

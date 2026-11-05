@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/04_pipeline_qa"
+stage = "1.4–1.5.3"
+title = "真实A/B完整问答"
+purpose = "共享真实运行器、完整性审计和CPU重放；原A10/B10/B40工程结果。"
+results = "artifacts/runs/01_baseline/04_pipeline_qa"
+entrypoints = ["experiments/01_baseline/04_pipeline_qa/audit_smoke.py", "experiments/01_baseline/04_pipeline_qa/cpgqa_reference_flow.py", "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py", "experiments/01_baseline/04_pipeline_qa/run_smoke.py"]
+configs = ["experiments/01_baseline/04_pipeline_qa/regression_B.toml", "experiments/01_baseline/04_pipeline_qa/smoke.toml", "experiments/01_baseline/04_pipeline_qa/smoke_A.toml"]
+shared_entrypoints = []
+depends_on = ["01_baseline/01_assets_and_environment", "01_baseline/02_data_and_cpu_interfaces", "01_baseline/03_bge_retrieval"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

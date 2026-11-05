@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/08_repository_organization"
+stage = "1.5.8"
+title = "实验目录整理与迁移核验"
+purpose = "记录旧新路径映射、文件指纹及整理前源文件；不删除历史结果。"
+results = "artifacts/runs/01_baseline/08_repository_organization"
+entrypoints = ["scripts/experiments.py"]
+configs = []
+shared_entrypoints = []
+depends_on = []
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

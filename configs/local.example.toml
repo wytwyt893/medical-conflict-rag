@@ -1,0 +1,20 @@
+# Copy to local.toml (ignored by Git). Change external paths for your machine.
+# Paths inside this project are resolved relative to the project root.
+[paths]
+artifacts = "artifacts"
+third_party = "third_party"
+
+[models]
+bge_m3 = ""
+qwen3_4b_instruct_2507 = ""
+qwen3_embedding_4b = "/data/setr_repro/models/Qwen3-Embedding-4B"
+setr_round2_epoch1 = "/data/setr_repro/outputs/medical_setr/checkpoints/e1_medical_replay_70_30/checkpoint-287"
+setr_round3_epoch1 = "/data/setr_repro/outputs/medical_setr/checkpoints/round3_zh_e1_parent_ep1_v1/checkpoint-602"
+s2g_judge_base = ""
+s2g_judge_adapter = ""
+s2g_official_reasoner = ""
+
+[environment]
+# Read-only Python 3.11 interpreter used to create a venv with isolated packages.
+# Existing Python/Conda environments are never installed into or modified.
+python_base = ""

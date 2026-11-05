@@ -1,0 +1,32 @@
+schema_version = 1
+
+[repositories.s2g]
+url = "https://github.com/nianaaa/S2G-RAG"
+revision = "a891e5652a8521e4ddbea1fa76771ff6819819e7"
+status = "sparse_checkout_static_checks_passed_runtime_pending"
+license_status = "no_license_file_in_pinned_tree"
+snapshot_path = "third_party/S2G-RAG"
+snapshot_manifest = "third_party/S2G-RAG/SOURCE_SNAPSHOT.json"
+checkout_path = "third_party/S2G-RAG-checkout"
+checkout_status = "pinned_sparse_checkout_blobs_and_syntax_verified"
+audit_date = "2026-10-30"
+notes = "Original MCP text snapshot retained. Separate detached sparse Git checkout at pinned commit now verified: 27 text blobs, 24 Python AST checks; excluded weights, training data and PDF. Upstream code not imported/executed; runtime reproduction pending. Keep official reproduction separate from Top20/medical adaptation."
+
+[repositories.medgraphrag]
+url = "https://github.com/ImprintLab/Medical-Graph-RAG"
+revision = "d8040c7485ffbc74ef3cce07492beabb68ae150b"
+status = "pinned_sparse_checkout_blobs_and_syntax_verified_runtime_pending"
+license_status = "root_MIT_vendored_components_pending_audit"
+snapshot_path = "third_party/Medical-Graph-RAG"
+snapshot_manifest = "third_party/Medical-Graph-RAG/SOURCE_SNAPSHOT.json"
+checkout_path = "third_party/Medical-Graph-RAG-checkout"
+checkout_audit = "artifacts/research/source_audit_20261105_01/medgraph_checkout_audit.json"
+audit_date = "2026-11-05"
+notes = "Original 11-file MCP snapshot retained. Separate fixed-commit sparse checkout: 206 Git blobs and 188 Python AST checks; excluded MedicalBook.xlsx and nanotest cache. No upstream imports/execution or dependency installation. Vendored CAMEL declares 0.1.6.2/Apache-2.0 headers; nano_graphrag declares 0.0.3, license remains separately audited. seq_ret returns gid; ret_context/link_context produce graph descriptions, not original source passages. three_layer_import.main invokes clear_database: do not run against existing databases. Original-source anchors and isolated storage/provider configuration required for runtime reproduction."
+
+[repositories.tree_backend]
+url = ""
+revision = ""
+status = "awaiting_verified_official_repository"
+license_status = "pending_audit"
+notes = "User confirmed independent reproduction is needed. ACL 2025 Findings paper identity and Algorithm 1 rechecked 2026-11-05; no official author repository verified in paper/ACL/GitHub title search. Repository used by the team remains missing. Unrelated same-name GitHub projects are not substituted. Experimental provenance adapter is not an official TreeRAG implementation."

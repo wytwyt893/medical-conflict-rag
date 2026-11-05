@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/03_bge_retrieval"
+stage = "1.2.1/1.4"
+title = "BGE编码与检索覆盖"
+purpose = "区分假向量接口检查、真实查询编码和冻结后的参考段覆盖检查。"
+results = "artifacts/runs/01_baseline/03_bge_retrieval"
+entrypoints = ["experiments/01_baseline/03_bge_retrieval/retrieval_cpu_smoke.py", "experiments/01_baseline/03_bge_retrieval/retrieval_real.py"]
+configs = []
+shared_entrypoints = []
+depends_on = ["01_baseline/01_assets_and_environment", "01_baseline/02_data_and_cpu_interfaces"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

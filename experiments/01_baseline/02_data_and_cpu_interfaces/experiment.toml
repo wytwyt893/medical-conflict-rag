@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/02_data_and_cpu_interfaces"
+stage = "1.0–1.3"
+title = "固定数据与CPU接口模拟"
+purpose = "整理cpgQA材料并用模拟输出检查三状态、A/B循环和编号映射。"
+results = "artifacts/runs/01_baseline/02_data_and_cpu_interfaces"
+entrypoints = ["experiments/01_baseline/02_data_and_cpu_interfaces/cpu_smoke.py", "experiments/01_baseline/02_data_and_cpu_interfaces/import_setr_data.py", "experiments/01_baseline/02_data_and_cpu_interfaces/prepare_cpgqa.py"]
+configs = []
+shared_entrypoints = []
+depends_on = []
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

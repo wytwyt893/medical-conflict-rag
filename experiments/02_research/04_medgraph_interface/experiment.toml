@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/04_medgraph_interface"
+stage = "2.3"
+title = "MedGraph官方源码接口准备"
+purpose = "固定上游纯函数的假DB/假LLM检查，非完整建图或官方运行复现。"
+results = "artifacts/runs/02_research/04_medgraph_interface"
+entrypoints = ["experiments/02_research/04_medgraph_interface/audit_medgraph_contract.py"]
+configs = []
+shared_entrypoints = []
+depends_on = []
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

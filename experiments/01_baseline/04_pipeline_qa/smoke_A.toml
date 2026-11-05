@@ -1,0 +1,35 @@
+schema_version = 1
+purpose = "engineering_integration_not_research_comparison"
+device = "cuda:0"
+physical_gpu = 0
+compute_dtype = "bfloat16"
+question_count = 10
+question_start = 0
+reuse_index = true
+question_selection = "contiguous_original_order_engineering_regression_no_gold_selection"
+prepared_data = "artifacts/data/prepared/cpgqa_engineering_v1"
+index_output = "artifacts/indexes/cpgqa_engineering_v1/bge_m3_bf16_20261105_01"
+
+[retrieval]
+top_k = 20
+batch_size = 8
+max_length = 8192
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 4
+notes = "Explicit engineering fixture allocation only, not a research winner or production default. SetR selected count remains model-determined."
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+decoding = "greedy_engineering_smoke_not_official_quality_setting"

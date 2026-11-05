@@ -1,0 +1,30 @@
+schema_version = 1
+status = "source_preparation_only_not_selected_as_benchmark_corpus"
+active_inference_inputs_created = false
+reference_labels_used = false
+clinical_content_reviewed = false
+rights_status = "not_yet_audited_no_automatic_redistribution"
+archive_index = "https://clinicalinfo.hiv.gov/en/guidelines/archived-guidelines/adult-and-adolescent-guidelines"
+notes = "Official archived HHS guideline candidates. Preserve both snapshots. Document snapshot dates do not imply every statement was updated that day. Do not treat every cross-version difference as a clinical contradiction, or use post-cutoff knowledge to silently revise ConflictMedQA labels."
+
+[[documents]]
+document_id = "hhs-adult-adolescent-arv"
+version = "2023-12-06"
+snapshot_date = "2023-12-06"
+source_page_date = "2023-12-06"
+statement_dates = "unknown_per_statement"
+path = "artifacts/data/raw/guideline_candidates/hhs_arv_2023-12-06.pdf"
+url = "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/archive/adult-adolescent-arv-2023-12-06.pdf"
+sha256 = "6c20ca4bea287ff0940bc5724d847dc218750c038224fed275c67d56332a3db0"
+expected_pages = 607
+
+[[documents]]
+document_id = "hhs-adult-adolescent-arv"
+version = "2024-09-12"
+snapshot_date = "2024-09-12"
+source_page_date = "2024-09-12"
+statement_dates = "unknown_per_statement"
+path = "artifacts/data/raw/guideline_candidates/hhs_arv_2024-09-12.pdf"
+url = "https://clinicalinfo.hiv.gov/sites/g/files/mnhszr391/files/guidelines/archive/adult-adolescent-arv-2024-09-12.pdf"
+sha256 = "f5f377a7883fa12ac230f47ff537fc4aff6a1596d8981a76fa4ec016dbcd2bec"
+expected_pages = 647

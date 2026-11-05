@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/01_assets_and_environment"
+stage = "1.0"
+title = "模型下载、独立环境与资产完整性"
+purpose = "准备BGE/Qwen环境和只读SetR资产；保存后续运行依赖的身份凭据。"
+results = "artifacts/runs/01_baseline/01_assets_and_environment"
+entrypoints = ["scripts/audit_local_assets.py", "scripts/download_public_models.py", "scripts/verify_qwen_revision.py", "scripts/prepare_environment.sh"]
+configs = ["experiments/01_baseline/01_assets_and_environment/public_downloads.json"]
+shared_entrypoints = []
+depends_on = []
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

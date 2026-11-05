@@ -1,0 +1,15 @@
+schema_version = 1
+id = "02_research/02_guideline_sources"
+stage = "2.1.1–2.1.2"
+title = "独立指南与版本来源复查"
+purpose = "两版NIH指南文本、目录、空白复查表和页级候选；未做正式临床冲突标注。"
+results = "artifacts/runs/02_research/02_guideline_sources"
+entrypoints = ["experiments/02_research/02_guideline_sources/inventory_guideline_pdfs.py", "experiments/02_research/02_guideline_sources/review_guideline_versions.py", "experiments/02_research/02_guideline_sources/search_guideline_sources.py"]
+configs = ["experiments/02_research/02_guideline_sources/corpus_candidates.toml"]
+shared_entrypoints = []
+depends_on = ["01_baseline/01_assets_and_environment", "02_research/01_conflict_benchmark"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"experiments/02_research/02_guideline_sources/inventory_guideline_pdfs.py" = "artifacts/envs/documents"
+"default" = "artifacts/envs/inference"

@@ -1,0 +1,69 @@
+schema_version = 1
+status = "engineering_pipeline_executable_with_review_items"
+
+[retrieval]
+backend = "dense"
+embedding_asset = "bge_m3"
+top_k = 20
+notes = "BGE-M3 dense and identity-bound NumPy index have run on the fixed engineering corpus. Tree/graph runtime integration and formal corpus selection remain pending."
+
+[selection]
+enabled = true
+model_asset = "setr_round3_epoch1"
+candidate_limit = 20
+ranking_rule = "selected_then_retrieval_tail"
+ranking_rule_scope = "ranking_metrics_only"
+forward_policy = "selected_only"
+notes = "User selected round3 on 2026-10-30 for initial engineering integration only. Preserve round2 E1; final research module version remains undecided."
+
+[controller]
+backend = "s2g"
+base_asset = "qwen3_4b_instruct_2507"
+adapter_asset = ""
+judge_mode = "prompt_only"
+judge_shares_reasoner = true
+reproduction_scope = "s2g_inspired_engineering_baseline"
+max_turns = 4
+notes = "Shared prompt-only Qwen judge is implemented and has run; S2G sufficiency system prompt is pinned verbatim. Not official fine-tuned Llama/LoRA reproduction. Unknown category outputs are retained as model-format failures; clinical sufficiency remains unvalidated."
+
+[generation]
+reasoner_asset = "qwen3_4b_instruct_2507"
+extractor_shares_reasoner = true
+citation_id_modes_supported = ["stable", "call_local"]
+notes = "One verified Qwen checkpoint supplies extractor/judge/reasoner with separate prompts. Explicit smoke configs fix greedy engineering decoding and budgets. Legacy stable citation transport stays the adapter default; opt-in short E identifiers map strictly back to stable IDs and are trace-recorded. No clinical quality or final research configuration is selected by these tests."
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+research_design_changes_require_user_review = true
+training_authorized = false
+notes = "Latest user instruction requires explicit approval before every future GPU batch. Historical overnight permission is superseded. After approval, authorize only the exact run/config; clear approval after completion. The previously launched A document-order run is complete. CPU engineering checks remain permitted; no training, commits, pushes or uploads."
+
+[loop]
+status = "real_model_smoke_A_B_completed_with_review_items"
+supported_strategies = ["A", "B"]
+default_strategy = ""
+gap_usage = "retrieval_query_only"
+setr_prompt_policy = "historical_unchanged"
+conflict_registry_policy = "external_annotations_record_only"
+required_per_run = ["strategy", "old_max", "new_min", "pool_order", "novelty"]
+notes = "No production old/new ratio or single strategy selected. A selects this retrieval batch and accumulates evidence. B reselects old Working Set plus this retrieval batch, then publishes only current extracted evidence. Full candidate/evidence histories remain archived."
+
+[loop.strategies.A]
+candidate_pool = "retrieval_batch_only"
+evidence_view = "accumulate"
+
+[loop.strategies.B]
+candidate_pool = "previous_working_set_plus_retrieval_batch"
+evidence_view = "current_extraction"
+
+[validation]
+engineering_run = "artifacts/runs/01_baseline/06_document_order/pipeline_smoke_A_document_order_20261105_01"
+legacy_stable_id_run = "artifacts/runs/01_baseline/04_pipeline_qa/pipeline_smoke_20261105_01"
+engineering_result_status = "completed_needs_review"
+qa_semantic_correctness_validated = false
+research_innovation_validated = false
+official_tree_graph_runtime_validated = false
+notes = "Explicit cached engineering evidence, not a fresh GPU check or a default choice of A/B. Current code replays all prior stable and short-ID outputs without changing source results. Formal conflict benchmark, source scope and clinical review are pending."

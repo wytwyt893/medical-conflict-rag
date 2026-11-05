@@ -1,0 +1,14 @@
+schema_version = 1
+id = "01_baseline/06_document_order"
+stage = "1.5.7"
+title = "A策略逐轮文档顺序视图"
+purpose = "只给回答模型增加每轮文档输出次序，不给证据句子排名。"
+results = "artifacts/runs/01_baseline/06_document_order"
+entrypoints = []
+configs = ["experiments/01_baseline/06_document_order/smoke_A_document_order.toml"]
+shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py", "experiments/01_baseline/04_pipeline_qa/audit_smoke.py", "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"]
+depends_on = ["01_baseline/04_pipeline_qa", "01_baseline/05_citation_transport"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

@@ -1,0 +1,88 @@
+schema_version = 1
+
+[repositories]
+github = "https://github.com/wytwyt893/medical-conflict-rag"
+hf_dataset = "wyt1177/medical-conflict-rag-data"
+hf_dataset_status = "created_by_user_not_authenticated_locally"
+hf_models_status = "public_assets_downloaded_llama_access_rejected_prompt_judge_selected"
+
+[models.bge_m3]
+role = "embedding"
+source = "BAAI/bge-m3"
+status = "local"
+revision = "5617a9f61b028005a4858fdac845db406aefb181"
+planned_directory = "artifacts/models/bge_m3"
+download_method = "huggingface_snapshot_at_revision"
+access_status = "public_download_complete_hf_content_identity_verified"
+download_status = "complete_content_verified_no_inference"
+download_manifest = "experiments/01_baseline/01_assets_and_environment/public_downloads.json"
+notes = "Downloaded via ModelScope and verified against pinned HF LFS/Git blob identities. Dense-only baseline; no model loading, deployment or task benchmark yet."
+
+[models.qwen3_embedding_4b]
+role = "embedding"
+source = "Qwen/Qwen3-Embedding-4B"
+status = "local"
+revision = ""
+identity_status = "local_metadata_only_revision_unverified"
+
+[models.setr_round2_epoch1]
+role = "selector"
+source = "existing_setr_reproduction"
+checkpoint = "checkpoint-287"
+status = "local"
+revision = ""
+identity_status = "local_metadata_only_revision_unverified"
+
+[models.setr_round3_epoch1]
+role = "selector"
+source = "existing_setr_reproduction"
+checkpoint = "checkpoint-602"
+parent = "setr_round2_epoch1"
+status = "local"
+revision = ""
+identity_status = "local_metadata_only_revision_unverified"
+
+[models.s2g_judge_base]
+role = "sufficiency_judge_base"
+source = "meta-llama/Llama-3.2-3B-Instruct"
+status = "unavailable"
+revision = "0cb88a4f764b7a12671c53f0838cd831a0843b95"
+planned_directory = "artifacts/models/s2g_judge_base"
+download_method = "huggingface_snapshot_at_revision"
+access_status = "manual_gated_user_application_rejected"
+download_status = "disabled_for_current_account_not_in_active_baseline"
+authentication_status = "not_attempted"
+notes = "Original official S2G judge base retained for provenance only. User authorized an ungated replacement and selected shared Qwen prompt-only judge; no attempt to bypass access restrictions."
+
+[models.s2g_judge_adapter]
+role = "sufficiency_judge_adapter"
+source = "https://github.com/nianaaa/S2G-RAG/tree/a891e5652a8521e4ddbea1fa76771ff6819819e7/LoraCheckpoint"
+status = "deferred"
+compatible_base_asset = "s2g_judge_base"
+download_status = "stopped_after_config_timeout_not_required_by_prompt_baseline"
+notes = "Public download run stopped at adapter_config.json with TimeoutError; adapter weights not downloaded, partial retained. Do not retry automatically or load this Llama adapter into Qwen. Official trained-judge reproduction deferred."
+revision = "a891e5652a8521e4ddbea1fa76771ff6819819e7"
+planned_directory = "artifacts/models/s2g_judge_adapter"
+expected_weight_bytes = 97307544
+download_method = "github_raw_at_commit"
+weight_url = "https://raw.githubusercontent.com/nianaaa/S2G-RAG/a891e5652a8521e4ddbea1fa76771ff6819819e7/LoraCheckpoint/adapter_model.safetensors"
+
+[models.s2g_official_reasoner]
+role = "answer_reasoner"
+source = "meta-llama/Meta-Llama-3-8B-Instruct"
+status = "planned"
+revision = ""
+
+[models.qwen3_4b_instruct_2507]
+role = "prompt_sufficiency_judge_evidence_extractor_answer_reasoner"
+source = "Qwen/Qwen3-4B-Instruct-2507"
+status = "local"
+revision = "cdbee75f17c01a7cc42f958dc650907174af0554"
+planned_directory = "artifacts/models/qwen3_4b_instruct_2507"
+download_method = "huggingface_snapshot_at_revision"
+access_status = "public_ungated_official_modelscope_download_complete"
+download_status = "complete_distribution_verified_hf_runtime_identity_verified"
+download_manifest = "experiments/01_baseline/01_assets_and_environment/public_downloads.json"
+identity_certificate = "artifacts/runs/01_baseline/01_assets_and_environment/launch_preflight_20261105_01/qwen_identity.json"
+download_identity_note = "All 10 inference files match the pinned HF revision by LFS SHA256/Git blob. The distribution .gitattributes differs and configuration.json is ModelScope-only; these are recorded, not loaded by the Transformers runtime. Do not claim all distribution files are identical."
+notes = "2026-11-05 public HF metadata was retrieved and local content rehashed. Weight/config/tokenizer runtime identity verified; no model replacement or redownload. Shared prompt-only judge/extractor/answer remains an engineering baseline, not the official fine-tuned S2G judge. GPU validation still pending."

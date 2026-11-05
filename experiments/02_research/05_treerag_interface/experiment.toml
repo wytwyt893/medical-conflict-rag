@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/05_treerag_interface"
+stage = "2.3"
+title = "TreeRAG论文遍历接口准备"
+purpose = "给定索引与intent的CPU遍历fixture；作者仓库和完整复现待确认。"
+results = "artifacts/runs/02_research/05_treerag_interface"
+entrypoints = ["experiments/02_research/05_treerag_interface/tree_traversal_contract.py"]
+configs = []
+shared_entrypoints = []
+depends_on = ["01_baseline/02_data_and_cpu_interfaces"]
+cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+
+[entrypoint_environments]
+"default" = "artifacts/envs/inference"

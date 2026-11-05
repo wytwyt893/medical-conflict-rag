@@ -1,0 +1,45 @@
+# Large/local assets
+/artifacts/
+/third_party/
+/configs/local.toml
+
+# Secrets and machine-local settings
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+/.venv/
+/.conda/
+
+# Python/build caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Model and index binaries must stay in artifacts or external asset directories
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.faiss
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local imported medical/training data; no automatic redistribution
+/data/
