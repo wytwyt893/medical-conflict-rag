@@ -8,7 +8,7 @@ from types import SimpleNamespace
 import sys
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from medical_conflict_rag.adapters import build_setr_messages, parse_selection

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
-ENTRY = Path(__file__).resolve().parents[1] / "experiments/01_baseline/05_citation_transport/citation_alias_probe.py"
+ENTRY = Path(__file__).resolve().parents[2] / "experiments/01_baseline/05_citation_transport/citation_alias_probe.py"
 SPEC = importlib.util.spec_from_file_location("citation_alias", ENTRY)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)

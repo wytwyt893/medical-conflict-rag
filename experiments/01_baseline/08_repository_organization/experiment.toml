@@ -1,8 +1,8 @@
 schema_version = 1
 id = "01_baseline/08_repository_organization"
 stage = "1.5.8"
-title = "实验目录整理与迁移核验"
-purpose = "记录旧新路径映射、文件指纹及整理前源文件；不删除历史结果。"
+title = "实验目录整理与旧文件备份"
+purpose = "记录旧新路径、整理前文件与用户确认的脚本清理；保留模型、数据和历史结果。"
 results = "artifacts/runs/01_baseline/08_repository_organization"
 entrypoints = ["scripts/experiments.py"]
 configs = []

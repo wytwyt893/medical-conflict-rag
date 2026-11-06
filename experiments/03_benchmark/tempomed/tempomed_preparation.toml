@@ -1,0 +1,27 @@
+schema_version = 1
+status = "draft_for_cpu_preparation_not_an_approved_evaluation_protocol"
+question_revision = "74b6f2246dd44df0612e3e1b24d56f6837d6428c"
+source_manifest = "artifacts/runs/02_research/01_conflict_benchmark/tempomed_source_access_20261106_03/sources.jsonl"
+question_file = "artifacts/data/raw/tempomed/74b6f2246dd44df0612e3e1b24d56f6837d6428c/questions_2026_relaxed_4_option_augmented_verified.jsonl"
+
+[chunking]
+tokenizer_model_key = "bge_m3"
+max_tokens_with_special = 512
+overlap_content_tokens = 64
+# Each chunk is an exact substring of one BioC passage. No cross-version merging.
+exclude_sections_from_candidate_view = ["REF", "ACK_FUND", "COMP_INT", "AUTH_CONT", "KEYWORD"]
+include_types = ["paragraph", "abstract", "table", "fig_caption", "fig_title_caption", "table_caption", "table_title_caption", "table_foot", "table_footnote", "table_foot_title", "footnote"]
+# Tables remain available but flagged for XML/layout review, not silently repaired.
+table_policy = "retain_original_text_and_xml_flag_for_review"
+
+[evaluation_draft]
+task = "current_guideline_single_answer_mcq"
+primary_metric = "accuracy_over_all_prescribed_instances_including_unknown_and_invalid"
+option_order = "original_preserved_for_audit_only_perturbation_not_yet_approved"
+corpus_scope_proposal = "all_557_source_documents_no_per_question_pmid_filter"
+source_pair_role_is_evaluation_only = true
+gold_passage_spans_provided = false
+clinical_filter_approved = false
+split_created = false
+protocol_approved = false
+gpu_approved = false

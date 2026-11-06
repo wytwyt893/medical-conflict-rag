@@ -1,0 +1,74 @@
+# User-confirmed experiment scope. CPU data adapter and runtime wiring are pending.
+# This is separate from immutable preparation manifests; it does not authorize GPU.
+schema_version = 1
+status = "cpu_adapter_implemented_gpu_runner_pending"
+runtime_ready = false
+cpu_adapter_ready = true
+gpu_approved = false
+training_approved = false
+baseline_weights_or_loop_changed = false
+
+[inputs]
+prepared_candidate = "artifacts/data/derived/tempomed_context_candidate_v2"
+source_preparation = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+official_revision = "74b6f2246dd44df0612e3e1b24d56f6837d6428c"
+unique_question_count = 721
+document_count = 557
+candidate_chunk_count = 35906
+retain_all_questions_and_original_gold = true
+exclude_flagged_questions_before_manual_review = false
+
+[retrieval]
+scope = "global_fixed_corpus"
+per_question_pmid_filter = false
+question_source_pairs_visible_to_models = false
+candidate_limit_per_setr_call = 20
+
+[temporal]
+task = "target_guideline_version_in_original_question"
+publication_date_cutoff = false
+preserve_question_time_wording = true
+automatically_rewrite_question_or_source_years = false
+claim_historical_information_availability_replay = false
+
+[options]
+shuffle_original_options = ["A", "B", "C", "D"]
+fixed_original_option = "E"
+smoke_variants = ["shuffle_1"]
+formal_variants = ["original", "shuffle_1", "shuffle_2"]
+formal_answer_instances = 2163
+distinct_shuffles_and_nonidentity_required = true
+save_display_to_original_mapping = true
+shuffle_seeds = [17, 29]
+shuffle_algorithm = "sha256_per_question_lexicographic_permutations_v1"
+seeds_and_algorithm_status = "fixed"
+each_variant_has_independent_question_state = true
+independent_questions = 721
+
+[evaluation]
+primary_metric = "accuracy_over_all_prescribed_answer_instances"
+unknown_in_denominator = true
+invalid_in_denominator = true
+allow_best_variant_selection = false
+report_each_variant_separately = true
+medical_judge_enabled = false
+gold_passage_spans_available = false
+source_span_integrity_is_not_clinical_support = true
+
+[trace]
+retain_original_model_inputs_and_outputs = true
+retain_candidate_order_and_stable_ids = true
+retain_setr_selection_and_document_order = true
+retain_extracted_evidence_and_multispan_sources = true
+retain_judge_sufficiency_and_gap = true
+retain_working_set_and_evidence_view = true
+retain_final_answer_citations_stop_reason_and_timing = true
+reserve_future_medical_review_interface = true
+
+[engineering_smoke]
+planned_question_counts = [1, 10]
+question_ids_status = "first_1_and_10_in_original_file_order_recorded_by_prepare_no_gold_selection"
+official_validation_split = false
+training_split_created = false
+formal_development_test_split_created = false
+manual_review_or_split_decisions_needed_before_method_tuning = true

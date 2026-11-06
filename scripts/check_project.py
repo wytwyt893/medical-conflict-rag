@@ -20,7 +20,7 @@ from medical_conflict_rag.data import fingerprint, verify_prepared
 LOCAL_DIRS = (
     "artifacts/data/raw", "artifacts/data/prepared", "artifacts/models",
     "artifacts/indexes", "artifacts/runs", "artifacts/cache", "artifacts/envs",
-    "third_party", "tests", "experiments/01_baseline", "experiments/02_research",
+    "third_party", "tests", "experiments/01_baseline", "experiments/02_research", "experiments/03_benchmark",
 )
 
 

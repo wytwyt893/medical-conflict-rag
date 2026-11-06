@@ -1,14 +1,14 @@
 schema_version = 1
 id = "02_research/01_conflict_benchmark"
-stage = "2.1.2"
-title = "冲突benchmark与历史重叠审计"
-purpose = "审计ConflictMedQA版本/配对及输入标签隔离；正式版本和分组待用户审核。"
+stage = "2.1.3（历史）"
+title = "前期Benchmark结果与训练数据重合检查"
+purpose = "保留历史结果；当前Benchmark脚本已迁至03_benchmark，旧路径用resolve查找。"
 results = "artifacts/runs/02_research/01_conflict_benchmark"
-entrypoints = ["experiments/02_research/01_conflict_benchmark/audit_conflictmedqa.py", "experiments/02_research/01_conflict_benchmark/audit_question_overlap.py", "experiments/02_research/01_conflict_benchmark/conflict_metrics.py", "experiments/02_research/01_conflict_benchmark/prepare_conflictmedqa_interfaces.py"]
+entrypoints = ["experiments/02_research/01_conflict_benchmark/audit_question_overlap.py"]
 configs = []
 shared_entrypoints = []
 depends_on = ["01_baseline/02_data_and_cpu_interfaces"]
-cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+cleanup_notes = "旧运行结果及source_access原文依赖保持不变；当前脚本见03_benchmark/tempomed与common；迁移原文件在benchmark_layout_20261106_01。"
 
 [entrypoint_environments]
 "default" = "artifacts/envs/inference"

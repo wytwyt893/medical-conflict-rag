@@ -2,13 +2,13 @@ schema_version = 1
 id = "01_baseline/05_citation_transport"
 stage = "1.5.3–1.5.4"
 title = "引用长度诊断与短编号回归"
-purpose = "复用完整问答运行器，测试输出预算和短引用ID；不改写原失败预测。"
+purpose = "保留短引用编号功能检查和历史回归配置；已完成的回答长度/引用结果对照脚本按用户要求移除。"
 results = "artifacts/runs/01_baseline/05_citation_transport"
-entrypoints = ["experiments/01_baseline/05_citation_transport/citation_alias_probe.py", "experiments/01_baseline/05_citation_transport/compare_citation_transport.py", "experiments/01_baseline/05_citation_transport/replay_answer_budget.py"]
+entrypoints = ["experiments/01_baseline/05_citation_transport/citation_alias_probe.py"]
 configs = ["experiments/01_baseline/05_citation_transport/regression_B_short_ids.toml", "experiments/01_baseline/05_citation_transport/smoke_A_short_ids.toml"]
 shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py", "experiments/01_baseline/04_pipeline_qa/audit_smoke.py", "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"]
 depends_on = ["01_baseline/04_pipeline_qa"]
-cleanup_notes = "results只指向本主题输出；删除前查看依赖。模型、数据、索引和共享运行器不随结果目录删除。"
+cleanup_notes = "用户已同意移除两份一次性诊断脚本，备份见01_baseline/08_repository_organization/experiment_cleanup_20261106_01。短引用功能检查、配置和历史结果保留，后续A文档顺序与重放仍引用本主题。"
 
 [entrypoint_environments]
 "default" = "artifacts/envs/inference"

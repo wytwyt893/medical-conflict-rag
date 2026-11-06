@@ -1,0 +1,22 @@
+schema_version = 1
+id = "03_benchmark/common"
+stage = "2.1.3"
+title = "Benchmark共用下载、读取与统计"
+purpose = "多个Benchmark复用的工具；每个Benchmark的专用脚本放各自目录。"
+results = "artifacts/runs/03_benchmark/common"
+entrypoints = [
+  "experiments/03_benchmark/common/audit_public_benchmarks.py",
+  "experiments/03_benchmark/common/audit_evidence_benchmarks.py",
+  "experiments/03_benchmark/common/fetch_benchmark_audit.py",
+]
+shared_entrypoints = []
+configs = [
+  "experiments/03_benchmark/common/benchmark_sources.json",
+  "experiments/03_benchmark/common/evidence_benchmark_sources.json",
+  "experiments/03_benchmark/common/knowledge_change.schema.json",
+]
+depends_on = []
+cleanup_notes = "TempoMed仍导入这里的读取/统计函数，不能作为旧调研脚本直接删除。"
+
+[entrypoint_environments]
+default = "artifacts/envs/benchmark_audit"

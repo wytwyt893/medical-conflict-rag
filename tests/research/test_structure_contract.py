@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 ENTRY = ROOT / "experiments/02_research/06_conflict_provenance/structure_contract.py"
 SPEC = importlib.util.spec_from_file_location("structure_contract", ENTRY)

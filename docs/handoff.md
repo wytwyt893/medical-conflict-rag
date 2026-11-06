@@ -1,6 +1,183 @@
 # Medical Conflict RAG：新会话交接
 
-更新时间：2026-11-05（Asia/Shanghai）。这是持续维护的研究与工程交接，不是已完成系统的验收报告。新会话先阅读本工程 AGENTS.md；发生冲突时，以用户最新指令与当前真实文件为准。
+### 2026-11-06 Smoke错题/异常检查完成（最新，CPU）
+
+| 项目 | 结论 |
+|---|---|
+| 第6题/idx5 | 目标关键块四轮BGE rank1、SetR保留、条件性建议进入最终证据，但预测B/gold D；断点在证据已到达后的条件应用/回答，具体因果未验证 |
+| 第8题/idx7 | 目标2023关键块rank2→1→1→1，SetR每轮保留；Extractor四轮均漏句子5/6/7，最终只见2019相关证据，预测A/gold C；第一个可见信息损失在提取 |
+| 重复 | 21个额外轮次中18轮无新证据ID；6题11轮的Query/召回顺序/选中顺序/可见证据/Gap均同上轮，生成耗时共432秒，不宣称已能节省此时长 |
+| 接口/成本 | Extractor只有ID/候选ID/文本，无结构化版本字段；Judge/Reasoner190证据输入项date/version均null。SetR901秒/44642输出token，最大2305，103次调用均自然结束 |
+| 未发现 | 本轮没有新增格式/截断/映射/表格来源错误；原结果与80%Smoke ACC不变。PMID配对仅事后分析，不当gold段落或送回模型 |
+| 位置 | diagnose_smoke.py已登记；结果smoke_A_20261106_02_diagnosis_01/result.json和case_review.json；集中解释benchmark_audit.md 13.10 |
+
+已用实际消息/原文位置检查两错题16次句子证据；未判临床真值或自动认定全部7题Judge错误。候选改进为版本/条件信息保留、MCQ充分性、重复停止，均未实现，需用户审核和独立对照；结构表示不变的证据集合选择仍为优先候选而非已验证创新。当前2.1.3.2.10.1完成，下一2.1.3.2.10.2提交最小对照与全量配置的取舍；未用GPU、改模型/Prompt/循环/标签或训练提交。
+
+### 2026-11-06 TempoMed同10题重测完成并通过CPU结果检查（最新）
+
+| 项目 | 结果 |
+|---|---|
+| 批次 | artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02；北京时间21:39:57—22:02:16，1339秒/22分19秒 |
+| 数据/配置 | shuffle_1原顺序首10题、统一557篇35906块；复用真实索引，单卡GPU0/BF16/A策略/20候选/4轮；模型/Prompt/循环不改 |
+| 完成情况 | 10题全部有格式有效答案，ACC=8/10；错题idx5（B→gold D）、idx7（A→gold C）；没有弃答/格式异常 |
+| 停止 | 3题充分且均正确；7题4轮上限，5正确/2错误。completed_needs_review，不能将Judge不足等同答错 |
+| 实际调用 | 31轮、SetR31/Extractor31/Judge31/Reasoner10，共103次生成调用；没有新训练或冲突识别模型 |
+| CPU检查 | 不读标签的来源/身份/文档顺序检查通过，112条逐轮原文span；含表格XML映射共115原文片段（111正文/4XML）；10题缓存重放一致，独立复算评分一致，原预测/日志不变 |
+| 检查与查看页 | artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02_acceptance_01；source_and_score_check.json、replay/result.json、viewer/viewer.html；网页下载到本机打开 |
+| 授权 | 本批已结束，当前smoke.toml批准清空，精确原授权在该run源码快照；不自动启动全量或重跑 |
+
+当前2.1.3.2.9完成；下一2.1.3.2.10先CPU检查7题Gap/2错题、准备全量配置和耗时，再申请新GPU批次。10题是工程Smoke，不是721题/2163实例正式成绩；引用位置正确不能证明医学支持或创新有效。没有修改原始标签、模型、循环或提交上传。下文“运行中”为当时状态。
+
+### 2026-11-06 tests按用途整理（最新，CPU操作）
+
+| 目录 | 用途 | 文件/检查项 |
+|---|---|---:|
+| tests/common | 用户要求共用检查放common；检查数据、循环、检索、引用、授权和查看/重放工具 | 10/100 |
+| tests/benchmarks | TempoMed切块、选项、评分和接口，以及共用数据格式读取 | 6/44 |
+| tests/research | 树遍历、结构来源和冲突记录预备接口，不代表模型复现或创新有效 | 3/23 |
+
+19份/167项全部保留，全量与各分组独立运行均通过；统一命令仍为`artifacts/envs/inference/bin/python -I -B -m unittest discover -s tests -v`。只改测试定位工程根目录的路径，加空__init__.py供递归发现；不改检查逻辑。迁移前原件和路径表在tests_layout_20261106_01，旧路径用scripts/experiments.py resolve；README已说明。当前Smoke的18份源码/config指纹均未改变，未新增GPU任务或干预进程。主队列仍2.1.3.2.8运行→2.1.3.2.9验收。
+
+### 2026-11-06 同10题重测已获批并启动（最新）
+
+| 项目 | 当前情况 |
+|---|---|
+| 授权 | 用户“批准”；仅smoke_A_20261106_02这批，不扩展到后续重跑/正式2163次 |
+| 题目/语料 | 721原题按文件顺序取idx0—9，均用shuffle_1；不按gold挑题；每题检索完整557篇/35906块 |
+| 参数 | 物理GPU0单张A100 80GB，启动前0MiB/0%；BF16、同权重、A/20候选/4轮、生成预算不变；复用真实索引，不重编码语料 |
+| 启动 | 北京时间2026-11-06 21:39:57，PID935394；artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02 |
+| 后台 | tmux socket=artifacts/tmux/tempomed_smoke_02.sock，session=tempomed_smoke_02；该run有pid/launch/status/run.log |
+| 当前 | 启动确认时preflight/0题，尚未宣告通过；预计20—40分钟，先1题排错再累计10题，关键错误停止不重试 |
+
+当前2.1.3.2.8运行，下一2.1.3.2.9检查逐题答案、来源和ACC。本轮仅登记明确单批授权并启动，未改模型/循环/标签，未训练或提交。首批失败记录和CPU修复结果保留；下文“重测待批准”是此前状态。
+
+### 2026-11-06 TempoMed首批停止，CPU修复完成（最新）
+
+| 项目 | 当前情况 |
+|---|---|
+| 用户授权 | “可以 跑smoke吧”；一批整库编码＋先1题再10题，不是后续用卡宽授权 |
+| 入口 | experiments/03_benchmark/tempomed/run_smoke.py、smoke.toml；原始数据/权重/循环不变，MCQ Reasoner沿用已完成的格式适配 |
+| 参数 | 单张物理GPU0/A100 80GB、BF16；557篇35906块、shuffle_1首10题、A/20候选/4轮；BGE批8/8192 |
+| 已完成CPU | 修复后167项测试；全库35906块/348986原文映射（149784处XML）通过，不加载模型 |
+| 任务 | 2026-11-06北京时间19:16:14—19:25:04，PID930557已退出；run=artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01 |
+| 后台与日志 | tmux socket=artifacts/tmux/tempomed_smoke_01.sock/session=tempomed_smoke；该run的status.json/run.log/pid |
+| 实际进度 | 35906条1024维真实BGE索引已建（160秒）；首题4轮输出C/10引用，max_turns且Judge不充分；第2题第3轮表格来源KeyError('passage_id')停止，共1/10完整结果，无整批ACC |
+| 修复 | evidence_sources的BioC lookup补passage_id；save_trace在映射失败时保存原轮再停止。新check-sources覆盖全库，旧日志/预测/Trace不改；出错轮仅原始模型调用完整，不补造缺失召回Trace |
+| 修复记录 | artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01_cpu_fix_01；含tests/source_mapping及原结果CPU检查 |
+| 重测准备 | smoke.toml清空批准、planned_run=smoke_A_20261106_02、reuse_index=true；重测仍须用户新批准，不自动重启 |
+
+当前队列2.1.3.2.7失败检查及CPU修复→2.1.3.2.8获批后重测同10题；预计单卡20—40分钟，复用固定索引，模型/预算/循环不变。正式2163次、重测、新训练和创新变更均未获授权。下文“入口待实现/160项/运行中”为此前状态。准备数据manifest保持当时内容；失败批次的授权和源码在其source_snapshot，当前配置不再授权。没有commit/push/HF上传。
+
+更新时间：2026-11-06（Asia/Shanghai）。这是持续维护的研究与工程交接，不是已完成系统的验收报告。新会话先阅读本工程 AGENTS.md；发生冲突时，以用户最新指令与当前真实文件为准。
+
+### 2026-11-06 Benchmark分目录与TempoMed数据/CPU准备完成（最新）
+
+| 项目 | 当前状态 |
+|---|---|
+| 用户要求 | 每个Benchmark一个experiments/03_benchmark/<名称>/目录；当前tempomed专用、common共用。新结果进artifacts/runs/03_benchmark/<名称>，旧结果不搬 |
+| 文件迁移 | 13份原脚本/配置已移动，导入/测试/登记更新；原文件和旧新对应在benchmark_layout_20261106_01/migration.json及originals，resolve支持旧路径串接 |
+| 数据 | artifacts/data/derived/tempomed_mcq_v1：721原题、2163答题实例、557篇/35906块，语料链接复用旧版本；标准答案、解释/来源保留，原数据不改 |
+| 排列 | 固定SHA256/问题ID/种子17与29，原序+两份不同且非原序A—D排列，E固定；映射与gold只在evaluation，输入只有question_id/question/language |
+| Smoke | 按原文件顺序选shuffle_1首1题/10题；无训练或正式新划分，不按gold/配对PMID挑题 |
+| 统一入口 | experiments/03_benchmark/tempomed/benchmark.py的prepare/check/simulate/score，完整命令见benchmark_audit.md 13.2.9 |
+| CPU结果 | 10题20轮70次模拟调用，真实数据+脚本返回E，记录消息/Trace/来源片段/人工医学审核空字段；不是实际模型或医学成绩，模拟score的accuracy=null |
+| 检查 | 160项CPU测试、16主题入口通过；score保留弃答/无效/缺失分母，拒绝额外/重复ID，不能将CPU模拟作为真实成绩 |
+| 下一步 | 2.1.3.2.6接真实运行入口/参数并提交1题用卡方案；runtime_ready=false，TempoMed索引未建，没有新GPU/训练授权 |
+
+不改Baseline核心模型/循环或SetR Prompt；仅MCQ回答格式补显示字母要求。旧章节路径是当时记录，当前以03_benchmark和plan2.1.3.2.5—2.1.3.2.6为准；不上传数据、提交代码或替用户定创新。
+
+### 2026-11-06 实验目录清理完成（前期）
+
+| 项目 | 处理 |
+|---|---|
+| 用户明确同意移除 | ConflictMedQA专用audit_conflictmedqa.py、eda_conflictmedqa.py、prepare_conflictmedqa_interfaces.py、conflict_metrics.py；一次性诊断replay_answer_budget.py、compare_citation_transport.py，共6脚本 |
+| 关联测试 | 同步移除tests/test_conflict_metrics.py的8项旧指标测试；其余153项CPU测试通过，14主题登记检查通过 |
+| CPU入口合并 | 用户允许合并后，retrieval_cpu_smoke.py并入02_data_and_cpu_interfaces/cpu_smoke.py；默认loop兼容原A/B参数，--mode retrieval保留假向量检索检查，原文件备份保留 |
+| 目录入口 | experiments/README.md区分当前/共用/历史/后续；两个主题的experiment.toml已删除失效入口，当前配置不改 |
+| 可恢复备份 | artifacts/runs/01_baseline/08_repository_organization/experiment_cleanup_20261106_01，manifest记录原路径、文件指纹和备份；scripts/experiments.py resolve可定位移除文件备份，重跑须先恢复原位置 |
+| 保留 | 当前TempoMed代码/配置/数据及依赖、共享pipeline、树图准备、模型、所有旧运行结果；没有用GPU、训练或提交上传 |
+
+下文提到这6份脚本和原retrieval_cpu_smoke.py的段落为历史记录；当前源文件已移除或合并，不直接执行旧命令。主任务仍2.1.3.2.5，TempoMed接口/打乱/评分尚待补齐，本轮不改变实验方案。
+
+### 2026-11-06 TempoMed首轮口径逐项确认（覆盖下文待审核状态）
+
+- 用户确认不设资料截止时间、保留全部题目后续人工审异常、Smoke单打乱/正式原题加双打乱、主指标ACC并记录弃答与中间产物，医学裁判以后决定。统一检索范围为557篇/35906块，每题PMID配对仅评测/审核侧使用。不是严格历史知识可用性重放，不改题目时间/原标签。
+- 同轮用户再次强调后续用卡前须审批；AGENTS.md补记2026-11-06最新要求，每批编码/推理/重测须报目的、题量、卡数、参数、预计时间并等明确批准，覆盖历史夜间宽授权；本次没有用卡。
+- 用户要求后续说明、文档和脚本简洁易懂，位置/配置/进度优先表格，少用“审计、核验”等正式措辞，已记入AGENTS.md。既定数据整理/接口/固定打乱/CPU模拟可直接做，当前不需要用户补下载或配环境；TempoMed入口/评分与向量索引尚未完成，GPU仍需另批。
+- 新配置experiments/02_research/01_conflict_benchmark/tempomed_evaluation.toml登记首轮范围，runtime_ready=false，gpu_approved=false；不改历史prepare/context配置或数据manifest。正式2163次答题仍是721个原问题；A—D内容置换、E固定，保存显示到原始选项映射，各版本独立运行问题状态、不挑最好一次；种子/算法待CPU适配冻结。
+- 当前不训练，无需训练集；小“验证集”解释为工程Smoke，先1题再10题检查接口/调用/引用/评分，不宣称官方验证集。具体ID未选，未创建正式开发/测试划分；如果以后根据对错调方法，再让用户审核开发/评测隔离，优先按共享来源组，不擅自确定比例。
+- 审计13.2.8与plan2.1.3.2.4已记录已确认口径，当前2.1.3.2.5进入正式派生输入/选项映射/MCQ评分与多段Trace的CPU适配准备，尚未实现新运行入口或运行TempoMed模型。完整Trace与未来医学审核接口待补；不改变现有Baseline权重/循环、训练、创新机制或GPU审批要求。没有commit/push/HF上传。
+
+### 2026-11-06 TempoMed句子、章节与表格上下文切块完成（前期）
+
+- 用户明确同意纳入语义和上下文标准重新切块；本次CPU实现确定性完整句/原生章节/表格条件组织，不引入语义模型或医学冲突识别，不改变Baseline模型、SetR Prompt或循环。当前仍2.1.3.2.4，正式筛题/时点/选项扰动/评分协议与GPU没有获准。
+- 新入口experiments/02_research/01_conflict_benchmark/prepare_tempomed_context.py及tempomed_context_chunking.toml；结果artifacts/data/derived/tempomed_context_candidate_v2，35906块（23195正文、6608说明/注释、6103表格），整块含标题/表头/脚注最大512 BGE token。68790原文正文/说明块及2657表格XML文字覆盖核验；5个原表仅图片无可用文字，原XML/图像引用保留，未OCR。721问题、标签、来源组保持字节相同，未用于切块决策。
+- 同PMID同章节相邻段可组合；长段按pysbd完整句分，短末句可重复；表格按原XML行列、跨行列、原表头/脚注和紧邻冒号条件组织。source_map逐段映射到原段或XML文本节点，resolve_evidence支持多原文片段并区分新增格式，不能假定跨段引文是一条原始连续坐标。共享Candidate字段可读，模型侧多段引用和时间视图尚未正式接通。
+- 例外保留：40块超长句、223块超长表格行；144表/895块不能重复全部上下文，427块末尾引导语需复查，图片/公式等另标。可见块少于16 token由14046降为0，但新块包含标题，正文排除标题后仍有387块少于16 token，不能据此声称短正文均充分解释或医学效果提升。6组原文前后对照在audit/comparison.html；详细报告docs/benchmark_audit.md 13.2.7。
+- 最终run=tempomed_context_chunking_20261106_02，含源码/config快照，10输入/9输出/561上游输入指纹与全部35906候选/348986原文字段片段核验通过，161项CPU测试及14主题检查通过。第一次独立验证器误用不含SHA的段ID前缀，修正检查器后重新核验，失败日志留存，没有重建数据。沙箱不支持tmux socket，本批用exec会话执行并完成，PID/log/launch保存在artifacts/tmux及run。没有模型加载、embedding、索引、GPU、训练或提交上传。
+- 新上下文v2依赖tempomed_preparation_candidate_v2的sources/manifest及其source_access_03/_02/_01原始来源；旧72533段及本次开发context_v1均保留，清理不能删依赖。后续先确认剩余质量/检索与评分协议，再2.1.3.2.5正式接口/MCQ评分CPU演练，最后2.1.3.2.6逐批申请GPU；优先候选A保持。
+
+### 2026-11-06 TempoMed候选预处理与质量检查完成（前期）
+
+- 用户授权准备数据预处理/评估计划与逐轮引用追踪，未批准GPU或定稿筛选/评分。当前2.1.3.2.3 CPU完成，下一2.1.3.2.4审核质量/口径，再2.1.3.2.5正式数据/评分适配，最后2.1.3.2.6逐批申请GPU；既有Baseline、SetR训练与优先候选A不变。
+- experiments/02_research/01_conflict_benchmark/prepare_tempomed.py + tempomed_preparation.toml生成artifacts/data/derived/tempomed_preparation_candidate_v2。721问题/独立标签、557篇/140353原始块全部保留；71447内容块按草案512/64 BGE token切成72533段，所有段落可精确回溯。未计算向量、建索引或启用推理，manifest.ready_for_model_inference=false。v1保留，两个版本questions/labels/corpus字节相同；原始来源和上游不改。
+- sources保留原始块/infons/XML和2662表格的行/单元格派生视图；表格视图没有替换模型正文。audit/review.html为721题可筛选的自包含审阅页，含标签，仅审核使用；文字来自CPU词面定位，不是BGE/SetR输出、gold或临床核验。原文件/字符映射可靠不等于引文医学支持充分；公开没有逐题gold span。
+- 质量重点：题干issued in年份与Year_current不一致7题（275、276、309、310、311、313、314）；9题关联署名/投稿规范类标题；6题同年；1866表格含跨行/列；14046候选少于16 token；636组跨来源相同文字保持身份。245/current和160/prior题的指南年与出版年不同只是审阅线索，不能全算错误。未删题、改标签、造临床变化类别或补gold；idx2/30四处原文为助手文本对应抽查，非专家裁决。
+- docs/benchmark_audit.md 13.2.6集中报告数据文件、质量与评估草案。下一审核统一557篇检索、短段/标题/表格语义、时点口径、临床/年份异常、原题+两份内容置换/E固定及全实例Accuracy。该草案未定稿，不能自动用当前原顺序全A的候选包出分。
+- 最终运行artifacts/runs/02_research/01_conflict_benchmark/tempomed_preprocessing_20261106_02，result/acceptance/textual_spot_checks/review_page_check/cpu_tests/run.log/launch齐备。561输入/13输出指纹、官方QA blob、72533段独立位置核对和共享输入白名单通过，149测试与14主题检查通过。tmux/socket/log在artifacts/tmux，CPU任务均完成；无GPU、模型加载、训练、commit/push/HF上传。JS语法/721卡片检查通过，尚无用户浏览器视觉验收。
+
+### 2026-11-06 首轮TempoMed已由用户确定（前期决策）
+
+- 用户明确“可以先做这个benchmark”，首轮数据集选TempoMed-Bench。检索范围/切段、目标年份、选项扰动、分组及评分尚待审核；不把数据集选择当GPU或训练授权，Baseline不改。
+- 审计13.2.5补充使用热度与可比成绩，公共API快照artifacts/research/tempomed_usage_20261106_01：HF MCQ近30天26次下载、轨迹15次，GitHub 7 stars/1 fork；Semantic Scholar 3条引用、OpenAlex 0（覆盖差异，不等于使用次数）。已确认ChronoEvo复用轨迹；CLEAR、Stale-Document Poisoning引用原文但不在该721题上报告成绩。本次未核实外部同题复测或统一排行榜，不断言全网没有。
+- 原论文表1直接答题最高GPT-4.1 71.11%，开放权重行最高MedGemma-4B 60.10%，Qwen3-4B 46.28%；表3Agentic最高GPT-5+ToolUniverse当前85.30%/历史51.87%。两表基线不同，不能混成统一SOTA或直接比较本工程固定557篇/Qwen适配。主指标选项Accuracy须保留unknown/invalid分母，选项扰动需映射原内容身份；不把accuracy_valid替代主指标。
+- CLEAR做跨来源候选、验证/裁决与定向补检索，属于需要重点讨论的相近研究，不替用户决定创新机制。优先候选A保留。当前2.1.3.2.3继续准备可审核数据/评分方案，无模型调用、GPU、训练、commit/push或HF上传。
+
+### 2026-11-06 候选Benchmark实际EDA完成（前期验收入口）
+
+- 用户要求继续整夜调研、不中途验收，本次仅公开数据/CPU，不含GPU授权。结果集中docs/benchmark_audit.md第13节：优先建议审阅TempoMed-Bench真实病例/两版指南，MedEvidence作多研究差异综合备选，TRIAGE-Bench作病例仲裁候选；不替用户确定最终主Benchmark/划分/评分或创新机制。
+- TempoMed官方固定74b6f224…：721英文题、322组指南配对、557不同PMID；原始Correct全A，需审核官方选项扰动。HF展开版除622条idx重编号外内容一致；轨迹3411条元数据缺失不能当全文。发现5篇投稿/署名规范资料关联9题，保持原题不自动排除。
+- 通过官方BioC取得557/557原文，721/721题双方均可对应；原文SHA和身份核验通过（524正文PMID、33独立PMCID），6篇根document.id=unknown但身份可通过正文核实。BioC许可251 CC BY/142 BY-NC/72 BY-NC-ND/47 BY-NC-SA/2 CC0/43 NO-CC CODE，未重新发布或激活corpus。最终tempomed_source_access_20261106_03复用_02/_01，清理时不能删依赖；CPU任务已completed。
+- MedEvidence：284题/100综述/329研究、五类gold、155多源题；full/none/mixed=124/102/58，后者为DeepSeek来源一致性代理，不是专家冲突gold。全文/摘要75来源内容不同影响127题，HF当前CSV与GitHub fulltext相同，旧版只有4题文字修改。现行长度不能直接塞全部全文，需审核切段/视图。来源连接为99组，没建split。
+- TRIAGE：中文2000/verified400、4000摘录/2508正文、12题接受双方来源；真实大库未公开、时间/URL缺项、摘录/审计问题见报告。重算公开GPT-5.6/Qwen3.7-Max的16000条结果，并核对400子集统计中的3200对应项，未调用模型。其他ASCO/MedKIT/HealthContradict按新任务复核；SciConBench gated与ChronoEvo专用文件未取得，未伪造EDA。
+- 可重复脚本audit_evidence_benchmarks.py与fetch_tempomed_documents.py，144源文件清单evidence_benchmark_sources.json。最终evidence_benchmark_eda_20261106_02核验706个输入、原文件未变；context_lengths在evidence_benchmark_lengths_20261106_01；140项CPU测试通过。第13节各真实示例均标明未做新模型推理，无新医学成绩。
+- 当前完成2.1.3.2.2，下一2.1.3.2.3用户审阅Benchmark及协议，再做正式数据接口/切段/评分和GPU申请。Baseline的src/config/模型/循环不变，训练、commit/push/HF上传均未执行。旧网页服务与历史cpgQA追踪仍可用，不称新Benchmark已接入。
+
+### 2026-11-06 任务纠偏：病例问题下的多来源知识差异（最新，覆盖此前主Benchmark安排）
+
+- 用户澄清：Q是患者病例或临床问题；检索库内不同资料可能对同一/相似情况给出不同方案，例如2025用药1、2026用药2。目标是依据患者条件、来源、发布时间/生效时间、版本与适用范围，选择证据并回答；可判替代、互补、条件不同或仍未解决，不机械选最新或拼接不兼容方案。
+- 此前将ConflictMedQA公开v1+194条correct推荐为主验证任务，混淆了“判断场景建议正误”和“在差异证据间选择并回答”。暂停其主Benchmark正式适配；先前“用v1”仅保留为该数据集版本选择历史，不据此继续冻结正式评测。原始数据、EDA和候选包保留，不删除或改写。
+- 正式Benchmark须核查真实Q、存在差异的原始多来源证据及身份、可核查的参考回答/裁决依据；时间字段必须区分发表/生效/评测时点。问题不一定必须开放生成或多gold，关键是冲突位于检索证据侧、评价能检验适用性选择。
+- 现有BGE→SetR→提取→S2G式补检索→回答工程基线可复用；当前SetR尚非冲突感知模型，不自动实现版本裁决。优先候选A研究方向保留。下一队列2.1.3.2.2按此定义核查已有ASCOBench/MedKIT/HealthContradict的真实样本；不擅自选替代主Benchmark、改标签/划分、训练或启动GPU。
+
+### 2026-11-06 用户确定首轮使用ConflictMedQA公开v1（最新）
+
+- 用户明确“先用v1”：首轮场景文件固定为ConflictMed.jsonl，HF profile=llama70b，来源revision仍为5dcfe380f49c6f17f3c6ba5e25e0e958f9642f0e。这里只选择题目版本，不证明它就是原论文正式评测文件；下文“版本待选”为此前过程。
+- Q来自v1的text加官方固定问句；gold A来自同条label映射的Yes/No。advice_pairs的correct/wrong是医学建议对，不是两份现成QA答案；作者建议194条correct作检索材料，模型不接收场景label。
+- 尚未激活正式检索库、任务时点Prompt、配对评分或GPU。后续2.1.3.2继续准备可审核的数据/评分配置；不改既有Baseline，也不重写历史EDA与候选包manifest。
+
+### 2026-11-06 ConflictMedQA版本比较、EDA与逐题追踪（当前）
+
+- 用户选ConflictMedQA为首个Benchmark，但对“公开v1+194当前建议/2025-02适配”答复暂保留；先比较公开版本、下载量和他人论文使用，由用户选择。**没有批准具体profile/正式KB/任务时点/评分口径或任何新增GPU。** 原先v1推荐不视为已定稿。当前2.1.3只做版本调研与CPU准备。
+- docs/benchmark_audit.md第11—12节集中追加：两个4290英文场景profile（v1/llama70b、v2/gpt4o），共用194对advice；旧名改名blob相同，无作者v3/tag。HF 2026-11-06快照近30天624/累计1231为仓库级统计，无逐profile计数。OpenAlex正式DOI11条引用不是实验使用；核实至少2外部复用：CRAFT场景但profile未确定，WK-Drift194对advice衍生填空/记忆任务。数据/证据在artifacts/research/conflictmedqa_versions_20261106_01，不把下界当全网总数。
+- 找到作者HF社区discussion2于2026-05-12的明确回复：取advice_pairs正确建议作RAG KB，而非GPT/LLaMA场景。该依据补强KB原料，不解决194/195、正式profile、临床来源时点；不擅自启动。
+- EDA脚本experiments/02_research/01_conflict_benchmark/eda_conflictmedqa.py已运行，结果本主题conflictmedqa_eda_20261106_01：v1平均160.01词/v2 121.22词，各4290唯一正文、两版完全无逐字重合；空正文/CJK正文均0。single gold label是每题一个Yes/No，不是gold passage集合；原题独立单轮，Agent内部可以多轮检索。类别/疾病元数据保持未临床核实；194正确建议均唯一，wrong有193种正文（119/120重复），未去重。
+- 本轮复核已有conflictmedqa_interface_candidates_v1的两版共8580问题和独立标签，原文/顺序/ID/白名单通过；未选默认profile、未建正式corpus、未新增划分、未向Prompt加入as-of日期，ready_for_model_inference=false。
+- 新离线查看脚本experiments/01_baseline/07_acceptance_and_replay/view_pipeline_run.py；唯一当前验收入口artifacts/runs/01_baseline/07_acceptance_and_replay/pipeline_trace_viewer_20261106_04/viewer.html（早期导出为开发检查记录）。来自已完成A文档顺序run的10道真实cpgQA/54调用，所有角色原始输出和实际输入/来源匹配；q2 Judge异常无最终Reasoner明确显示，未读标签、未生成新模型输出或用GPU。可展开BGE召回、SetR消息/选择、Extractor原句/span、Judge上下文/Gap、Reasoner证据/答案/短引用与耗时。原run未改；历史没有单独查询向量，不能离线重算BGE该次score。
+- 用户本机Windows浏览器打开服务器file:///data路径报ERR_FILE_NOT_FOUND；已补充下载单个自包含viewer.html或VS Code转发端口的说明。只读HTTP服务2026-11-06启动，127.0.0.1:8765，PID824254；tmux socket=artifacts/tmux/trace_viewer_20261106.sock，session=pipeline_viewer，PID/log/service/verification在本主题viewer_access_20261106_01。GET200且与原HTML哈希一致，目录外配置404；尚未完成用户侧转发/浏览器验收，无GPU。服务持续状态以PID/日志为准，不能假设新会话仍在线。
+- 明确共用194对advice与v1/v2场景均非官方train/test划分；HF的train只是加载分区名。两版同为英文医疗Yes/No单标签任务，正文不同，公开场景→advice完整映射仍缺；正式检索库与版本尚未激活。
+- 136项CPU测试、JS语法和10题DOM渲染逻辑通过，未做真实浏览器视觉验收。核心src、configs与Baseline调用逻辑不改。后续等用户选择场景版本后再固定正式适配/评分和GPU审批；不因已有候选数据或查看器就宣称ConflictMedQA跑分完成。
+
+### 2026-11-05 广义医疗知识变化Benchmark审计（当前任务）
+
+- 用户最新定义Conflict为Medical Knowledge Discrepancy/Evolution，含治疗替换、补充、条件/人群、阈值与推荐强度变化；首轮主Benchmark明确ConflictMedQA，下一阶段提高MedKIT优先级，新增ASCOBench/SentryLine，HealthContradict仅严格相反证据专项。既定优先候选A研究方向保留，不将相关性SetR宣称冲突模型。
+- 已交付docs/benchmark_audit.md：固定来源/实际结构、五条精简示例、标签隔离、官方评分、接口兼容、Smoke草案、许可与协议缺项。未改Baseline的src/config/权重/循环，未训练、GPU、commit/push或HF上传。
+- 新审计脚本/来源清单/独立Schema在experiments/02_research/01_conflict_benchmark；最终结果artifacts/runs/02_research/01_conflict_benchmark/public_benchmark_audit_20261105_04。62份文件哈希通过；35份上游源码在third_party/benchmark_audit且Git blob核实。原数据只读保留，不重新发布。独立artifacts/envs/benchmark_audit仅pyarrow19.0.1；现有环境不改，129项CPU测试通过。
+- ConflictMedQA正式对应profile仍无证据；v1/v2各4290条，公开194建议vs论文195。疾病元数据疑似错位，保留标记不改标签。建议先审阅“公开v1+194当前建议”的适配名义、2025-02任务时点及Yes/No提取/IKCR配对；不是已批准正式协议。
+- MedKIT固定HF97ddf59c...与匿名876de368...Parquet相同，6196行/154flag/66组；1834行引用晚于date，259行2025前date包含2025后发表引用。date是最早PMID日期，不能直接当所有证据可用时间。论文过滤争议与代码保留最新不一致；不自动修时间、标签或判最新正确。
+- HealthContradict固定97925bfb...，最终81题/920对，1840不同doc_id但1774种正文；原query116行/doc10066行。Oracle与Retrieved可分别设计，按topic_id分组，长文需另审切段协议。本次仅CPU内存投影验证，未写正式corpus或建新索引。
+- ASCOBench/SentryLine固定8ab44c33...，公开315行实际96对话ID/288唯一轮次键，27重复键内容均有差异；Excel102行空gold、272行异常role；56指南路径55独立blob。完整405对话/划分/评分器未发布齐，MIT不覆盖ASCO版权声明；暂列研究参考，原文件未去重改标。
+- 当前2.1.2审阅报告；下一2.1.3在用户确认版本/来源/评分后固定适配并CPU演练，然后提交具体GPU审批。拟议10对/20场景Smoke只是建议，未采样或冻结配置。TreeRAG链接、ADA下载、临床协助原TODO继续暂缓。
 
 ### 2026-11-05 首次工程版本发布（用户明确授权）
 

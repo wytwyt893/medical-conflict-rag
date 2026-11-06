@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 from medical_conflict_rag.contracts import Candidate, Evidence, IdentityError, LoopConfig, RawOutput, Sentence, SourceRef
 from medical_conflict_rag.generation import GenerationConfig

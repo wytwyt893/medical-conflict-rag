@@ -3,7 +3,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-ENTRY = Path(__file__).resolve().parents[1] / "experiments/01_baseline/04_pipeline_qa/cpgqa_reference_flow.py"
+ENTRY = Path(__file__).resolve().parents[2] / "experiments/01_baseline/04_pipeline_qa/cpgqa_reference_flow.py"
 SPEC = importlib.util.spec_from_file_location("reference_flow", ENTRY)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)

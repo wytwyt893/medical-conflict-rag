@@ -1,0 +1,32 @@
+schema_version = 1
+id = "03_benchmark/tempomed"
+stage = "2.1.3.2.10"
+title = "TempoMed数据准备与问答评测"
+purpose = "721题、557篇统一库；固定选项排列、独立评分和逐轮记录；真实Smoke先1题再10题。"
+results = "artifacts/runs/03_benchmark/tempomed"
+entrypoints = [
+  "experiments/03_benchmark/tempomed/benchmark.py",
+  "experiments/03_benchmark/tempomed/diagnose_smoke.py",
+  "experiments/03_benchmark/tempomed/run_smoke.py",
+  "experiments/03_benchmark/tempomed/prepare_tempomed.py",
+  "experiments/03_benchmark/tempomed/prepare_tempomed_context.py",
+  "experiments/03_benchmark/tempomed/fetch_tempomed_documents.py",
+]
+shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py"]
+configs = [
+  "experiments/03_benchmark/tempomed/tempomed_evaluation.toml",
+  "experiments/03_benchmark/tempomed/smoke.toml",
+  "experiments/03_benchmark/tempomed/tempomed_preparation.toml",
+  "experiments/03_benchmark/tempomed/tempomed_context_chunking.toml",
+]
+depends_on = [
+  "03_benchmark/common",
+  "01_baseline/02_data_and_cpu_interfaces",
+  "01_baseline/04_pipeline_qa",
+  "02_research/01_conflict_benchmark",  # 旧source_access及准备结果。
+  "01_baseline/08_repository_organization",  # 旧路径映射与原源码归档。
+]
+cleanup_notes = "当前切块仍依赖preparation_candidate_v2和旧source_access原文；历史结果不搬动，旧脚本路径用experiments.py resolve查询。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

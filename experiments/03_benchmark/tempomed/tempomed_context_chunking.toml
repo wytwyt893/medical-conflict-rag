@@ -1,0 +1,16 @@
+schema_version = 1
+status = "cpu_context_chunking_candidate_not_frozen_evaluation"
+base_prepared = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+tokenizer_model_key = "bge_m3"
+max_tokens_with_special = 512
+heading_budget_tokens = 128
+overlap_sentence_budget_tokens = 64
+table_context_budget_tokens = 320
+# Sentence/section/conditional cues are deterministic rules, not a medical model.
+sentence_segmenter = "pysbd_en_clean_false_char_span"
+merge_scope = "same_document_same_native_heading_region_same_section_type"
+long_sentence_policy = "exact_token_slices_with_explicit_flag"
+table_policy = "xml_cells_expanded_rowspan_groups_repeated_headers_and_linked_notes"
+clinical_filter_approved = false
+evaluation_protocol_approved = false
+gpu_approved = false

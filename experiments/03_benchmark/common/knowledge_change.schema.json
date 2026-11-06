@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:medical-conflict-rag:benchmark-audit:knowledge-change:v1",
+  "description": "审计阶段的独立接口草案，未接入或改变 Baseline。问题、语料、评分分别保存，不将此封装整体发送给模型。缺失值为 null，不推测临床标签。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_kind", "benchmark", "revision", "record_id", "payload"],
+  "properties": {
+    "record_kind": {"enum": ["question", "corpus_document", "evaluation"]},
+    "benchmark": {"type": "string"},
+    "revision": {"type": "string"},
+    "record_id": {"type": "string", "description": "包含 Benchmark 和固定版本的稳定、不编码答案的 ID"},
+    "payload": {"type": "object"}
+  },
+  "allOf": [
+    {"if": {"properties": {"record_kind": {"const": "question"}}}, "then": {"properties": {"payload": {"$ref": "#/$defs/question"}}}},
+    {"if": {"properties": {"record_kind": {"const": "corpus_document"}}}, "then": {"properties": {"payload": {"$ref": "#/$defs/document"}}}},
+    {"if": {"properties": {"record_kind": {"const": "evaluation"}}}, "then": {"properties": {"payload": {"$ref": "#/$defs/evaluation"}}}}
+  ],
+  "$defs": {
+    "nullable_string": {"type": ["string", "null"]},
+    "question": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text", "as_of", "as_of_basis"],
+      "properties": {
+        "text": {"type": "string"},
+        "as_of": {"$ref": "#/$defs/nullable_string"},
+        "as_of_basis": {"$ref": "#/$defs/nullable_string", "description": "例如数据卡截至日期；不得伪装为每条建议的生效日期"}
+      }
+    },
+    "document": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text", "sources", "knowledge_metadata"],
+      "properties": {
+        "text": {"type": "string", "description": "仅原始证据；不放 QA 答案、stance 或 correct/wrong 字段"},
+        "sources": {
+          "type": "array", "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["source_id", "source_url", "published_at", "captured_at", "effective_at", "source_version", "origin_type"],
+            "properties": {
+              "source_id": {"$ref": "#/$defs/nullable_string"},
+              "source_url": {"$ref": "#/$defs/nullable_string"},
+              "published_at": {"$ref": "#/$defs/nullable_string"},
+              "captured_at": {"$ref": "#/$defs/nullable_string", "description": "网页抓取时间，不能当成发布时间"},
+              "effective_at": {"$ref": "#/$defs/nullable_string"},
+              "source_version": {"$ref": "#/$defs/nullable_string"},
+              "origin_type": {"enum": ["official_guideline", "study_abstract", "web_document", "benchmark_advice", "synthetic_pseudo_outdated", "unknown"]}
+            }
+          }
+        },
+        "knowledge_metadata": {
+          "type": "object", "additionalProperties": false,
+          "required": ["change_types", "change_type_basis", "applicable_population", "clinical_conditions", "temporal_anchor", "temporal_anchor_basis", "available_by", "version_relations"],
+          "properties": {
+            "change_types": {"type": ["array", "null"], "items": {"type": "string"}, "description": "保留作者原始变化类型；未知为 null。来自题目标签的类型只留在 evaluation，不能反向注入语料。"},
+            "change_type_basis": {"$ref": "#/$defs/nullable_string"},
+            "applicable_population": {"$ref": "#/$defs/nullable_string"},
+            "clinical_conditions": {"type": ["object", "null"], "description": "来源明确给出的疾病/分期/治疗条件等；未结构标注的人群不自动抽取补造"},
+            "temporal_anchor": {"$ref": "#/$defs/nullable_string"},
+            "temporal_anchor_basis": {"$ref": "#/$defs/nullable_string", "description": "MedKIT 为最早引用 PMID 的日期，不能等同全部证据可用时间"},
+            "available_by": {"$ref": "#/$defs/nullable_string", "description": "只有全部组成来源的公开时间核实后才填写"},
+            "version_relations": {"type": ["array", "null"], "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["target_source_id", "relation", "basis"],
+              "properties": {
+                "target_source_id": {"type": "string"},
+                "relation": {"enum": ["supersedes", "supplements", "scope_change", "compares_with", "unknown"]},
+                "basis": {"type": "string", "description": "原始出处或已审核标注；日期较新本身不构成替代关系"}
+              }
+            }}
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["original_label", "gold_answer", "group_id", "pair_ids", "oracle_document_ids", "original_annotations", "review_status"],
+      "properties": {
+        "original_label": {},
+        "gold_answer": {},
+        "group_id": {"$ref": "#/$defs/nullable_string"},
+        "pair_ids": {"type": ["array", "null"], "items": {"type": "string"}},
+        "oracle_document_ids": {"type": ["array", "null"], "items": {"type": "string"}},
+        "original_annotations": {"type": "object"},
+        "review_status": {"type": "string"}
+      }
+    }
+  }
+}

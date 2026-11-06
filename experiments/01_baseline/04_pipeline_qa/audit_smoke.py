@@ -167,6 +167,10 @@ def audit(run):
     assert all(call.get("raw") is not None and call["do_sample"] is False for call in calls)
     document_order_calls_checked = 0
     if manifest["config"]["generation"].get("document_order_mode", "none") == "per_turn":
+        reasoner_prompt = manifest["prompts"].get("reasoner")
+        if reasoner_prompt is None:
+            # TempoMed在加载MCQ角色后把实际提示写入environment，不改写原manifest。
+            reasoner_prompt = json.loads((run / "environment.json").read_text())["reasoner_prompt"]
         for call in calls:
             if call["role"] != "reasoner":
                 continue
@@ -177,7 +181,7 @@ def audit(run):
             body = json.loads(call["messages"][1]["content"])
             assert set(body) == {"ORIGINAL QUESTION", "EVIDENCE", "document_selection_history"}
             assert body["document_selection_history"] == expected
-            assert call["messages"][0]["content"] == manifest["prompts"]["reasoner"]
+            assert call["messages"][0]["content"] == reasoner_prompt
             mapping = case[-1].get("reasoner_citation_id_map")
             inverse = {v: k for k, v in mapping.items()} if mapping is not None else None
             expected_evidence = [{"evidence_id": inverse[e["evidence_id"]] if inverse is not None else e["evidence_id"],
@@ -195,7 +199,9 @@ def audit(run):
         "qa_correctness_evaluated": False, "research_effect_evaluated": False,
         "semantic_citation_support_evaluated": False, "reference_labels_read": False,
         "limits": ["Citation membership and exact quotes do not establish semantic support.",
-                   "cpgQA is historical engineering data, not a blind medical conflict benchmark."],
+                   ("TempoMed Smoke is a small engineering check, not a full benchmark result."
+                    if "tempomed" in manifest["config"]["prepared_data"] else
+                    "cpgQA is historical engineering data, not a blind medical conflict benchmark.")],
         "cases": diagnostics}
 
 

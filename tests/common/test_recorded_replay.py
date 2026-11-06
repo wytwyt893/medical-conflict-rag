@@ -3,7 +3,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-ENTRY = Path(__file__).resolve().parents[1] / "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"
+ENTRY = Path(__file__).resolve().parents[2] / "experiments/01_baseline/04_pipeline_qa/replay_smoke_cpu.py"
 SPEC = importlib.util.spec_from_file_location("recorded_replay", ENTRY)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)

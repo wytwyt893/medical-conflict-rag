@@ -10,6 +10,7 @@ import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 MIGRATION = ROOT / "artifacts/runs/01_baseline/08_repository_organization/repository_organization_20261105_01/migration.json"
+CLEANUP_HISTORY = ROOT / "artifacts/runs/01_baseline/08_repository_organization"
 
 
 def catalog():
@@ -31,12 +32,28 @@ def resolve_legacy(value):
     if ".." in Path(value).parts:
         raise ValueError("Use a project-relative path without parent traversal")
     value = str(Path(value))
-    if MIGRATION.exists():
-        mapping = json.loads(MIGRATION.read_text())
+    layouts = [*CLEANUP_HISTORY.glob("benchmark_layout_*/migration.json"),
+               *CLEANUP_HISTORY.glob("tests_layout_*/migration.json")]
+    migrations = [MIGRATION, *sorted(layouts)]
+    for migration in migrations:
+        if not migration.exists():
+            continue
+        mapping = json.loads(migration.read_text())
         combined = {**mapping["file_moves"], **mapping["run_moves"]}
         for old, new in sorted(combined.items(), key=lambda pair: len(pair[0]), reverse=True):
             if value == old or value.startswith(old + "/"):
-                return new + value[len(old):]
+                value = new + value[len(old):]
+                break
+    # A removed script remains locatable in its verified cleanup backup.
+    # Restore it to the original location before execution; __file__ may be used.
+    if not (ROOT / value).exists():
+        for path in sorted(CLEANUP_HISTORY.glob("experiment_cleanup_*/manifest.json"), reverse=True):
+            for record in json.loads(path.read_text()).get("backups", []):
+                if record.get("remove_from_workspace") and record["original_path"] == value:
+                    backup = (ROOT / record["backup_path"]).resolve()
+                    if not backup.is_relative_to(CLEANUP_HISTORY) or not backup.is_file():
+                        raise ValueError("Removed-file backup is missing or outside cleanup history")
+                    return str(backup.relative_to(ROOT))
     return value
 
 

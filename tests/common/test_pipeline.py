@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from medical_conflict_rag.adapters import (LEGACY_SOURCES, SYSTEM_PROMPT, USER_TEMPLATE,

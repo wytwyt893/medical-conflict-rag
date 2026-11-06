@@ -1,12 +1,26 @@
 # Medical Conflict RAG
 
+当前TempoMed入口：[experiments/03_benchmark/tempomed](experiments/03_benchmark/tempomed/experiment.toml)。修复后同10题重测已完成（2026-11-06 21:39:57—22:02:16）：10题均有格式有效答案，ACC=8/10；3题充分、7题4轮上限，需检查Gap。103次生成调用、112条逐轮证据原文位置、表格来源与10题CPU重放检查通过，独立复算评分一致。[评分](artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/metrics.json)、[逐题查看页](artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02_acceptance_01/viewer/viewer.html)已保存；这是小样本工程结果，不是全量或创新结论。当前GPU批准已清空，后续逐批批准。
+
+Smoke错题检查已完成：[第13.10节](docs/benchmark_audit.md#1310-smoke错题与轮数耗尽检查2026-11-06cpu)。第6题条件性证据已到最终输入仍选错；第8题目标版本文档被SetR保留后，关键句在提取环节遗漏。另有6题11轮状态重复；只做CPU检查，未修改Baseline或自动启动新实验。
+
+实验目录已整理：[当前与历史入口](experiments/README.md)。本轮移除6份旧脚本、合并2个CPU入口为1个，删去旧指标专用的8项测试；其余153项CPU测试通过，原文件留有可恢复备份。
+
 顶会论文导向的医疗RAG Agent工程，以医疗数据冲突判断/推理为研究入口，结合TreeRAG/MedGraphRAG与SetR-S2G思路。首版真实工程链路已运行：BGE→三轮SetR→Qwen提取→S2G式充分性/缺口循环→Qwen回答；首批10题保存完整真实记录并通过来源/引用完整性核查，1题预算耗尽仍不充分。医学回答正确性和研究创新仍待验收。**优先候选 A：结构表示不变的证据集合选择。**
+
+2026-11-06最新：首轮TempoMed切块与评测范围已确认，Baseline保持不变。[Benchmark审计第13节](docs/benchmark_audit.md#13-2026-11-06-重新筛选病例问题与文档间知识差异)的13.2.7记录上下文切块，13.2.8记录用户确认口径。721题/557篇原文保留；新候选artifacts/data/derived/tempomed_context_candidate_v2含35906块，含上下文至多512 BGE token，多段正文/表格XML可回溯，附6组前后对照；旧72533段及原文依赖保留。首轮全库检索、不设时间截断、不删异常题；Smoke单打乱，正式原题加双打乱/E固定，共2163答题实例，主ACC含弃答/无效，完整Trace保留，暂不加医学judge。tempomed_evaluation.toml已登记，当前2.1.3.2.5的正式输入/评分CPU适配待实现，无训练集或正式新划分。既有161项CPU测试通过；未建向量索引、运行TempoMed模型/GPU或证明效果提升，用卡仍另批。MedEvidence备选，ConflictMedQA主任务适配暂停；下文v1为此前过程。
 
 2026-11-05夜间工程任务已完成：5批完整运行共110次题目执行、50道不同问题、101条格式有效回答，595次生成调用；113项CPU测试及全部110次缓存重放检查通过。短引用编号的可选接口使A10题有效回答8→9、B40题35→39；仍有Judge类别异常及轮数耗尽，未证明医学正确率或A/B优劣。[集中验收结果](artifacts/runs/01_baseline/07_acceptance_and_replay/overnight_acceptance_20261105_01/result.json)。
 
-研究准备：两个ConflictMedQA profile已固定下载/审计，但正式版本、原建议分组和知识时点未定；两版NIH指南1254页、40组空白复查表及仅供来源审核的BGE页级搜索已准备，未进入正式QA。TreeRAG作者仓库待提供，MedGraph仅源码/接口审计，均未接入完整推理。TreeRAG链接、ADA2025下载和临床协助信息按用户要求记入plan2.1.2 TODO，暂缓等待补充。无训练、commit/push或HF上传。
+历史研究准备：两个ConflictMedQA profile已固定下载/审计并保留候选，当前不作主任务适配。两版NIH指南1254页、40组空白复查表及仅供来源审核的BGE页级搜索已准备，未进入正式QA。TreeRAG作者仓库待提供，MedGraph仅源码/接口审计，均未接入完整推理。TreeRAG链接、ADA2025下载和临床协助信息按用户要求记入plan2.1.2 TODO，暂缓等待补充。无训练、commit/push或HF上传。
 
-2026-11-05白天：A策略新增显式逐轮文档顺序视图，真实同10题回归完成（9条格式有效，1条Judge异常；另1题预算耗尽仍有回答但证据不足），来源/元数据审计及新10次CPU缓存重放通过。当前124项CPU测试通过。后续每批GPU任务须用户明确批准，配置已清空授权；文档输出顺序不等于证据句子优先级或跨轮可信排名。
+2026-11-05白天：A策略新增显式逐轮文档顺序视图，真实同10题回归完成（9条格式有效，1条Judge异常；另1题预算耗尽仍有回答但证据不足），来源/元数据审计及新10次CPU缓存重放通过。当前136项CPU测试通过。后续每批GPU任务须用户明确批准，配置已清空授权；文档输出顺序不等于证据句子优先级或跨轮可信排名。
+
+前期[Benchmark审计](docs/benchmark_audit.md)：广义医疗知识差异/演化定义保留，原62份公开文件审计记录保留；新主任务要求差异位于检索证据之间，最新候选与缺项集中在第13节，不沿用此前ConflictMedQA推荐直接跑分。
+
+2026-11-06：完成[版本热度与EDA](docs/benchmark_audit.md#11-2026-11-06公开版本热度外部使用与-eda)，核验两版8580条候选输入/独立标签后，用户决定首轮先用v1（ConflictMed.jsonl/llama70b）；未激活正式评测。[逐题追踪页](artifacts/runs/01_baseline/07_acceptance_and_replay/pipeline_trace_viewer_20261106_04/viewer.html)可离线展开历史10道真实cpgQA的中间输入输出，54次生成调用匹配，未重新推理；136项CPU测试通过。
+
+远程开发时，本机浏览器无法直接访问服务器的`file:///data/...`。可下载单个`viewer.html`后打开，或将服务器端口8765通过VS Code转发，再访问本地转发地址的`/viewer.html`；[访问步骤与服务记录](docs/benchmark_audit.md#121-已交付的本地查看页)。
 
 ## 入口
 
@@ -62,12 +76,20 @@ artifacts/envs/inference/bin/python -I -B scripts/check_project.py \
 artifacts/envs/inference/bin/python -I -B -m unittest discover -s tests -v
 ```
 
-当前124项CPU测试通过，覆盖循环/数据/检索/模型端口、论文公式、结构溯源、参考span、短引用映射、Tree遍历fixture、claim登记草案和缓存重放。两种循环共用Candidate History、Working Set、Evidence Memory及外部Conflict Registry；A按本轮检索选择并累计证据，B联合旧新重选并发布当前提取证据视图。默认未选定唯一科研策略或旧新比例。
+当前167项CPU代码检查，修改功能后用来检查已有行为是否正常；不是医学题准确率，也不运行真实模型或GPU。19份测试按用途分组，统一命令不变，也可将上面的`-s tests`替换为单个子目录。
+
+| 目录 | 文件/检查项 | 检查什么 |
+|---|---:|---|
+| `tests/common/` | 10/100 | 数据与标签隔离、检索、模型接口、A/B循环、引用和文档顺序；用卡授权、历史重放、查看页 |
+| `tests/benchmarks/` | 6/44 | TempoMed切块/原文位置/选项打乱/评分/运行接口，以及共用数据格式读取 |
+| `tests/research/` | 3/23 | 树遍历、结构来源和冲突记录的预备接口；不代表已复现模型或验证创新 |
+
+整理保留全部检查项，迁移前文件与路径清单在`artifacts/runs/01_baseline/08_repository_organization/tests_layout_20261106_01`；旧路径可用`scripts/experiments.py resolve`查询。两种循环共用Candidate History、Working Set、Evidence Memory及外部Conflict Registry；A按本轮检索选择并累计证据，B联合旧新重选并发布当前提取证据视图。默认未选定唯一科研策略或旧新比例。
 
 以下命令只使用虚构的CPU脚本返回值；6/4是显式演示参数，不是科研默认值。输出目录须使用未存在的编号：
 
 ```bash
-artifacts/envs/inference/bin/python -I -B experiments/01_baseline/02_data_and_cpu_interfaces/cpu_smoke.py \
+artifacts/envs/inference/bin/python -I -B experiments/01_baseline/02_data_and_cpu_interfaces/cpu_smoke.py --mode loop \
   --output artifacts/runs/c0_loop_smoke_manual_01 --strategy both \
   --old-max 6 --new-min 4 --pool-order old_first --novelty retrieval_batch
 ```
@@ -89,7 +111,7 @@ retrieval.py已提供本地BGE显式加载、CLS/L2向量接口、带身份校�
 
 ```bash
 OPENBLAS_NUM_THREADS=1 artifacts/envs/inference/bin/python -I -B \
-  experiments/01_baseline/03_bge_retrieval/retrieval_cpu_smoke.py \
+  experiments/01_baseline/02_data_and_cpu_interfaces/cpu_smoke.py --mode retrieval \
   --output artifacts/runs/bge_interface_cpu_manual_01
 ```
 
@@ -103,8 +125,9 @@ OPENBLAS_NUM_THREADS=1 artifacts/envs/inference/bin/python -I -B \
 | `src/medical_conflict_rag/` | 后续共享 Python 实现 | 是 |
 | `experiments/01_baseline/` | 第1节：按主题组织工程脚本、实验配置、结果入口及用途清单 | 是，results只保存相对链接 |
 | `experiments/02_research/` | 第2节：正式数据、指南、顺序诊断、树图及冲突接口准备 | 是，results只保存相对链接 |
+| `experiments/03_benchmark/` | 每个Benchmark一个目录；common放共用下载/读取工具 | 是，results只保存相对链接 |
 | `scripts/` | 工程检查及后续少量启动工具 | 是 |
-| `tests/` | 后续接口、标签隔离、续跑等 CPU 测试 | 后续新增测试 |
+| `tests/` | common/benchmarks/research三类CPU自动检查；改代码后检查旧功能是否正常 | 是 |
 | `envs/` | 经过验证的环境说明与依赖锁定文件 | 是 |
 | `docs/` | 方法设计和最终正式评测记录 | 是 |
 | `third_party/` | 独立下载的上游代码副本 | 否 |

@@ -3,7 +3,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-ENTRY = Path(__file__).resolve().parents[1] / "experiments/02_research/06_conflict_provenance/claim_conflict_contract.py"
+ENTRY = Path(__file__).resolve().parents[2] / "experiments/02_research/06_conflict_provenance/claim_conflict_contract.py"
 SPEC = importlib.util.spec_from_file_location("claim_contract", ENTRY)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
