@@ -35,6 +35,13 @@ from prepare_tempomed import split_spans
 def fmt(text): return {'text': text, 'origin': None, 'role': 'formatting'}
 
 
+class FormattingOnlyEvidence(IdentityError):
+    """来源映射完整，但这一段只有展示格式；不能当作原文引用。"""
+    def __init__(self, formatting_fragments):
+        super().__init__('Formatting alone is not source evidence')
+        self.formatting_fragments = formatting_fragments
+
+
 def passage_piece(block, start=0, end=None, role='body'):
     end = len(block['text']) if end is None else end
     return {'text': block['text'][start:end], 'role': role,
@@ -112,7 +119,7 @@ def resolve_evidence(candidate, start, end, lookup, xml_cache=None):
         if original != candidate['text'][a:z]: raise IdentityError('Rendered evidence differs from its source')
         origins.append({'origin': origin, 'text': original, 'role': m['role']})
     if cursor != end: raise IdentityError('Source map does not cover the evidence slice')
-    if not origins: raise IdentityError('Formatting alone is not source evidence')
+    if not origins: raise FormattingOnlyEvidence(formatting)
     return {'source_fragments': origins, 'formatting_fragments': formatting,
             'multi_span': len(origins) > 1, 'clinical_support_verified': False}
 

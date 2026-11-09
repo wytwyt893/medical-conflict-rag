@@ -23,6 +23,24 @@ class GenerationConfig:
             raise ValueError("Explicit compatible input/output/context limits are required")
 
 
+def generation_configs(settings: dict) -> dict[str, GenerationConfig]:
+    """允许[generation.role_limits.extractor/judge]单独设置输入/上下文上限；未填沿用原值。"""
+    overrides = settings.get("role_limits", {})
+    if not isinstance(overrides, dict) or set(overrides) - {"extractor", "judge"}:
+        raise ValueError("role_limits only supports extractor and judge")
+    budgets = {}
+    for role in ("setr", "extractor", "judge", "reasoner"):
+        limits = overrides.get(role, {})
+        if not isinstance(limits, dict) or set(limits) - {"input_limit", "context_limit"}:
+            raise ValueError("Role limits only support input_limit and context_limit")
+        budgets[role] = GenerationConfig(
+            limits.get("input_limit", settings["input_limit"]),
+            limits.get("context_limit", settings["context_limit"]),
+            settings[role + "_max_new_tokens"],
+        )
+    return budgets
+
+
 class TransformersChatBackend:
     model_weights_loaded = True
     gpu_used = True

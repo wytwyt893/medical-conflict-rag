@@ -1,0 +1,20 @@
+# 本批18次固定调用已完成；原授权保存在运行快照，后续GPU另批。
+purpose = "fixed_source_context"
+source_run = "artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01"
+source_catalog = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+question_indices = [5, 6, 7]
+extractor_turn = 2
+requests_sha256 = "2719868ce77fa9812218fbb945d66e59d51dbd6016f72c4df25f16a86134b590"
+physical_gpu = 0
+generation_batch_size = 1
+compute_dtype = "bfloat16"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/source_context_20261107_01"
+user_instruction = ""
+training = false
+automatic_retry = false

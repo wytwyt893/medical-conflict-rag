@@ -96,7 +96,9 @@ class ContextChunkingTests(unittest.TestCase):
         c=self.chunker();b=self.block(0,'Fact.')
         item={'pieces':[M.fmt('Label: '),M.passage_piece(b)],'kind':'prose','primary_passage_ids':[b['passage_id']],'flags':[]}
         row=self.candidate(item,c)
-        with self.assertRaises(M.IdentityError):M.resolve_evidence(row,0,6,{b['passage_id']:b})
+        with self.assertRaises(M.FormattingOnlyEvidence) as raised:
+            M.resolve_evidence(row,0,6,{b['passage_id']:b})
+        self.assertEqual(''.join(f['text'] for f in raised.exception.formatting_fragments), 'Label:')
         row['structure_refs']['source_map']=row['structure_refs']['source_map'][1:]
         with self.assertRaises(M.IdentityError):M.resolve_evidence(row,0,len(row['text']),{b['passage_id']:b})
 

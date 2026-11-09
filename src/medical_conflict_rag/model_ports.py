@@ -129,12 +129,24 @@ class QwenRoles:
         previous = 0
         for span in self._segmenter.segment(candidate.text):
             if (not 0 <= span.start < span.end <= len(candidate.text)
-                    or span.start < previous or candidate.text[span.start:span.end] != span.sent):
+                    or candidate.text[span.start:span.end] != span.sent):
                 raise IdentityError("Sentence splitter changed source positions or text")
-            if candidate.text[previous:span.start].strip():
+            start, end = span.start, span.end
+            if start < previous:
+                # pysbd可能把重复标点定位到前一句已用过的位置。
+                # 仅顺序重定位纯标点，允许去掉其外围空白；原文字符必须完全相同。
+                punctuation = span.sent.strip()
+                if (sum(not c.isspace() for c in punctuation) < 2
+                        or any(not c.isspace() and c not in '.?!' for c in punctuation)):
+                    raise IdentityError("Sentence splitter changed source positions or text")
+                start = candidate.text.find(punctuation, previous)
+                if start < 0:
+                    raise IdentityError("Sentence splitter repeated source text")
+                end = start + len(punctuation)
+            if candidate.text[previous:start].strip():
                 raise IdentityError("Sentence splitter omitted non-whitespace source text")
-            result.append((span.start, span.end))
-            previous = span.end
+            result.append((start, end))
+            previous = end
         if candidate.text[previous:].strip():
             raise IdentityError("Sentence splitter omitted trailing source text")
         return tuple(result)

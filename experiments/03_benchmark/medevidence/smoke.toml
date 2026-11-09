@@ -1,0 +1,20 @@
+# 共用入口common/run_classification.py；均匀取10题，顺序逐题，不按标签选题。
+purpose = "performance_smoke"
+dataset = "medevidence"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+question_count = 10
+question_selection = "evenly_spaced_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/medevidence/retrieved_v1_bge_m3_bf16"
+reuse_index = false
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/medevidence/v2_performance_smoke_20261108_01"
+approved_run = "artifacts/runs/03_benchmark/medevidence/v2_performance_smoke_20261108_01"
+approved_config = "experiments/03_benchmark/medevidence/smoke.toml"
+user_instruction = "2026-11-08用户批准本批双卡各10题性能Smoke；GPU0本数据集10题及2709块编码，另一独立任务在GPU1；冻结v2、BF16/SDPA/greedy/batch1、4轮20候选、提取/Judge32K。预计并行30–90分钟，不训练，不自动重试或启动全量。"
+training = false
+automatic_retry = false

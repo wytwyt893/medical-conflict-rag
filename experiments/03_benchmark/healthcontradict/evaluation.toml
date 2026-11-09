@@ -1,0 +1,12 @@
+schema_version = 1
+dataset = "healthcontradict"
+prepared_root = "artifacts/data/derived/healthcontradict_preparation_candidate_v1"
+runtime_data = "artifacts/data/derived/healthcontradict_retrieved_v1"
+protocol = "retrieved"
+hide_publisher_annotations = true
+description = "全库检索按81个原问题；Oracle保留920文档对，两种分母分别记录。"
+primary_metric = "accuracy_all"
+secondary_metric = "macro_f1_all"
+report_official_valid_subset_separately = true
+preserve_explanation_and_citations = true
+gpu_execution_approved = false

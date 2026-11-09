@@ -1,7 +1,11 @@
 """选项映射、标签隔离与分母：不调用模型，也不使用真实医学标签。"""
 import importlib.util
+import json
 from pathlib import Path
+import tempfile
+from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 ENTRY = Path(__file__).resolve().parents[2] / 'experiments/03_benchmark/tempomed/benchmark.py'
 SPEC = importlib.util.spec_from_file_location('tempomed_benchmark', ENTRY)
@@ -67,6 +71,38 @@ class TempoMedBenchmarkTests(unittest.TestCase):
         self.assertIn('displayed uppercase letter', role.answer_system_prompt)
         self.assertEqual(role.document_order_mode, 'per_turn')
         self.assertEqual(role.citation_id_mode, 'call_local')
+
+    def test_posthoc_article_presence_does_not_claim_answer_support_or_causal_failure(self):
+        entry=ENTRY.with_name('diagnose_smoke.py')
+        spec=importlib.util.spec_from_file_location('posthoc_diagnosis',entry)
+        d=importlib.util.module_from_spec(spec);spec.loader.exec_module(d)
+        cases,labels=[],[]
+        for i,answer in enumerate(['A','B']):
+            qid=f'q{i}';e={'evidence_id':'ev','source':{'document_id':'pubmed:2'},'text':'Unrelated passage from the construction article.'}
+            prediction={'question_id':qid,'answer':{'answer':answer},'stop_reason':'sufficient','final_evidence':[e]}
+            trace={'turn':1,'retrieval_query':'Q','retrieval_hits':[{'rank':1,'candidate':{
+                'candidate_id':'c','source':{'document_id':'pubmed:2'}}}], 'setr_selected_ids':['c'],
+                'judge_evidence_view':[e],'extracted_evidence':[e],'gap_items':[],'sufficiency':True}
+            cases.append({'prediction':prediction,'turns':[{'trace':trace,'calls':{
+                'judge':{'elapsed_seconds':1,'input_tokens':2,'output_tokens':3}}}]})
+            labels.append({'question_id':qid,'official_idx':i,'correct_display_option':'A',
+                'display_to_original':{'A':'A','B':'B'},'current_source_pmid':'2','prior_source_pmid':'1'})
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);run=root/'artifacts/runs/fixture';run.mkdir(parents=True)
+            data=root/'data/evaluation';data.mkdir(parents=True)
+            (run/'manifest.json').write_text(json.dumps({'config':{'prepared_data':'data'}}))
+            (data/'labels.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in labels))
+            fake=SimpleNamespace(loader=SimpleNamespace(exec_module=lambda _:None))
+            viewer=SimpleNamespace(build_view=lambda _: {'cases':cases,'verification':{}})
+            with patch.object(d,'ROOT',root),patch.object(d.importlib.util,'spec_from_file_location',return_value=fake),patch.object(d.importlib.util,'module_from_spec',return_value=viewer):
+                result=d.inspect_sharded(run)
+            self.assertEqual(result['counts'],{'correct':1,'incorrect':1})
+            self.assertEqual(result['accuracy_unchanged'],0.5)
+            for status in ['correct','incorrect']:
+                self.assertEqual(result['paired_source_paths_by_status'][status]['paired_current_in_final_memory'],1)
+            self.assertFalse(result['causal_improvement_verified'])
+            self.assertFalse(result['clinical_judgments_generated'])
+            self.assertFalse(result['gold_passage_mapping_available'])
 
 
 if __name__ == '__main__': unittest.main()

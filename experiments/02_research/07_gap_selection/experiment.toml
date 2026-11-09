@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/07_gap_selection"
+stage = "2.1.3.2.10.3.19.1"
+title = "完整Gap进入SetR的输入适配器"
+purpose = "保持原问题和候选，仅补同题上轮完整Gap；CPU预览及隔离适配，真实实验由03_benchmark/tempomed入口授权。"
+results = "artifacts/runs/02_research/07_gap_selection"
+entrypoints = ["experiments/02_research/07_gap_selection/preview_inputs.py"]
+configs = []
+shared_entrypoints = []
+depends_on = ["01_baseline/02_data_and_cpu_interfaces"]
+cleanup_notes = "真实运行与配置在03_benchmark/tempomed；本目录仅保留通用输入适配器，原始Trace、模型和数据只读。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

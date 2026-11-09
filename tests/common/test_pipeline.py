@@ -14,9 +14,9 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from medical_conflict_rag.adapters import (LEGACY_SOURCES, SYSTEM_PROMPT, USER_TEMPLATE,
                                           build_setr_messages, parse_extraction,
-                                          parse_response, parse_selection, parse_verdict)
+                                          build_query, parse_response, parse_selection, parse_verdict)
 from medical_conflict_rag.contracts import (Candidate, ConflictUpdate, Evidence, IdentityError,
-                                           LoopConfig, OutputFormatError, RawOutput, Sentence,
+                                           GapItem, LoopConfig, OutputFormatError, RawOutput, Sentence,
                                            SourceRef)
 from medical_conflict_rag.pipeline import (CandidateHistory, ConflictRegistry, EvidenceMemory,
                                           LoopState, WorkingSet, make_pool, run_simulation)
@@ -36,6 +36,39 @@ def candidate(key, text=None, version="v1"):
 
 
 class PipelineTests(unittest.TestCase):
+    def test_full_gap_query_preserves_conditions_and_multiple_requirements_without_invention(self):
+        gaps = (GapItem('attribute', 'life expectancy', 'prognosis',
+                    'Does beyond 6–9 months qualify as prolonged for this pancreatic cancer setting?'),
+                GapItem('relation', '', '',
+                    'Find explicit selection criteria; do not assume that a numeric threshold exists.'))
+        original = 'Original question and options.'
+        legacy = build_query(original, gaps)
+        self.assertEqual(legacy, original + ' life expectancy prognosis ' + gaps[1].description)
+        updated = build_query(original, gaps, mode='full_gap_v1')
+        self.assertTrue(updated.startswith(original + '\n\n'))
+        for gap in gaps:
+            for detail in (gap.target, gap.slot, gap.description): self.assertIn(detail, updated)
+        self.assertEqual(build_query(original, (), mode='full_gap_v1'), original)
+        with self.assertRaises(ValueError): build_query(original, gaps, mode='typo')
+        with self.assertRaises(ValueError): replace(config(), query_mode='typo')
+
+    def test_full_gap_reaches_next_retrieval_and_trace_without_changing_selection_question(self):
+        ports, _ = demo_fixture('A', 0)
+        first_gap = GapItem('attribute', 'life expectancy', 'prognosis',
+                            'Find the applicable selection criteria; preserve disease and guideline version.')
+        ports.verdicts = [RawOutput(json.dumps({'sufficient': False,
+            'gap_items': [first_gap.__dict__]})), verdict(True)]
+        state = run_simulation('q', 'Original question?',
+            replace(config('A'), query_mode='full_gap_v1'), ports)
+        self.assertEqual(ports.queries[0], 'Original question?')
+        self.assertIn(first_gap.description, ports.queries[1])
+        self.assertEqual(state.traces[0]['query_gap_items'], [])
+        self.assertEqual(state.traces[1]['query_gap_items'], [first_gap.__dict__])
+        self.assertEqual(state.traces[1]['query_mode'], 'full_gap_v1')
+        self.assertEqual(state.traces[1]['retrieval_query'], ports.queries[1])
+        self.assertTrue(all(row['question'] == 'Original question?' for row in ports.selector_inputs))
+        self.assertTrue(all(row['question'] == 'Original question?' for row in ports.extractor_inputs))
+
     def test_a_accumulates_without_equating_memory_and_working_set(self):
         ports, annotations = demo_fixture("A", 0)
         state = run_simulation("q", "Original question?", config("A"), ports,

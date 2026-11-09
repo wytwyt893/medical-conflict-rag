@@ -1,0 +1,23 @@
+# 独立准备配置，不改变正在运行的BGE全量任务。这里只预留切换点。
+backend = "bge_m3"
+supported_backends = ["bge_m3", "qwen3_embedding_4b", "remote_openai"]
+machine_config = "configs/local.toml"
+machine_section = "remote_embedding"
+adapter_module = "medical_conflict_rag.remote_embedding"
+index_policy = "new_encoder_requires_new_index; exact_spec_match_on_load_and_query"
+network_status = "user_verified_windows_vpn_only; linux_not_tested"
+local_qwen_status = "asset_registered; retrieval_integration_not_yet_verified"
+
+# 实际endpoint仅写被Git忽略的configs/local.toml。凭据只配置环境变量名。
+# 本表用于展示字段，不包含合作方内网地址或凭据。
+[remote_example]
+endpoint = ""
+model = "qwen3-embedding-0.6B"
+dimension = 1024
+network_access_confirmed = false
+api_key_env = ""
+batch_size = 1
+timeout_seconds = 30
+query_prefix = ""
+document_prefix = ""
+# service_revision未知时省略，不把模型ID当作已固定的权重版本。

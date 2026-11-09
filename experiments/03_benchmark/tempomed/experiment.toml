@@ -5,17 +5,35 @@ title = "TempoMed数据准备与问答评测"
 purpose = "721题、557篇统一库；固定选项排列、独立评分和逐轮记录；真实Smoke先1题再10题。"
 results = "artifacts/runs/03_benchmark/tempomed"
 entrypoints = [
+  "experiments/03_benchmark/tempomed/partner_rag/export.py",
+  "experiments/03_benchmark/tempomed/partner_rag/windows_client.py",
+  "experiments/03_benchmark/tempomed/partner_rag/organize_data.py",
+  "experiments/03_benchmark/tempomed/partner_rag/cleanup_links.py",
   "experiments/03_benchmark/tempomed/benchmark.py",
   "experiments/03_benchmark/tempomed/diagnose_smoke.py",
   "experiments/03_benchmark/tempomed/run_smoke.py",
+  "experiments/03_benchmark/tempomed/run_gap_selection.py",
+  "experiments/03_benchmark/tempomed/source_context.py",
+  "experiments/03_benchmark/tempomed/throughput.py",
   "experiments/03_benchmark/tempomed/prepare_tempomed.py",
   "experiments/03_benchmark/tempomed/prepare_tempomed_context.py",
   "experiments/03_benchmark/tempomed/fetch_tempomed_documents.py",
 ]
-shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py"]
+shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py",
+  "experiments/01_baseline/07_acceptance_and_replay/view_pipeline_run.py"]
 configs = [
   "experiments/03_benchmark/tempomed/tempomed_evaluation.toml",
   "experiments/03_benchmark/tempomed/smoke.toml",
+  "experiments/03_benchmark/tempomed/original.toml",
+  "experiments/03_benchmark/tempomed/frozen_shuffle.toml",
+  "experiments/03_benchmark/tempomed/throughput.toml",
+  "experiments/03_benchmark/tempomed/length_stress.toml",
+  "experiments/03_benchmark/tempomed/evidence_contrast.toml",
+  "experiments/03_benchmark/tempomed/gap_query.toml",
+  "experiments/03_benchmark/tempomed/gap_selection.toml",
+  "experiments/03_benchmark/tempomed/gap_selection_32k.toml",
+  "experiments/03_benchmark/tempomed/gap_extraction_32k.toml",
+  "experiments/03_benchmark/tempomed/source_context.toml",
   "experiments/03_benchmark/tempomed/tempomed_preparation.toml",
   "experiments/03_benchmark/tempomed/tempomed_context_chunking.toml",
 ]
@@ -23,7 +41,9 @@ depends_on = [
   "03_benchmark/common",
   "01_baseline/02_data_and_cpu_interfaces",
   "01_baseline/04_pipeline_qa",
+  "01_baseline/07_acceptance_and_replay",
   "02_research/01_conflict_benchmark",  # 旧source_access及准备结果。
+  "02_research/07_gap_selection",  # SetR完整Gap接口；真实推理仍复用run_smoke。
   "01_baseline/08_repository_organization",  # 旧路径映射与原源码归档。
 ]
 cleanup_notes = "当前切块仍依赖preparation_candidate_v2和旧source_access原文；历史结果不搬动，旧脚本路径用experiments.py resolve查询。"

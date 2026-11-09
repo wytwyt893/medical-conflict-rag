@@ -1,0 +1,60 @@
+# 本批721题已完成并验收；批准清空，原获批配置保存在运行归档中。
+purpose = "benchmark_baseline"
+baseline_version = "bge_frozen_v2"
+prepared_data = "artifacts/data/derived/tempomed_mcq_v1"
+index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
+question_count = 721
+variants = ["shuffle_1"]
+setr_gap_mode = "full_gap_v1"
+extractor_gap_mode = "full_gap_v1"
+input_budget_profile = "extractor_judge_32k"
+source_metadata_mode = "source_metadata_v1"
+source_catalog = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+physical_gpus = [0, 1]
+generation_batch_size = 1
+reuse_index = true
+device = "cuda:0"
+compute_dtype = "bfloat16"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01"
+approved_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+planned_run = "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01"
+user_instruction = "2026-11-08用户批准本批双卡721题；shuffle_1、GPU0/1各361/360、BF16/SDPA/greedy/batch1、4轮20候选、提取/Judge32K、完整Gap和证据来源说明；预计12–18小时；不训练、不自动重启。"
+training = false
+automatic_retry = false
+
+[retrieval]
+top_k = 20
+batch_size = 8
+max_length = 8192
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 4
+query_mode = "full_gap_v1"
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+citation_id_mode = "call_local"
+document_order_mode = "per_turn"
+
+[generation.role_limits.extractor]
+input_limit = 32768
+context_limit = 36864
+
+[generation.role_limits.judge]
+input_limit = 32768
+context_limit = 36864

@@ -163,7 +163,16 @@ def parse_verdict(raw: RawOutput) -> Verdict:
     return Verdict(sufficient, tuple(items))
 
 
-def build_query(question: str, gaps: Sequence[GapItem]) -> str:
+def build_query(question: str, gaps: Sequence[GapItem], *, mode: str = "legacy_keywords") -> str:
+    """旧模式保持原查询；新模式完整传递语义字段，不补写定义、不调用模型或截断。"""
+    if mode not in {"legacy_keywords", "full_gap_v1"}:
+        raise ValueError("Unknown gap-to-query mode")
+    if mode == "full_gap_v1":
+        if not gaps:
+            return question
+        details = [f"Gap {i}:\nTarget: {gap.target}\nSlot: {gap.slot}\nRequirement: {gap.description}"
+                   for i, gap in enumerate(gaps, 1)]
+        return question + "\n\nMISSING INFORMATION TO RETRIEVE:\n" + "\n\n".join(details)
     phrases = []
     for gap in gaps:
         phrase = f"{gap.target.strip()} {gap.slot.strip()}" if gap.target.strip() and gap.slot.strip() else gap.description.strip()

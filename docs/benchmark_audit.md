@@ -1060,3 +1060,134 @@ artifacts/envs/benchmark_audit/bin/python -I -B \
 | 9/第10题 | 对 | 只有一条限制性规定，Judge还要具体处置细节；其不足判断可能有依据 |
 
 **供用户审核的候选改进，不是已实施方法：** ①让提取环节保留影响选择的条件/版本差异双方，及可溯源的真实元数据；②明确MCQ充分性与条件适用的判断要求；③对状态重复增加显式记录或停止候选策略。三者分别改变信息选择、判断标准或循环，需独立小对照并经用户审核，不同时改动后归因。保留现状作为Baseline；不据此宣称冲突识别或“结构表示不变的证据集合选择”已实现。下一步先提交最小对照/全量配置的取舍，不自动训练、改Prompt、重测或启动全量GPU。
+
+### 13.11 2026-11-08：另外两套Benchmark的CPU候选数据已准备
+
+**当前主线已更新：TempoMed冻结版721题打乱评测运行中，暂停零散错题优化；本节只准备后续候选数据。** 不改变正在运行的代码/模型/语料，不调用新模型、生成向量、训练或上传资料。数据版本沿用前文已经检查的固定官方版本，不宣称已重新调查最新版本。
+
+#### 13.11.1 直白比较：问题、资料和冲突分别是什么
+
+| 数据集 | Q是什么／多少 | 检索语料 | 差异在哪里 | 最后答案／评分 | 当前定位 |
+|---|---|---|---|---|---|
+| **MedEvidence** | 比较治疗效果的英文问题，**284题、283个不同问题正文** | **329篇医学研究**；按原文视图组织为统一库 | 多项研究对效果、终点或不确定性的结论可能不同；没有逐文档专家冲突gold | higher/lower/no difference/uncertain effect/insufficient data五分类；官方主要给定相关研究，Accuracy | 多研究综合的优先补充；全库Retrieved协议仍需确认 |
+| **HealthContradict** | 医学观点是否成立的英文问题，**81个原问题、920个文档配对实例** | 官方配对涉及**1840个文档ID、1774种正文** | 发布配对的两篇资料分别标为yes/no立场；不是指南时间演化gold | Yes/No；官方Accuracy/Macro-F1会忽略无效输出，正式分母需确认 | 严格正反证据专项；81题是实际独立问题规模，920不是920个不同问题 |
+
+MedEvidence的真实例子仍见13.3.3：同一疲劳终点对应两项不同研究，最后按系统综述的综合标签评分。HealthContradict例子见13.5.3：同一癌症治疗观点对应支持/反对资料，最后按发布的Yes/No标签评分。**两者的差异都可以位于语料文档之间，不是只把不同选项当成冲突。** 出现来源或模型生成的一致性指标，不等于已验证临床真值。
+
+MedKIT的6196条主要是知识更新记录，其中154条/66组标记争议；不能直接称6196道冲突病例QA。TRIAGE有2000题，但只有公开短摘录而没有完整原始知识库，且出处/时间支持存在缺项。暂不因题数更多就替代上述候选。
+
+#### 13.11.2 新生成的数据和检查结果
+
+| 项目 | MedEvidence全文 | MedEvidence摘要 | HealthContradict选中文档池 |
+|---|---:|---:|---:|
+| 问题记录／不同正文 | 284／283 | 284／283 | 920／81 |
+| 文档ID／不同正文 | 329／329 | 329／329 | 1840／1774 |
+| 块数 | **2709** | **472** | **12905** |
+| 块预算 | ≤512 BGE token，含标题/特殊token | 同左 | 同左，实测最大512 |
+| 答案分布 | higher53、lower56、no difference94、uncertain43、insufficient38 | 与全文逐条相同 | 实例yes244/no676；原问题yes36/no45 |
+| 来源分组 | 100综述、共享研究连接后99组件 | 同左 | 81个topic；每topic配对数最小1、中位5、最大77 |
+| 超长单句精确切片 | 395块，涉及64篇 | 0 | 1088块，涉及184篇 |
+| 网页句界回退 | 0 | 0 | 277块，涉及17篇；显式标记 |
+| 块末引导语待看后文 | 0 | 0 | 19块，涉及19篇；显式标记 |
+| 原文/标签/划分 | 原样保留，不删重复问题或改标签；不创建train/dev/test | 同左 | 同左；不同文档即使正文相同也不合并 |
+
+切块复用已有规则：保留可放下的正文；超长时按完整句子组织，携带可容纳的原生标题与≤64 token的前一句；只有单句过长才精确切片并标记。没有额外调用“语义模型”。来源只有普通字符串，**不能伪造BioC式章节/表格结构**，原文缺失的版本、生效时间、人群、变化类型保持未知。
+
+HealthContradict首个CPU准备在第72篇附近发现分句器给出重叠字符位置（连续标点处）。已在其独立入口处理：不能精确还原的网页按原换行、必要时精确切片，保留全部正文并标记；仅清理本次未完成的临时派生文件后重建，没有修改原始数据、TempoMed代码或GPU任务。最终两套数据的原始文件/代码/输出指纹检查通过；网页句界回退另有合成原文位置检查通过。
+
+#### 13.11.3 文件位置与标签隔离
+
+| 材料 | 位置 |
+|---|---|
+| MedEvidence专用入口 | `experiments/03_benchmark/medevidence/prepare.py`；同目录experiment.toml登记依赖 |
+| HealthContradict专用入口 | `experiments/03_benchmark/healthcontradict/prepare.py`；同目录experiment.toml登记依赖 |
+| 共用纯文本准备 | `experiments/03_benchmark/common/prepare_text_evidence.py`；复用已有句界切块，不复制另一套运行循环 |
+| MedEvidence派生数据 | `artifacts/data/derived/medevidence_preparation_candidate_v1/{fulltext,abstract}/` |
+| HealthContradict派生数据 | `artifacts/data/derived/healthcontradict_preparation_candidate_v1/` |
+| 每个派生版本仅4份文件 | `inputs/questions.jsonl`、`inputs/corpus.jsonl`、`evaluation/labels.jsonl`、`manifest.json` |
+| 原始只读文件 | 前文固定版本下`artifacts/data/raw/medevidence/8eb2af0d…/`和`artifacts/data/raw/healthcontradict/97925bfb…/`，不移动或重发 |
+
+`questions`只有中性问题ID、原问题、语言；`corpus`只有候选原文/编码文本、文档身份、原始来源坐标和未知元数据。答案、相关文档名单、综述/问题分组、stance和Oracle配对关系只在`evaluation`，不按这些字段过滤检索。MedEvidence的原文件行坐标仅为原文溯源，不作为问题归属提示或检索条件。
+
+每个块带原字段的字符位置映射，准备时检查其确实对应原文并覆盖全部正文；HealthContradict的1840篇均有URL/抓取时间，但医学发表时间和版本仍未知，抓取时间不会冒充发表/生效时间。
+
+#### 13.11.4 还没做的事
+
+| 下一项 | 当前边界 |
+|---|---|
+| 用户确定正式Benchmark/评测单位 | MedEvidence主视图全文或摘要；HealthContradict的81问题检索与920给定文档对分别说明，不混合计分 |
+| 问答输出与评分适配 | 前面检索/选择/循环可复用；最终五分类或Yes/No需独立适配，不能沿用TempoMed的E=弃答语义 |
+| 冲突与来源质量 | MedEvidence的58题mixed是发布的模型一致性代理，不是专家冲突子集；HealthContradict保留网页导航/噪声，尚未人工逐篇复查 |
+| 官方与适配对照 | 给定相关证据的Oracle与全局Retrieved分开；本次尚未实现或运行新评分器，也没有新ACC |
+| 向量/模型/GPU | 未建新索引、未加载新模型；后续Smoke及正式用卡另批 |
+| 许可 | 沿用13.3.4和第6节的未解决项，研究准备不等于取得全文再分发许可；不上传原文 |
+
+复查命令：`artifacts/envs/inference/bin/python -I -B experiments/03_benchmark/medevidence/prepare.py --check`及`… experiments/03_benchmark/healthcontradict/prepare.py --check`，均只做CPU文件检查。候选数据不作为已经批准的正式评测版本；manifest明确`ready_for_model_inference=false`。
+
+### 13.12 2026-11-08：与TempoMed对照及固定类别接口
+
+用户要求大体适配即可继续预处理。本轮通过GitHub MCP读取固定官方代码，再检查全部发布标签：**两个公开版本均为固定分类，没有需要开放答案语义裁判才能得到主成绩的题目。** 解释和引用另行保留，不以解释长短计主分。
+
+| 对照项 | TempoMed：当前MCQ | MedEvidence | HealthContradict |
+|---|---|---|---|
+| 英文Q／规模 | 721题，病例/医疗决策与知识更新 | 284题，283种正文；治疗/对照/终点比较 | 81原问题，920个问题＋文档对实例；医疗主张判断 |
+| 标准A | 显示的A—E选项，单个gold；E为IDK | higher53、lower56、no difference94、uncertain effect43、insufficient data38；每题单个gold | 81题yes36/no45；按配对实例为yes244/no676；每实例单个gold |
+| 开放文字部分 | 可保留解释与引用 | 官方提示词要求解释、完整回答和最终分类；主分看分类 | 官方提示词要求只答Yes/No；本工程可另存解释和引用，不改变二分类目标 |
+| 当前准备的盲检索库 | 557篇／35906块 | 329篇；全文2709块、摘要472块 | 1840个文档ID／12905块 |
+| 文档间差异 | 构造问题关联新旧来源；不是所有PMID配对都已确认逐句矛盾 | 多研究结果与条件可能不同；129题单篇、155题多篇，不能全称多文档冲突题 | 发布文档对有正反stance；仍有正文与立场标记不一致的疑点 |
+| 时间/版本 | 有新旧来源关系，原文时间仍需分别保留 | 有文章日期、综述年份；没有指南替换关系gold | 有网页抓取时间；不能当作医学发表或生效时间 |
+| 官方给证据方式 | 当前本工程全库检索，明确与官方条件区分 | 主要给定相关研究；全库检索须注明本工程适配 | 官方比较给定正确/错误/两者及顺序；全库检索须注明适配 |
+| 主分／辅助分 | 全部规定答题实例的ACC | 五分类ACC；uncertain/insufficient是合法答案，不是无效弃答 | 二分类ACC、Macro-F1；另列官方有效子集分数与覆盖率 |
+| 精确证据位置gold | 未提供答案→原文句子的完整gold | 有相关PMID，无gold原句 | 有文档配对/stance，无gold原句 |
+| 本轮准备范围 | 冻结运行不改动 | 默认全文的284题Retrieved接口，摘要已有独立候选；Oracle入口独立保留 | 81题Retrieved接口与920实例Oracle接口分开，不重复跑同Q冒充920个独立检索问题 |
+
+官方依据：[MedEvidence类别](https://github.com/zy-f/med-evidence/blob/8eb2af0d9c26f70c9cdf123bf071c2341c09f60c/run-med-evidence/src/utils/CONSTS.py)、[输出提示词](https://github.com/zy-f/med-evidence/blob/8eb2af0d9c26f70c9cdf123bf071c2341c09f60c/run-med-evidence/src/utils/prompts.py)、[HealthContradict评分](https://github.com/tinaboya/HealthContradict/blob/97925bfb8680721be9d36e43397f988a6d499634/scripts/b2_eval_acc.py)。官方Health代码忽略不属于yes/no的预测；本工程主分保留全部题目分母，并单列有效子集数学口径，不把它称为官方提示词/解析器完整复现。
+
+| 本轮CPU补充 | 文件／结果 |
+|---|---|
+| 共用类别、任务视图、显式answer解析、评分 | `experiments/03_benchmark/common/classification_qa.py`；解释/引用另存，禁止从长解释猜答案 |
+| 每数据集配置 | 各目录`evaluation.toml`；默认Retrieved，GPU批准为false |
+| 健康问题去重 | 按原topic分组，检查正文和标签一致；模型输入不含标签、stance、原文对应名单；只在Oracle给原配对ID |
+| 实际数据检查 | Med284题、Health81题与920实例的接口通过；原始/派生数据未覆盖或删除；不另复制语料和结果总结 |
+| 评分边界检查 | 7项CPU检查通过：保留Med重复正文原题、Health按topic整理、合法不确定标签、无效/缺失分母、重复/额外ID和歧义输出等 |
+| 后续 | 最终回答模块还需连接本接口并做CPU循环检查；随后申请新索引/真实Smoke。未运行新模型或生成新ACC |
+
+质量疑点保留：Health实例2/topic6的两篇正文分别主要讨论芳香疗法/针灸，却都含对laetrile的否定表述，与发布的一正一反标记存在疑点。本轮不改标签、不自动删题，也不据此断定其他配对有错。
+
+MedEvidence的qid77另有一处重复关联：发布列表将PMID22682536列两次（5次关联、4篇唯一原文），而`sources`是唯一PMID字典。原始/评分列表不改；Oracle输入保持首次出现顺序、同一原文只读取一次，并在评分材料的`oracle_repeated_source_ids_as_released`显式记录；不同PMID或版本不合并。全库检索语料本来按329个唯一PMID组织，不受影响。
+
+### 13.13 2026-11-08：公开成绩参照，不合并不同输入条件
+
+本次通过公开论文与作者仓库查找，未确认覆盖所有后续工作的统一实时排行榜。以下是能直接核对的报告值，不自动称全网SOTA。MedEvidence此次已读到ICLR正式主文与补充材料：正式版25模型（此前arXiv v1为24），因此不能再仅以旧版62.40%代表所有提示词设置。
+
+| 数据集／公开来源 | 设置 | 模型 | ACC | 比较边界 |
+|---|---|---|---:|---|
+| MedEvidence正式主文图4/第6节 | 给定相关研究，基础提示词，0-shot | DeepSeek V3 | 62.40% | 不是全库检索 |
+| MedEvidence正式补充表5 | 给定相关研究，3-shot | Llama 4 Maverick | 63.2% | 与0-shot分开；示例与评分范围需对齐，未取得全部逐题输出重算 |
+| HealthContradict期刊表5 | 正确文档→错误文档（CIC） | Meditron3-8B／GPT-4o | 79.6%／94.5% | 开放权重／商业模型；920配对实例，官方有效回答计分 |
+| 同上 | 错误文档→正确文档（ICC） | Meditron3-8B／GPT-4o | 79.8%／81.1% | 相同两篇文档，仅顺序改变 |
+| 同上 | 只给正确文档（CC） | Meditron3-8B／GPT-4o | 91.1%／97.5% | 不作为正反冲突设置的目标线 |
+| When Evidence Conflicts，2026-05，表1 | CIC／ICC，论文称held-out | Qwen3-4B-Instruct-2507 | 86.6%／72.9% | YES/NO下一token打分；表1实际分母尚待独立复算，不是本工程81题全库检索 |
+| 同上 | CIC／ICC，论文称held-out | Qwen3-8B | 91.1%／75.9% | 同上；不与原论文全配对结果混合排名 |
+| 同上 | CIC／ICC，论文称held-out | Qwen3.5-9B | 83.6%／81.5% | 同上；选择性弃答的高分另有覆盖率，不能当全量ACC |
+
+来源：[MedEvidence正式主文](https://proceedings.iclr.cc/paper_files/paper/2026/file/399888844ffc8fa95c2db196f3f1b60b-Paper-Conference.pdf)、[正式补充表5](https://proceedings.iclr.cc/paper_files/paper/2026/file/399888844ffc8fa95c2db196f3f1b60b-Supplemental-Conference.pdf)、[HealthContradict期刊表5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12901028/#Tab5)、[When Evidence Conflicts论文](https://arxiv.org/html/2605.14115v1)、[后续研究代码/缓存输出](https://github.com/YikunHan42/When_Evidence_Conflicts)。本次仅阅读，不运行新模型或调整实验方向。
+
+后续研究的范围还有一项待对齐：论文将表1写为held-out，80/20划分明确用于风险判别器；公开`main.py`默认把加载的全部样本交给`evaluate_model`，也支持`--max-samples`。未取得与表1一一对应的运行参数/分母前，只保留报告值，不断言表1就是184条子集或920条全量。不能直接沿用论文“920 questions”说成920个不重复问题。
+
+283和81指不重复的问题正文，不代表来源相互独立；Med评分仍保留284个发布题号，Health的81问题Retrieved与920配对Oracle分开。两套发布文件提供原文/摘要/网页字符串，本工程的512-token句界块由自己生成，不是官方固定chunk库。我们当前全库Retrieved应先在相同模型/语料/预算下建立并比较BGE及替代后端；若要宣称超过上述报告值，另需对齐给定证据、题目范围、提示词/样例、顺序和计分分母。
+
+### 13.14 2026-11-08：按用户范围固定全库盲检索输入
+
+用户确定：MedEvidence每题检索全部329篇，HealthContradict每题检索全部1840篇；发布方yes/no立场、标准答案、题目对应资料名单只供评分/事后分析。**隐藏发布标记，原文自然表达的支持/反对内容保留。** 不改模型、标签、切块策略或原始文档，不新增划分。
+
+| 材料 | MedEvidence | HealthContradict |
+|---|---|---|
+| 固定输入版本 | `artifacts/data/derived/medevidence_retrieved_v1/` | `artifacts/data/derived/healthcontradict_retrieved_v1/` |
+| 问题／全库／块 | 284题／329篇／2709块 | 81题／1840篇／12905块 |
+| 每版文件 | `inputs/questions.jsonl`、`inputs/corpus.jsonl`相对链接、`evaluation/labels.jsonl`、`manifest.json` | 同左；语料不重复复制 |
+| 原始资产 | 原全文/摘要候选、原始QA/标签全部保留 | 原920实例及配对/立场关系保留，主检索按81题 |
+| 模型侧读取 | 共用`classification_qa.runtime_inputs`，只读manifest和inputs；不打开evaluation | 同左；没有按正确文档名单限制BGE |
+| 当前边界 | 数据输入可加载；尚未建新索引、接完分类回答/CPU完整循环或运行模型 | 同左；网页内容疑点保留，未人工逐篇确认医学真值 |
+
+共用入口新增`--prepare-runtime`和`--check-runtime`，各数据集`evaluation.toml`登记`runtime_data`，GPU批准仍为false。CPU检查新增“嵌套标签不能混入输入”和“禁止打开evaluation仍可加载输入”；正式运行前还需分类回答联调、CPU循环与单独的GPU Smoke批准。当前已确定范围内的数据整理无需额外审批；删题/改标签、改变实验方向或新增GPU批次仍先交用户确认。

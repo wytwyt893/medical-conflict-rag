@@ -1,5 +1,165 @@
 # Medical Conflict RAG：新会话交接
 
+### 2026-11-09 三套Baseline已完成；下一由Windows测试合作方
+
+Health→Med的_02队列于11-08 23:59正常结束。Health57/81、ACC70.37%（15有效错答/9无效）；Med138/284、48.59%（140有效错答/6无效）。Health合并_01的52题和_02新增29题，不是重跑81题；Med全284题新算。独立评分、365题覆盖、834轮候选、最终原文位置/引用及数据/索引/源码归档检查通过，原始记录不改。Health的5题输入超长/3题提取输出耗尽/1题重复编号，Med3题输入超长/2题未知Gap类别/1题SetR格式，均保留分母。各自r1文档及索引在`docs/benchmark实验记录/`；TempoMed仍为r2的75.73%，本次没重跑。`healthcontradict/resume.toml`与`medevidence/full.toml`本批批准已清空；不新增GPU、不继续逐题优化。
+
+目录清理队列也已完成：四个TempoMed raw外层旧软链接删除，557篇正文SHA与319项CPU检查通过。layout.json的path_reader_changes登记6份文件的路径改动，发生在GPU队列完全结束后；当前源码与旧归档的这些差异是预期变化，不修改旧manifest。旧Health首批另有已批准的分句位置/续跑调度改动，不等于换权重或提示词。
+
+Windows当前包`artifacts/data/exports/partner_rag/tempomed/v2/tempomed_windows_smoke.zip`（29153字节，仅5个文件，SHA256 `4a11a22df7b987a811a3a1ab16738816b0cef7e4848c10193bde7d5d1d2068d4`），含脚本、README和smoke/chunks、queries、manifest；20块/5题，20篇来源标记CC BY，本地格式检查通过，不含Full正文或Linux映射。原文段文件在同级`windows/smoke/chunks.jsonl`。用户确认用途后，Windows连接企业VPN，用新`smk_tempomed_*_test`集合手动import→retrieve；回传raw_responses.jsonl及retrieval_results.jsonl。尚未请求服务，不代表空char_ranges已被服务接受；Full的304篇许可待确认及窗口行为仍阻止全量上传。本轮无GPU/上传/提交。
+
+### 2026-11-08 合作方六字段v2适配完成（最新，仅CPU）
+
+用户已确认第一版char_ranges=[]，禁止把XML节点内坐标转换/编造成整篇连续偏移；先本地适配/检查，Windows少量上传之后再确认服务行为，全量前另确认窗口扩展和来源追踪。Windows只需企业VPN，无额外Token。本次没有请求任何合作方接口、下载/切块、加载权重或启动GPU，也没有改原Baseline配置/数据/推理代码。
+
+已读references/partner_rag下OpenAPI、成功入库参考（40736条统一六字段）及说明，参考文件只作格式依据，不混入TempoMed；该目录加入.gitignore，避免上传合作方资料。OpenAPI实际/retrieve返回result[][]里的document.id/contents，debug为独立数组，与旧说明results/chunks不同；适配脚本已更新，source_name显式空数组，不传不符合新Schema的null。
+
+当前用artifacts/data/exports/partner_rag/tempomed/v2：只复制windows/到电脑，含脚本/简短README及smoke（20块/5题）和full（35906块/721题）各自chunks/queries/manifest。六字段chunk_id/document_id/section_path/char_ranges/content/embedding_text，ID/正文/编码文本保持，范围全[]。linux_only/chunk_sources.jsonl完整保留35906块source和structure_refs（含所有XML节点/段落位置）及正文SHA；upload_review.csv列557篇许可标记，304篇需进一步确认，253篇CC BY/CC0只列Smoke候选、不自动宣称获得所有用途授权。Full仍完整557篇，不因许可筛掉文献；客户端锁住Full网络操作。v1旧草稿不覆盖，后续不用旧包执行。
+
+Windows仅手动--execute才联网；限smk_tempomed_*_test新集合，先/retrieve探测不存在（预期404），存在则不导入；导入要求total=inserted、skipped=0。单轮dense，关闭BM25/rerank/query_fusion/sub_question，window_radius=0/debug=true/≤20候选。不自动重试或覆盖结果。记录完整响应与候选JSONL；严格按实际最终result顺序，以ID和完全相同原文关联debug，不能按下标猜；内部/未知debug ID、非空返回偏移、窗口或改写等标异常。允许服务把空数组序列化成字符串"[]"，不据此生成位置。
+
+export.py --restore支持回传文件仅恢复SetR输入：核对包指纹、正文SHA和原ID/顺序，从Linux映射恢复完整Candidate；保留错误/缺失题，不运行模型。32项相关测试/全套319项CPU检查、20组登记、两包格式和35906条映射精确往返通过。另用实际Smoke题面/原文构造5题10候选假响应，在临时目录验证返回→Linux→现有SetR消息格式，临时数据已清理，不当真实检索/QA结果。原Med在跑的保存指纹文件未被本次修改；四旧软链接的独立CPU清理仍以先前队列日志为准，不在此重复启动或宣称完成。
+
+下一步7.2.2：由用户确认Smoke文段用途并在Windows执行少量导入/检索，回传raw_responses和retrieval_results，检查[]是否接受、radius0是否原样返回。成功也不代表窗口扩展>0通过，不自动开放Full/多轮/GPU。
+
+### 2026-11-08 用户要求删除TempoMed四个外层旧软链接（最新，CPU清理排队中）
+
+范围按紧邻对话：raw/tempomed_guideline_bioc、tempomed_hf、tempomed_source_probe、tempomed_traj四个入口；raw/tempomed真实目录与内部数据保留，其他数据集/derived链接本次不动。不能直接unlink后留下正文回溯故障：旧来源记录/冻结版代码仍读取该路径，且Med全量状态running，保存的6个路径读取文件目前不能修改。已向用户说明等本批完全退出再自动清理，不需新增审批，不停实验。
+
+新增paths.py只读解析layout.json，保留历史source_path字节不变；独立export.py已使用此解析器。新增partner_rag/cleanup_links.py，预检查6份读取脚本的精确路径补丁，等待Med父/worker完全退出后再应用、删4链接、检查557正文SHA及全套CPU测试。失败撤销代码和链接，不重试、不用GPU。未修改正在运行任务的41个保存指纹的文件；22项相关CPU检查和路径补丁编译通过。新增helper在本批现有进程中未导入。
+
+CPU队列已在项目tmux启动：socket=artifacts/tmux/data_links_cleanup_20261108_01.sock，session=data_links_cleanup，PID1066523；日志artifacts/runs/01_baseline/08_repository_organization/data_links_cleanup_20261108_01/run.log，worker.pid同目录。layout.json.pending_alias_cleanup登记等待状态；成功后写removed_tempomed_aliases及path_reader_changes（前后SHA）、557篇校验数并移除pending。历史run、raw/derived内容及模型/提示词/预算均不改。下一查看该日志和ledger确认真正完成，未完成前不能说“四个入口已删除”；不要再启动重复队列。用户当前仍等待合作方上传字段，无真实上传。
+
+### 2026-11-08 Windows离线合作方适配与数据归类（最新）
+
+用户确定先Windows＋企业VPN单轮检索，retrieval_results带回Linux再接SetR；本阶段不要求Linux联网、不接合作方多轮、不修改原Pipeline。已授权CPU准备独立脚本/导出，真实上传等待用户确认；用户会补充完整importer字段。本次未请求服务、加载模型或新增GPU任务。
+
+独立目录`experiments/03_benchmark/tempomed/partner_rag/`：export.py、windows_client.py、organize_data.py、README.md。数据包`artifacts/data/exports/partner_rag/tempomed/v1/`，含便携Windows脚本/说明，以及smoke（20块/5 Query）和full（35906块/721 Query）各自chunks/queries/manifest。复用context_v2正文及稳定ID，不重新切块；Query保持冻结shuffle_1题面含选项，无标准答案/Explanation/每题PMID配对，time_constraint=null，不另设截止。Smoke在CC BY/CC0来源中按位置均匀取，与题目构造来源无关联，仅检查接口；Full仍557篇，不擅自筛选许可子集。许可标签保留，上传范围待确认；完整11字段未提供，只导出已确认chunk_id/content/embedding_text，来源元数据在manifest和Linux原来源映射保留。
+
+Windows Python3.10+标准库，无额外依赖；check不构建网络连接，import/retrieve须显式--execute。地址/集合/认证环境变量名可配置；不自动重试或覆盖结果，上传轮询有超时。请求显式dense、关闭rerank/query_fusion/sub_question/window、debug=true、最多20候选。保存完整HTTP响应正文和结构化候选；最终顺序取chunks，ID须存在于debug且按本地正文严格核对，或唯一完全相同文本匹配；重复/未知ID和歧义标mapping_error，不按数组位置猜，也不改用debug候选池顺序。真实返回尚未验证，不能宣称服务端格式通过或多轮接入完成。
+
+按用户最终“暂时不用”要求，27个数据目录已归类，未删ConflictMedQA或其他数据。raw/derived下当前三套数据各自集中，其他候选进“暂时不用”；原699个普通文件共1546699420字节逐一前后SHA256相同。当前数据旧入口保留相对链接，三份corpus相对链接按新层级修正；移动中发现Med/Health链接失效后已立即修复，所有链接有效、Med在跑任务保存的41个文件指纹再次全部相同。迁移表artifacts/data/layout.json记录原/新路径、指纹和链接变化；scripts/experiments.py resolve已支持。历史run/manifest不改，暂存数据旧路径需经resolve定位，不自动删除旧版本或原文依赖。
+
+19项新CPU接口检查、全部306项unittest、20组实验登记及两套Windows包本地格式检查通过。代码注册在TempoMed原experiment.toml，不新增并列实验组。Health续跑status已显示81完整（52复用＋29新增），队列于20:48启动Med；此处仅记录读取到的状态，尚未进行全量结果验收或清空本批批准。后续先等合作方字段/上传范围确认和Windows Smoke原始响应，再准备Linux独立评测接口；新增GPU仍逐批批准。
+
+### 2026-11-08 Health续跑→Med全量已获批并启动（最新）
+
+用户明确批准本批新增313题：Health保留52题、剩余29题分15/14，之后Med284题分142/142；参数与已批准范围不变。两份resume.toml/full.toml批准true仅本批，旧Health full.toml仍false。启动前两卡0MiB、两套CPU身份/分卡检查和20项相关门控测试通过；未改推理方法或增加其他任务。
+
+北京时间20:23:52建立tmux，Health父进程20:24:09启动；socket=`artifacts/tmux/health_med_resume_20261108_02.sock`，session=`health_med_resume_20261108_02`。队列PID1059133，Health父PID1059207，workers1059280/1059281。启动确认state=running/stage=preflight，父questions_completed=52为旧题复用，两卡新题均0；不把启动当新推理完成。Med未启动，等Health正常完整结束后自动运行。
+
+结果各在`artifacts/runs/03_benchmark/<benchmark>/v2_full_A_20261108_02`。Health目录`queue.py/queue.log/queue.pid`保存队列，两个固定`gpu0.log/gpu1.log`链接已生成，当前指向Health逐卡run.log，后续自动切到Med，`tail -F`可持续跟随。预计5–7小时；普通异常继续，关键错误停止且不启动后一套，不自动重试/训练。运行中不修改保存指纹的代码/config/输入/索引/旧结果；启动确认后不持续轮询，按用户后续指令检查。后续验收时合并52旧题与29新题，数据与指标分母仍81；Med284题。验收结束后清空本批批准。
+
+### 2026-11-08 Health全量中止已修复，续跑批次待批准（最新）
+
+用户确认后续Baseline2要替换整个合作方检索工具并直接接SetR；单独Embedding Adapter保留为预备接口，不把它当作已接通的完整工具。用户同时要求检查两套全量疑似中止并修复、提供两卡tail。
+
+原Health `v2_full_A_20261108_01`在20:00:55停止：GPU0处理topic170第一轮时，pysbd将连续标点定位到前一句已使用的位置，触发原文位置IdentityError，父进程停止另一卡并终止队列；不是OOM。旧批保存GPU0 30题＋GPU1 22题＝52完整题，Med未启动。旧GPU1 status残留running，但已用宿主ps确认四个自有PID全部退出，两卡显存0MiB。旧原始结果、日志、归档和status均未改；旧授权已清空。
+
+修复仅在`model_ports.py`对纯重复标点（含内部空白）的重叠span按原文顺序完全匹配重定位，去掉标点段外围空白；不跳过实质字符、不改问题/语料/提示词/权重/预算。异常原文、非标点重叠和缺字仍停止。旧检查发现Health29块异常、Med0块；修复后Health12905块/198920句及Med2709块/28402句全部通过，52题101轮原句/编号/位置完全不变。严格修复登记`pysbd_repeated_punctuation_offsets_v1`：model_ports.py before=f8647e6f5d63ee273d521c414a4caf4e56138ac81fae3f1d4e7294f76d6fb4f7、after=96c52feff2d4cfadeef4135bc665a2592f758fda96523f39c22da71f0a5570a5；不能放开其他核心源码变化。
+
+共享分类运行器已支持只读复用完整题目（普通无效也保留）、源文件/题单/模型/预算/索引检查、剩余分卡及全量合并；未完成的半道题从第一轮开始。新增`--check-sentences`全库检查；287项CPU测试、20组登记、diff检查通过。Health `resume.toml`保留52题、剩余29分15/14；Med `full.toml`仍284分142/142，均指向各自`v2_full_A_20261108_02`且批准false。新批预计5–7小时，先Health后Med，共313次新问答，参数同原批，已发具体GPU审批问题，尚未批准/启动。
+
+新Health目录仅准备`queue.py`，不开模型；获批后tmux启动。两个逐卡稳定日志链接将在启动后生成：Health新目录`gpu0.log/gpu1.log`，Health结束后自动链接到Med逐卡run.log，不复制输出。旧队列脚本不改，不自动重试。下一收到本批批准后登记授权、再检查资源并启动；不能沿用旧批GPU批准或把文件准备视为已续跑。
+
+### 2026-11-08 合作方远程Embedding接口已预留（未联网，最新）
+
+用户报告Windows＋企业VPN已验证Embedding接口（模型qwen3-embedding-0.6B、1024维、测试5 token、models HTTP200）及RAG健康检查ready=true。仅是用户端验证，Linux服务器尚未测试；不建SSH隧道或公共代理，等待合作方授权访问方式确认。实际地址和验证状态仅追加到被Git忽略的`configs/local.toml`；remote_embedding.network_access_confirmed=false，凭据只用环境变量名，未保存Token、上传语料或请求合作方接口。
+
+新增独立`src/medical_conflict_rag/remote_embedding.py`：OpenAI兼容请求、逐条index映射/模型名/维度检查、显式L2归一化、查询/文档前缀独立保留，禁自动重试/回退/重定向/继承代理。RemoteEncoderSpec单独记录模型、维度、地址摘要、未知服务版本及前缀；复用原DenseIndex精确身份检查，CPU假向量与真实索引隔离，1024维也不能与BGE混用。配置在`experiments/02_research/08_remote_embedding/adapter.toml`，原本地BGE入口保持；预留本地BGE/Qwen和remote_openai显式切换点，本地模型须由原入口显式加载后传入，不把Qwen资产登记称为已接入或已测试。此模块只替换Embedding，不等于接通合作方完整RAG检索服务。
+
+13项新增CPU假响应检查通过，总281项/20组目录检查通过；没有加载模型、用新GPU或测试Linux连通。正在跑的全量任务保存的40个文件指纹全部未变，未改其运行入口/config/数据。新增模块未被当前任务导入；后续运行可能将新文件归档，但不改变BGE算法。服务权重版本、查询指令/截断行为仍未知，正式比较前需明确；下一等授权网络方案确认后准备真实小样本调用，不自动开启或切换当前Baseline。
+
+### 2026-11-08 Health→Med双卡全量已获批并启动（最新）
+
+用户明确批准本批365题全量，先Health81题再Med284题。两份`full.toml`批准true仅本批，参数与批准范围不变。北京时间19:27:30启动tmux队列，socket=`artifacts/tmux/health_med_full_20261108_01.sock`，session=`health_med_full_20261108_01`；队列PID1052366，启动脚本/队列日志/PID保存在Health结果目录`queue.py/queue.log/queue.pid`。19:27:46 Health父进程PID1052444运行，workers1052516/1052517均running/model_file_checks/0题；已确认81题分41/40，尚不代表模型推理完成。Med尚未启动，Health完整结束后自动按批准配置开始142/142题。结果各在`artifacts/runs/03_benchmark/<benchmark>/v2_full_A_20261108_01`，父run.log/status.json、逐卡gpu0/gpu1原始记录。
+
+启动前两卡均0MiB；批准配置后两套CPU身份检查、268项测试和diff检查通过。仅修正新增用卡门控测试的两种导入路径mock，未改推理代码；历史run/归档保持不变。队列在每套开始前检查两套代码/config/数据/索引指纹，任何关键错误停止且不启动后一套；普通异常保留继续，不重试、不训练、不追加任务。总预计7–9小时。运行期间不修改保存指纹的文件，启动确认后不持续轮询；后续用户要求时汇总逐卡进度，父questions_completed在合并前保持0。全部验收后再清空本批批准，不能在运行中改配置。
+
+### 2026-11-08 Health→Med双卡全量已准备，待本批批准（最新）
+
+用户要求先跑当前Baseline成绩，不继续错题优化。各自新增`experiments/03_benchmark/<benchmark>/full.toml`，批准均false，计划结果各为`v2_full_A_20261108_01`，尚未启动GPU/后台队列。顺序Health81题（GPU0/1为41/40）→Med284题（142/142）；复用原索引、原权重/Prompt/完整Gap/来源和文档顺序，Health沿用48K提取/Judge＋32K回答，Med32K＋16K；SetR/输出预算均不变。全部重新推理，不复用Smoke答案；异常保留全量分母，关键错误停止且不启动后一套，不重试/训练。按双卡10题整批速度外推约2.1＋4.7＝6.8小时，安排7–9小时，不是全量实测。
+
+复用共用`run_classification.py`和`run_dual_classification.py`，显式区分固定10题Smoke与81/284全量；CPU检查全部ID/奇偶分卡无遗漏、参考10题身份及模型/Prompt/预算/索引一致。268项CPU测试、19组实验登记、两套各10题×2轮模拟及diff检查通过；只读查询两卡0MiB。历史原始结果/归档、标签和核心推理实现未改；调度入口有明确扩展，旧批仍以各自tar为准。下一按AGENTS逐批要求汇报365题/双卡/参数/7–9小时并取得批准，再用tmux串行启动；不能沿用10题测速批准。
+
+### 2026-11-08 双卡测速完成并验收（最新）
+
+两套双卡10题均完成，队列正常结束，未启动全量。Med于18:51:44结束，592.04秒（9分52秒），对单卡932.85秒约1.58倍加速，5正确/5错误/0无效；Health于19:07:19结束，926.89秒（15分27秒），对单卡1399.62秒约1.51倍，6正确/1错误/3无效。两卡显存归零，无OOM。每套103/99次模型调用的消息、预算、原始输出及Prompt指纹均与单卡一致；20题身份/分卡覆盖、独立评分、42/715段证据位置和19/51引用检查通过；验收前所有保存的代码/数据/索引/参考文件指纹匹配。两份dual_smoke.toml批准已清空，原批准留manifest/逐卡tar；历史run不改，未新增结果报告。
+
+Med这10题无输入超长、无输出耗尽；五错题ID0/89/196/223/282均曾召回发布关联文献，至少1篇进入最终证据。主要可见问题：0混用总体/有症状结局且answer与解释矛盾；89比较方向填反，并且7篇关联文献均选中但最终只摘1篇；196漏常规处理A组定义、把75vs125误当75vs常规；223承认缺少无干预对照仍输出higher；282是no difference/uncertain effect标签边界问题。上述为只读诊断，不能据此认定全部为纯Qwen错误；未做固定完整证据反事实重放、未改活跃批次/Prompt/权重。
+
+全量估时需统一说明口径：逐题均值外推单卡Med约6.9小时、Health约3.0小时；按本次双卡整批速度保守外推Med约4.7小时、Health约2.1小时（重复计入小批加载开销且两卡分题耗时不均，不是正式全量实测）。后续先准备/确认正式全量配置与新用卡范围；合作方网络仍待Windows/对方反馈，不自动重跑或训练。
+
+### 2026-11-08 两套双卡测速已获批并启动（最新）
+
+用户明确批准本批两套双卡各10题测速：先Med后Health，每套GPU0/1各5题、每卡batch1，参数以各自`dual_smoke.toml`为准（批准true仅本批）。北京时间18:41:52 Med父进程已启动，PID1048030，workers1048103/1048104，确认均running/model_file_checks/0题；Health排队未启动。队列PID1047964，tmux socket=`artifacts/tmux/dual_benchmark_smoke_20261108_01.sock`，session=`dual_benchmark_smoke_20261108_01`。两套结果各在`artifacts/runs/03_benchmark/<benchmark>/v2_dual_smoke_20261108_01`，父`run.log/status.json`，逐卡`gpu0`/`gpu1`保存日志/原始记录；队列日志和PID在Med目录`queue.log/queue.pid`。父questions_completed结束前保持0，实际进度需汇总逐卡记录。
+
+总预估30–50分钟，复用索引、不重新编码语料；Med32K提取/Judge与16K回答，Health48K提取/Judge与32K回答，其余固定原v2。普通异常继续，任一子任务关键错误停止该套且队列不启动后一套；不训练、自动重试或接全量。启动前两卡空闲、CPU参考身份检查通过；运行期间不改保存指纹的代码/config/数据，启动确认后不持续轮询。两套全部验收后清空各自批准；尚无双卡成绩/加速比，不把启动当完成。
+
+### 2026-11-08 Health长度重测结束，双卡测速已准备（最新）
+
+Health48K/32K单卡在18:02:23结束：同10题6正确/1错误/3无效，ACC60%，7题有效；31轮/99次调用，23分20秒，均值133.73秒/题，峰值已分配32.79GiB/缓存40.76GiB，无OOM。输入超长由6题降至1题：topic187最终回答36866 token超过32768；另topic6重复句子编号、topic151提取输出耗尽1024。空值记录错误消失，无效题未修答案/重试。10题身份/独立评分、715段证据位置/51引用、运行保存的代码/输入/索引及参考记录指纹在验收时通过；原始文件/归档不动，`smoke_48k.toml`已清空批准。单卡全量按本次均值：Med284题约6.9小时，Health81题约3.0小时；后者仍有3异常，改预算/修复后需重估。
+
+已继续用户原计划的CPU双卡准备：新增共用`common/run_dual_classification.py`，复用`run_classification.py --shard`分题，两套各自`dual_smoke.toml`，批准均false。每套仍原同10题，GPU0/1各5题/batch1，依次Med后Health（两套共20题），不混入新优化。Med保持32K提取/Judge、16K回答；Health保持48K提取/Judge、32K回答，SetR/输出/模型/Prompt/索引均与各自单卡相同。CPU同题/预算/Prompt/模型/索引检查及266项测试通过；父进程合并不漏题/重复、不自动重试，关键错误停止自有子任务。已发本批具体双卡审批问题，尚未批准/启动；预计30–50分钟，不接正式全量。验收后新增分题调度代码，旧批源码以tar为准；新准备未改变权重/标签/模型生成方法。
+
+### 2026-11-08 Health长度单卡重测已启动（最新）
+
+用户要求顺序：Health先提高长度单卡重跑→更新两套单卡全量估时→分别测试两套双卡时间。用户已明确批准本批Health单卡10题长度重测；`smoke_48k.toml`仅本批批准true。北京时间17:39:03在tmux启动，GPU1、PID1045029；启动确认state=running/stage=model_file_checks/0题，不代表推理完成。结果`artifacts/runs/03_benchmark/healthcontradict/v2_length48k_smoke_20261108_01`，socket=`artifacts/tmux/health_length48k_20261108_01.sock`，session=`health_length48k_20261108_01`，log=结果目录`run.log`。原同10题、单A100、BF16/SDPA/greedy/batch1、复用索引、4轮20候选；提取/Judge49152/53248，回答32768/36864，SetR和输出预算不变。不改冻结TempoMed配置/Prompt/权重，不修重复编号、不训练、不自动重试或接全量/双卡。预估30–60分钟；CPU两轮及262项检查已通过。启动确认后不持续轮询，运行中不改归档源码/config/数据；验收后清空批准。
+
+`common/run_classification.py`已修来源记录的null处理，保留原提取失败原因；新增回归验证重复编号仍记无效，不改答案、不重试。旧批原始文件/归档不动，当前代码与旧归档有明确改动。后续双卡计划各自同10题5+5，每卡batch1，等Health结果后准备具体批次/批准；不要把Med/Health各占一卡误称为某一个Benchmark的双卡加速。Med单卡均值外推约6.9小时；Health旧单卡外推2.8小时因7异常不足以安排正式全量。
+
+### 2026-11-08 两套性能Smoke结束（最新）
+
+MedEvidence在16:42:49结束：10题有效、5正确，31轮/103次生成调用，问答均值87.75秒，含启动建库总15分33秒。HealthContradict在16:49:49结束：10题均记录、3有效且正确、7异常，31轮/97次调用，总22分33秒。7题底层原因：topic151提取输入超32K；160/187 Judge超32K；102/175/199回答超16K；topic6提取编号重复。topic6/151又触发`run_classification.py`的来源记录代码遍历`extracted_evidence=null`，显示为sample_processing_error；这是次生记录错误，不额外增加失败题数，CPU修复尚待做。不改变原始结果、静默截断或提高预算。Health全量暂不宜直接启动，长度处理属于待确认方案；Med双卡均值外推约3.5小时，仅Smoke估算。两卡已释放显存；本批两份smoke.toml批准已清空（原获批配置留manifest/tar），不自动重跑或全量。评分独立复算、10题身份、运行保存的代码/输入/索引指纹在清空批准前均匹配；未新增结果MD/JSON报告。合作方健康地址此前一次只读连接超时，用户准备在Windows测试，未上传/调用检索。
+
+### 2026-11-08 两套Benchmark性能Smoke已批准启动
+
+分类回答已接冻结v2，Med/Health各10题×预设2轮CPU循环与258项CPU检查通过。用户明确批准双卡各10题及全库编码；北京时间16:27:16在工程tmux启动，GPU0 MedEvidence PID1040904、GPU1 HealthContradict PID1040908。各自配置`experiments/03_benchmark/<benchmark>/smoke.toml`仅批准本批，结果`artifacts/runs/03_benchmark/<benchmark>/v2_performance_smoke_20261108_01`；socket/session/参数见plan文首。启动确认时Med进入首题、Health建索引中，不代表完成或已有成绩；不持续轮询、不自动启动全量，结束验收后清空批准。运行期间不改归档代码/config/数据。新共用入口`common/run_classification.py`，其余v2实现直接复用，不加载官方S2G训练判断器。
+
+合作方HTTP服务当前是否可用尚不清楚，用户要求先整理待问问题；未调用/上传。待确认网络/认证/MCP、上传11字段完整样例、最终chunk稳定ID对应关系、服务组件版本/默认开关与独立测试集合。当前无合作方专用MCP工具；先做离线接口规划，远程资源/比较口径需确认。继续主线，不回到零散错题调优。
+
+### 2026-11-08 r2验收与两套全库检索数据
+
+冻结版721题已完成：546正确/143错误/23无效/9弃答，ACC75.73%，00:13:08—09:48:36。独立评分、分卡合并、Trace/引用及输入/归档检查通过，原始记录不改；`frozen_shuffle.toml`验收后清空批准。简短结果见TempoMed的r2-11.8记录。用户要求后续正式实验MD汇总所有轮次、较上轮/目标差值，表后白话说明变化原因和补救可能，文字简短。
+
+用户确认两套新Benchmark从329篇/1840篇全库检索，发布立场/标签/相关文档关系仅评分可见。已生成`artifacts/data/derived/{medevidence_retrieved_v1,healthcontradict_retrieved_v1}`，各4份材料，语料以相对链接复用；Med284题、Health81题。新输入加载器仅打开inputs，不读evaluation；未建新索引或运行模型，分类回答与CPU循环联调仍待做，新GPU批次仍先批准。
+
+### 2026-11-08 两套补充Benchmark的分类接口（CPU）
+
+用户要求与TempoMed大体适配就继续预处理。已确认MedEvidence全284题均五分类、HealthContradict全920实例均Yes/No，无开放答案主评分。`common/classification_qa.py`和各Benchmark的`evaluation.toml`已准备：Med默认全文284题全库检索；Health全库检索按81原问题、给定文档对保留920实例，分开计分。解释/引用另存，主分保留无效/缺失分母，Health另列官方有效子集数学口径。7项CPU检查及四个任务视图通过，详见benchmark_audit.md 13.12；Med qid77的重复PMID关联在Oracle中显式记录，原始标签不改。原语料/派生文件不覆盖、GPU冻结批代码/config不改；最终回答接入、CPU循环及新GPU Smoke仍待做。新增配置批准均为false。
+
+### 2026-11-08 主线改为冻结评测，721题打乱版已启动（最新）
+
+用户暂停零散错题优化，保留第四组完整Gap、提取/Judge32K、证据标注及来源说明，先固定BGE完整链路。已明确批准`frozen_shuffle_A_20261108_01`双卡721题，11-08 00:13:08在tmux启动，PID1012425；具体范围、socket/日志见[优化记录第12节](<benchmark实验记录/TempoMed/medical_conflict_rag × TempoMed - 优化记录.md#12-冻结版bge-baseline721题固定打乱2026-11-08>)和`frozen_shuffle.toml`。尚无新ACC；按status读取实际进度，运行期间不改本批保存指纹的代码/config/数据。新批次仍逐次批准，训练暂停。
+
+GPU期间MedEvidence/HealthContradict候选数据已完成CPU准备和文件检查，详见benchmark_audit.md 13.11：MedEvidence284题/329篇，全文2709块、摘要472块；HealthContradict920实例/81原问题/1840篇、12905块，异常网页句界显式标记。不运行新模型、不定正式评测协议；之后确认中科大脑工具接口和树/图候选后端。工程已有`接口文档-动态集合接口-20260914.md`，只读检查完成，尚未调用或上传语料。131题不是纯推理错误，原分析保留；不继续单题调优或自行训练。唯一队列见plan文首，旧“721暂缓”等表述属于此前进度。
+
+### 2026-11-06 双卡吞吐测试完成（最新）
+
+| 每卡batch | 同量输入双卡墙钟耗时 | 单卡最高已分配/缓存显存GiB | SetR选择序列变化（每卡8条，相对batch1） |
+|---:|---:|---:|---:|
+| 1 | 327.47秒 | 26.04 / 26.90 | 0 |
+| 2 | 487.27秒 | 28.94 / 30.55 | 5 |
+| 4 | 448.77秒 | 34.31 / 37.51 | 6 |
+| 8 | 458.35秒 | 45.05 / 50.63 | 5 |
+
+北京时间23:11:59—23:42:09，总30分10秒；两卡已结束并释放显存。256条测量请求及8条生成预热全部完成，无OOM/格式异常/length。CPU对照：两卡相同档位128/128条输出token一致；各卡batch1的32条输出与历史逐条调用一致。批量后SetR/Extractor选择会变化，Judge充分性布尔值和固定Reasoner输入下A—E选择均未变化，不能据此保证整条循环答案不变。batch8首题SetR从[1,2]变为[1,2,4]。慢主要在SetR，GPU0处理8条从248.60秒变为batch2/4/8的422.92/387.71/395.95秒；尚未分析具体内核原因。
+
+当前实现/固定输入下batch1最快，不能推广为所有引擎/长度均如此。建议全量准备先采用双卡各跑不同题、每卡batch1；真实端到端加速仍待批准后验证。原run文件不改。throughput.toml批准已清空，原批准留source_snapshot；当前进入2.1.3.2.10.3准备全量配置，后续用卡另批。
+
+| 项目 | 当前安排 |
+|---|---|
+| 授权 | 本批已完成，throughput.toml批准清空；原授权留source_snapshot，不含全量/训练/自动重启 |
+| 输入 | 既有Smoke原顺序前8题，各角色首次真实消息；不读标准答案、不再检索金标准文献 |
+| 工作量 | 每卡每档32次生成请求（各角色8），另BGE查询8；每卡另4次生成预热，双卡共256次测量+8次预热 |
+| 模型/参数 | 每卡驻留BGE、三轮SetR、Qwen；原BF16/SDPA/greedy、提示词和长度预算不变；两卡独立副本 |
+| 交付 | throughput.py/toml；结果artifacts/runs/03_benchmark/tempomed/throughput_20261106_01，逐卡日志、显存、速度和原始输出差异 |
+| 启动 | 北京时间23:11:59，父PID945906；tmux socket=artifacts/tmux/tempomed_throughput_01.sock，session=tempomed_throughput；先CPU文件检查再加载两卡模型 |
+| CPU检查 | 175项通过；新增左补齐、逐条EOS、输入身份、超长、OOM/I/O不重试、输出格式与授权检查，不加载模型 |
+| 边界 | 固定调用测速，不是完整循环并行实现或新ACC；实际启动/完成以status.json为准，关键错误全批停止 |
+
+2.1.3.2.10.2已完成；下一2.1.3.2.10.3按实际数据准备全量入口及独立用卡申请。不改变创新机制，SetR继续暂停训练。
+
 ### 2026-11-06 Smoke错题/异常检查完成（最新，CPU）
 
 | 项目 | 结论 |

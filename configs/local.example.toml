@@ -18,3 +18,17 @@ s2g_official_reasoner = ""
 # Read-only Python 3.11 interpreter used to create a venv with isolated packages.
 # Existing Python/Conda environments are never installed into or modified.
 python_base = ""
+
+# 远程Embedding仅预留；实际内网地址放local.toml，凭据只填环境变量名。
+# Windows/VPN访问成功不代表Linux可达；确认授权访问方式后再开启。
+[remote_embedding]
+endpoint = ""
+model = "qwen3-embedding-0.6B"
+dimension = 1024
+network_access_confirmed = false
+api_key_env = ""
+batch_size = 1
+timeout_seconds = 30
+query_prefix = ""
+document_prefix = ""
+# service_revision未知时省略；本地Qwen3-Embedding-4B与回答模型是不同资产。

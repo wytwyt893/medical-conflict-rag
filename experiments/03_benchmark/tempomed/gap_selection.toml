@@ -1,0 +1,48 @@
+# 第三组已完成；原授权保存在运行快照，后续新批次须重新批准。
+purpose = "gap_query_comparison"
+prepared_data = "artifacts/data/derived/tempomed_mcq_v1"
+index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
+question_count = 10
+variants = ["original"]
+query_modes = ["legacy_keywords", "full_gap_v1"]
+setr_gap_mode = "full_gap_v1"
+reference_run = "artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02"
+physical_gpu = 1
+generation_batch_size = 1
+reuse_index = true
+device = "cuda:0"
+compute_dtype = "bfloat16"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01"
+user_instruction = ""
+training = false
+automatic_retry = false
+
+[retrieval]
+top_k = 20
+batch_size = 8
+max_length = 8192
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 4
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+citation_id_mode = "call_local"
+document_order_mode = "per_turn"

@@ -30,13 +30,17 @@ def link_calls(traces, calls):
         mapped = {}
         for role in ('setr', 'extractor', 'judge', 'reasoner'):
             raw = trace.get(role + '_raw')
-            if raw is None:
+            failed_input = (raw is None and trace.get('format_error') is not None
+                            and trace.get('stop_reason') == 'invalid_' + role + '_output')
+            if raw is None and not failed_input:
                 continue
             if cursor >= len(calls):
                 raise ValueError('Trace contains generation without a matching model call')
             call = calls[cursor]
             if call['role'] != role or call['question_id'] != trace['question_id'] or call['raw'] != raw:
                 raise ValueError('Call/trace role, question or raw output mismatch')
+            if failed_input and call.get('error_type') != 'OutputFormatError':
+                raise ValueError('Input failure has no matching recorded model-call error')
             if role == 'setr' and call['messages'] != trace['setr_messages']:
                 raise ValueError('SetR recorded input differs from trace')
             if role != 'setr':
@@ -68,7 +72,116 @@ def link_calls(traces, calls):
     return result
 
 
-def build_view(run):
+def index_assets(manifest):
+    index_path = (ROOT/manifest['config']['index_output']).resolve()
+    index_path.relative_to(ROOT/'artifacts/indexes')
+    index = json.loads((index_path/'manifest.json').read_text())
+    if index['mode'] != 'model_embeddings' or index['encoding']['simulation'] is not False:
+        raise ValueError('This viewer requires recorded real model embeddings, not simulated ones')
+    if fingerprint(index_path/'vectors.npy') != index['vector_file']:
+        raise ValueError('Stored BGE vector index changed')
+    return {'models':manifest['models'], 'index':{
+        k:index[k] for k in ('mode','rows','dimension','encoding','vector_file')},
+        'index_path':str(index_path.relative_to(ROOT)), 'query_vectors_saved':False,
+        'query_vector_note':'原运行未保存逐题查询向量；可查看真实召回分数，不能离线重算该次查询分数。'}
+
+
+def check_evidence_spans(traces):
+    """检查摘录仍是已选中文档的原文；不把字符一致解释成医学支持。"""
+    known, checked = {}, 0
+    for trace in traces:
+        for hit in trace.get('retrieval_hits', []):
+            candidate = hit['candidate']; key = candidate['candidate_id']
+            if key in known and known[key] != candidate:
+                raise ValueError('Candidate identity changed between turns')
+            known[key] = candidate
+        for e in trace.get('extracted_evidence') or []:
+            candidate = known[e['candidate_id']]
+            if (e['candidate_id'] not in trace['setr_selected_ids']
+                    or not 0 <= e['start'] < e['end'] <= len(candidate['text'])
+                    or candidate['text'][e['start']:e['end']] != e['text']
+                    or candidate['source'] != e['source']):
+                raise ValueError('Extracted evidence differs from its selected source span')
+            checked += 1
+    return checked
+
+
+def build_sharded_view(run, manifest, question_ids=None):
+    """支持完整分卡／续批结果；只导出指定题，不混入旧批次未完成调用、不读gold。"""
+    names = ('manifest.json', 'status.json', 'predictions.jsonl')
+    before = {str((run/n).relative_to(ROOT)): fingerprint(run/n) for n in names}
+    predictions = read_rows(run/'predictions.jsonl')
+    ids = [p['question_id'] for p in predictions]
+    if ids != manifest['question_ids'] or len(ids) != len(set(ids)):
+        raise ValueError('Final prediction identities/order changed')
+    wanted = set(ids if question_ids is None else question_ids)
+    if not wanted or not wanted <= set(ids):
+        raise ValueError('Requested question IDs are empty or absent from the final run')
+    reused = set(manifest.get('reused_question_ids', []))
+    sources = [(run, set(ids) - reused)]
+    if reused:
+        old = (ROOT/manifest['resume']['source_run']).resolve()
+        old.relative_to(ROOT/'artifacts/runs')
+        sources.append((old, reused))
+    by_q, by_call, by_prediction = defaultdict(list), defaultdict(list), {}
+    for folder, allowed in sources:
+        for gpu in manifest['config']['physical_gpus']:
+            for name in ('predictions.jsonl', 'traces.jsonl', 'model_calls.jsonl'):
+                path = folder/f'gpu{gpu}'/name
+                rel = str(path.relative_to(ROOT)); before[rel] = fingerprint(path)
+                if folder != run and before[rel] != manifest['resume']['files'][rel]:
+                    raise ValueError('A reused source file differs from the final manifest')
+                for line, row in enumerate(read_rows(path), 1):
+                    qid = row['question_id']
+                    if qid not in wanted or qid not in allowed:
+                        continue
+                    if name == 'predictions.jsonl':
+                        if qid in by_prediction: raise ValueError('Duplicate contributing prediction')
+                        by_prediction[qid] = row
+                    elif name == 'traces.jsonl': by_q[qid].append(row)
+                    else:
+                        row.update(_source_line=line, call_file=rel)
+                        by_call[qid].append(row)
+    cases, spans = [], 0
+    for p in predictions:
+        qid = p['question_id']
+        if qid not in wanted: continue
+        if by_prediction.get(qid) != p:
+            raise ValueError('Merged prediction differs from its contributing shard')
+        traces = by_q[qid]
+        if ([t['turn'] for t in traces] != list(range(1, len(traces) + 1))
+                or len(traces) != p['turns'] or traces[-1]['stop_reason'] != p['stop_reason']):
+            raise ValueError('Trace turns or final stop differ from prediction')
+        mappings = link_calls(traces, by_call[qid])
+        for mapped in mappings:
+            for call in mapped.values():
+                if call['role'] != 'setr' and json.loads(call['messages'][1]['content'])['ORIGINAL QUESTION'] != p['question']:
+                    raise ValueError('Model call question changed')
+        spans += check_evidence_spans(traces)
+        cases.append({'prediction':p, 'turns':[dict(trace=t, calls=c) for t,c in zip(traces,mappings,strict=True)]})
+    assets = index_assets(manifest)
+    if any(fingerprint(ROOT/rel) != expected for rel, expected in before.items()):
+        raise ValueError('Original files changed while exporting')
+    return {'schema':'saved_pipeline_view_v1', 'source_run':str(run.relative_to(ROOT)),
+        'source_mode':'saved_sharded_benchmark', 'source_files':before, 'assets':assets,
+        'verification':{'integrity_status':'call_trace_and_span_checks_passed',
+            'questions':len(cases), 'total_run_questions':len(ids),
+            'model_calls_matched':sum(len(v) for v in by_call.values()), 'source_spans_checked':spans,
+            'original_run_unchanged':True, 'new_model_predictions_generated':False,
+            'gpu_used_for_export':False, 'reference_labels_read':False,
+            'medical_support_evaluated':False,
+            'scope':'all_run_cases' if wanted == set(ids) else 'selected_cases_only'}, 'cases':cases}
+
+
+def build_view(run, question_ids=None):
+    manifest = json.loads((run/'manifest.json').read_text())
+    status = json.loads((run/'status.json').read_text())
+    if status['state'] != 'completed':
+        raise ValueError('Only completed source runs are supported; do not read an active partial file')
+    if 'shards' in manifest:
+        return build_sharded_view(run, manifest, question_ids)
+    if question_ids is not None:
+        raise ValueError('Question selection is currently supported for sharded benchmark runs')
     names = ('manifest.json','status.json','result.json','predictions.jsonl','traces.jsonl','model_calls.jsonl')
     before = {n: fingerprint(run/n) for n in names}
     manifest = json.loads((run/'manifest.json').read_text())
@@ -99,13 +212,7 @@ def build_view(run):
                 if c['role'] != 'setr' and json.loads(c['messages'][1]['content'])['ORIGINAL QUESTION'] != p['question']:
                     raise ValueError('Model call question changed')
         cases.append({'prediction':p, 'turns':[dict(trace=t, calls=m) for t,m in zip(by_q[qid],mappings)]})
-    index_path = (ROOT/manifest['config']['index_output']).resolve()
-    index_path.relative_to(ROOT/'artifacts/indexes')
-    index = json.loads((index_path/'manifest.json').read_text())
-    if index['mode'] != 'model_embeddings' or index['encoding']['simulation'] is not False:
-        raise ValueError('This viewer requires recorded real model embeddings, not simulated ones')
-    if fingerprint(index_path/'vectors.npy') != index['vector_file']:
-        raise ValueError('Stored BGE vector index changed')
+    assets = index_assets(manifest)
     if before != {n:fingerprint(run/n) for n in names}:
         raise ValueError('Source run changed during export')
     return {'schema':'saved_pipeline_view_v1', 'source_run':str(run.relative_to(ROOT)),
@@ -114,11 +221,7 @@ def build_view(run):
             'model_calls_matched':len(calls), 'original_run_unchanged':True,
             'new_model_predictions_generated':False,'gpu_used_for_export':False,
             'reference_labels_read':False},
-        'assets':{'models':manifest['models'], 'index':{
-            k:index[k] for k in ('mode','rows','dimension','encoding','vector_file')},
-            'index_path':str(index_path.relative_to(ROOT)),
-            'query_vectors_saved':False,
-            'query_vector_note':'历史run未单独保存逐题查询向量；页面展示原召回分数和语料向量身份，不能离线重算该次查询分数。'},
+        'assets':assets,
         'cases':cases}
 
 
@@ -147,14 +250,15 @@ function el(tag,text,parent,cls){const n=document.createElement(tag);if(text!==u
 function dump(parent,label,value){const d=el('details',undefined,parent);el('summary',label,d);el('pre',typeof value==='string'?value:JSON.stringify(value,null,2),d);return d;}
 function section(parent,title){const n=el('section',undefined,parent);el('h3',title,n);return n;}
 function callInfo(parent,call,skip){if(!call){el('p','未调用：'+(skip||'本轮没有此步骤的记录；参见停止原因。'),parent,'muted');return;}
- el('p',`${call.asset_id} · 输入 ${call.input_tokens} tokens · 输出 ${call.output_tokens} tokens · ${Number(call.elapsed_seconds).toFixed(2)} 秒 · model_calls.jsonl 第 ${call.call_file_line} 行`,parent,'muted');
+ el('p',`${call.asset_id} · 输入 ${call.input_tokens} tokens · 输出 ${call.output_tokens===undefined?'未生成':call.output_tokens} tokens · ${Number(call.elapsed_seconds).toFixed(2)} 秒 · ${call.call_file||'model_calls.jsonl'} 第 ${call.call_file_line} 行`,parent,'muted');
+ if(call.error_type)el('p','调用错误：'+call.error_type+'；此次未得到有效生成结果。',parent,'note');
  dump(parent,'查看实际模型输入（完整 messages）',call.messages);dump(parent,'查看模型原始输出（未修复）',call.raw);}
-const select=document.getElementById('question');data.cases.forEach((c,i)=>{const o=el('option',`${c.prediction.question_id} · ${c.prediction.turns} 轮 · ${c.prediction.stop_reason}`,select);o.value=i;});
+const select=document.getElementById('question');data.cases.forEach((c,i)=>{const p=c.prediction,idx=p.question_id.match(/:idx:(\d+):/);const o=el('option',`${idx?'idx='+idx[1]:p.question_id} · ${p.turns} 轮 · ${p.stop_reason} · 答案 ${p.answer?p.answer.answer:'无有效答案'}`,select);o.value=i;});
 el('span','来源：'+data.source_run,document.getElementById('source'));
-document.getElementById('verified').textContent=`已核对 ${data.verification.questions} 题、${data.verification.model_calls_matched} 次生成调用；原始记录未修改。`;
+document.getElementById('verified').textContent=`本页展示并检查 ${data.verification.questions} 题${data.verification.total_run_questions?'（全批共 '+data.verification.total_run_questions+' 题）':''}、${data.verification.model_calls_matched} 次模型调用；原始记录未修改。这里不读取标准答案、不检查医学正确性。`;
 dump(document.getElementById('assets'),'索引与权重身份（不加载权重）',data.assets);dump(document.getElementById('assets'),'导出校验与原文件指纹',data.verification);dump(document.getElementById('assets'),'原文件 SHA256',data.source_files);
 function render(){const c=data.cases[Number(select.value)],p=c.prediction,root=document.getElementById('case');root.replaceChildren();
-const head=section(root,'原问题与最终状态');el('p',p.question,head);el('span',`停止原因：${p.stop_reason}`,head,'pill '+(p.stop_reason==='sufficient'?'':'warn'));
+const head=section(root,'原问题与最终状态');el('pre',p.question,head);el('span',`停止原因：${p.stop_reason}`,head,'pill '+(p.stop_reason==='sufficient'?'':'warn'));
 el('p','流程：BGE 召回 → SetR 选文档 → Qwen 摘录 → S2G-style 充分性判断 → 不足则下一轮；结束时 Qwen 回答。',head,'flow');
 if(p.needs_review && p.needs_review.length)dump(head,'需要复查的事项',p.needs_review);
 c.turns.forEach(({trace:t,calls},ti)=>{const wrap=el('details',undefined,root,'card');wrap.open=true;el('summary',`第 ${t.turn} 轮 · ${(t.retrieval_hits||[]).length} 条召回 → ${(t.setr_selected_ids||[]).length} 条选中 → ${(t.extracted_evidence||[]).length} 条新证据`,wrap);
@@ -164,7 +268,9 @@ const tab=el('table',undefined,n),hr=el('tr',undefined,tab);['召回名次 / 分
 (t.retrieval_hits||[]).forEach(h=>{const tr=el('tr',undefined,tab),cand=h.candidate,pool=(t.candidate_pool||[]).find(x=>x.candidate_id===cand.candidate_id),chosen=(t.setr_selected_ids||[]).indexOf(cand.candidate_id);el('td',`#${h.rank}\n${h.score===null?'无分数':Number(h.score).toFixed(6)}`,tr);
 el('td',`${pool?'SetR 本轮 ['+pool.position+'] · '+pool.allocation:'未进入本轮 SetR 池'}${chosen>=0?' · 输出第 '+(chosen+1)+' 位':''}`,tr);const td=el('td',undefined,tr);el('code',cand.candidate_id,td);dump(td,'展开完整原文与来源',{text:cand.text,source:cand.source});});
 dump(n,'SetR 实际候选池（含旧／新名额，顺序保持不变）',t.candidate_pool);
-n=section(wrap,'② SetR：选择了哪些文档，顺序是什么');el('p',JSON.stringify(t.setr_selected_ids),n);callInfo(n,calls.setr,t.setr_skipped);dump(n,'Working Set 本轮变化',t.working_set_update);
+n=section(wrap,'② SetR：选择了哪些文档，顺序是什么');
+(t.setr_selected_ids||[]).forEach((id,i)=>{const entry=(t.candidate_pool||[]).find(p=>p.candidate_id===id);el('p',`输出第 ${i+1} 位 ← 本轮候选 [${entry?entry.position:'?'}]：${id}`,n);});
+if(!(t.setr_selected_ids||[]).length)el('p','本轮没有有效的选中列表。',n,'muted');callInfo(n,calls.setr,t.setr_skipped);dump(n,'Working Set 本轮变化',t.working_set_update);
 n=section(wrap,'③ Qwen Extractor：原文摘录和字符位置');(t.extracted_evidence||[]).forEach(e=>{const d=el('details',undefined,n);el('summary',`${e.candidate_id} · 原文 [${e.start},${e.end})`,d);el('pre',e.text,d);dump(d,'证据 ID 与来源',e);});
 if(!(t.extracted_evidence||[]).length)el('p','本轮没有有效的新摘录。',n,'muted');callInfo(n,calls.extractor,t.extractor_skipped);dump(n,'供 Extractor 选择的句子编号和原文位置',t.sentence_map);
 n=section(wrap,'④ S2G-style Judge：证据够不够，还缺什么');el('p',`充分性：${t.sufficiency===null?'未得到有效解析':t.sufficiency?'充分':'不足'}`,n);dump(n,'缺口 Gap',t.gap_items);dump(n,'Judge 实际可见的累计／当前证据',t.judge_evidence_view);callInfo(n,calls.judge);
@@ -173,7 +279,10 @@ n=section(wrap,'⑤ Reasoner：最终回答及引用');callInfo(n,calls.reasoner
 if(calls.reasoner){dump(n,'回答时真正可见的证据',t.reasoner_evidence_view);dump(n,'逐轮文档选择顺序（不代表句子优先级）',t.reasoner_document_selection_history);dump(n,'短引用编号 ↔ 稳定证据 ID',t.reasoner_citation_id_map);}
 if(t.format_error)el('p','格式异常：'+t.format_error,n,'note');dump(wrap,'本轮完整 Trace',t);
 });
-const end=section(root,'最终解析后的答案');dump(end,p.answer?'答案与引用':'本题没有有效最终答案',p.answer);el('p','这里没有读取标准答案，也没有评估医学正确性。某步异常或跳过会保留记录，不能算所有模块均成功。',end,'muted');}
+const end=section(root,'最终解析后的答案');
+if(p.answer){el('p','答案：'+p.answer.answer+'；引用 '+p.answer.citation_ids.length+' 条证据。',end);
+p.answer.citation_ids.forEach((id,i)=>{const e=(p.final_evidence||[]).find(v=>v.evidence_id===id);if(e){el('p',`引用 ${i+1}：${e.source.document_id} · 原文 [${e.start}, ${e.end})`,end);el('pre',e.text,end);}});}
+dump(end,p.answer?'答案与引用原始字段':'本题没有有效最终答案',p.answer);el('p','这里没有读取标准答案，也没有评估医学正确性。某步异常或跳过会保留记录，不能算所有模块均成功。',end,'muted');}
 select.onchange=render;document.getElementById('prev').onclick=()=>{select.value=Math.max(0,Number(select.value)-1);render();};document.getElementById('next').onclick=()=>{select.value=Math.min(data.cases.length-1,Number(select.value)+1);render();};render();
 </script></html>'''
 
@@ -188,18 +297,17 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--source-run', required=True)
     ap.add_argument('--output', required=True)
+    ap.add_argument('--question-ids', nargs='+', help='分卡Benchmark可指定少量题，降低网页大小；不按gold筛选')
     args = ap.parse_args()
     run, output = (ROOT/args.source_run).resolve(), (ROOT/args.output).resolve()
     run.relative_to(ROOT/'artifacts/runs')
     output.relative_to(ROOT/'artifacts/runs')
     if output.exists():
         raise FileExistsError(output)
-    view = build_view(run)
+    view = build_view(run, args.question_ids)
     output.mkdir(parents=True)
     (output/'viewer.html').write_text(render_html(view))
-    (output/'view.json').write_text(json.dumps(view,ensure_ascii=False,indent=2)+'\n')
-    (output/'manifest.json').write_text(json.dumps({'script_sha256':fingerprint(Path(__file__))['sha256'],
-        'source_run':view['source_run'],'source_files':view['source_files'],**view['verification']},indent=2)+'\n')
+    # 页面已内嵌来源、检查结果和全部所选记录，不再写一份重复JSON。
     print(json.dumps({'viewer':str((output/'viewer.html').relative_to(ROOT)),**view['verification']},ensure_ascii=False))
 
 

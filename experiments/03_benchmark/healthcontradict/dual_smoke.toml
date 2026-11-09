@@ -1,0 +1,33 @@
+purpose = "performance_smoke"
+dataset = "healthcontradict"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+physical_gpus = [0, 1]
+question_count = 10
+question_selection = "evenly_spaced_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+length_profile = "health_48k_32k"
+reference_run = "artifacts/runs/03_benchmark/healthcontradict/v2_performance_smoke_20261108_01"
+single_gpu_reference = "artifacts/runs/03_benchmark/healthcontradict/v2_length48k_smoke_20261108_01"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/healthcontradict/v2_dual_smoke_20261108_01"
+approved_run = "artifacts/runs/03_benchmark/healthcontradict/v2_dual_smoke_20261108_01"
+approved_config = "experiments/03_benchmark/healthcontradict/dual_smoke.toml"
+user_instruction = "2026-11-08用户批准本批两套双卡各10题测速，先Med后Health，共20题；本套原10题在GPU0/1各5题，A100 80GB/BF16/SDPA/greedy/batch1、复用索引、4轮20候选。提取/Judge49152/53248、回答32768/36864、SetR16384/20480，输出4096/其余1024。两套预计合计30–50分钟，普通异常继续，关键错误停止且不启动后一套；不训练/重试/自动全量。"
+training = false
+automatic_retry = false
+
+[generation_overrides.extractor]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.judge]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.reasoner]
+input_limit = 32768
+context_limit = 36864

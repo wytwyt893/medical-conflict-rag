@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/08_remote_embedding"
+stage = "2.1.3.2.10.3.19.8.6.7"
+title = "合作方远程Embedding接口准备"
+purpose = "默认关闭联网；预留本地BGE/Qwen与远程Embedding切换，CPU假响应检查及独立索引身份；不改变活跃Baseline。"
+results = "artifacts/runs/02_research/08_remote_embedding"
+entrypoints = []
+shared_entrypoints = ["src/medical_conflict_rag/remote_embedding.py"]
+configs = ["experiments/02_research/08_remote_embedding/adapter.toml"]
+depends_on = ["01_baseline/03_bge_retrieval"]
+cleanup_notes = "实际地址在忽略的configs/local.toml；只验证Windows VPN成功，不代表Linux可达。等授权访问方案确认后再测真实接口，不建隧道或公共代理。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

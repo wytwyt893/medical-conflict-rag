@@ -12,8 +12,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from medical_conflict_rag.adapters import build_setr_messages, parse_selection
-from medical_conflict_rag.contracts import Candidate, Evidence, LoopConfig, OutputFormatError, RawOutput, Sentence, SourceRef
-from medical_conflict_rag.generation import GenerationConfig, TransformersChatBackend
+from medical_conflict_rag.contracts import Candidate, Evidence, IdentityError, LoopConfig, OutputFormatError, RawOutput, Sentence, SourceRef
+from medical_conflict_rag.generation import GenerationConfig, TransformersChatBackend, generation_configs
 from medical_conflict_rag.model_ports import ModelPorts, QwenRoles, SetRSelector, SUFF_SYSTEM_PROMPT
 from medical_conflict_rag.pipeline import run_pipeline, run_simulation
 from medical_conflict_rag.simulation import demo_fixture
@@ -109,6 +109,26 @@ class ModelPortTests(unittest.TestCase):
         self.assertTrue(any("Dr. Smith" in text[a:b] for a, b in spans))
         self.assertTrue(any("3.5" in text[a:b] for a, b in spans))
 
+    def test_repeated_period_spans_reanchor_exact_text_without_losing_punctuation(self):
+        adapter, _ = roles()
+        for text in ['I use weights .... The next sentence.',
+                     'Lancet 1998;351:1477–82. . .Trial of zinc supplements.',
+                     'Do the right thing..???????..tks.. Next sentence.']:
+            spans = adapter.split(Candidate('c', text, SourceRef('doc')))
+            self.assertEqual(''.join(text[a:b] for a,b in spans).replace(' ', ''), text.replace(' ', ''))
+            self.assertTrue(all(a >= end for (_,end),(a,_) in zip(spans, spans[1:])))
+
+    def test_splitter_still_rejects_changed_words_overlap_or_omitted_text(self):
+        adapter, _ = roles()
+        candidate = Candidate('c', 'Word .... Next.', SourceRef('doc'))
+        for spans in [
+            [SimpleNamespace(start=0,end=4,sent='Edit')],
+            [SimpleNamespace(start=0,end=4,sent='Word'), SimpleNamespace(start=0,end=4,sent='Word')],
+            [SimpleNamespace(start=0,end=4,sent='Word'), SimpleNamespace(start=10,end=15,sent='Next.')],
+        ]:
+            adapter._segmenter = SimpleNamespace(segment=lambda _:spans)
+            with self.assertRaises(IdentityError):adapter.split(candidate)
+
     def test_real_entry_rejects_scripted_or_unverified_ports(self):
         ports, _ = demo_fixture("B", 6)
         config = LoopConfig("B", 20, 6, 4, "old_first", "retrieval_batch")
@@ -126,6 +146,38 @@ class ModelPortTests(unittest.TestCase):
     def test_generation_budget_rejects_incompatible_limits(self):
         for args in [(100, 150, 100), (True, 200, 100), (0, 200, 100)]:
             with self.assertRaises(ValueError):GenerationConfig(*args)
+
+    def test_role_budget_defaults_keep_the_completed_baseline_limits(self):
+        import tomllib
+        settings = tomllib.loads((ROOT / 'experiments/03_benchmark/tempomed/original.toml').read_text())['generation']
+        self.assertEqual(generation_configs(settings), {
+            role: GenerationConfig(16384, 20480, 4096 if role == 'setr' else 1024)
+            for role in ('setr', 'extractor', 'judge', 'reasoner')})
+
+    def test_input_overrides_are_independent_and_keep_all_output_limits(self):
+        settings = {'input_limit': 16384, 'context_limit': 20480,
+                    **{role + '_max_new_tokens': 4096 if role == 'setr' else 1024
+                       for role in ('setr', 'extractor', 'judge', 'reasoner')}}
+        original = generation_configs(settings)
+        for changed in [('extractor',), ('judge',), ('extractor', 'judge')]:
+            with self.subTest(changed=changed):
+                overrides = {role: {'input_limit': 32768, 'context_limit': 36864} for role in changed}
+                budgets = generation_configs({**settings, 'role_limits': overrides})
+                for role in original:
+                    expected = replace(original[role], input_limit=32768, context_limit=36864) if role in changed else original[role]
+                    self.assertEqual(budgets[role], expected)
+                self.assertNotIn('role_limits', settings)
+        self.assertEqual(generation_configs({**settings, 'role_limits': {
+            'judge': {'input_limit': 18000}}})['judge'], GenerationConfig(18000, 20480, 1024))
+
+    def test_role_budget_rejects_unknown_fields_and_incompatible_context(self):
+        settings = {'input_limit': 16384, 'context_limit': 20480,
+                    **{role + '_max_new_tokens': 1024 for role in ('setr', 'extractor', 'judge', 'reasoner')}}
+        for overrides in [None, [], {'reasoner': {}}, {'judeg': {}}, {'extractor': None},
+                          {'judge': {'max_new_tokens': 2048}}, {'judge': {'input_limit': 32768}},
+                          {'extractor': {'context_limit': 16384}}, {'judge': {'input_limit': True}}]:
+            with self.subTest(overrides=overrides), self.assertRaises(ValueError):
+                generation_configs({**settings, 'role_limits': overrides})
 
     def test_eos_from_model_config_and_raw_generation_are_preserved(self):
         backend, logs, calls = backend_stub([2, 10])

@@ -1,5 +1,17 @@
 # Medical Conflict RAG
 
+当前任务以[唯一队列](docs/plan.md)为准；正式Benchmark结果集中在[Benchmark实验记录](docs/benchmark实验记录/README.md)，下列带日期内容保留此前工程过程。
+
+2026-11-09：三套BGE Baseline全量均已完成。TempoMed r2为75.73%，HealthContradict r1为70.37%（57/81），MedEvidence r1为48.59%（138/284）；独立复算及中间记录检查通过，正式记录见上方索引，本批GPU批准清空。下一由Windows经VPN测试合作方单轮检索；Smoke下载包`artifacts/data/exports/partner_rag/tempomed/v2/tempomed_windows_smoke.zip`，仅20块/5题及运行脚本，尚未实际上传。四个TempoMed raw旧软链接已在全量结束后清理，真实数据保留。
+
+合作方当前使用[Windows v2适配说明](experiments/03_benchmark/tempomed/partner_rag/README.md)：复用已有文段，六字段、char_ranges=[]，XML节点位置完整留Linux；Smoke20块/5题、Full35906块/721题，本地检查通过。完整包上传暂锁住，许可和空数组行为待确认；尚未请求服务或新增GPU任务。复制`artifacts/data/exports/partner_rag/tempomed/v2/windows/`到电脑，v1仅留作旧草稿。
+
+2026-11-08数据整理：`artifacts/data/raw/`和`derived/`按TempoMed、MedEvidence、HealthContradict归类，其余集中在`暂时不用/`；按用户最新指令保留ConflictMedQA，不删除。699个文件内容不变，当前数据旧入口保留相对链接，迁移表在`artifacts/data/layout.json`。合作方[Windows离线适配](experiments/03_benchmark/tempomed/partner_rag/README.md)已准备：Smoke20块/5题、完整35906块/721题；只检查格式，未联网或新增GPU任务。上传字段表和范围待用户确认。
+
+2026-11-08：[TempoMed r2](<docs/benchmark实验记录/TempoMed/medical_conflict_rag × TempoMed - r2 - 11.8.md>)已完成：固定打乱721题，546正确、ACC75.73%，异常保留。另两套Benchmark的单/双卡Smoke结束；Health首次全量因分句位置问题中止，保存52题。修复后用户另批准剩余29题→Med284题，20:24在tmux启动续跑，Health两卡运行、Med排队，预计5–7小时。最新进度和两个逐卡日志见[唯一队列](docs/plan.md)；发布立场/答案只用于评分，后续接合作方完整检索工具及树/图后端，暂停零散错题优化。
+
+双卡推理batch=1/2/4/8测速已完成（23:11:59—23:42:09）：同量输入耗时327/487/449/458秒，本次batch1最快；无OOM/截断/格式异常，两卡已释放显存。批量会改变部分SetR选择，后续建议各卡独立跑题、每卡batch1，端到端提速仍待验证。入口`experiments/03_benchmark/tempomed/throughput.py`；[结果](artifacts/runs/03_benchmark/tempomed/throughput_20261106_01/result.json)。本批批准已清空，全量与训练未授权。
+
 当前TempoMed入口：[experiments/03_benchmark/tempomed](experiments/03_benchmark/tempomed/experiment.toml)。修复后同10题重测已完成（2026-11-06 21:39:57—22:02:16）：10题均有格式有效答案，ACC=8/10；3题充分、7题4轮上限，需检查Gap。103次生成调用、112条逐轮证据原文位置、表格来源与10题CPU重放检查通过，独立复算评分一致。[评分](artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/metrics.json)、[逐题查看页](artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02_acceptance_01/viewer/viewer.html)已保存；这是小样本工程结果，不是全量或创新结论。当前GPU批准已清空，后续逐批批准。
 
 Smoke错题检查已完成：[第13.10节](docs/benchmark_audit.md#1310-smoke错题与轮数耗尽检查2026-11-06cpu)。第6题条件性证据已到最终输入仍选错；第8题目标版本文档被SetR保留后，关键句在提取环节遗漏。另有6题11轮状态重复；只做CPU检查，未修改Baseline或自动启动新实验。
@@ -76,12 +88,12 @@ artifacts/envs/inference/bin/python -I -B scripts/check_project.py \
 artifacts/envs/inference/bin/python -I -B -m unittest discover -s tests -v
 ```
 
-当前167项CPU代码检查，修改功能后用来检查已有行为是否正常；不是医学题准确率，也不运行真实模型或GPU。19份测试按用途分组，统一命令不变，也可将上面的`-s tests`替换为单个子目录。
+当前175项CPU代码检查，修改功能后用来检查已有行为是否正常；不是医学题准确率，也不运行真实模型或GPU。20份测试按用途分组，统一命令不变，也可将上面的`-s tests`替换为单个子目录。
 
 | 目录 | 文件/检查项 | 检查什么 |
 |---|---:|---|
 | `tests/common/` | 10/100 | 数据与标签隔离、检索、模型接口、A/B循环、引用和文档顺序；用卡授权、历史重放、查看页 |
-| `tests/benchmarks/` | 6/44 | TempoMed切块/原文位置/选项打乱/评分/运行接口，以及共用数据格式读取 |
+| `tests/benchmarks/` | 7/52 | TempoMed切块/原文位置/选项打乱/评分/批生成补齐和停止，以及共用数据格式读取 |
 | `tests/research/` | 3/23 | 树遍历、结构来源和冲突记录的预备接口；不代表已复现模型或验证创新 |
 
 整理保留全部检查项，迁移前文件与路径清单在`artifacts/runs/01_baseline/08_repository_organization/tests_layout_20261106_01`；旧路径可用`scripts/experiments.py resolve`查询。两种循环共用Candidate History、Working Set、Evidence Memory及外部Conflict Registry；A按本轮检索选择并累计证据，B联合旧新重选并发布当前提取证据视图。默认未选定唯一科研策略或旧新比例。

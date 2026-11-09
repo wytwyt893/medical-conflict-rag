@@ -1,0 +1,36 @@
+# length_stress_20261107_01已完成；原批准留在该批源码归档，不授权后续运行。
+purpose = "fixed_request_input_budget_stress"
+source_run = "artifacts/runs/03_benchmark/tempomed/original_A_20261107_02"
+requests_sha256 = "7c4f5de1e25132e601de1c3ae621ff50e8c6f37fcd34b40339469f7edba0be04"
+request_count = 24  # 16次超长＋四角色各2次最长正常调用，来自23道题。
+controls_per_role = 2
+physical_gpu = 0
+generation_batch_size = 1
+compute_dtype = "bfloat16"
+resident_models = ["bge_m3", "setr_round3_epoch1", "qwen3_4b_instruct_2507"]
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/length_stress_20261107_01"
+user_instruction = "completed_batch_no_future_gpu_authorization"
+training = false
+automatic_retry = false
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+
+[generation.role_limits.extractor]
+input_limit = 32768
+context_limit = 36864
+
+[generation.role_limits.judge]
+input_limit = 32768
+context_limit = 36864

@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'src'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/common'))
+from medical_conflict_rag.paths import resolve_data_path
 from medical_conflict_rag.contracts import Candidate, IdentityError, LoopConfig, RawOutput, RetrievalHit, SourceRef
 from medical_conflict_rag.data import Question, fingerprint, read_rows, _write_json, _write_rows
 from medical_conflict_rag.generation import GenerationConfig
@@ -31,7 +32,7 @@ VARIANTS = ('original', 'shuffle_1', 'shuffle_2')
 
 
 def local(value, parent=None):
-    p = (ROOT / value).resolve()
+    p = resolve_data_path(value, ROOT)
     if not p.is_relative_to(parent or ROOT):
         raise ValueError('路径必须位于规定的工程目录内')
     return p

@@ -1,0 +1,28 @@
+# 本次双卡测速已结束；原批准和参数保存在run/source_snapshot。本配置不再授权运行。
+purpose = "fixed_request_inference_throughput"
+source_run = "artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02"
+physical_gpus = [0, 1]
+batch_sizes = [1, 2, 4, 8]
+requests_per_role = 8
+compute_dtype = "bfloat16"
+resident_models = ["bge_m3", "setr_round3_epoch1", "qwen3_4b_instruct_2507"]
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+user_instruction = "completed_batch_no_future_gpu_authorization"
+training = false
+automatic_retry = false
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+
+[retrieval]
+max_length = 8192

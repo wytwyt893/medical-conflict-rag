@@ -34,7 +34,7 @@ def resolve_legacy(value):
     value = str(Path(value))
     layouts = [*CLEANUP_HISTORY.glob("benchmark_layout_*/migration.json"),
                *CLEANUP_HISTORY.glob("tests_layout_*/migration.json")]
-    migrations = [MIGRATION, *sorted(layouts)]
+    migrations = [MIGRATION, *sorted(layouts), ROOT / 'artifacts/data/layout.json']
     for migration in migrations:
         if not migration.exists():
             continue

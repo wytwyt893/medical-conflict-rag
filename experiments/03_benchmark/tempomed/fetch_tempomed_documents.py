@@ -19,6 +19,8 @@ import urllib.request
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'common'))
 from audit_evidence_benchmarks import ROOT, data, sequence_json
+sys.path.insert(0, str(ROOT / 'src'))
+from medical_conflict_rag.paths import resolve_data_path
 
 
 def main():
@@ -32,7 +34,7 @@ def main():
     if args.spacing<1:
         raise ValueError('Use conservative public API request spacing')
     output=(ROOT/args.output).resolve();output.relative_to(ROOT/'artifacts/runs/03_benchmark/tempomed')
-    raw=(ROOT/args.raw_output).resolve();raw.relative_to(ROOT/'artifacts/data/raw/tempomed_guideline_bioc')
+    raw=(ROOT/args.raw_output).resolve();raw.relative_to(ROOT/'artifacts/data/raw/tempomed/guideline_bioc')
     if (output/'status.json').exists() or raw.exists():
         raise FileExistsError('Do not overwrite an earlier source-access audit')
     output.mkdir(parents=True,exist_ok=True);raw.mkdir(parents=True)
@@ -53,7 +55,7 @@ def main():
         for line in (prior_run/'sources.jsonl').open():
             r=json.loads(line)
             if r['state']=='bioc_document_retrieved':
-                if hashlib.sha256((ROOT/r['path']).read_bytes()).hexdigest()!=r['sha256']:
+                if hashlib.sha256(resolve_data_path(r['path'], ROOT).read_bytes()).hexdigest()!=r['sha256']:
                     raise ValueError('Previously retrieved source changed')
                 prior[r['pmid']]=r
     lock=threading.Lock();next_start=[0.0]
@@ -65,7 +67,7 @@ def main():
             return dict(prior[pmid],reused_from_run=str(args.reuse_run))
         url=f'https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/{pmid}/unicode'
         record={'pmid':pmid,'url':url}
-        probe=ROOT/'artifacts/data/raw/tempomed_source_probe/20261106_01'/f'{pmid}.json'
+        probe=ROOT/'artifacts/data/raw/tempomed/source_probe/20261106_01'/f'{pmid}.json'
         if probe.exists():
             body=probe.read_bytes();record['reused_prior_public_probe']=True
         else:

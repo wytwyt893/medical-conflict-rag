@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'src'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/common'))
+from medical_conflict_rag.paths import resolve_data_path
 from medical_conflict_rag.contracts import Candidate, SourceRef, IdentityError
 from medical_conflict_rag.data import Question, fingerprint, read_rows, _write_rows, _write_json
 from audit_evidence_benchmarks import sequence_json, lengths
@@ -292,7 +293,7 @@ def main():
     if expected != {r['pmid'] for r in receipts}:
         raise IdentityError('QA source IDs differ from available raw sources')
     for rec in receipts:
-        path = (ROOT / rec['path']).resolve()
+        path = resolve_data_path(rec['path'], ROOT)
         if not path.is_relative_to(ROOT / 'artifacts/data/raw'):
             raise IdentityError('Raw source path escaped the project data directory')
         fp = fingerprint(path)
@@ -317,7 +318,7 @@ def main():
     total_blocks = 0
     with (output / 'sources/passages.jsonl').open('x') as pf, (output / 'inputs/corpus.jsonl').open('x') as cf, (output / 'sources/table_cells.jsonl').open('x') as tf:
         for number, rec in enumerate(sorted(receipts, key=lambda r: int(r['pmid'])), 1):
-            pmid, rawpath = rec['pmid'], ROOT / rec['path']
+            pmid, rawpath = rec['pmid'], resolve_data_path(rec['path'], ROOT)
             payload = json.loads(rawpath.read_text())
             if len(payload) != 1 or len(payload[0]['documents']) != 1:
                 raise IdentityError('Ambiguous BioC collection/document identity')

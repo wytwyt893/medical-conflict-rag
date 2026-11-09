@@ -1,0 +1,24 @@
+# 冻结Baseline全量：Health完成后再跑Med；每卡逐题推理。
+purpose = "benchmark_baseline"
+dataset = "medevidence"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+physical_gpus = [0, 1]
+question_count = 284
+question_selection = "all_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/medevidence/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+single_gpu_reference = "artifacts/runs/03_benchmark/medevidence/v2_performance_smoke_20261108_01"
+
+source_patch = "pysbd_repeated_punctuation_offsets_v1"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/medevidence/v2_full_A_20261108_02"
+approved_run = "artifacts/runs/03_benchmark/medevidence/v2_full_A_20261108_02"
+approved_config = "experiments/03_benchmark/medevidence/full.toml"
+user_instruction = "2026-11-08用户明确批准本批Health续跑→Med全量：保留Health完整52题，新增29题分15/14，随后Med284题分142/142；两张A100 80GB、每卡batch1/BF16/SDPA/greedy，复用原索引，4轮/20候选。Health提取/Judge49152/53248、回答32768/36864；Med提取/Judge32768/36864、回答16384/20480；SetR均16384/20480，输出SetR4096/其余1024。仅重复标点坐标修复和完整题目续跑，模型/提示词不变，预计5–7小时，普通异常继续，关键错误停止且不启动后一套，不训练/自动重试；仅本批有效。"
+training = false
+automatic_retry = false

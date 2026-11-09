@@ -251,10 +251,12 @@ def _run_loop(question_id, question, config, ports, *, conflict_updates, trace_s
         raise ValueError("Unknown reasoner document order mode")
     previous_gaps: tuple[GapItem, ...] = ()
     for turn in range(1, config.max_turns + 1):
-        query = build_query(question, previous_gaps)
+        query = build_query(question, previous_gaps, mode=config.query_mode)
         before = state.working
         trace = {"schema_version": 1, "mode": mode, "question_id": question_id,
                  "turn": turn, "config": asdict(config), "retrieval_query": query,
+                 "query_mode": config.query_mode,
+                 "query_gap_items": [asdict(item) for item in previous_gaps],
                  "working_set_before": asdict(before), "working_set_proposed": None,
                  "working_set_after": asdict(before),
                  "working_set_update": {"committed": False},

@@ -16,6 +16,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / 'src'))
+from medical_conflict_rag.paths import resolve_data_path
 REVISIONS = {
     'conflictmedqa': '5dcfe380f49c6f17f3c6ba5e25e0e958f9642f0e',
     'healthcontradict': '97925bfb8680721be9d36e43397f988a6d499634',
@@ -27,7 +29,7 @@ KEYS = ('condition', 'context', 'endpoint', 'regimen', 'comparator')
 
 
 def raw(name):
-    return ROOT / 'artifacts/data/raw' / name / REVISIONS[name]
+    return resolve_data_path(ROOT / 'artifacts/data/raw' / name / REVISIONS[name], ROOT)
 
 
 def sha(path):

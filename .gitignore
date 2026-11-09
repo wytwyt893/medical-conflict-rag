@@ -2,6 +2,9 @@
 /artifacts/
 /third_party/
 /configs/local.toml
+# Partner-provided internal reference material stays local.
+/references/partner_rag/
+/partner_rag_openapi.json
 
 # Secrets and machine-local settings
 .env

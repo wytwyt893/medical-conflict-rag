@@ -19,6 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from audit_public_benchmarks import csv_rows, jsonl, sha, xlsx_rows, raw, KEYS
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / 'src'))
+from medical_conflict_rag.paths import resolve_data_path
 META = ROOT / 'artifacts/research/evidence_benchmark_audit_20261106_01'
 PINS = {
     'triagebench': 'da761ca8d1e8781967f7e8ea8f4846e07e986d43',
@@ -31,7 +33,7 @@ PINS = {
 
 
 def data(name):
-    return ROOT / 'artifacts/data/raw' / name / PINS[name]
+    return resolve_data_path(ROOT / 'artifacts/data/raw' / name / PINS[name], ROOT)
 
 
 def count(values):
@@ -319,7 +321,7 @@ def tempomed():
         for record in source_records:
             if record['state']!='bioc_document_retrieved':
                 continue
-            p=ROOT/record['path'];assert sha(p)==record['sha256']
+            p=resolve_data_path(record['path'], ROOT);assert sha(p)==record['sha256']
             source_fingerprints[record['path']]=record['sha256']
             doc=json.loads(p.read_text())[0]['documents'][0]
             texts=[v.get('text','') for v in doc['passages'] if v.get('infons',{}).get('section_type')!='REF']

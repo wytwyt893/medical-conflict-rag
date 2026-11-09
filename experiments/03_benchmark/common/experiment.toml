@@ -8,6 +8,10 @@ entrypoints = [
   "experiments/03_benchmark/common/audit_public_benchmarks.py",
   "experiments/03_benchmark/common/audit_evidence_benchmarks.py",
   "experiments/03_benchmark/common/fetch_benchmark_audit.py",
+  "experiments/03_benchmark/common/prepare_text_evidence.py",
+  "experiments/03_benchmark/common/classification_qa.py",
+  "experiments/03_benchmark/common/run_classification.py",
+  "experiments/03_benchmark/common/run_dual_classification.py",
 ]
 shared_entrypoints = []
 configs = [
@@ -20,3 +24,5 @@ cleanup_notes = "TempoMed仍导入这里的读取/统计函数，不能作为旧
 
 [entrypoint_environments]
 default = "artifacts/envs/benchmark_audit"
+"experiments/03_benchmark/common/run_classification.py" = "artifacts/envs/inference"
+"experiments/03_benchmark/common/run_dual_classification.py" = "artifacts/envs/inference"

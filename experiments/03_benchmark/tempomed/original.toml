@@ -1,0 +1,46 @@
+# original_A_20261107_02已完成651题并合并旧70条；本批批准保存在run代码归档，不授权后续运行。
+purpose = "benchmark_baseline"
+prepared_data = "artifacts/data/derived/tempomed_mcq_v1"
+index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
+question_count = 721
+variants = ["original"]
+physical_gpus = [0, 1]
+generation_batch_size = 1
+reuse_index = true
+device = "cuda:0"
+compute_dtype = "bfloat16"
+resume_from = "artifacts/runs/03_benchmark/tempomed/original_A_20261107_01"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/original_A_20261107_02"
+user_instruction = "completed_batch_no_future_gpu_authorization"
+training = false
+automatic_retry = false
+
+[retrieval]
+top_k = 20
+batch_size = 8
+max_length = 8192
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 4
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+citation_id_mode = "call_local"
+document_order_mode = "per_turn"

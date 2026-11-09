@@ -132,6 +132,7 @@ class LoopConfig:
     pool_order: Literal["old_first", "new_first"]
     novelty: Literal["retrieval_batch", "first_seen"]
     max_turns: int = 4
+    query_mode: Literal["legacy_keywords", "full_gap_v1"] = "legacy_keywords"
 
     def __post_init__(self):
         if self.strategy not in {"A", "B"}:
@@ -147,6 +148,8 @@ class LoopConfig:
             raise ValueError("Unknown candidate order")
         if self.novelty not in {"retrieval_batch", "first_seen"}:
             raise ValueError("Unknown definition of new retrieval candidates")
+        if self.query_mode not in {"legacy_keywords", "full_gap_v1"}:
+            raise ValueError("Unknown gap-to-query mode")
 
     @property
     def evidence_view_policy(self) -> str:
