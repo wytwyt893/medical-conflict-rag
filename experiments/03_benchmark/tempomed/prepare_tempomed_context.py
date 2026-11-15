@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/common'))
 from medical_conflict_rag.contracts import Candidate, IdentityError, SourceRef
 from medical_conflict_rag.data import fingerprint, _write_json
+from medical_conflict_rag.paths import resolve_data_path
 from audit_evidence_benchmarks import lengths
 from prepare_tempomed import split_spans
 
@@ -527,8 +528,8 @@ def main():
     ap.add_argument('--output', required=True)
     ap.add_argument('--run-dir', required=True)
     args = ap.parse_args()
-    cfgpath, output, run = [(ROOT / s).resolve() for s in (args.config, args.output, args.run_dir)]
-    cfg = tomllib.loads(cfgpath.read_text()); base = ROOT / cfg['base_prepared']
+    cfgpath, output, run = [resolve_data_path(s, ROOT) for s in (args.config, args.output, args.run_dir)]
+    cfg = tomllib.loads(cfgpath.read_text()); base = resolve_data_path(cfg['base_prepared'], ROOT)
     if (not output.is_relative_to(ROOT / 'artifacts/data/derived') or output.exists()
             or not run.is_relative_to(ROOT / 'artifacts/runs/03_benchmark/tempomed') or run.exists()):
         raise ValueError('Use new local derived and run directories')

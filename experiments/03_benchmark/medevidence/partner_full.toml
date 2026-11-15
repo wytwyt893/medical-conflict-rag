@@ -1,0 +1,31 @@
+purpose = "benchmark_baseline"
+dataset = "medevidence"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+physical_gpus = [0, 1]
+question_count = 284
+question_selection = "all_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/medevidence/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+single_gpu_reference = "artifacts/runs/03_benchmark/medevidence/partner_suite_20261115_02/single/gpu0"
+source_patch = "pysbd_repeated_punctuation_offsets_v1"
+retrieval_backend = "partner"
+
+[runtime]
+approved_by = "project_user"
+approved_at = "2026-11-16T01:01:24+08:00"
+gpu_execution_approved = true
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01"
+approved_run = "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01"
+approved_config = "experiments/03_benchmark/medevidence/partner_full.toml"
+user_instruction = "2026-11-16用户明确“可以启动全量”：仅MedEvidence原284题、329篇/2709块现有测试库，双卡142+142、每卡batch1/BF16/SDPA/greedy，4轮Top20；沿用已测SetR/Qwen/提示词/完整Gap/来源和原预算，提取/Judge32768/36864，SetR/回答16384/20480，输出SetR4096、其余1024。仅retrieve最多1136次，不重新上传、不训练、不测batch8、不接其他实验。严格双卡0MiB/0%/无计算进程、30秒两次确认后自动启动，预计4—6小时另计等卡；普通异常保留继续，关键错误停止不自动重试。"
+training = false
+automatic_retry = false
+
+[partner]
+bundle = "artifacts/data/exports/partner_rag/medevidence/v1"
+collection = "smk_medevidence_full_v1_test"
+approval_file = "artifacts/data/exports/partner_rag/medevidence/v1/full_approval_20261115_01.json"
+import_log = "artifacts/runs/03_benchmark/medevidence/partner_suite_20261115_01/import/raw_responses.jsonl"

@@ -1,0 +1,18 @@
+# 一个入口准备各批测试；每次只执行明确批准的一种mode，不自动跑后续档次/全量。
+pipeline_config = "experiments/03_benchmark/tempomed/partner_rag/partner_multiturn_full.toml"
+source_run = "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01"
+timing_questions = 8
+replay_questions = 8
+longest_per_role = 2
+batch_sizes = [1, 2, 4, 8]
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+approved_mode = ""
+approved_physical_gpus = []
+planned_run = "artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261112_01"
+training = false
+automatic_retry = false

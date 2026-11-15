@@ -139,7 +139,7 @@ def check_reference(cfg, questions):
         raise BASE.IdentityError('参考组类型或同题名单不一致')
     keys = ('prepared_data', 'index_output', 'question_count', 'variants', 'query_modes',
             'generation_batch_size', 'reuse_index', 'device', 'compute_dtype', 'retrieval', 'loop')
-    if any(cfg[k] != reference['config'][k] for k in keys):
+    if any(BASE.config_value(cfg, k) != BASE.config_value(reference['config'], k) for k in keys):
         raise BASE.IdentityError('第三组改变了SetR目标之外的科学参数')
     if normalized_generation(cfg) != normalized_generation(reference['config']):
         raise BASE.IdentityError('改变了原输出预算或SetR/Reasoner预算')

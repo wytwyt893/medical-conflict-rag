@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/common'))
 import prepare_text_evidence as shared
 
 REVISION = '8eb2af0d9c26f70c9cdf123bf071c2341c09f60c'
-OUTPUT = 'artifacts/data/derived/medevidence_preparation_candidate_v1'
+OUTPUT = 'artifacts/data/derived/medevidence/preparation_v1'
 ANSWERS = {'higher', 'lower', 'no difference', 'uncertain effect', 'insufficient data'}
 
 

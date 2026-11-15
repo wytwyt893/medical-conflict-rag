@@ -5,8 +5,8 @@ title = "HealthContradict：正反证据数据准备"
 purpose = "81原问题在1840篇全库盲检索；发布yes/no立场、920原配对和答案隔离，保留Oracle历史关系但不限制检索。"
 results = "artifacts/runs/03_benchmark/healthcontradict"
 entrypoints = ["experiments/03_benchmark/healthcontradict/prepare.py"]
-shared_entrypoints = ["experiments/03_benchmark/common/prepare_text_evidence.py", "experiments/03_benchmark/common/classification_qa.py", "experiments/03_benchmark/common/run_classification.py", "experiments/03_benchmark/common/run_dual_classification.py"]
-configs = ["experiments/03_benchmark/healthcontradict/evaluation.toml", "experiments/03_benchmark/healthcontradict/smoke.toml", "experiments/03_benchmark/healthcontradict/smoke_48k.toml", "experiments/03_benchmark/healthcontradict/dual_smoke.toml", "experiments/03_benchmark/healthcontradict/full.toml", "experiments/03_benchmark/healthcontradict/resume.toml"]
+shared_entrypoints = ["experiments/03_benchmark/common/prepare_text_evidence.py", "experiments/03_benchmark/common/prepare_partner.py", "experiments/03_benchmark/common/classification_qa.py", "experiments/03_benchmark/common/run_classification.py", "experiments/03_benchmark/common/run_dual_classification.py", "experiments/03_benchmark/common/partner_suite.py"]
+configs = ["experiments/03_benchmark/healthcontradict/partner_full.toml", "experiments/03_benchmark/healthcontradict/partner_smoke.toml", "experiments/03_benchmark/healthcontradict/evaluation.toml", "experiments/03_benchmark/healthcontradict/smoke.toml", "experiments/03_benchmark/healthcontradict/smoke_48k.toml", "experiments/03_benchmark/healthcontradict/dual_smoke.toml", "experiments/03_benchmark/healthcontradict/full.toml", "experiments/03_benchmark/healthcontradict/resume.toml"]
 depends_on = ["03_benchmark/common", "03_benchmark/tempomed"]
 cleanup_notes = "81题Retrieved为本次准备范围，920配对Oracle单独保留；原网页和来源身份不改，不上传原文。"
 

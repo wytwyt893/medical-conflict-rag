@@ -1,7 +1,7 @@
 # 本批721题已完成并验收；批准清空，原获批配置保存在运行归档中。
 purpose = "benchmark_baseline"
 baseline_version = "bge_frozen_v2"
-prepared_data = "artifacts/data/derived/tempomed_mcq_v1"
+prepared_data = "artifacts/data/derived/tempomed/mcq_v1"
 index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
 question_count = 721
 variants = ["shuffle_1"]
@@ -9,7 +9,7 @@ setr_gap_mode = "full_gap_v1"
 extractor_gap_mode = "full_gap_v1"
 input_budget_profile = "extractor_judge_32k"
 source_metadata_mode = "source_metadata_v1"
-source_catalog = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+source_catalog = "artifacts/data/derived/tempomed/preparation_v2"
 physical_gpus = [0, 1]
 generation_batch_size = 1
 reuse_index = true

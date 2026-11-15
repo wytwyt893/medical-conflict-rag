@@ -1,0 +1,45 @@
+purpose = "benchmark_baseline"
+dataset = "healthcontradict"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+physical_gpus = [0, 1]
+question_count = 81
+question_selection = "all_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+length_profile = "health_48k_32k"
+reference_run = "artifacts/runs/03_benchmark/healthcontradict/v2_performance_smoke_20261108_01"
+single_gpu_reference = "artifacts/runs/03_benchmark/healthcontradict/partner_suite_20261115_02/single/gpu0"
+retrieval_backend = "partner"
+source_patch = "pysbd_repeated_punctuation_offsets_v1"
+
+[runtime]
+gpu_execution_approved = true
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01"
+approved_run = "artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01"
+approved_config = "experiments/03_benchmark/healthcontradict/partner_full.toml"
+user_instruction = "2026-11-15用户明确：那就batch1全量。本批Health81题，GPU0/1两张A100，每卡batch1/BF16/SDPA/greedy，4轮Top20；原SetR/Qwen/完整Gap/来源标注不变，Health提取/Judge49152/53248、回答32768/36864、SetR16384/20480，输出4096/其余1024。预计1–2小时另计等卡；普通格式异常保留继续，关键错误停止不重试，不重新上传，不训练，不追加Med。"
+training = false
+automatic_retry = false
+
+[generation_overrides]
+
+[generation_overrides.extractor]
+input_limit = 49152
+context_limit = 53248
+
+[generation_overrides.judge]
+input_limit = 49152
+context_limit = 53248
+
+[generation_overrides.reasoner]
+input_limit = 32768
+context_limit = 36864
+
+[partner]
+bundle = "artifacts/data/exports/partner_rag/healthcontradict/v1"
+collection = "smk_healthcontradict_full_v1_test"
+approval_file = "artifacts/data/exports/partner_rag/healthcontradict/v1/full_approval_20261115_01.json"
+import_log = "artifacts/runs/03_benchmark/healthcontradict/partner_suite_20261115_01/import/raw_responses.jsonl"

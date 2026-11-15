@@ -13,12 +13,13 @@ import tomllib
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'src'))
 from medical_conflict_rag.data import fingerprint, read_rows
+from medical_conflict_rag.paths import resolve_data_path
 from medical_conflict_rag.adapters import build_query
 from medical_conflict_rag.contracts import GapItem, IdentityError
 
 
 def local(value):
-    path = (ROOT / value).resolve()
+    path = resolve_data_path(value, ROOT)
     path.relative_to(ROOT)
     return path
 

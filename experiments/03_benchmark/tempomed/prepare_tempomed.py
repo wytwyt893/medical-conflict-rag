@@ -273,14 +273,14 @@ def main():
     ap.add_argument('--output', required=True, help='New directory under artifacts/data/derived')
     ap.add_argument('--run-dir', required=True, help='New directory under this experiment results')
     args = ap.parse_args()
-    config_path, output, run = [(ROOT / v).resolve() for v in (args.config, args.output, args.run_dir)]
+    config_path, output, run = [resolve_data_path(v, ROOT) for v in (args.config, args.output, args.run_dir)]
     if (not output.is_relative_to(ROOT / 'artifacts/data/derived') or output.exists()
             or not run.is_relative_to(ROOT / 'artifacts/runs/03_benchmark/tempomed') or run.exists()):
         raise ValueError('Use new project-local derived and experiment result directories')
     cfg = tomllib.loads(config_path.read_text())
     if cfg['evaluation_draft']['protocol_approved'] or cfg['evaluation_draft']['gpu_approved']:
         raise ValueError('This preparation entry does not authorize an evaluation protocol/GPU')
-    question_file, sources_file = [ROOT / cfg[k] for k in ('question_file', 'source_manifest')]
+    question_file, sources_file = [resolve_data_path(cfg[k], ROOT) for k in ('question_file', 'source_manifest')]
     receipts = read_rows(sources_file)
     rows = sequence_json(question_file)
     if len(rows) != 721 or len({r['idx'] for r in rows}) != 721:

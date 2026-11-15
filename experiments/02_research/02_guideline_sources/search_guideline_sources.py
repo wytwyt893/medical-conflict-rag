@@ -23,8 +23,8 @@ from medical_conflict_rag.contracts import Candidate, IdentityError, SourceRef
 from medical_conflict_rag.data import CorpusItem, Question, fingerprint
 from medical_conflict_rag.retrieval import BgeM3Encoder, DenseIndex
 
-INVENTORY = ROOT / "artifacts/data/derived/hhs_guideline_inventory_v1"
-QUESTIONS = ROOT / "artifacts/data/derived/conflictmedqa_interface_candidates_v1"
+INVENTORY = ROOT / "artifacts/data/derived/暂时不用/guidelines/hhs_inventory_v1"
+QUESTIONS = ROOT / "artifacts/data/derived/暂时不用/conflictmedqa/interfaces_v1"
 
 
 def load_material():

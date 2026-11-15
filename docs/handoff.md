@@ -1,5 +1,335 @@
 # Medical Conflict RAG：新会话交接
 
+### 2026-11-16 01:02：Med合作方284题全量获批，已挂tmux
+
+用户明确“可以启动全量”。本批只跑Med原284题、329篇/2709块既有smk_medevidence_full_v1_test；双卡142＋142、每卡batch1/BF16/SDPA/greedy，策略A/最多4轮/Top20，原SetR/Qwen/Prompt/完整Gap/来源及预算不变：提取/Judge32768/36864，SetR/回答16384/20480，输出4096/其余1024。GPU批准与精确284题/最多1136次retrieve的API批准01:01登记，不含新上传/训练/batch8或后续批次，不复用Smoke答案。50项保护文件及题目/分卡/预算/语料/入库凭据CPU检查通过，现有隧道healthz返回ready=true/medical-prod-v1；不把该profile当实际模型/索引版本已确认。
+
+01:02:34已挂tmux，session=med_partner_full，socket=artifacts/tmux/med_partner_full_20261116_01/tmux.sock，父PID1433209。独立start.sh只执行Med全量，不重复批量Smoke；两卡01:02:34首轮均0MiB/0%/无计算进程，入口每30秒连续两次确认后自动跑。结果artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/（准备日期命名，实际11-16运行），总run.log及gpu0/gpu1各run.log，逐轮输入输出/证据/引用/预测保留。预计4—6小时另计等卡；运行期间Windows VPN及SSH隧道需保持。普通异常记录继续，OOM/网络/身份/I/O等关键错误停止不重试。不要修改本批绑定的代码/config/数据；既有BGE/Smoke记录不改，未自动Commit/Push。下一2.1.11验收全部284题，与BGE138/284（48.59%）比较。
+
+启动确认：01:03:04双卡第二次完全空闲检查通过，01:03:08父状态workers；worker1433281/1433282各142题已启动，0旧预测复用，50项保护文件写入父manifest。01:03:45两卡实际占用约23GiB，均处于setr_and_qwen_load、0/142题；尚无正式结果。后续按用户指令检查，不持续轮询或修改绑定文件。
+
+### 2026-11-16 00:58检查：Med batch1/2/4全部完成
+
+本批00:53:22正常结束，含空卡确认约23分19秒，父1431769/worker1431827均退出，两卡0MiB/0%且无计算进程。4次预热＋56次计时调用/96份输出齐全；每组同32份角色＋请求身份、无遗漏重复，53项保护文件及1份子配置指纹通过。batch1/2/4各耗时260.31/414.12/624.64秒，峰值已分配显存25.67/29.82/37.14GiB，均0格式异常/0输出耗尽/0OOM。batch2/4较batch1分别19/18份原始token输出变化，解析视图15/13份变化；不等于最终QA错误或准确率变化。batch1本批最快、显存最低，后续完整QA仍每卡batch1。原始数据在partner_suite_med_batch_20261115_01/batch/gpu0/，不覆盖任何旧结果。Med284题全量配置及API批准复查仍false，未自动接续、无新API或GPU任务；当前2.1.9完成，下一2.1.10由用户确认全量。
+
+### 2026-11-16 00:30：Med剩余batch Smoke获批，已挂tmux
+
+用户明确“可以跑smoke”。仅启动partner_suite_med_batch_20261115_01的Med同32份历史输入batch1/2/4，另4次角色预热；不重复已完成的单/双卡10题及长输入，不请求API、不追加284题全量或训练。53项保护文件启动前一致，沿用SetR/Qwen、BF16/SDPA/greedy及原预算，预计20—40分钟另计等卡。父manifest已记录本次明确范围与批准时间，旧失败/完成记录不改。
+
+独立启动器artifacts/tmux/partner_suite_med_batch_20261115_01/start.sh，只含Smoke命令；未使用会接全量的旧顺序启动器。00:30:02挂tmux，session=med_partner_batch，socket在同目录，父PID1431769；00:30:03和00:30:33两卡均0MiB/0%/无计算进程，两次确认后选择GPU0，worker1431827启动。00:30:57进入load_models，尚无计时结果。进度看该目录run.log/status.json；子任务结果在artifacts/runs/03_benchmark/medevidence/partner_suite_med_batch_20261115_01/batch/gpu0/。关键错误停止不自动重试，结束后只验收耗时/显存/格式与输出变化，不当新QA准确率。Med partner_full.toml GPU批准和full_approval_20261115_01.json API批准复查仍false；下一2.1.10验收后再确认全量，不自动接续。
+
+### 2026-11-15：Med后续Smoke与全量CPU准备完成，尚未启动
+
+用户要求“准备一下后续的Med smoke和全量”，仅准备，不视为新GPU/API批准。已完成的Med单卡10题5/10、双卡同10题4/10、8次长输入不重复；batch8已取消。共用partner_suite.py增加--batch-only --dataset medevidence，仅单卡重放同32份真实消息测1/2/4，4次预热＋96份计时输出，无API/新QA分。准备目录artifacts/runs/03_benchmark/medevidence/partner_suite_med_batch_20261115_01/，execution_groups=['batch']、GPU批准false、无status/worker，32份原消息预算和指纹检查通过；不复制另一个运行器、不恢复旧STOP批次。
+
+Med全量配置experiments/03_benchmark/medevidence/partner_full.toml，计划run=partner_full_A_20261115_01（Med目录下，不是Health同名run）；原284题/329篇/2709块，双卡142＋142、每卡batch1、4轮/Top20，BF16/SDPA/greedy；提取/Judge32768/36864，SetR/回答16384/20480，输出4096/其余1024，模型/提示词/Gap/来源/分类评分与BGE原版一致。复用smk_medevidence_full_v1_test和已完成导入日志，不重传、切块或改标签。全量API模板在原导出包full_approval_20261115_01.json，精确284题/max1136次retrieve，approved=false；GPU配置同样false。common双卡入口的--check允许只读检查待批准模板，真实执行仍强制已批准，未伪造或落盘为通过。
+
+全436项CPU检查通过；全量284题及142＋142分卡/原预算/Prompt/语料和完整入库凭据检查、10题×预设2轮接口通过。batch预计20—40分钟，284题双卡batch1预计4—6小时，均不含等卡。顺序启动脚本artifacts/tmux/med_partner_next_20261115_01/start.sh已准备并bash -n通过，未挂tmux；其逻辑先补批量Smoke，再等双卡跑全量，关键错误不自动重试或启动后一步。当前2.1.8准备完成，下一2.1.9用户明确批准后才登记batch父manifest GPU、Med全量GPU和API批准并启动。新代码扩展均在历史Health完成后进行，历史源快照、配置、预测、日志保持不变；Health最终预测指纹复查仍一致。无新模型加载、API/GPU、上传、训练、Commit/Push或额外报告。
+
+### 2026-11-15 23:41检查：Health合作方全量完成，61/81（75.31%）
+
+partner_full_A_20261115_01于22:41:24正常完成（21:38:50开始，3754.3秒＝62分34秒）；GPU0/1分别41/40题全部保存。父1425903及worker1425975/1425976均已退出，tmux正常结束、两卡0MiB/0%。独立CPU检查50项保护文件、全部81题身份/无重复遗漏、父有序合并与两卡逐行一致、预测文件指纹及重新评分均通过，未改原预测或补跑。
+
+本轮正确61、正常错答9、无效11，ACC75.31%、Macro-F1 81.00%；冻结BGE r1正确57/错15/无效9，ACC70.37%。本轮净多对4题、+4.94个百分点；逐题8题由未答对变正确、4题由正确变未答对。主分母仍全部81题，不用有效子集87.14%替代主成绩。每卡峰值allocated约32.69/32.85GiB。45题充分停止、25题到4轮后回答，另11题普通异常全部保留。
+
+11条异常：Judge输入超过49152的4题（6/160/179/184），Reasoner输入超过32768的2题（154/186）；Extractor未自然结束4题（143/151/159/167）；SetR最终选择标记冲突1题（187）。输入超限不截断，不修改解析或重算为有效答案。用户只要求进度，结果在聊天汇报，不另开实验MD或JSON总结；原始记录在本run，父manifest的score及predictions.jsonl为最终结果，逐轮数据在gpu0/gpu1。没有自动启动Med、API或新GPU。下一步可基于此结果确认Med合作方全量或先检查异常，仍需具体用户指令。
+
+### 2026-11-15 21:38：用户批准Health batch1全量，已挂tmux
+
+用户在Health Smoke效果讨论后明确“那就batch1全量”。按当前话题只启动Health全部81题，不包含Med。新增独立partner_full.toml与full_approval_20261115_01.json，复用smk_healthcontradict_full_v1_test和_01导入凭据，不重新上传；API批准精确81题、最多324次retrieve，只允许retrieve。原文/题面/来源与冻结BGE相同，标签、发布stance及配对名单隔离；不复用Smoke答案，原BGE/Smoke所有记录不改。
+
+复用原common/run_dual_classification.py及run_classification.py，增加Health已批准合作方全量分支，沿用已测OnlinePartnerPorts；无需另复制Pipeline。全量父入口检查同后端单卡Smoke的模型/预算/Prompt和语料映射，逐卡41/40题，各max164/160次API；每卡batch1、BF16/SDPA/greedy、4轮/Top20，提取/Judge49152/53248、回答32768/36864、SetR16384/20480，输出4096/其余1024；普通异常保留继续，关键错误停止、不重试。只新增运行记录整理与范围检查，不改模型Prompt、权重或评分。新增CPU范围/预算/未获批不启动测试，全432项通过；81题分卡与10题×预设2轮接口检查通过。
+
+run=artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01/，总run.log及gpu0/gpu1各run.log。入口会合并有序predictions.jsonl并在父manifest保存score；每卡保存原始模型调用和Trace。tmux socket=artifacts/tmux/health_partner_full_20261115_01/tmux.sock、session=health_partner_full、父PID1425903；21:38:00与21:38:30两卡均0MiB/0%/无计算进程，两次确认通过。启动前healthz200/ready=true，预计约1—2小时另计等卡；Windows VPN/SSH现有隧道是实时检索依赖，不改网络配置。启动后不得修改绑定的代码/config/数据。下一步2.1.7验收全部81题、对比BGE57/81（70.37%）及错误/成本，再决定Med全量；不自动提交或扩展训练。
+
+### 2026-11-15：用户取消batch8，未重启实验
+
+用户明确“那就不跑batch8了”。Health的batch8 OOM记录保留、不重试；Med尚未运行的batch8取消。两套partner_smoke.toml及共用队列的未来执行范围已改为batch1/2/4；禁止旧含8计划自动重启。_01/_02的manifest、逐卡配置、源码快照、原始结果及异常日志均不改。已完成的6组及Health batch1/2/4不重跑；剩余仅Med batch1/2/4可考虑补测，尚未启动或登记新GPU批准，正式全量仍另批。
+
+### 2026-11-15 20:58检查：6组完成，Health batch8在提取器OOM，队列已停止
+
+用户询问报错。_02于20:29:13在Health固定输入batch8的Qwen extractor发生OutOfMemoryError，父队列20:29:15 failed并停止后续，不是在线接口初始化问题。8份输入各11750—24330token，padding宽24330；错误报告当前进程用75.48GiB、空闲3.76GiB，还需分配8.82GiB。状态stage=batch8_setr仅为上一个成功步骤，实际错误以batches.jsonl的role=extractor及堆栈为准。GPU0/1目前0MiB/0%、本批父1420536与worker1422676均退出；旧持续只读监测1269947仍在，实验执行队列没有自动重启。
+
+已完成6/8组：Health单卡10题1112.7s、5正确/1错误/4格式异常；双卡同题578.6s、4正确/2错误/4格式异常，约1.92倍加速；Med单卡1063.5s、5/10正确、无格式异常，双卡622.3s、4/10正确、无格式异常，约1.71倍。各套单/双卡都有3题answer字段变化，不能宣称只改变速度且结果完全相同，具体原因待检查。两套长输入各8次均格式通过、无输出耗尽，峰值32.79/29.11GiB。全量粗估Health单/双2.41/1.20h，Med8.11/4.62h，样本仅10题且Health4题无有效答案，估时有偏差，不自动正式全量。
+
+第7组Health batch保存了batch1/2/4全32份固定输入结果：359.98/827.16/824.09s，峰值28.95/41.83/61.15GiB，格式异常0/2/0；batch2/4分别17/19份原始token输出与batch1不同。batch8仅SetR8份成功，提取8份OOM、Judge/回答未运行，不能将部分记录当完整32份吞吐或把SetR峰值当OOM峰值。第8组Med batch未开始。建议保留全部已完成记录、QA仍每卡batch1，不重试Health batch8；若继续，仅另批准备Med batch对照并获GPU批准。当前仅检查/聊天汇报、更新交接状态，无新增GPU/API、无改权重/数据/历史记录或新报告。CPU重新检查两套全部保护文件及4组完整10题题单均通过。
+
+### 2026-11-15 18:43：用户批准修复后的8组队列，_02已挂tmux
+
+用户明确回复“批准修复后的8组队列，空卡自动跑”。已先检查两套_02所有代码/数据指纹（Health54项、Med53项）及原入库凭据均匹配；现有隧道healthz=200/ready=true。两份_02父manifest于18:43:11登记新批准，不改原_01结果/审计/语料，不重新上传。429项CPU检查及原题/预算不变；本轮没有修改执行代码或重复启动任何旧失败任务。
+
+后台：artifacts/tmux/partner_suite_20261115_02/tmux.sock，session=partner_evidence_suite，父PID1420536，18:43:11启动；run.log及status.json在同目录。18:43:13、18:43:43宿主GPU0/1均0MiB、0%、无计算进程，连续两次通过，已进入Health单卡10题GPU0，启动确认时在model_file_checks阶段。保留原8组队列：两套各单卡10题/双卡同10题/8次长输入/同32份输入batch1/2/4/8；每次按需要等任一卡或两卡完全空闲，不限时等卡。原Health CPU检索只读复用，Med后续1次CPU检索仍在批准范围；不重新上传、不自动追加正式全量/训练；关键错误停止，不自动重试。各套逐组记录在artifacts/runs/03_benchmark/<dataset>/partner_suite_20261115_02/。下一步2.1.6：聊天汇总速度/显存/输出变化与两套正式全量时间估计，再申请正式全量。
+
+### 2026-11-15 18:28：首组在问答前停止；在线端口已修复，新队列待确认
+
+上条启动的首组于18:24:28停止：本地ModelPorts初始化要求retriever.encoder，而PartnerRetriever没有本地编码器。SetR/Qwen权重加载成功，但未运行任何题目、model_calls/预测为空；父队列18:24:30 failed，未自动重试。原批次所有日志、状态、源码快照保持不变。修复共用分类入口：本地BGE仍走ModelPorts，合作方走已有OnlinePartnerPorts；新增CPU用例直接检查不依赖encoder的真实端口构造、分类/引用检查、资源队列及重启授权限制，429项测试通过。
+
+修复后的两套CPU准备在artifacts/runs/03_benchmark/<dataset>/partner_suite_20261115_02/，manifest.runtime.gpu_execution_approved均false，尚未启动。仍同8组、同题/模型/预算；复用_01的完整入库日志，不上传第二次。Health已完成的1次CPU检索也只读复用；Med尚需1次CPU检索，总API上限每套81不增加。代码/数据指纹已重新封存。本轮已通过异步问题申请修复后同范围GPU确认；按AGENTS关键错误停止及修复后批次要求，不将旧自动空卡授权当作失败后的重试批准。若收到批准，先在两份_02父manifest登记明确授权，再用common/partner_suite.py --execute --run-id partner_suite_20261115_02挂新tmux，仍严格0MiB/0%/无进程两次确认；不得覆盖_01或重新导入。
+
+### 2026-11-15 18:24：Health/Med独立库已建好，两套Smoke队列已启动
+
+用户明确要求除TempoMed外两套也做单/双卡Smoke、长输入和batch1/2/4/8，空卡自动跑；另通过问答明确批准两套公开语料上传至独立测试Collection及小规模检索。Health 1840篇/12905块（52.89MB），Med 329篇/2709块（10.46MB），均已导入smk_<dataset>_full_v1_test，状态succeeded、全部插入/无跳过。无答案/立场/配对名单进入上传正文；复用原块与来源、不切块。原approval.json不覆盖；每包新增suite_approval_20261115_01.json记录本批传输批准，license_review_status仍not_reviewed，不伪造许可已完成。
+
+共用入口experiments/03_benchmark/common/partner_suite.py，每套配置partner_smoke.toml。共8组：Health单卡10题、Med单卡10题；两套各双卡同10题5+5；两套各8次历史真实长输入；两套各32条固定消息测batch1/2/4/8（各角色预热1次不计测速）。QA每卡batch1、4轮/Top20，沿用各自BGE原模型/提示词/循环/评分；Health提取/Judge48K、回答32K，Med32K/16K，SetR均16K，输出4096/其余1024。长输入/batch只测生成，不新算QA分；Health所选最长48649token、Med31229token。QA最多每套80次API＋1次CPU检索，未授权81/284题正式全量或训练。427项CPU检查通过，含分类答案/引用严格检查、单卡绕过双卡等待、建库凭据与范围。
+
+tmux socket=artifacts/tmux/partner_suite_20261115_01/tmux.sock，session=partner_evidence_suite，父PID1419470，日志同目录run.log，status.json记pending/completed。各套结果artifacts/runs/03_benchmark/<dataset>/partner_suite_20261115_01/，每组gpuN内有模型输入输出、Trace、预测/固定调用。18:22:58及18:23:29宿主两卡均0MiB/0%/无计算进程，连续两次通过；Health首题CPU检索20条候选的ID/正文/来源/顺序映射通过；18:23:41首组Health单卡GPU0 worker1419529启动，18:24处于模型文件检查，不能当作QA已完成。队列严格等完全空卡，按可用卡数挑已就绪组，不超时等卡、不抢占、不清理其他进程；OOM/网络/身份/I/O等关键错误停止全队列，不自动重试。禁止运行中修改已封存source/input/config；代码和数据指纹在父manifest，逐卡配置由worker_configs绑定。没有commit/push或改冻结Baseline。
+
+### 2026-11-15：22条异常已分类，下一准备Health合作方对照，尚未上传
+
+用户要求判断是否补跑异常，若仅作Baseline则继续下一Benchmark。逐条检查源Trace/模型调用：SetR 9条＝8条到4096输出上限＋idx611多处Final Selection标记（严格解析拒绝）；Judge 9条＝8条非法Gap category＋idx562判充分但gap_items非空；回答4条＝idx143/226/526用文段ID代替本次证据引用ID、idx182输入18053超过16384。异常率22/721=3.05%，BGE r2为23/721=3.19%。建议不补跑，冻结77.53%；改预算/解析后只补失败题会偏离同口径比较。未发现整批题目/候选错配，未自动改分或补写答案。
+
+按原顺序先HealthContradict。新增共用离线导出`experiments/03_benchmark/common/prepare_partner.py`；共用合作方客户端增加独立文本Benchmark Schema与数据集/Collection/传输批准约束，保留原TempoMed分支。新包`artifacts/data/exports/partner_rag/healthcontradict/v1/`含windows/full的chunks/queries/manifest、linux_only/chunk_sources及未批准的approval.json，共5份必需数据文件；1840篇/12905块/81题，上传JSONL约52.89MB，复用冻结BGE原文/顺序/ID、不读取标签、不切块。独立CPU检查与原BGE索引candidate_ids/corpus_sha256相同、全部来源可还原；422项CPU测试通过，含不读答案、禁止跨数据集/集合与未批准传输、只检索批准Query子集。5个固定Query topic6/105/143/170/199，Top20及关闭BM25/Rerank/Fusion/Sub-question、radius0/debug沿用；候选Collection=`smk_healthcontradict_full_v1_test`。
+
+当前仅CPU准备，未请求合作方API、未上传、未用GPU。approval.approved与data_transfer_approved均false，license_review_status=not_reviewed，不继承TempoMed许可暂挂或上传授权。下一步需明确本批新数据传输：导入新集合、轮询状态、5题纯检索检查（无GPU）；完整Health分类QA在线Adapter与新GPU批次随后准备，不可把TempoMed MCQ评分直接用于Health。后续保持Health原81题及48K提取/Judge、32K回答预算，对照BGE r1 57/81（70.37%），不自动启动全量。
+
+### 2026-11-15 17:35检查：合作方Retriever全量已于11:13完成，559/721（77.53%）
+
+`partner_multiturn_full_20261115_01`在11:13:22正常结束，exit_code=0、state=completed，pending_groups为空。两卡分别完成159/158题，合并此前45+359条后共721条；独立CPU检查确认无漏题/重复、合并行与三批源记录完全相同、题面/选项与冻结BGE r2一致，重新评分与manifest一致。标签文件含三种选项视图，评分必须按本批721个shuffle_1 Question ID筛选。
+
+本次正确559、错误136、格式异常22、弃答E4，ACC77.53%；BGE r2为546/143/23/9、75.73%，净增13题、+1.80个百分点。逐题比较：508题两者均正确，124题均未答对；51题由未答对变正确，38题由正确变未答对。停止原因为充分453、到4轮246、SetR格式9/Judge格式9/回答格式4；不把22条异常丢弃或自动补跑。原始分卡日志、模型输入输出与逐轮Trace保留三批原处，最终有序预测在新run的full/predictions.jsonl、总评分在manifest.json的groups.full.score；不生成额外阅读JSON或新MD报告。
+
+17:34宿主检查父1392548与worker1392691/1392692均退出、tmux正常结束、GPU0/1均0MiB/0%/无计算进程，未追加其他GPU或训练。下一步聊天汇报完整对照，按用户要求再整理正式记录或检查51题改善/38题退步及22条异常；不自动改冻结配置或重测。
+
+### 2026-11-15 07:10：保留404条，用户批准续跑剩余317题
+
+第二批`partner_multiturn_full_20261114_02`于04:25:36—40因两卡retrieve请求TimeoutError停止；新增GPU0 178条、GPU1 181条，共359条。加首批45条，总404条完整题目记录（12条无最终答案的普通格式异常同样保留），剩余317题。宿主确认旧父1369246和worker1369330/1369331均退出、两卡0MiB/0%，healthz=200/ready=true。仅确定检索超时，不推断VPN或服务端具体原因。
+
+用户明确“续跑一下，中途断了”，已批准本次同参数续跑。直接复用现有续跑入口，无新代码改动；resume_runs含前两批。419项CPU测试及实际628文件/404复用+317待跑/题面与配置/无重复遗漏检查通过，API仅批准317题/最多1268次retrieve，最多4121次生成。新run=`artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/`，两卡159+158、每卡batch1，原权重/Prompt/预算/A策略/4轮/Top20不变，预计约4—5小时另计等待与加载。旧结果/Trace/快照保持字节不变，最后合并721题统一评分。
+
+07:10:22启动tmux/session `partner_multiturn_full_20261115_01`，socket=`artifacts/tmux/partner_multiturn_full_20261115_01.sock`，父PID1392548。主日志run.log、分卡日志full/gpu0/run.log与full/gpu1/run.log。启动确认CPU文件检查中，后续严格等双卡0MiB/0%/无计算进程/连续两次，不限时。普通样本异常继续，网络/OOM/设备/身份/I/O关键故障停止，不自动重试、上传、训练或追加其他实验；需保持Windows VPN与SSH隧道在线。
+
+07:11:27双卡严格归零连续两次确认通过，已派发worker1392691/1392692，父status=running/stage=full，questions_reused=404、new_questions_total=317；当前子任务初始化，尚未报告新增完成题数。独立持续监测PID1269947存活。
+
+### 2026-11-14 23:44：用户批准续跑，剩余676题已挂新tmux
+
+用户明确“续跑一下，我看这边SSH没问题”。只读healthz=200/ready=true、两卡归零，未擅自改网络。复用run_multiturn.py增加独立续跑与合并：master的resume_runs指向原01；旧45条全保留（43条有最终答案、2条格式异常不重跑），剩余676题双卡各338、每卡batch1，最终按原顺序合并721题后统一评分。只改调度，原模型调用/Prompt/数据/预算/4轮/Top20不变；历史代码在旧source_snapshot保留，来源对比仅允许调度入口这个文件发生变化。419项CPU测试、实际618文件/45复用+676待跑/无重复遗漏及API范围检查通过，批准仅2704次retrieve、8788次生成，不训练、不上传、不自动重试。
+
+新run=`artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/`，23:44:31启动tmux/session同名，socket=`artifacts/tmux/partner_multiturn_full_20261114_02.sock`、父PID1369246；config/pipeline/approval/launch在新run，run.log为主日志，派发后full/gpu0/run.log和full/gpu1/run.log。启动确认CPU准备中，不冒称推理完成；严格等双卡0MiB/0%/无计算进程/连续两次，不限时。普通异常继续，关键故障停整批，用户后续要求再查。按45题实际速度预计余下约10—12小时，须保持Windows VPN与SSH隧道在线；独立纯监测1269947继续保留。原01与所有结果/许可记录不改。
+
+23:45:36双卡严格归零连续两次检查通过，已派发worker1369330/1369331；父status=running/stage=full，questions_reused=45、new_questions_total=676，manifest确认新执行676题。此时为子任务初始化，尚未汇报新增完成题目。
+
+### 2026-11-14 23:35检查：721题批次已因检索断连停止，保留45条记录
+
+`partner_multiturn_full_20261114_01`在22:38:28由GPU0的idx50第2轮POST /retrieve抛RemoteDisconnected（远端无响应即关闭连接），父队列22:38:32按关键网络故障停止整批，exit_code=1、STOP存在。GPU0保留25条、GPU1保留20条预测，共45/721（其中43条有最终答案，2条为Judge/SetR格式异常，仍占正式题目分母）；剩余676题无完整预测，包含中断中的idx50/41。未见OOM，不能把该网络故障归因于模型或确定为VPN问题。
+
+宿主确认父1364698与worker1364826/1364827均已退出、tmux结束、两卡0MiB/0%/无计算进程。GPU1的status仍写running是被父终止前的最后快照，不是活跃进程。23:35只读healthz=200/ready=true、18191仍仅监听loopback，表明当前健康接口已恢复，不证明全量检索持续稳定。原运行/Trace/状态和45条结果不改，不自动重试；后续需准备保留45条且只续剩余676题的独立批次，再按新增GPU要求明确确认，不直接重跑721或将格式异常2题偷偷补跑。
+
+### 2026-11-14 21:55：本批721题全量已获批准并挂tmux启动
+
+用户明确“开始挂tmux跑，非意外不停全量”。已将本批GPU/API批准绑定独立run `artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/`；config/pipeline/approval及launch.py都在该目录，执行模式仅full、721题shuffle_1、GPU0/1各361/360、每卡batch1、冻结r2的A策略/4轮/Top20/完整Gap/来源/16K与32K预算，最多2884次retrieve/9373次生成。普通格式、空证据和逐题异常留存后继续；OOM、断网、引擎/设备、身份或I/O等关键故障停整批，不自动重试或追加实验。
+
+北京时间21:55:18启动tmux/session `partner_multiturn_full_20261114_01`，socket=`artifacts/tmux/partner_multiturn_full_20261114_01.sock`，父PID1364698；只读宿主确认存活。启动时仍在CPU全量文件检查，不能当作GPU问答已完成；runner随后等双卡严格0MiB/0%/无计算进程/连续两次，不限时。主日志run.log；派发后分卡日志full/gpu0/run.log和full/gpu1/run.log。预计约一晚，取决于轮数和隧道稳定性；Windows VPN/隧道需保持。416项CPU测试及608文件、721题题面/选项与冻结r2的一致性先前通过，旧结果/模型/许可成果不改。独立持续监测1269947仍保留。
+
+21:56:22父队列已确认GPU0/1均0MiB/0%/无计算进程、连续两次，派发full组worker1364826/1364827；21:56:52父status=running/stage=full，两份分卡日志已建立，子任务启动检查中，尚无完成题数。不把父任务派发或曾经空卡等同模型已完成加载。
+
+### 2026-11-14：全量双卡batch1准备完成，尚未启动
+
+用户选定每卡batch1，要求先复核全量；独立配置已在`partner_multiturn_full_20261114_01/`，GPU/API批准仍false，未启用执行队列。416项CPU测试及实际721题/35906块/557篇一致性检查通过；题面/选项与归档r2完全相同，计划双卡361+360，最多4轮、Top20，其他模型和预算不变。下一步范围与路径见plan第2.1.4.8节；不能把“准备跑全量”记录成已批准并启动。原持续监测仍独立，运行前要求双卡0MiB/0%/无计算进程/连续两次；不沿用Smoke的执行批准。
+
+### 2026-11-14 21:28：已批准Smoke全部完成，未启动721题
+
+`partner_multiturn_smoke_20261114_03`严格0MiB条件连续两次通过，19:47:45派发dual、19:54:13派发batch_single，20:24:42正常结束（exit_code=0、pending_groups=[]）。dual同8题全部完成，6对/2错/0格式异常/0length，最终选项与原single逐题一致；idx521从4轮变3轮，其余轮数相同。dual组355.14秒，单卡原组736.22秒，轮数差异使该对照不能完全归因于双卡并行。batch1/2/4/8固定输入重放均完成，各32输出、无格式或length异常；较大batch未加速，不能据此改全量配置或宣称QA成绩。原long与single结果保留，原被中止batch不计完成。
+
+本次只读宿主检查两卡均0MiB/0%、无计算进程；独立持续监测PID1269947/session `partner_gpu_watch_20261114_02`仍活跃，日志在上述新run/monitor.log。执行队列已因全部完成正常退出，并非失去监测；没有待执行已批准组，不自动追加Full或训练。下一步向用户汇报测速并确定全量安排；721题需单独明确授权。
+
+### 2026-11-14 15:19：用户要求完全归零，已撤回容差并停下当前batch
+
+用户明确“等双卡中有一个卡显存完全空再跑”。最新条件为0MiB/0%/无计算进程/连续两次确认，6MiB也继续等；单卡等任一张、双卡等两张。AGENTS已置顶，16MiB旧设置撤回。仅停止本项目父1266847，其清理自身batch worker1268496；未操作GPU0其他任务、未重置GPU或清理6MiB。原14_02以KeyboardInterrupt保留，不覆盖结果。
+
+旧long已在15:13:48完成8次固定输入调用：0无效/0length、峰值29.23GiB；它不是8题QA成绩，不重跑。batch被用户指令中止，仅保存6个输出序列（4预热＋2条batch1测量），不能当作完整batch结果；后续在归零卡上重新完成该组，原partial记录保留。原single 8题6对/2错继续保留。
+
+416项CPU检查通过，新增实际队列拒绝6MiB及0阈值传给子任务检查。续排允许原批准组的有序子集，以跳过已完成long；不更改权重/Prompt/预算。15:19:58启动新run `artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/`，仅剩dual同8题＋batch_single32固定输入按1/2/4/8，最多32次retrieve；不含Full或训练。新监测session=`partner_gpu_watch_20261114_02`、PID1269947、monitor.log；新队列session=`partner_multiturn_smoke_20261114_03`、PID1269958、run.log。socket各在artifacts/tmux，monitor.pid在新run。新0阈值监测已确认正常输出后，才退出旧16阈值监测1266837。首次GPU0忙、GPU1仍6MiB，均未就绪；队列不限时等卡、按可用卡数选择组，关键错误仍停，不自动重试。
+
+### 2026-11-14 15:09：监测与按可用卡调度队列同时启动
+
+用户明确要求剩余单/双卡Smoke有卡空就跑，保持监测和队列同时活跃。仅剩dual（同8题4+4）、long（四角色各2条，共8次）、batch_single（32固定输入按batch1/2/4/8＋4预热，共132输出序列）；single原8题6对/2错不重跑，不包含721题或训练。预计剩余计算30—75分钟，另计加载/等卡；模型、Prompt、4轮/Top20及16K/32K预算不变，最多32次retrieve。
+
+旧14_01在waiting_dual且无worker/模型调用时，仅对本项目父PID1233620发SIGINT退出，以安全更新调度；旧日志/status/快照保留。新策略queue_policy=available_cards_first：有双卡优先双卡，只有一张则跳过dual执行long/batch_single，单卡组做完再等双卡；不同时混跑本项目组。仍不限时等卡，关键错误停整批，不重试或降batch。GPU1完整nvidia-smi表显示无运行进程、0%利用率、6MiB残留；本批显式max_idle_memory_mib=16，仍要求0%利用率、无计算进程、连续两次确认。其他配置默认0不变；设备身份未知/异常不当空卡。415项CPU检查通过，包含实际资源选择、跨组不重复、子进程卡号/阈值、进程/利用率阻止启动和原关键错误停止。
+
+15:09:42在新run `artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_02/`启动两个独立tmux：监测session=`partner_gpu_watch_20261114_01`、PID1266837、monitor.log/monitor.pid；队列session=`partner_multiturn_smoke_20261114_02`、PID1266847、run.log/status.json。socket各在artifacts/tmux。新监测已正常输出两卡快照后，才停止旧纯监测714087；新监测独立持续，不随模型任务完成退出。15:10:12新监测确认GPU1空闲；队列15:10:16首次确认GPU1 1/2，stage=waiting_available，尚无模型调用。原先monitor旧路径不再更新，查看本新run的monitor.log和run.log。独立批准/配置在新run，原数据/许可成果/冻结结果不改。
+
+15:10:46队列连续两次确认GPU1可用，已跳过dual派发long：父stage=long，worker PID1267102，物理GPU1，long/gpu1/run.log。15:11检查尚在加载前CPU检查，无已完成调用；不要将派发成功当作生成完成。监测与队列均已活跃，不再停在等待双卡。
+
+随后宿主确认监测1266837、队列1266847、worker1267102均存活；long子status=running/load_models、batches_completed=0，GPU1实际显存26991MiB、利用率96%、唯一计算PID1267102，已实际用卡，不只是等待。尚不预报压力测试结果。
+
+### 2026-11-14：修正队列12小时超时，原剩余三组不限时等卡
+
+用户再次查进度时发现：纯监测PID714087仍存活，但`partner_multiturn_smoke_20261113_03`已于11-13 22:49:50因默认12小时上限在waiting_dual退出（TimeoutError），没有任何新增模型/API执行。旧记录不改，single原8题仍6对/2错。已向用户说明之前遗漏队列等待上限，与持续等卡要求不一致。
+
+仅修正等待：watch_gpu.wait_for_idle支持max_wait_hours=None；多组入口runtime.idle_wait_hours=0转换为不限时，其余入口原12小时默认不变。有限超时、不限时超过旧上限仍等、实际入口传参及非法配置的CPU检查通过，全408项通过；显存必须0、利用率0、无计算进程的空闲标准不变，不修改网络或其他研究者进程。
+
+12:58:27启动新tmux/session `partner_multiturn_smoke_20261114_01`，socket在artifacts/tmux，父PID1233620；run/log/config/独立API确认均在`artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_01/`。只续排dual→long→batch_single，仍同8题/预算/最多32次retrieve，不重跑single、不含Full或训练。启动确认在CPU准备，后续不限时等双卡；这不是自动重试模型或关键错误。12:55检查GPU0忙，GPU1无计算进程但残留6MiB，按当前严格0显存条件仍不算就绪；未将残留直接称为系统占用或放宽规则。原持续监测保留。
+
+### 2026-11-13 10:49：单卡8题完成，剩余三组自动等双卡
+
+`partner_multiturn_smoke_20261113_02/single/gpu0`完成8/8，6正确/2错误/0无效，14轮、14次retrieve、50次生成，问答607.29秒，含检查/加载该组736.22秒；峰值已分配25.49GiB，未见输出length或格式异常。小样本单卡721题估计54860.8秒（15.24小时），不是正式成绩或可靠全量承诺。原结果/配置/快照不改。
+
+父02于10:31:21在dual组停止：等卡后、CPU准备期间其他任务先占两卡，worker首次probe_gpu抛GpuBusyError，尚无dual的status/API/模型加载记录；不是OOM/医学输出错误，long与batch未执行。只读宿主检查确认本批进程已退出，其他PID仍占卡，不操作其进程。
+
+按用户“后续空卡直接启动”授权，只续排dual→long→batch_single，不重复single、不追加Full。独立入口新增suite后缀白名单，并仅在模型加载前遇GpuBusyError时30秒等待；原直接入口仍默认占用即停，身份/内存/引擎等错误不重试。405项CPU检查通过。新run=`artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_03`，10:49:15启动tmux/session同名，socket在artifacts/tmux，父PID935802；10:49:50 status=running/stage=waiting_dual，仍无新增推理。配置/本批API确认独立存在该目录，最多32次retrieve、原8题/预算不变；原缓存批准及02记录不覆盖。日志为新run/run.log，空卡后自动执行，关键错误停整批，不重试或自动降batch。
+
+### 2026-11-13：多组测速suite已获批并启动，空卡自动执行
+
+用户明确“启动启动”，并要求后续已明确范围并排队的任务检测空卡后直接启动，不重复批准；已写入AGENTS最新规则。仅本批single→dual→long→batch_single，不含721题/训练/新上传。401项CPU检查通过，实际721题/35906块、8题、32固定输入、8长输入及608份文件准备通过；宿主两卡空闲、healthz=200/ready=true。
+
+北京时间10:14:52启动`partner_multiturn_smoke_20261113_02`，tmux/session同名，socket=`artifacts/tmux/partner_multiturn_smoke_20261113_02.sock`，父PID930114，日志=`artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/run.log`。独立运行目录内config.toml绑定suite及GPU0/1；原准备配置和Full配置仍关闭，API只批准固定8题/最多64次retrieve，原许可记录保持deferred_by_user。启动确认仍在CPU输入/代码检查，不能当作模型加载或问答完成。原只读监测714087继续保留；本suite每组自己检查所需卡空闲后执行。
+
+10:15:56两卡连续两次空闲，选定GPU0；父status=running/stage=single，第一组worker PID930199已启动。此时尚无完成题数，不把子进程启动当问答完成；后续正常完成后自动进入剩余已批准组。
+
+前目录`partner_multiturn_smoke_20261113_01`因新填写的authorization_scope字符串不符合原运行器固定值，在最前授权检查失败，未加载模型/调用API；已保留日志/exit_code=1。只修正新目录配置为既有固定值，并验证确切run/config门控，不放宽代码检查，不覆盖旧结果；没有自动模型重试。下方11-12“suite尚未获批”为历史状态。运行期间不改绑定源码/config/输入；关键故障停整批，不自动降batch或追加Full。
+
+### 2026-11-12 18:40：持续监测GPU0/1，空闲后也不退出
+
+用户要求“保持GPU0/1的监测”。`scripts/watch_gpu.py`新增`--continuous`，每30秒只读查询，空闲后继续、不设等待超时，直至手动停止；原wait_for_idle选卡/超时语义不变，28项相关CPU检查通过。新tmux=`partner_gpu_watch_20261112_03`，socket=`artifacts/tmux/partner_gpu_watch_20261112_03.sock`，宿主确认PID714087存活、pane dead=0；日志=`artifacts/runs/03_benchmark/tempomed/partner_gpu_watch_20261112_03/run.log`。启动时GPU0/1分别66736/64164MiB、均100%。这是持续只读监测，不是GPU实验队列；4组Smoke仍待具体批准，GPU/API开关false。查后台进程/tmux需宿主视图，不能仅凭沙箱/proc缺失判定进程已退出。不自动重复启动监测、模型或实验。
+
+### 2026-11-12 四轮全量和多组测速准备完成，具体新批次尚未获批
+
+用户改为“全量按BGE对应Baseline跑多轮”，并要求多组测速等空卡。新增`partner_rag/partner_multiturn_full.toml`和`bge_multiturn_full.toml`，721道shuffle_1/35,906块、A策略、最多4轮/Top20、原SetR/Qwen/Prompt/完整Gap/来源/16K与32K预算均对齐r2；Smoke的numeric_concise及补空括号不带入，只替换Retriever，原记录不改。
+
+`run_multiturn.py`复用run_online_pipeline与throughput.generate_batch；`multiturn_smoke.toml`集中参数。默认CPU检查，真实721题/原索引/数据身份、下游模型路径、32个固定调用和8个长输入准备通过；399项CPU检查及20组实验登记通过，未加载模型或联网。拟suite为同8题单卡→同8题双卡4+4→四角色各2个最长正常历史输入→32固定输入按batch1/2/4/8＋4预热，最多64次retrieve/348个输出序列，预计45—90分钟另计等待/文件检查；不含可选batch_dual或721 Full。固定调用测试不是动态多轮并发，不据此直接估全量加速；长输入是r2历史正常记录，不代表合作方未来上界。
+
+按用户要求启动只读监测`partner_gpu_watch_20261112_02`（socket同名.sock，PID684429，run.log在该run），17:38:03两卡连续空闲后退出，未运行实验。拟GPU suite run为`partner_multiturn_smoke_20261112_01`，**当前尚未创建/排队执行，GPU/API批准均false，不能借旧5题批准运行**。实际获批后使用--wait-for-idle：单卡组等GPU0/1任一，双卡组等两卡，每组30秒/两次确认，关键故障整批停、不重试或自动降档；只停止本父进程创建的子任务。断网需保留记录再单批处理。完整步骤/参数集中`docs/benchmark实验记录/TempoMed/partner_rag_full_readiness.md`文首；计划当前2.1.4.5→2.1.4.6，创新调研与训练不扩展。
+
+### 2026-11-12 17:00：合作方完整库同5题单轮Smoke通过，未追加全量
+
+`partner_full_pipeline_smoke_20261112_02`在GPU1完成：16:54:15—17:00:39，共6分24秒（含检查与加载），5题问答合计3分44秒。原idx0/182/365/547/730均执行Retriever/SetR/Extractor/Judge/Reasoner，各职责5次、共20次生成，5次检索HTTP200，100条候选ID/正文/分数/顺序/来源独立对照通过；47句证据原文位置与引用成员检查通过。选项5/5正确，仅工程Smoke，不推断全量成绩；Judge充分2题、不足3题，单轮达到上限仍回答符合本批配置。无编号/空集/超长/OOM异常，无格式补写；峰值已分配25.12GiB。保存输入/源码SHA不变，exit_code=0、PID已退出。原记录不改；仅清空当前full_pipeline_smoke.toml本批GPU批准字段，禁止复跑或自动721。/config仍401，实际版本未知；下一先固定同口径BGE与合作方单轮对照，再另批申请全量用卡。下方等待/启动文字均为历史过程。
+
+### 2026-11-12 追加：GPU0/1先空任选一张，同5题只跑一次
+
+用户明确“不用指定GPU0”。旧`partner_full_pipeline_smoke_20261112_01`尚未加载模型或调用检索，已安全退出（exit_code=130），原记录保留。新`partner_full_pipeline_smoke_20261112_02`于北京时间16:53:11启动tmux，PID673585，socket=`artifacts/tmux/partner_full_pipeline_smoke_20261112_02.sock`，session同名；日志为该run下`run.log`。同时每30秒检查GPU0/1，任一连续两次显存0、利用率0且无计算进程，才选择一张运行；同时空闲优先0，不双卡、不挤占。启动确认GPU0忙、GPU1连续空闲1/2，尚未进入推理。选定后仅更新配置`physical_gpu`及`CUDA_VISIBLE_DEVICES`，runner仍再次检查资源。原5题/完整库/单轮/所有模型预算及最多5次检索、20次生成不变，关键故障停止、不重试或追加721。82项相关CPU检查通过，605份输入/源码/config绑定；不要在等待或运行期间修改绑定文件。下方“只等GPU0”为已结束的前一等待任务。
+
+16:53:42 GPU1连续两次空闲，16:53:43选定物理GPU1并进入原runner启动检查；配置physical_gpu=1、CUDA_VISIBLE_DEVICES=1，进程内device=cuda:0。此时尚无status或模型调用，不能称已完成模型加载或问答。
+
+### 2026-11-12 最新：获批同5题等待GPU0；研究转向医疗条件与决策算法
+
+用户授权30秒监测，随后明确批准“同5题空卡后运行”。healthz已200/ready=true。新run为`artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_01/`，北京时间16:38:52在tmux启动等待，PID671239；socket=`artifacts/tmux/partner_full_pipeline_smoke_20261112_01.sock`、session同名，日志run.log。只等GPU0；启动检查47251MiB/74%，尚未推理。复用`scripts/watch_gpu.py`，连续两次显存/利用率0且无计算进程才进入原runner，前后绑定605份文件。原5题idx0/182/365/547/730、完整35906块、单轮/Top20，BF16/SDPA/greedy/batch1，SetR/回答输入16K、提取/Judge32K，输出4096/其余1024；最多5次检索/20次生成，预计5—15分钟另计等待与权重核对。只执行一次，关键错误停止，不重试/训练/重传/追加721。full_pipeline_smoke.toml绑定本新run；API批准另存`full_pipeline_smoke_20261112_01_approval.json`，旧记录保留。721题两配置仍未授权。不要在等待期间修改绑定源码/config/数据。
+
+79项相关CPU检查通过，含新增8项监测检查；监测模块仅标准库，不加载模型。原独立监测`partner_gpu_watch_20261112_01`已由本新启动器接替，不启动重复等待。后续按用户请求查状态，无需Agent持续轮询。
+
+用户与导师交流后要求体现医疗数据特点、优先研究算法而非只换模型。已更新`docs/Medical_Conflict_RAG_C_D_相关工作调研与阅读优先级_2026-11-11.md`第0节：三个问题为临床条件错位、分歧/条件丢失、充分性与不确定性混淆；四组候选G1条件检查、G2覆盖驱动选择、G3临床缺口控制、G4版本适用性。Evidence Inference/BeliefRAG等实际文件已阅读；BioConflict完整官方代码未确认，DeepEvidence旧代码移至legacy且新迁移未完全等价；When Evidence Conflicts是风险监督且使用已知正反文档槽位，不能直接照搬盲检索。提出依赖明确的组合及算法×医疗适配对照，尚未实现、构建医疗标签或训练。优先候选A“结构表示不变的证据集合选择”保留。下方11-10的停止监测要求为历史，已被本次具体授权更新。
+
+### 2026-11-10 用户改为手动检查卡（最新，不再自动等待）
+
+用户明确“先别监听了，等我手动检查卡吧”。宿主确认本批tmux已退出、PID155116不存在；没有新建等待任务，也没有查询GPU或访问API。仅清空full_pipeline_smoke.toml的本批GPU批准/绑定字段，并记录用户最新要求；历史失败目录和launch/日志不改，不修改SSH/端口监听或其他进程。后续等用户手动检查并通知，再明确连接检查与新批运行范围，不能沿用“等空就跑”的旧授权自动排队或重启。
+
+### 2026-11-10 18:18 本批因VPN/隧道断开停止（最新，0/5，未加载模型）
+
+用户报告ConnectionResetError，并说明VPN短暂断开。原等待任务18:15:17等到GPU0归零后进入准备，18:18:03在GET /healthz失败，stage=preflight、questions_completed=0、gpu_used=false、exit_code=1。未产生predictions/model_calls/traces或任何retrieve响应，仅初始化原始日志；没有加载SetR/Qwen权重，不存在已完成题目需续接。原目录`partner_full_pipeline_smoke_20261110_01`及异常记录保留，tmux已退出，不自动重启。现场只读检查18191无监听、一次健康请求ConnectionRefusedError(111)，说明原SSH反向隧道当前也未恢复；不将它归为模型/文段格式错误，不修改网络配置。下一用户在Windows恢复VPN及原SSH隧道后先查健康状态，再明确同5题的新批重跑；不重传Full语料，不复用已失败run覆盖记录。下方17:28等待为历史启动背景。
+
+### 2026-11-10 17:28 同5题Full单轮完整问答已排队（最新，等GPU0）
+
+用户明确“先准备5题单轮完整问答配置与CPU检查，现在GPU在用等空我们就跑”。已按本批同5题/完整库/单轮、GPU0单张A100、BF16/SDPA/greedy/batch1和原16K/32K输入、SetR4096/其余1024输出汇报，预计5—15分钟另计等待/CPU权重检查；不训练、不重传、不跑721题。复用run_online_pipeline.py新增full_pipeline_smoke.toml（scope=full/run_kind=smoke），只取原Smoke查询文件5题，先检查与Full逐字一致；语料保持35,906块。最多5次API/20次生成，单轮Judge不足仍进入最终回答。373项CPU检查及实际准备通过，48份旧记录/冻结配置/shared src SHA不变。
+
+本批runtime已绑定对应config/run；独立API批准`artifacts/cache/partner_rag/full_pipeline_smoke_approval.json`只含retrieve和原5题，旧导入/5题API批准不改，721题配置仍false。北京时间17:28:08启动tmux，PID155116，socket=`artifacts/tmux/partner_full_pipeline_smoke_01.sock`，session=`partner_full_pipeline_smoke_01`；运行目录`artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261110_01/`含launch.py/run.log/pid，等待前后核对604份输入/代码/config。每30秒只查GPU0，归零后只运行一次；启动确认时43,078MiB/100%，没有API/模型调用/status，尚未加载权重或使用GPU。不自动换卡/挤占/重试；关键故障停止，普通逐题异常保留继续。Windows VPN/SSH隧道需在线，不要改绑定代码/config/输入。下一2.1.4.4按用户要求查结果，不持续人工轮询；普通失败不补答案，本批结束不自动跑721题。下方“先准备/未用GPU”为准备期及历史背景。
+
+### 2026-11-10 Full集合5题检索通过（最新，无GPU）
+
+用户“可以下一步”仅授权此前Smoke同5题在Full集合检索及CPU输入检查。复用PartnerRetriever，固定idx0/182/365/547/730和原shuffle_1含选项题面，5次HTTP200、每题20条；100条原文/ID/分数/顺序/来源映射一致，SetR输入6017—8861/16384 token。API共1.399秒，不视为问答成绩或全量耗时依据。结果在`artifacts/runs/03_benchmark/tempomed/partner_full_retriever_smoke_20261110_01/`，原响应/SetR输入、标准候选、固定本批launch/approval集中保存；完成事件batch_complete及受保护输入SHA不变已检查。临时批准在cache另存，本批max_requests=5，不修改原导入批准/日志或冻结BGE。无重传、无生成模型或GPU、无全量检索。下一2.1.4.3先准备同5题/单轮Full问答配置及CPU检查，再汇报用卡；当前721题两配置仍false，不自动运行。许可讨论仍暂挂，实际服务版本未知。
+
+### 2026-11-10 Full导入完成（最新，仅建库）
+
+用户在明确本批是35,906块约90.34MB上传、由合作方Embedding并写Milvus、不占用本地A100后回复“可以继续”。已将被忽略的`artifacts/cache/partner_rag/full_approval.json`登记为仅import/status，许可讨论仍deferred_by_user，不伪称已确认；本批批准/客户端副本保存在运行目录。Full本地格式/SHA及64项合作方CPU检查通过；宿主healthz=200/ready=true，18191仅监听127.0.0.1。新集合`smk_tempomed_full_v2_20261110_test`不存在探测404，16:42:05启动，16:46:17正常结束，共4分12秒。一次上传53.1秒后HTTP200，task_id=`892ee721c671471f9cfc43d06e0ba1d8`；最终succeeded、35906新增、0跳过、error=null、exit_code=0。用户查询进度时本地复查完整入库记录/数据SHA通过，确认仅一次导入，无新增检索或GPU。Full真实候选尚未验证，下一批范围另明确。
+
+运行目录`artifacts/runs/03_benchmark/tempomed/partner_full_import_20261110_01/`，日志run.log，PID文件pid，原始HTTP记录raw_responses.jsonl，结束写exit_code；socket=`artifacts/tmux/partner_full_import_01.sock`，session=`partner_full_import_01`。只上传现有chunks.jsonl，35,906块/557篇，未发送721题/标签/Explanation。一次提交、最多等待7200秒，每5秒查原task；中断/超时不要重传，先看原task。成功须35906新增、0跳过。没有用GPU/加载模型/训练/改网络或提交；两份Full GPU配置仍false。下一2.1.4.2按用户请求检查入库，再另批明确全库检索/问答，不能自动推进721题。下方“未上传/未批准”为本次之前背景。
+
+### 2026-11-10 空集合与Full脚本CPU准备完成（最新，未上传/用卡）
+
+用户明确当前20块Smoke仅证明服务器接通，不评性能；授权处理空集合、Full脚本，许可讨论暂挂。独立runner新增explicit_empty_v1：仅自然结束、末句明确“I will output/return an empty selection/list.”且末尾Final Selection裸标题时补[]；原始raw、解析raw及动作/原因均留Trace，不猜编号，不修字母/越界/截断，不清空A策略旧证据，不增加模型调用。19条历史SetR输出只1条满足条件，旧结果/评分不改；不再做20块性能优化或8192/GPU实验。
+
+复用run_online_pipeline.py和windows_client.py支持Full；新增partner_single_full.toml、bge_single_full.toml，按既定单轮首轮方案：同557篇/35906块/721道shuffle_1、同SetR/Qwen/来源/预算/输出模式/空选规则。BGE复用旧索引，旧r2四轮保留；两配置预算互查，实际Full输入/顺序与原BGE索引身份一致。Full在线Adapter启动前须绑定独立Full集合、操作确认文件及35906完整新增/0跳过的入库日志，拒绝跨服务/模型/集合混用；全量逐题保存/普通异常继续，关键故障停止，不自动重试。预测关闭后才读独立标签，最终评分写status，不额外生成汇报JSON。
+
+369项CPU检查、两份Full实际预检查通过，无联网/Full上传/权重加载/GPU。操作确认v2仅记录用户本批操作批准及license_review_status=deferred_by_user，不伪称许可完成；保留原v1和全部审查成果。默认未批准文件artifacts/cache/partner_rag/full_approval.json（被Git忽略），两个GPU配置批准false。步骤/命令集中docs/benchmark实验记录/TempoMed/partner_rag_full_readiness.md；下一2.1.4.1等用户明确本批导入，独立新集合smk_tempomed_full_v2_20261110_test、约90.34MB、现有隧道，先查不存在；不沿用Smoke或本次CPU准备授权上传/跑721。主项目共享src和35份受保护旧文件不改，无提交。下方等待/待讨论描述均为之前背景。
+
+### 2026-11-10 输出约束重测已结束，整体完成率未改善（最新）
+
+等待后00:14:16启动、00:30:07结束，15分51秒，不含约17分钟等待；运行目录`artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01/`，completed_needs_review。idx0现完成4轮、回答C/无引用、Judge仍不足；idx182第4轮想选空却只写`### Final Selection:`，缺`[]`，格式异常；idx365第3轮仍4096耗尽且无最终选择。与首批比完整回答仍1/3，字母误选1→0、空集合格式0→1、输出耗尽1→1，不能称整体修复或医学性能改善。11轮、29生成调用（SetR11/提取8/Judge9/回答1）；11次API全200/220候选映射与原文/顺序/分数/来源逐项通过，8次跨轮完整Gap正确。API总2.02秒，无输入超限/OOM，峰值24.18GiB。输入/源码/首批及本批记录SHA检查通过后仅清空本批配置批准字段，原manifest/快照不动；不重试、不自动新GPU或Full。下一2.1.3.6讨论空集合明确格式与重复控制最小方案，尚未改Prompt/解码或解析器。下段“等待中”为历史启动背景。
+
+### 2026-11-09 输出约束重测已获批，tmux等待GPU0（最新）
+
+用户明确“等卡空重测”，授权此前说明的同3题/原20块/GPU0单卡/4轮/原预算、只改编号与精简输出提示。新online_pipeline_output_smoke.toml已登记本批批准。北京时间23:57启动后台等待，PID1208903，socket=`artifacts/tmux/partner_output_smoke_01.sock`，session=`partner_output_smoke_01`；新目录`artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01/`目前有launch.py与run.log。GPU0仍611MiB/0%，未请求API或加载模型；每30秒只读检查，归零后启动一次，不抢占、不重试/训练/上传/Full。启动器绑定68份输入/源码/config，等待前后SHA变化停止；运行期间不要修改这些文件，Windows VPN/隧道需在线。等待日志在上述run.log；真实runner启动后才生成status/manifest等。下一2.1.3.5按用户要求查进度，不持续轮询。原一批3题及BGE冻结记录不改；下方“新批授权false”为此前CPU准备背景。
+
+### 2026-11-09 SetR编号/长输出独立改进CPU准备（最新，未用卡）
+
+用户同意按编号约束方案优化，并问长输出是否重复、可否惩罚/提上限。idx365原输出4096 token确有反复的相关性讨论，同一长句出现3次，未形成Final Selection；不把它说成全是不重复的必要分析。新增`partner_rag/online_pipeline_output_smoke.toml`，复用原runner新增numeric_concise_v1；只给SetR实际消息末尾加数字文段编号与A—E区分、分析300词以内及结束要求，300词为提示而非强制截断。硬上限4096、其他输入/输出/模型/题面/20块集合/4轮/A策略/完整Gap及来源不改；没有同时加重复惩罚或改全局generation.py，冻结BGE和旧运行不变。363项CPU检查通过，两轮CPU模拟验证实际Trace及其他职责输入不变；原8条消息新增144 token，长度5869—7212，低于16K。新批gpu批准false，未联网/加载权重/启动GPU。原运行全部文件作为只读reference绑定指纹；下一单独汇报同3题/GPU0/10—25分钟的用卡范围后获批再测。重复惩罚可后续独立对照，默认会影响已出现token并可能影响编号/术语，不能承诺解决换说法循环；本次先不加上限、不训练。
+
+### 2026-11-09 合作方3题完整链路Smoke已结束并检查（最新）
+
+北京时间23:32:55结束，共9分41秒，completed_needs_review。8次API全200，160条明确ID/正文/分数/顺序/完整原来源与raw及Trace一致；5次相邻轮完整Gap传递一致。idx0第三轮SetR输出[C]而非数字文段编号，invalid_setr_output；idx182完成4轮全部职责，但无提取证据，最终E/无引用；idx365首轮SetR输出4096耗尽且缺最终选择。8/6/6/1次SetR/提取/Judge/回答，共21调用；无输入超限/OOM，峰值已分配28.54GiB，两卡已空闲。运行输入/源码/原始记录SHA检查通过后，仅清空配置本批授权字段；运行manifest/快照不改，不重启。小语料20块/topk20不能评估检索质量或QA准确率；网络和动态API映射通过，3题完整链路未全部通过。下一2.1.3.3先准备独立SetR输出异常方案，不改冻结BGE，不自动用卡或启动Full。下段保留本批启动信息。
+
+用户明确“卡空了可以跑smoke了”，批准此前已汇报的本批范围；宿主只读确认两张A100均0MiB/0%，18191仍仅监听127.0.0.1。北京时间23:23在项目tmux启动GPU0单卡3题、最多4轮/20候选，保留冻结SetR/Qwen、BF16/SDPA/greedy/batch1、提取/Judge32K及其他预算；不上传、不训练、不跑Full，GPU1不使用。PID1192539，socket=`artifacts/tmux/partner_pipeline_smoke_01.sock`，session=`partner_pipeline_smoke_01`；运行目录为`artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01/`，日志run.log。启动health200、config401已记录，进入model_identity_check；当时尚未加载模型或产生QA结果，不能称端到端通过。配置批准字段只适用于此run，不自动重启；运行期间不改保存指纹的源码/config/数据。下一按用户要求检查结果，不持续轮询。用户暂挂许可讨论，不删除已有成果，也不自动放行Full上传。
+
+### 2026-11-09 合作方3题完整链路CPU准备（最新，尚未用卡）
+
+用户要求推进2.1.3.2，并确认“完整链路，最多4轮”：原20块集合、原Windows Smoke前三题idx0/182/365（题面含选项，不读答案），实时Retriever→原SetR→Qwen提取→S2G-style Judge→不足则补检索→Qwen回答。新`partner_rag/run_online_pipeline.py`及`online_pipeline_smoke.toml`只复用既有模型/完整Gap/来源/MCQ组件，不改冻结BGE入口。CPU准备命令默认离线；runtime批准false，具体GPU批次尚未获准。计划单卡GPU0、batch1/BF16/SDPA/greedy、4轮/20候选，提取/Judge32K，其余16K，输出SetR4096/其余1024；最多12次检索、39次生成，预计10—25分钟另计CPU大权重文件指纹检查。
+
+宿主只读检查时GPU0用63557MiB/96%、GPU1用22081MiB/96%，不可当作空卡；不挤占、不自动排队或启动。当前没有新API、模型加载、GPU、Full上传或提交。360项CPU检查通过，预设HTTP/模型的CPU两轮检查已覆盖原问题/完整Gap传递、四职责、来源说明及最终引用；只表示工程模拟通过。实际运行需用户批准明确卡/参数后再检查空闲，用项目内tmux；planned_run为`artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01`，尚未创建。
+
+在线Adapter增加begin_question，将稳定Question ID/原问题/轮次写本批API记录；请求不带评测ID或标签，候选来源跨轮不变。runtime_scope=retriever_only只描述API Adapter，本批QA真实GPU状态另存status/Trace。服务配置401及Embedding/Reranker/策略/版本/索引、loopback同机访问边界集中在partner README待确认表，按用户要求不阻塞小规模Smoke，不擅自改SSHD/iptables/路由/VPN；Full仍锁定。下一2.1.3.3验收真实3题，不能在未运行时宣称成功。
+
+### 2026-11-09 Linux经用户现有反向隧道的合作方在线Smoke（最新）
+
+用户已建立Windows VPN反向隧道，明确授权Linux只经`http://127.0.0.1:18191`查询此前20块Smoke集合；覆盖旧“不架隧道/仅Windows”的背景，但不授权创建隧道、Full上传、GPU或训练。独立`partner_rag/online_retriever.py`＋`online_smoke.toml`已完成：环境变量PARTNER_RAG_BASE_URL/PARTNER_RAG_COLLECTION，无直连旧内网地址回退。复用windows_client的请求、严格映射和原Linux来源；返回标准RetrievalHit，OnlinePartnerPorts预留原SetR/Qwen调用，未改冻结入口，未真实执行Judge/SetR。
+
+3次非敏感检索（普通Query/人工预设完整Gap/另一Query）HTTP200，各20候选，60条明确ID＋原文/分数/最终顺序/来源正确；SetR tokenizer测长5184/5279/5184，未加载权重或用GPU。结果在`artifacts/runs/03_benchmark/tempomed/partner_online_smoke_20261109_02/`两份JSONL，含原始响应、原XML位置及端口/CPU检查。初次`_01`停在配置401、没有检索，保留日志；目前`/healthz`正常、`/retrieve`无额外认证成功，但`/v1/medical-retrieval/config`401，实际模型/索引版本未知，不冒称已核实。请求关闭额外功能，响应dense且未rerank；20块topk20不是检索质量评测。
+
+宿主只读ss显示18191仅监听127.0.0.1、socket UID1000（当前同UID），未见通配/IPv6监听；不能将loopback等同于本机用户隔离，其他本机用户通常仍可连接，未检查/修改防火墙或其他进程。356项CPU检查通过；历史包、许可记录、原语料和冻结Baseline不回写。下一2.1.3.2确认版本信息与访问范围、准备小规模QA用卡范围；Full仍受2.1.2条件约束，不自动调用。S2G训练继续交独立对话。
+
+### 2026-11-09 合作方Full本地准备（最新）
+
+用户暂停逐篇版权复查，保留完整557篇/35906块/721题及全部许可成果，不上传、不用GPU、不改冻结Baseline。后续P0执行条件和手动命令集中在[partner_rag_full_readiness.md](benchmark实验记录/TempoMed/partner_rag_full_readiness.md)，不把下方历史“需继续逐篇复查”当成当前立即任务。现有export.py新增只读--check与独立单轮端口；源码windows_client.py支持绑定包/服务/集合的单独Full确认、原task续查和完整入库检查，默认仍锁定。v2历史包/客户端和原始审查成果不回写；Windows需另取源码最新版。单轮BGE与合作方另作公平对照，不能拿四轮r2分差宣称检索增益；真实Full服务和GPU问答仍未运行。
+
+### 2026-11-09 S2G独立工作区与通用监督CPU准备完成（最新）
+
+用户授权在`/data/wyt/S2G-finetune/`准备Judge工作区，并明确“暂不处理医疗数据，先验证官方通用监督”。工作区已创建，25个文件从准备目录逐一SHA一致；README、AGENTS、configs、独立prepare.py/tests、固定官方文本、原数据和派生版本齐全，envs/runs留作后续。只读引用主项目现有Qwen3-4B-Instruct-2507，未复制/下载/加载模型、安装环境、训练、用GPU或提交；主Pipeline及冻结配置/数据/Trace未改。
+
+官方固定`a891e5652a8521e4ddbea1fa76771ff6819819e7`；通过GitHub MCP确认数据列表/样例，再获取约3.8MB train/validation并检查大小、Git blob和SHA，原件只读。train3000条证据状态/2263个问题，validation300条/227个问题；充分/不充分1000/2000及100/200，空证据150/15原样保留。发布Question ID划分无重叠，不执行原脚本按行随机重分。固定树未见根LICENSE，后续训练/再分发用途仍需确认；未下载或套用Llama adapter。
+
+prepare.py仅check/prepare/preview；严格标签已全部通过主项目Judge解析器，10项CPU检查通过。官方context按明确title/EVIDENCE/bullet无损拆解，逐句坐标只属于发布context字符串，不冒充原始Wikipedia坐标；来源日期/版本未知保持空。原发布标签、问题组及数据/脚本指纹保存在`data/prepared/hotpotqa_qwen_v1/`。支持官方文字和主项目证据JSON两种消息预览，未选最终训练格式；不改主项目接口。与三套正式Benchmark规范化题面精确重合0，仅为污染检查，不把测试题面/标签写入监督，近重复/来源仍未全面检查。
+
+Qwen原生模板CPU长度含输入及监督输出：官方文字最长1093，全部≤2048；证据JSON最长5932，有365/3300条超过2048、10条超过4096，无截断或丢样本。原生EOS及模板尾随换行通过，pad/eos各自保留；36层均有官方7类LoRA目标。现有推理环境无Datasets/TRL，未改环境；训练环境/入口和loss/mask尚未就绪。下一2.2.2.7先定通用输入格式/长度/验证方案，再准备独立环境和小批训练配置，正式训练另批批准。下方“尚未创建/数据未下载”为此次之前背景。
+
+### 2026-11-09 科研路线与开发规划v1.0（当前主线）
+
+用户明确后续路线：医学证据冲突/知识更新/多轮检索决策；三套冻结对照不追改，TempoMed r2 546/721=75.73%、Health r1 57/81=70.37%、Med r1 138/284=48.59%。均为自建全库检索适配协议，不统称官方严格复现；优先候选A“结构表示不变的证据集合选择”继续保留。现有召回、SetR选择、句子遗漏、提前判充分、方向/不确定性推理及格式/长度问题分层分析，不统归Reasoner。完整Gap、预算增大等尚未证明系统性解决主要问题。
+
+docs/plan.md已改为当前编号2.1/P0合作方完整RAG→2.2/P1独立Judge准备→2.3/P2 Claim/Conflict研究，2.4为后续组合进入条件；第1节是完成的搭建过程，第3节是执行/评测规则，第4节参考。旧长编号队列、原2/3节研究过程折叠存4.14，非另一条队列。README已给当前路线入口，不新增路线MD。P0等待外部许可时可做P1/P2不加载模型的准备，不自动并行运行实验。
+
+P0：Full557篇/35906块/721题不上传；242篇可按条款准备、238篇集中用途确认、77篇逐篇复核。条件表见plan2.1.2，额外明确合作方存储/处理/日志备份/留存授权、容量/超时、实际Embedding/索引版本及Collection删除权限/残留处理。提供OpenAPI目前未列Collection删除接口，不进行真实删除测试。先Windows VPN单轮返回Linux接SetR；固定Query含选项、语料/Top20/下游；需要同口径BGE单轮对照，不能用与多轮r2差值声称检索器收益。
+
+P1：/data/wyt/S2G-finetune/为规划路径，目前未创建，本次未修改其他工程或安装环境。未来独立保存训练代码、数据/划分、环境/缓存、LoRA和验证结果；只读复用主项目已有Qwen3-4B-Instruct-2507，不复制权重。只研究Judge，不同时训Extractor/Reasoner，不继续SetR。向主项目交付带身份/数据来源/配置/指标的adapter，独立配置候选接入，原Prompt-only版保留。
+
+已静态阅读本地S2G固定commit a891e5652a8521e4ddbea1fa76771ff6819819e7：训练/蒸馏脚本及LoRA配置在，HotpotQA LoRA数据未下载、adapter二进制未就绪；配置底座为Llama，不可加载到Qwen。训练用QUESTION/CONTEXT文字，当前Judge为证据JSON；输出虽同sufficient/gap_items，仍需核对严格布尔/Gap类别、Prompt/模板、默认2048训练长度与32K/48K推理分布、loss/mask/截断、随机行划分与同题多轮泄漏、已有发布划分、许可和PEFT/TRL兼容。完整检查计划在plan2.2.2；这不是已完成官方数据EDA或训练复现。SetR标签不等于充分性标签，不自动补造监督。三套正式Benchmark题面/答案/Explanation/评分映射不进入训练；题面近重复、文献/来源组重叠需登记隔离后交用户确认，旧错题不能直接作为训练/验证集。
+
+P2：Evidence Claim Builder及Conflict/Coverage只是候选，先公开方法与既有Trace分析，沿语料→召回→SetR→提取→Judge→Reasoner查相反证据/条件在哪丢失；提出最小固定输入对照后用户审核。冲突存在与证据不足是独立维度，不自动把新资料优先、结构化或组合当创新有效；先选一个接入点，不一次实现全部模块，不默认进入RL。
+
+本次仅改README/plan/handoff，未修改冻结配置/权重/数据/Trace/评分，没有建工作区、训练、模型加载、GPU、Full/API运行、上传或提交。路线本身不构成执行授权；后续逐批GPU/训练/正式实验/上传/commit/push仍须单独确认。下一按2.1 Full条件确认推进，等待期间可做2.2官方资产与格式的CPU检查。
+
+### 2026-11-09 tmux目录整理完成
+
+用户要求同理合并artifacts/tmux。宿主环境逐个只读检查28个socket，27个确认无服务后再次检查并删除；保留trace_viewer_20261106.sock的pipeline_viewer会话（python仍运行），未停止任何会话或进程。不能将沙箱的Operation not permitted当作失效，本次经宿主环境确认后才处理。
+
+14份普通启动/日志文件已合并到所属实验目录：9份与已有记录SHA完全相同，只删除重复副本；5份独有记录移入原实验目录，原内容不变。原1267个运行文件SHA逐一复查相同；旧日志路径全部通过scripts/experiments.py resolve可定位，20组实验登记通过。迁移表在artifacts/runs/01_baseline/08_repository_organization/tmux_layout_20261109_01/migration.json，包含14条路径映射/指纹及socket检查记录；scripts/experiments.py只新增读取这类迁移表，无新增清理脚本或MD报告。
+
+artifacts/tmux现在只剩运行中网页socket；后续启动日志、PID和启动记录放各自artifacts/runs/<阶段>/<主题>/<run_id>，tmux目录只保留临时socket，结束后确认无服务再清理。不把多个历史日志拼接改写；无数据/模型/GPU/上传/提交变更。下一仍等待7.2.3.2人工许可复核与合作用途确认。
+
+### 2026-11-09 数据冗余目录链接清理完成（CPU）
+
+用户授权清理artifacts/data其余软链接并先处理写死路径。已删除11个登记过的旧目录入口：derived下TempoMed5个、MedEvidence2个、HealthContradict2个；raw下medevidence_hf和tempomed旧commit入口各1个。三份inputs/corpus.jsonl是实际共用语料入口，保留且有效；真实目录都在原归类位置，没有移动或删除文件。
+
+当前脚本/配置使用规范路径；旧清单、原始source_path和历史结果不改，resolve_data_path及scripts/experiments.py resolve仍可找回旧地址。共35份代码/配置仅作路径或读取兼容调整，TOML除路径外的值逐一对照不变，前后指纹登记layout.json.directory_alias_cleanup.path_reader_changes；准备文件检查接受明确登记的路径改动，但正文/标签/索引/权重仍要求原指纹一致。整理入口复用partner_rag/organize_data.py --remove-aliases（默认只检查，加--apply执行），不另添脚本。
+
+339项CPU检查、20组实验登记、三套Benchmark数据/来源读取、Med/Health各10题×2轮模拟和当前全量配置检查通过；合作方Smoke/Full包本地格式通过，未联网。739个数据文件及1267个历史运行文件前后SHA全部相同，license CSV和Windows包均未变，layout.json只追加迁移登记。无模型加载/GPU/上传/提交；历史已停批次配置仍保留保护，不自动重启。下一回到7.2.3.2，等待用户许可复核及合作用途确认，Full继续锁住。
+
+### 2026-11-09 TempoMed557篇许可证检查完成（仅CPU和官方元数据）
+
+用户要求Full上传前自动检查，不上传、不改语料、不删减Benchmark。新增独立`experiments/03_benchmark/tempomed/partner_rag/license_audit.py`，读取旧upload_review.csv及557篇BioC；用PMC OAI-PMH的pmc_fm补齐前置元数据，单线程、间隔1.25秒、557次均成功，没有重新下载正文或抓取文章网页。脚本已登记原experiment.toml；18项新测试及全套337项CPU检查通过。
+
+新结果在`artifacts/data/derived/tempomed/license_audit_20261109_01/`：license_audit.csv全部557篇；manual_review.csv只含77篇逐篇复核；official_metadata.jsonl保存原始前置XML、请求链接/时间/身份/SHA，manifest记录原文件与输出SHA。旧upload_review.csv、目录和557篇正文SHA逐一复查未变；无GPU/上传/提交。两CSV含PMC/DOI链接、原声明、许可URL、原因和建议，Windows UTF-8 BOM。DOI551篇、出版商354篇，缺项留空，不推断。
+
+许可证：CC BY249、CC0 2、CC BY-NC140、CC BY-NC-ND71、CC BY-NC-SA46、自定义26、NO-CC17、许可信息不一致6，其他已确认类别0。按建议互斥分为242篇可按条款准备（240 BY＋2 CC0）、238篇集中确认合作用途/NC/ND/SA条件、77篇逐篇复核；不把“许可已找到”当作允许上传。77篇为26自定义COVID研究条款、6许可名称/链接/旧标签不一致、28第三方图表提示、17 NO-CC。旧304篇剩66逐篇＋238用途确认；原253篇另发现11篇需复核，合计77。全文第三方提示仅为关键词筛查，不证明侵权也不保证穷尽；26篇自定义条款需确认适用范围与时效。17 NO-CC是未找到明确再利用授权，不等于禁止，需确认其他依据或补充授权。project_scope_review=289与77有重叠，不可相加。
+
+下一小节7.2.3.2：用户复核77篇特殊情况并集中确认合作方用途、存储处理授权及NC/ND等条件；服务版本/容量仍待确认。Full客户端保持锁住，不改历史导出包，也不擅自生成许可筛选版正式Benchmark。详细材料位置和解释见partner_rag/README.md；不另开MD报告。
+
 ### 2026-11-09 合作方Windows真实Smoke回传已验收（仅CPU）
 
 用户把raw_responses.jsonl及retrieval_results.jsonl放在`artifacts/data/exports/partner_rag/tempomed/v2/smoke_results/`。13条原始HTTP记录包含新集合404探测、一次导入、任务轮询和5次成功检索；集合smk_tempomed_v2_20261109_131956_test，20条全部新增/0跳过，服务记建库14.85秒。5题idx0/182/365/547/730各20候选，100条原chunk_id、正文、分数、文章ID、章节、排序均与原始result/debug及本地文段对应；无按下标猜配、遗漏或重排。source/source_name/cite_id为空，但metadata.document_id/section_path可用；char_ranges返回字符串[]，radius0下入库/检索通过，不能扩展为窗口>0已通过。每题返回全20块，仅为接口成功，不代表检索准确率或冲突识别能力。

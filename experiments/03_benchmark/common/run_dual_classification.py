@@ -31,7 +31,7 @@ def merge_predictions(questions, parts):
     return [found[qid] for qid in ids]
 
 
-def prepare(config):
+def prepare(config, *, allow_pending_approval=False):
     cfg, evaluation, frozen = worker.load_config(config)
     if cfg.get('physical_gpus') != [0, 1]: raise ValueError('本入口仅GPU0/1双卡')
     version = worker.local(evaluation['runtime_data'])
@@ -62,6 +62,14 @@ def prepare(config):
         ['manifest.json','status.json','source_snapshot.tar.gz','predictions.jsonl','traces.jsonl','model_calls.jsonl']})
     for n, expected in old['index_files'].items():
         watched[str(Path(cfg['index_output'])/n)] = expected
+    if cfg.get('retrieval_backend') == 'partner':
+        if old['config'].get('retrieval_backend') != 'partner':
+            raise worker.IdentityError('合作方全量须引用同后端的已完成单卡Smoke')
+        if any(old['config']['partner'][k] != cfg['partner'][k] for k in ('bundle','collection','import_log')):
+            raise worker.IdentityError('合作方全量不得切换Smoke的语料包、集合或入库凭据')
+        watched.update(worker.partner_full_files(cfg,evaluation,questions,
+                                                allow_pending_approval=allow_pending_approval))
+        watched['scripts/watch_gpu.py'] = worker.fingerprint(ROOT/'scripts/watch_gpu.py')
     for p in [Path(__file__).resolve(), Path(worker.__file__).resolve(), Path(worker.task.__file__).resolve(),
               worker.local(config), worker.local(cfg['pipeline_config']),
               *worker.baseline.source_paths(worker.local(cfg['pipeline_config'])),
@@ -105,7 +113,8 @@ def run(config, run_dir):
             'watched_files':watched,'training':False,'automatic_retry':False,
             'source_patch':worker.SOURCE_PATCH if cfg.get('source_patch') else None,
             'reused_question_ids':[r['question_id'] for r in reused], 'resume':resume,
-            'smoke_predictions_reused':False,'single_gpu_reference':cfg['single_gpu_reference']})
+            'smoke_predictions_reused':False,'single_gpu_reference':cfg['single_gpu_reference'],
+            'retrieval_backend':cfg.get('retrieval_backend','bge'), 'official_protocol_reproduction':False})
         print(f'[start] total={len(questions)} reused={len(reused)} new={len(pending)}',flush=True)
         with ExitStack() as stack:
             for shard,gpu in enumerate(cfg['physical_gpus']):
@@ -114,6 +123,8 @@ def run(config, run_dir):
                 env=dict(os.environ,CUDA_VISIBLE_DEVICES=str(gpu),HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',
                     TOKENIZERS_PARALLELISM='false',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='4',MKL_NUM_THREADS='4',
                     HF_HOME=str(ROOT/'artifacts/cache/huggingface'))
+                if cfg.get('retrieval_backend') == 'partner':
+                    env['PARTNER_RAG_BASE_URL']='http://127.0.0.1:18191'
                 children.append(subprocess.Popen([sys.executable,'-I','-B','-u',str(Path(worker.__file__).resolve()),
                     '--config',config,'--run-dir',run_dir,'--shard',str(shard)],cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT))
             status.update(stage='workers',worker_pids=[p.pid for p in children]); write()
@@ -137,6 +148,14 @@ def run(config, run_dir):
         ids={q.question_id for q in questions}
         labels=[r for r in worker.read_rows(version/'evaluation/labels.jsonl') if r['question_id'] in ids]
         score=worker.task.score_answers(cfg['dataset'],labels,predictions)
+        if cfg.get('retrieval_backend') == 'partner':
+            with (path/'predictions.jsonl').open('x') as stream:
+                for row in predictions:
+                    stream.write(json.dumps(row,ensure_ascii=False)+'\n')
+            manifest=json.loads((path/'manifest.json').read_text())
+            manifest['score']={k:v for k,v in score.items() if k!='details'}
+            manifest['predictions_file']=worker.fingerprint(path/'predictions.jsonl')
+            worker.baseline.write_json(path/'manifest.json',manifest)
         reference=worker.local(cfg['single_gpu_reference'])
         previous={r['question_id']:r for r in worker.read_rows(reference/'predictions.jsonl')}
         compared=[r for r in predictions if r['question_id'] in previous]
@@ -169,9 +188,10 @@ def run(config, run_dir):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config',required=True); parser.add_argument('--run-dir'); parser.add_argument('--check',action='store_true')
+    parser.add_argument('--wait-for-idle',action='store_true',help='获批后按0MiB/0%/无进程、30秒两次确认等双卡')
     args=parser.parse_args()
     if args.check:
-        cfg,evaluation,questions,_,_=prepare(args.config)
+        cfg,evaluation,questions,_,_=prepare(args.config,allow_pending_approval=True)
         reused,_=worker.resume_predictions(cfg,evaluation,questions)
         reused_ids={r['question_id'] for r in reused}
         pending=tuple(q for q in questions if q.question_id not in reused_ids)
@@ -179,5 +199,14 @@ if __name__=='__main__':
               [len(worker.question_shard(pending,i,len(pending))) for i in [0,1]],
               '；保留',len(reused),'题；剩余',len(pending),'题',
               '；不加载模型、不使用GPU')
-    elif args.run_dir:run(args.config,args.run_dir)
+    elif args.run_dir:
+        if args.wait_for_idle:
+            cfg,_,_=worker.load_config(args.config)
+            worker.baseline.shared.require_gpu_approval(cfg['runtime'],args.run_dir,args.config)
+            if args.run_dir!=cfg['runtime']['planned_run']:raise worker.IdentityError('等卡批次目录不一致')
+            sys.path.insert(0,str(ROOT/'scripts'))
+            import watch_gpu
+            watch_gpu.wait_for_idle((0,1),interval=30,confirmations=2,require_all=True,
+                                   max_wait_hours=None,max_idle_memory_mib=0)
+        run(args.config,args.run_dir)
     else:parser.error('CPU使用--check；GPU需--run-dir及本批批准')

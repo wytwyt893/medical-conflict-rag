@@ -19,6 +19,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from medical_conflict_rag.adapters import build_setr_messages, parse_answer, parse_selection, parse_verdict
 from medical_conflict_rag.contracts import Evidence, OutputFormatError, RawOutput, Sentence, SourceRef
 from medical_conflict_rag.data import load_inputs
+from medical_conflict_rag.paths import resolve_data_path
 
 
 def rows(path):
@@ -30,7 +31,7 @@ def audit(run):
     status = json.loads((run / "status.json").read_text())
     result = json.loads((run / "result.json").read_text())
     assert status["state"] == "completed", "Run has not completed"
-    items, _ = load_inputs(ROOT / manifest["config"]["prepared_data"] / "inputs")
+    items, _ = load_inputs(resolve_data_path(manifest["config"]["prepared_data"], ROOT) / "inputs")
     corpus = {key: item.candidate for key, item in items.items()}
     predictions, traces, calls = (rows(run / name) for name in
                                  ("predictions.jsonl", "traces.jsonl", "model_calls.jsonl"))

@@ -13,6 +13,7 @@ import tomllib
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'src'))
 from medical_conflict_rag.data import fingerprint, load_inputs, _write_json, _write_rows
+from medical_conflict_rag.paths import resolve_data_path, verify_recorded_input
 
 CLASSES = {
     'medevidence': ('higher', 'lower', 'no difference', 'uncertain effect', 'insufficient data'),
@@ -171,7 +172,7 @@ def score_answers(dataset, evaluation, predictions):
 
 def load_view(config_path, protocol=None):
     config = tomllib.loads(config_path.read_text())
-    base = (ROOT / config['prepared_root']).resolve()
+    base = resolve_data_path(config['prepared_root'], ROOT)
     base.relative_to(ROOT / 'artifacts/data/derived')
     def read(rel):
         with (base / rel).open() as stream:
@@ -206,7 +207,7 @@ def reject_annotations(value):
 
 def runtime_inputs(directory):
     """推理侧只读取manifest与inputs；不会打开evaluation或原配对标签。"""
-    directory = Path(directory).resolve()
+    directory = resolve_data_path(directory, ROOT)
     manifest = json.loads((directory / 'manifest.json').read_text())
     if manifest['schema'] != 'text_evidence_retrieved_v1' or manifest['protocol'] != 'retrieved':
         raise ValueError('模型输入必须是固定的全库盲检索版本')
@@ -230,8 +231,8 @@ def prepare_runtime(config_path):
     cfg, questions, labels = load_view(config_path)
     if cfg['protocol'] != 'retrieved' or not cfg.get('hide_publisher_annotations'):
         raise ValueError('本次只准备隐藏发布标记的全库检索')
-    base = (ROOT / cfg['prepared_root']).resolve()
-    target = (ROOT / cfg['runtime_data']).resolve()
+    base = resolve_data_path(cfg['prepared_root'], ROOT)
+    target = resolve_data_path(cfg['runtime_data'], ROOT)
     target.relative_to(ROOT / 'artifacts/data/derived')
     if target.exists():
         raise FileExistsError('已有版本不覆盖，请使用--check-runtime')
@@ -239,8 +240,7 @@ def prepare_runtime(config_path):
     if original['dataset'] != cfg['dataset']:
         raise ValueError('原始Benchmark身份不一致')
     for rel, expected in original['inputs'].items():
-        if fingerprint(ROOT / rel) != expected:
-            raise ValueError('候选准备的原始依赖改变：' + rel)
+        verify_recorded_input(rel, expected, ROOT)
     for rel, expected in original['outputs'].items():
         if fingerprint(base / rel) != expected:
             raise ValueError('原始候选数据改变：' + rel)
@@ -284,15 +284,16 @@ def prepare_runtime(config_path):
 
 def check_runtime(config_path):
     cfg = tomllib.loads(config_path.read_text())
-    directory = (ROOT / cfg['runtime_data']).resolve()
+    directory = resolve_data_path(cfg['runtime_data'], ROOT)
     directory.relative_to(ROOT / 'artifacts/data/derived')
     corpus, questions = runtime_inputs(directory)
     manifest = json.loads((directory / 'manifest.json').read_text())
-    for rel, expected in manifest['inputs'].items():
-        if fingerprint(ROOT / rel) != expected: raise ValueError('准备来源/配置变化：' + rel)
+    updates = sum(verify_recorded_input(rel, expected, ROOT) == 'recorded_path_update'
+                  for rel, expected in manifest['inputs'].items())
     if fingerprint(directory / 'evaluation/labels.jsonl') != manifest['outputs']['evaluation/labels.jsonl']:
         raise ValueError('独立评分标签变化')
     print('全库盲检索输入检查通过：', cfg['dataset'], len(questions), '题；', len(corpus), '块')
+    if updates: print('历史清单保留；准备代码/配置中', updates, '项仅有已登记的路径更新。')
 
 
 def main():

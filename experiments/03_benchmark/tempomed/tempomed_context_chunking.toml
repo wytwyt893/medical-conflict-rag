@@ -1,6 +1,6 @@
 schema_version = 1
 status = "cpu_context_chunking_candidate_not_frozen_evaluation"
-base_prepared = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+base_prepared = "artifacts/data/derived/tempomed/preparation_v2"
 tokenizer_model_key = "bge_m3"
 max_tokens_with_special = 512
 heading_budget_tokens = 128

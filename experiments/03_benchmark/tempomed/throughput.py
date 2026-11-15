@@ -329,7 +329,7 @@ def output_view(role, raw, messages):
         return {'valid': False, 'error': str(exc), 'value': None}
 
 
-def generate_batch(backend, requests, config, sink):
+def generate_batch(backend, requests, config, sink, *, output_validator=output_view):
     """实验用批生成；不替换Baseline单条generate，CPU测试可注入假后端。"""
     if not requests or len({r['role'] for r in requests}) != 1:
         raise IdentityError('同批只能包含同一角色')
@@ -388,10 +388,10 @@ def generate_batch(backend, requests, config, sink):
             raw = RawOutput(tokenizer.decode(ids, skip_special_tokens=True), finish)
             outputs.append({'request_id': record['request_ids'][i], 'question_id': request['question_id'],
                 'source_call': request['call'], 'raw': asdict(raw), 'output_token_ids': ids,
-                'output_tokens': len(ids), 'view': output_view(request['role'], raw, request['messages']),
+                'output_tokens': len(ids), 'view': output_validator(request['role'], raw, request['messages']),
                 'matches_historical_tokens': ids == request['output_token_ids'],
-                'matches_historical_view': output_view(request['role'], raw, request['messages']) ==
-                    output_view(request['role'], RawOutput(**request['raw']), request['messages'])})
+                'matches_historical_view': output_validator(request['role'], raw, request['messages']) ==
+                    output_validator(request['role'], RawOutput(**request['raw']), request['messages'])})
         record['outputs'] = outputs
         return record
     except Exception as exc:

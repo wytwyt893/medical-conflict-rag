@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/common'))
 import prepare_text_evidence as shared
 
 REVISION = '97925bfb8680721be9d36e43397f988a6d499634'
-OUTPUT = 'artifacts/data/derived/healthcontradict_preparation_candidate_v1'
+OUTPUT = 'artifacts/data/derived/healthcontradict/preparation_v1'
 
 
 class WebTextChunker(shared.CHUNKS.Chunker):

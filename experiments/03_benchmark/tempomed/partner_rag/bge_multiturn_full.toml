@@ -1,0 +1,65 @@
+# 与冻结TempoMed r2一致的四轮对照；只准备，不自动运行。
+purpose = "retriever_multiturn_benchmark_preparation"
+evaluation_protocol = "frozen_r2_multiturn"
+run_kind = "benchmark"
+scope = "full"
+backend = "bge"
+bundle = "artifacts/data/exports/partner_rag/tempomed/v2"
+source_catalog = "artifacts/data/derived/tempomed/preparation_v2"
+downstream_reference = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+comparison_config = "experiments/03_benchmark/tempomed/partner_rag/partner_multiturn_full.toml"
+evaluation_labels = "artifacts/data/derived/tempomed/mcq_v1/evaluation/labels.jsonl"
+question_count = 721
+physical_gpu = 0
+device = "cuda:0"
+compute_dtype = "bfloat16"
+generation_batch_size = 1
+source_metadata_mode = "source_metadata_v1"
+setr_gap_mode = "full_gap_v1"
+extractor_gap_mode = "full_gap_v1"
+setr_output_mode = "original"
+empty_selection_policy = "strict"
+
+[retriever]
+index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
+topk = 20
+batch_size = 8
+max_length = 8192
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/bge_multiturn_full_pending"
+user_instruction = "仅CPU准备；本配置不含实际上传、Full API或GPU运行批准，执行前另批确认。"
+training = false
+automatic_retry = false
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 4
+query_mode = "full_gap_v1"
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+citation_id_mode = "call_local"
+document_order_mode = "per_turn"
+
+[generation.role_limits.extractor]
+input_limit = 32768
+context_limit = 36864
+
+[generation.role_limits.judge]
+input_limit = 32768
+context_limit = 36864

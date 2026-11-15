@@ -86,7 +86,7 @@ def prepare(output, config=CONFIG):
     base = local(cfg['inputs']['prepared_candidate'])
     upstream = local(cfg['inputs']['source_preparation'])
     verify_files(base); verify_files(upstream)
-    raw = ROOT / 'artifacts/data/raw/tempomed' / cfg['inputs']['official_revision'] / 'questions_2026_relaxed_4_option_augmented_verified.jsonl'
+    raw = ROOT / 'artifacts/data/raw/tempomed/github' / cfg['inputs']['official_revision'] / 'questions_2026_relaxed_4_option_augmented_verified.jsonl'
     inputs = {str(p.relative_to(ROOT)): fingerprint(p) for p in
               [config, Path(__file__).resolve(), raw, base / 'manifest.json', upstream / 'manifest.json']}
     original_questions = read_rows(base / 'inputs/questions.jsonl')

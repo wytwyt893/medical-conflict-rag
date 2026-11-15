@@ -25,6 +25,7 @@ import classification_qa as task
 import run_smoke as baseline
 from medical_conflict_rag.contracts import IdentityError, LoopConfig, RawOutput, RetrievalHit
 from medical_conflict_rag.data import fingerprint, read_rows
+from medical_conflict_rag.paths import resolve_data_path, verify_recorded_input
 from medical_conflict_rag.generation import GenerationConfig, TransformersChatBackend, generation_configs
 from medical_conflict_rag.model_ports import ModelPorts, QwenRoles, SetRSelector
 from medical_conflict_rag.pipeline import make_sentences, run_simulation
@@ -40,7 +41,7 @@ SOURCE_PATCH = {
 
 
 def local(value, parent=ROOT):
-    path = (ROOT / value).resolve()
+    path = resolve_data_path(value, ROOT)
     path.relative_to(parent.resolve())
     return path
 
@@ -51,9 +52,17 @@ def load_config(config):
     dataset = cfg['dataset']
     if dataset not in task.CLASSES:
         raise ValueError('未知Benchmark')
-    if path.parent != ROOT / 'experiments/03_benchmark' / dataset:
-        raise ValueError('专用配置须放在对应Benchmark目录')
-    evaluation = tomllib.loads((path.parent / 'evaluation.toml').read_text())
+    config_root = ROOT / 'experiments/03_benchmark' / dataset
+    if path.parent != config_root:
+        # 新合作方队列的逐卡配置放本批结果内；须由父manifest逐文件登记。
+        if cfg.get('retrieval_backend') != 'partner' or not cfg.get('parent_run'):
+            raise ValueError('专用配置须放在对应Benchmark目录')
+        parent = local(cfg['parent_run'], ROOT / 'artifacts/runs/03_benchmark' / dataset)
+        parent_manifest = json.loads((parent / 'manifest.json').read_text())
+        if (not path.is_relative_to(parent) or (parent/'STOP').exists()
+                or parent_manifest['worker_configs'].get(str(path.relative_to(ROOT))) != fingerprint(path)):
+            raise IdentityError('合作方逐卡配置未登记或已停止')
+    evaluation = tomllib.loads((config_root / 'evaluation.toml').read_text())
     frozen = tomllib.loads(local(cfg['pipeline_config']).read_text())
     original = json.loads(local('artifacts/runs/03_benchmark/tempomed/'
         'frozen_shuffle_A_20261108_01/manifest.json').read_text())['config']
@@ -86,6 +95,17 @@ def load_config(config):
             raise IdentityError('仅允许明确登记且指纹匹配的分句位置修复')
     if cfg.get('resume_from') and cfg['purpose'] != 'benchmark_baseline':
         raise ValueError('只为正式全量准备完整题目续跑，不复用Smoke答案')
+    if cfg.get('retrieval_backend', 'bge') not in ('bge', 'partner'):
+        raise ValueError('未知检索后端')
+    if cfg.get('retrieval_backend') == 'partner':
+        if cfg.get('resume_from'):
+            raise ValueError('合作方失败批次续跑须另行准备，不复用本地BGE续跑入口')
+        if cfg['purpose'] == 'performance_smoke':
+            if 'physical_gpus' in cfg or not cfg.get('parent_run') or not cfg.get('execution_question_ids'):
+                raise ValueError('合作方Smoke须由已登记队列分配题号')
+        elif (cfg['question_count'] != FULL_COUNTS[dataset]
+              or cfg.get('physical_gpus') != [0, 1] or cfg.get('execution_question_ids')):
+            raise ValueError('合作方全量须保留该Benchmark全部原题、双卡每卡batch1')
     role_budgets(cfg, frozen)
     return cfg, evaluation, frozen
 
@@ -133,6 +153,45 @@ def check_reference(cfg, questions, budgets):
             'changed_budgets': changed, 'reference_is_read_only': True}
 
 
+def partner_full_files(cfg, evaluation, questions, *, allow_pending_approval=False):
+    """全量在线检索的CPU范围检查；只读已入库语料及本批批准，不发送API。"""
+    sys.path.insert(0, str(ROOT/'experiments/03_benchmark/tempomed/partner_rag'))
+    import online_retriever as online
+    settings = cfg['partner']
+    bundle = local(settings['bundle'])
+    manifest, _, catalog = online.load_catalog(bundle, settings['collection'], 'full')
+    corpus, _ = task.runtime_inputs(local(evaluation['runtime_data']))
+    if (manifest.get('dataset') != cfg['dataset'] or set(corpus) != set(catalog)
+            or any(corpus[k].candidate != catalog[k] for k in corpus)):
+        raise IdentityError('合作方全量包与原BGE文段、来源或Benchmark身份不同')
+    approval = json.loads(local(settings['approval_file']).read_text())
+    ids = [q.question_id for q in questions]
+    if (approval.get('approved_query_ids') != ids
+            or approval.get('max_retrieve_requests') != len(ids)*4):
+        raise IdentityError('全量API批准题单或请求上限与实际范围不一致')
+    if allow_pending_approval and approval.get('approved') is False:
+        # 仅CPU准备允许检查待批准模板；不更改批准状态，也不执行API。
+        online.client.check_full_package_scope(manifest, settings['collection'])
+        if (approval.get('schema') != 'text_evidence_partner_execution_approval_v1'
+                or approval.get('dataset') != cfg['dataset'] or approval.get('data_transfer_approved') is not True
+                or approval.get('collection') != settings['collection']
+                or approval.get('base_url') != 'http://127.0.0.1:18191'
+                or approval.get('embedding_model') != 'qwen3-embedding-0.6B'
+                or approval.get('approved_operations') != ['retrieve']
+                or approval.get('chunks_sha256') != manifest['files']['chunks.jsonl']['sha256']
+                or approval.get('queries_sha256') != manifest['files']['queries.jsonl']['sha256']):
+            raise IdentityError('待批准API模板的数据、地址、集合或操作不一致')
+    else:
+        online.client.require_operation(manifest, settings['collection'], 'http://127.0.0.1:18191',
+            'qwen3-embedding-0.6B', 'retrieve', approval)
+    online.client.require_completed_import(local(settings['import_log']), manifest, settings['collection'],
+        'http://127.0.0.1:18191', 'qwen3-embedding-0.6B')
+    paths = [bundle/'windows/full'/n for n in ('manifest.json','chunks.jsonl','queries.jsonl')]
+    paths += [bundle/'linux_only/chunk_sources.jsonl', local(settings['approval_file']),local(settings['import_log'])]
+    paths += [Path(online.__file__).parent/n for n in ('online_retriever.py','windows_client.py','export.py')]
+    return {str(p.relative_to(ROOT)):fingerprint(p) for p in paths}
+
+
 def select_questions(questions, count):
     """只按输入文件位置均匀取样，含首尾；不读标签/历史错题。"""
     if type(count) is not int or not 2 <= count <= len(questions):
@@ -172,7 +231,7 @@ def check_source_file(cfg, rel, expected):
     if (cfg.get('source_patch') == SOURCE_PATCH['name'] and rel == SOURCE_PATCH['path']
             and expected['sha256'] == SOURCE_PATCH['before'] and actual['sha256'] == SOURCE_PATCH['after']):
         return
-    raise IdentityError('非指定修复的核心实现改变：' + rel)
+    verify_recorded_input(rel, expected, ROOT)
 
 
 def resume_predictions(cfg, evaluation, questions):
@@ -266,6 +325,17 @@ class TextCatalog:
 
     def metadata(self, document_id):
         return dict(self.documents[document_id])
+
+
+def real_ports(retriever, selector, roles, backend='bge'):
+    """本地端口验证encoder身份；在线端口验证远程Retriever，不能混用。"""
+    if backend == 'partner':
+        sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/tempomed/partner_rag'))
+        from online_retriever import OnlinePartnerPorts
+        return OnlinePartnerPorts(retriever, selector, roles)
+    if backend != 'bge':
+        raise ValueError('未知真实检索后端')
+    return ModelPorts(retriever, selector, roles)
 
 
 def evidence_locations(evidence, corpus):
@@ -445,6 +515,12 @@ def run(config, run_dir, shard=None):
         questions = run_questions(questions, cfg)
         budgets = role_budgets(cfg, frozen)
         reference = check_reference(cfg, questions, budgets)
+        if cfg.get('retrieval_backend') == 'partner' and cfg['purpose'] == 'performance_smoke':
+            requested = cfg['execution_question_ids']
+            if (len(requested) != len(set(requested)) or not requested
+                    or not set(requested) <= {q.question_id for q in questions}):
+                raise IdentityError('合作方Smoke分片题号超出固定10题')
+            questions = tuple(q for q in questions if q.question_id in requested)
         if shard is not None:
             if parent_manifest['question_ids'] != [q.question_id for q in questions]:
                 raise IdentityError('父子进程完整题单不一致')
@@ -462,6 +538,9 @@ def run(config, run_dir, shard=None):
             *list((ROOT / 'experiments/02_research/07_gap_selection').glob('*.py')),
             local('experiments/03_benchmark/' + cfg['dataset'] + '/evaluation.toml')]))
         if shard is not None: paths.append(Path(__file__).with_name('run_dual_classification.py'))
+        if cfg.get('retrieval_backend') == 'partner':
+            partner_dir = ROOT / 'experiments/03_benchmark/tempomed/partner_rag'
+            paths += [partner_dir / n for n in ['online_retriever.py', 'windows_client.py', 'export.py']]
         watched = {str(p.relative_to(ROOT)): fingerprint(p) for p in paths}
         inputs = {str(p.relative_to(ROOT)): fingerprint(p) for p in
             [version / 'manifest.json', version / 'inputs/questions.jsonl', version / 'inputs/corpus.jsonl']}
@@ -481,22 +560,45 @@ def run(config, run_dir, shard=None):
         with tarfile.open(path / 'source_snapshot.tar.gz', 'x:gz') as archive:
             for p in paths: archive.add(p, arcname=str(p.relative_to(ROOT)), recursive=False)
         baseline.probe_gpu(cfg['physical_gpu'])
-        stage('bge_load_and_index')
-        encoder = BgeM3Encoder.from_local(baseline.shared.model_path(local_cfg, 'bge_m3'),
-            expected_revision=assets['bge_m3']['revision'], device='cuda:0', compute_dtype='bfloat16',
-            batch_size=frozen['retrieval']['batch_size'], max_length=frozen['retrieval']['max_length'])
-        status['gpu_used'] = True
-        index_path = local(cfg['index_output'], ROOT / 'artifacts/indexes' / cfg['dataset'])
-        t = time.monotonic()
-        if cfg['reuse_index']:
-            index = DenseIndex.load(index_path, tuple(corpus.values()), encoder.spec)
+        if cfg.get('retrieval_backend') == 'partner':
+            stage('partner_retriever_checks')
+            sys.path.insert(0, str(ROOT / 'experiments/03_benchmark/tempomed/partner_rag'))
+            from online_retriever import PartnerRetriever
+            settings = cfg['partner']
+            retriever = PartnerRetriever(local(settings['bundle']), settings['collection'], path/'retrieval',
+                scope='full', topk=20, timeout_seconds=120, max_requests=len(questions)*4,
+                approval_file=local(settings['approval_file']), import_log=local(settings['import_log']),
+                embedding_model='qwen3-embedding-0.6B')
+            if (set(retriever.catalog) != set(corpus) or any(
+                    retriever.catalog[k] != corpus[k].candidate for k in corpus)):
+                raise IdentityError('合作方语料正文/ID/来源与冻结BGE语料不一致')
+            approval = json.loads(local(settings['approval_file']).read_text())
+            if (retriever.base_url != 'http://127.0.0.1:18191'
+                    or not {q.question_id for q in questions} <= set(approval['approved_query_ids'])):
+                raise IdentityError('合作方地址或题号超出批准范围')
+            encoding = {'backend': 'partner', 'embedding_model_requested': 'qwen3-embedding-0.6B',
+                        'actual_revision': None, 'collection': settings['collection']}
+            status['index_seconds'] = 0
+            manifest['index_files'] = {}
+            manifest['models'].pop('bge_m3')
         else:
-            if index_path.exists(): raise FileExistsError('已有索引，不覆盖或静默复用')
-            index = DenseIndex.build(tuple(corpus.values()), encoder); index.save(index_path)
-        status['index_seconds'] = time.monotonic() - t
-        manifest['index_files'] = {n: fingerprint(index_path / n) for n in ['manifest.json', 'vectors.npy']}
+            stage('bge_load_and_index')
+            encoder = BgeM3Encoder.from_local(baseline.shared.model_path(local_cfg, 'bge_m3'),
+                expected_revision=assets['bge_m3']['revision'], device='cuda:0', compute_dtype='bfloat16',
+                batch_size=frozen['retrieval']['batch_size'], max_length=frozen['retrieval']['max_length'])
+            status['gpu_used'] = True
+            index_path = local(cfg['index_output'], ROOT / 'artifacts/indexes' / cfg['dataset'])
+            t = time.monotonic()
+            if cfg['reuse_index']:
+                index = DenseIndex.load(index_path, tuple(corpus.values()), encoder.spec)
+            else:
+                if index_path.exists(): raise FileExistsError('已有索引，不覆盖或静默复用')
+                index = DenseIndex.build(tuple(corpus.values()), encoder); index.save(index_path)
+            status['index_seconds'] = time.monotonic() - t
+            manifest['index_files'] = {n: fingerprint(index_path / n) for n in ['manifest.json', 'vectors.npy']}
+            retriever = DenseRetriever(index, encoder, top_k=20)
+            encoding = asdict(encoder.spec)
         baseline.write_json(path / 'manifest.json', manifest)
-        retriever = DenseRetriever(index, encoder, top_k=20)
         current = {'question_id': None}
         with ExitStack() as stack:
             streams = {n: stack.enter_context((path / (n + '.jsonl')).open('x'))
@@ -507,6 +609,7 @@ def run(config, run_dir, shard=None):
             def trace_sink(row):
                 save_trace(row, corpus, streams['traces'])
             stage('setr_and_qwen_load')
+            status['gpu_used'] = True
             setr = TransformersChatBackend.from_local(setr_path, asset_id='setr_round3_epoch1',
                 model_type='llama', device='cuda:0', compute_dtype='bfloat16', call_sink=call_sink)
             qwen = TransformersChatBackend.from_local(qwen_path, asset_id='qwen3_4b_instruct_2507',
@@ -514,18 +617,21 @@ def run(config, run_dir, shard=None):
             roles = ClassificationRoles(cfg['dataset'], qwen, {k: v for k, v in budgets.items() if k != 'setr'},
                 citation_id_mode='call_local', document_order_mode='per_turn')
             ports, pipeline = baseline.assemble_pipeline(frozen,
-                ModelPorts(retriever, SetRSelector(setr, budgets['setr']), roles), corpus, TextCatalog(corpus))
+                real_ports(retriever, SetRSelector(setr, budgets['setr']), roles,
+                           cfg.get('retrieval_backend', 'bge')), corpus, TextCatalog(corpus))
             import torch
             import transformers
             manifest['environment'] = {'python': sys.version, 'torch': torch.__version__,
                 'transformers': transformers.__version__, 'cuda': torch.version.cuda,
-                'gpu': torch.cuda.get_device_name(0), 'encoding': asdict(encoder.spec),
+                'gpu': torch.cuda.get_device_name(0), 'encoding': encoding,
                 'answer_system_prompt': roles.answer_system_prompt}
             baseline.write_json(path / 'manifest.json', manifest)
             for number, q in enumerate(questions, 1):
                 if (path / 'STOP').exists() or (shard is not None and (path.parent / 'STOP').exists()):
                     raise RuntimeError('本批收到STOP，停止且不重试')
                 stage('question_' + str(number)); current['question_id'] = q.question_id
+                if cfg.get('retrieval_backend') == 'partner':
+                    retriever.begin_question(q.question_id, q.question)
                 t = time.monotonic(); sample_error = None
                 try:
                     state = pipeline(q.question_id, q.question, LoopConfig(**frozen['loop']), ports, trace_sink=trace_sink)

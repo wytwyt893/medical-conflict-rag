@@ -2,9 +2,21 @@
 
 当前任务以[唯一队列](docs/plan.md)为准；正式Benchmark结果集中在[Benchmark实验记录](docs/benchmark实验记录/README.md)，下列带日期内容保留此前工程过程。
 
+**2026-11-09科研路线v1.0：医学证据冲突、知识更新与多轮检索决策。** 当前BGE-M3→SetR→Qwen提取→S2G-style Judge→Qwen回答已运行；三套冻结成绩为TempoMed75.73%、HealthContradict70.37%、MedEvidence48.59%。它们是自建全库检索适配协议，原配置、输入、Trace及评分不追改，不宣称全部严格复现官方协议。
+
+| 顺序 | 下一步 | 边界 |
+|---|---|---|
+| P0／2.1 | 合作方完整RAG单轮检索，与同口径BGE比较 | Full许可、合作方存储/容量/模型配置/删除方式确认前不上传 |
+| P1／2.2 | 独立[S2G-finetune](/data/wyt/S2G-finetune/README.md)已建，官方通用监督与Qwen接口CPU准备完成 | train3000条／validation300条；医疗延后，训练环境与训练入口未就绪，未用GPU；只读复用Qwen |
+| P2／2.3 | Evidence Claim Builder及Conflict/Coverage最小设计 | 先查方法及已有Trace，再由用户审核；冲突存在与证据不足分别判断，效果未验证 |
+
+详细职责、Full条件表及S2G差异检查步骤见[计划第2节](docs/plan.md#2-后续科研与开发的唯一队列)。优先候选A“结构表示不变的证据集合选择”继续保留；不把模块组合、信息增加或已有相关性选择当成创新成立。本次规划不授权GPU、训练、全量/API运行或上传；提交与推送仍由用户单独确认。
+
 2026-11-09：三套BGE Baseline全量均已完成。TempoMed r2为75.73%，HealthContradict r1为70.37%（57/81），MedEvidence r1为48.59%（138/284）；独立复算及中间记录检查通过，正式记录见上方索引，本批GPU批准清空。合作方Windows Smoke回传已验收，下一确认Full上传条件和单轮对照设置；未上传Full或运行新GPU任务。四个TempoMed raw旧软链接已在全量结束后清理，真实数据保留。
 
-合作方当前使用[Windows v2适配说明](experiments/03_benchmark/tempomed/partner_rag/README.md)：用户已完成20块/5题真实Smoke，Linux回传检查通过，100条候选准确恢复原来源/位置，5题Query与BGE首轮一致。SetR格式及CPU输入长度通过，未加载模型或用GPU；`char_ranges=[]`在radius0下可用。Full35906块/721题仍锁住上传，304篇许可/用途及服务版本/容量待确认，窗口扩展未测；v1仅留作旧草稿。
+合作方当前使用[Windows v2适配说明](experiments/03_benchmark/tempomed/partner_rag/README.md)：用户已完成20块/5题真实Smoke，Linux回传检查通过，100条候选准确恢复原来源/位置，5题Query与BGE首轮一致。SetR格式及CPU输入长度通过，未加载模型或用GPU；`char_ranges=[]`在radius0下可用。11-09已检查557篇许可证，新CSV在`artifacts/data/derived/tempomed/license_audit_20261109_01/`：242篇可按条款准备、238篇集中确认用途、77篇逐篇复核；旧清单及正文未变。Full35906块/721题仍锁住上传，合作方授权及服务版本/容量待确认，窗口扩展未测；v1仅留作旧草稿。
+
+2026-11-09数据入口清理：`artifacts/data/`剩余11个旧目录链接已删，3份共用`corpus.jsonl`文件链接保留。脚本/配置改用按Benchmark归类的路径；旧记录通过`python scripts/experiments.py resolve <旧路径>`定位，历史内容不回写。739份数据及1267份运行文件SHA不变，339项CPU检查通过；未用数据仍在`暂时不用/`，不删除。
 
 2026-11-08数据整理：`artifacts/data/raw/`和`derived/`按TempoMed、MedEvidence、HealthContradict归类，其余集中在`暂时不用/`；按用户最新指令保留ConflictMedQA，不删除。699个文件内容不变，当前数据旧入口保留相对链接，迁移表在`artifacts/data/layout.json`。合作方[Windows离线适配](experiments/03_benchmark/tempomed/partner_rag/README.md)已准备：Smoke20块/5题、完整35906块/721题；只检查格式，未联网或新增GPU任务。上传字段表和范围待用户确认。
 
@@ -42,7 +54,7 @@ Smoke错题检查已完成：[第13.10节](docs/benchmark_audit.md#1310-smoke错
 | HF 数据仓库 | https://huggingface.co/datasets/wyt1177/medical-conflict-rag-data （用户已创建，暂不上传） |
 | 按主题查实验、配置和结果 | [experiments/README.md](experiments/README.md) |
 | 工程计划 | [docs/plan.md](docs/plan.md) |
-| 唯一任务队列 | [第1—3节：真实基线→研究机制→受控实验](docs/plan.md#1-搭好真实可运行的完整基线)；第4节仅参考 |
+| 唯一任务队列 | [第2节：P0合作方检索→P1独立Judge准备→P2冲突研究](docs/plan.md#2-后续科研与开发的唯一队列)；第1节为已完成工程、第3节为实验规则、第4节仅参考 |
 | 模型下载、源码与复现清单 | [docs/plan.md：4.1](docs/plan.md#41-模型下载与复现清单) |
 | 模型安排与后续步骤结构图 | [docs/plan.md：4.1.1](docs/plan.md#411-模型安排结构图) |
 | 工作目录与存放约定 | [docs/plan.md：4.2](docs/plan.md#42-工作目录规划) |

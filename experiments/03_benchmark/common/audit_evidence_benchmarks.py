@@ -51,6 +51,7 @@ def lengths(values):
 
 def sequence_json(path):
     """Decode concatenated pretty JSON objects, retaining original bytes on disk."""
+    path = resolve_data_path(path, ROOT)
     text = path.read_text(encoding='utf-8')
     decoder, pos, rows = json.JSONDecoder(), 0, []
     while pos < len(text):
@@ -207,8 +208,8 @@ def medevidence():
         components[find(rev)].append(rev)
     changed_rows = [r['question_id'] for r in rows if any(s in changed for s in r['sources'])]
     current_csv = data('medevidence') / 'run-med-evidence/datasets/med-evidence-fulltext.csv'
-    hf_csv = ROOT / 'artifacts/data/raw/medevidence_hf/844757da1b09818b84fed23207c6764fbb08cc11/medEvidence.csv'
-    old_csv = ROOT / 'artifacts/data/raw/medevidence_hf/5ffb1a8c738a33fa5bb16a67016cd45d1985ab0e/medEvidence.csv'
+    hf_csv = ROOT / 'artifacts/data/raw/medevidence/hf/844757da1b09818b84fed23207c6764fbb08cc11/medEvidence.csv'
+    old_csv = ROOT / 'artifacts/data/raw/medevidence/hf/5ffb1a8c738a33fa5bb16a67016cd45d1985ab0e/medEvidence.csv'
     old, new = csv_rows(old_csv), csv_rows(hf_csv)
     changes = [{'row_index':i,'fields_changed':[k for k in a if a[k]!=b[k]]} for i,(a,b) in enumerate(zip(old,new)) if a!=b]
     mixed = [r for r in rows if 0<r['source_concordance']<1]
@@ -454,7 +455,7 @@ def main():
     manifest=json.loads(manifest_path.read_text())
     checks={}
     for source in manifest['sources']:
-        p=ROOT/source['destination']
+        p=resolve_data_path(source['destination'], ROOT)
         b=p.read_bytes()
         assert len(b)==source['bytes']
         if source.get('git_blob_sha1'):

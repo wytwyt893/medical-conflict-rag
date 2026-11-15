@@ -9,8 +9,8 @@ training_approved = false
 baseline_weights_or_loop_changed = false
 
 [inputs]
-prepared_candidate = "artifacts/data/derived/tempomed_context_candidate_v2"
-source_preparation = "artifacts/data/derived/tempomed_preparation_candidate_v2"
+prepared_candidate = "artifacts/data/derived/tempomed/context_v2"
+source_preparation = "artifacts/data/derived/tempomed/preparation_v2"
 official_revision = "74b6f2246dd44df0612e3e1b24d56f6837d6428c"
 unique_question_count = 721
 document_count = 557

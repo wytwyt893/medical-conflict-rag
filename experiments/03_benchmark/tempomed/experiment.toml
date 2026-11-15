@@ -5,8 +5,12 @@ title = "TempoMed数据准备与问答评测"
 purpose = "721题、557篇统一库；固定选项排列、独立评分和逐轮记录；真实Smoke先1题再10题。"
 results = "artifacts/runs/03_benchmark/tempomed"
 entrypoints = [
+  "experiments/03_benchmark/tempomed/partner_rag/license_audit.py",
   "experiments/03_benchmark/tempomed/partner_rag/export.py",
   "experiments/03_benchmark/tempomed/partner_rag/windows_client.py",
+  "experiments/03_benchmark/tempomed/partner_rag/online_retriever.py",
+  "experiments/03_benchmark/tempomed/partner_rag/run_online_pipeline.py",
+  "experiments/03_benchmark/tempomed/partner_rag/run_multiturn.py",
   "experiments/03_benchmark/tempomed/partner_rag/organize_data.py",
   "experiments/03_benchmark/tempomed/partner_rag/cleanup_links.py",
   "experiments/03_benchmark/tempomed/benchmark.py",
@@ -20,8 +24,18 @@ entrypoints = [
   "experiments/03_benchmark/tempomed/fetch_tempomed_documents.py",
 ]
 shared_entrypoints = ["experiments/01_baseline/04_pipeline_qa/run_smoke.py",
-  "experiments/01_baseline/07_acceptance_and_replay/view_pipeline_run.py"]
+  "experiments/01_baseline/07_acceptance_and_replay/view_pipeline_run.py",
+  "scripts/watch_gpu.py"]
 configs = [
+  "experiments/03_benchmark/tempomed/partner_rag/online_smoke.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/online_pipeline_smoke.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/online_pipeline_output_smoke.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/full_pipeline_smoke.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/partner_single_full.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/bge_single_full.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/partner_multiturn_full.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/bge_multiturn_full.toml",
+  "experiments/03_benchmark/tempomed/partner_rag/multiturn_smoke.toml",
   "experiments/03_benchmark/tempomed/tempomed_evaluation.toml",
   "experiments/03_benchmark/tempomed/smoke.toml",
   "experiments/03_benchmark/tempomed/original.toml",

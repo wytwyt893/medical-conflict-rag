@@ -10,10 +10,13 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import sys
 import urllib.parse
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / 'src'))
+from medical_conflict_rag.paths import resolve_data_path
 
 
 def digest(data):
@@ -48,7 +51,7 @@ def main():
         raise FileExistsError(receipt_path)
     records = []
     for src in sources:
-        target = (ROOT / src['destination']).resolve()
+        target = resolve_data_path(src['destination'], ROOT)
         if not (target.is_relative_to(ROOT / 'artifacts/data/raw') or target.is_relative_to(ROOT / 'third_party/benchmark_audit')):
             raise ValueError(f'Unexpected destination: {target}')
         if target.exists():
@@ -73,7 +76,7 @@ def main():
         records.append(record)
         print(json.dumps({'file': src['destination'], 'bytes': len(data), 'verified': True}), flush=True)
     for src in (manifest or {}).get('repository_trees', []):
-        target = (ROOT / src['destination']).resolve()
+        target = resolve_data_path(src['destination'], ROOT)
         target.relative_to(ROOT / 'third_party/benchmark_audit')
         if not target.exists():
             data = urllib.request.urlopen(src['url'], timeout=30).read()

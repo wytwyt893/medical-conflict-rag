@@ -32,7 +32,7 @@ def nonspace(text):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inventory", default="artifacts/data/derived/hhs_guideline_inventory_v1")
+    parser.add_argument("--inventory", default="artifacts/data/derived/暂时不用/guidelines/hhs_inventory_v1")
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     inventory, output = (ROOT / args.inventory).resolve(), (ROOT / args.output).resolve()

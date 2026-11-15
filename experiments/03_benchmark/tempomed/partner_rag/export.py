@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from itertools import zip_longest
 import csv
 import hashlib
 import json
@@ -269,15 +270,109 @@ def restore(bundle, retrieval_results, output, scope='smoke'):
     return output
 
 
+def check_export(bundle=DEFAULT_OUTPUT):
+    """重查现有完整包与冻结数据；不重新导出、读答案或请求服务。"""
+    from windows_client import check_package
+    bundle = (ROOT / bundle).resolve()
+    full, chunks, queries = check_package(bundle / 'windows/full')
+    check_package(bundle / 'windows/smoke')
+    if (full.get('document_count'), len(chunks), len(queries)) != (557, 35906, 721):
+        raise ValueError('Full数量不符')
+    for relative, expected in full['linux_provenance'].items():
+        if fingerprint(resolve_data_path(relative, ROOT)) != expected:
+            raise ValueError('导出依赖变化：' + relative)
+    map_file = bundle / 'linux_only/chunk_sources.jsonl'
+    if fingerprint(map_file) != {k: full['linux_source_map'][k] for k in ['bytes', 'sha256']}:
+        raise ValueError('Linux来源映射变化')
+    corpus = ROOT / 'artifacts/data/derived/tempomed/context_v2/inputs/corpus.jsonl'
+    count = 0
+    for original, remote, local in zip_longest(read_rows(corpus),
+            read_rows(bundle / 'windows/full/chunks.jsonl'), read_rows(map_file)):
+        if (original is None or remote is None or local is None or
+                partner_chunk(original) != remote or local_source(original) != local):
+            raise ValueError('完整语料/ID/正文/顺序/来源映射不一致')
+        count += 1
+    question_file = ROOT / 'artifacts/data/derived/tempomed/mcq_v1/inputs/questions.jsonl'
+    expected_queries = [{'query_id': q['question_id'], 'Question': q['question'], 'time_constraint': None}
+        for q in read_rows(question_file) if q['question_id'].endswith(':view:shuffle_1')]
+    if queries != expected_queries:
+        raise ValueError('Query与冻结shuffle_1题面/选项不一致')
+    frozen = json.loads((ROOT / 'artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json').read_text())
+    if ([q['query_id'] for q in queries] != frozen['question_ids'] or
+            fingerprint(corpus) != frozen['data_outputs']['inputs/corpus.jsonl'] or
+            fingerprint(question_file) != frozen['data_outputs']['inputs/questions.jsonl'] or
+            frozen['config']['retrieval']['top_k'] != 20):
+        raise ValueError('原BGE冻结数据或题号不一致')
+    docs = list(read_rows(ROOT / 'artifacts/data/derived/tempomed/preparation_v2/sources/documents.jsonl'))
+    if {c['document_id'] for c in chunks.values()} != {d['document_id'] for d in docs}:
+        raise ValueError('未覆盖全部557篇原文')
+    for doc in docs:
+        if fingerprint(resolve_data_path(doc['source_path'], ROOT))['sha256'] != doc['source_sha256']:
+            raise ValueError('原文身份变化：' + doc['document_id'])
+    return {'documents': len(docs), 'chunks': count, 'queries': len(queries),
+            'query_matches_bge': True, 'full_upload_approved': False, 'gpu_used': False}
+
+
+class OfflineSingleRoundRetriever:
+    """每题只消费一次已检查的候选；禁止跨题或拿旧候选伪装多轮检索。"""
+    def __init__(self, row):
+        from medical_conflict_rag.contracts import Candidate, RetrievalHit, SourceRef
+        if (row.get('mode') != 'offline_single_round' or row.get('status') != 'ok' or
+                not isinstance(row.get('question_id'), str) or not row['question_id'] or
+                not isinstance(row.get('question'), str) or not row['question'].strip() or
+                not 1 <= len(row['retrieval_hits']) <= 20):
+            raise ValueError('只接受同题、有效、1—20候选的离线单轮记录；异常题另存，不回退BGE')
+        self.question_id, self.question, self.used = row['question_id'], row['question'], False
+        hits, ids = [], set()
+        for position, hit in enumerate(row['retrieval_hits'], 1):
+            data = hit['candidate']; source = dict(data['source'])
+            source['section_path'] = tuple(source['section_path'])
+            candidate = Candidate(data['candidate_id'], data['text'], SourceRef(**source), data['structure_refs'])
+            if type(hit['rank']) is not int or hit['rank'] != position or candidate.candidate_id in ids:
+                raise ValueError('候选顺序或身份重复')
+            ids.add(candidate.candidate_id)
+            hits.append(RetrievalHit(candidate, position, hit['score']))
+        self.hits = tuple(hits)
+
+    def retrieve(self, query, turn):
+        from medical_conflict_rag.contracts import IdentityError
+        if type(turn) is not int or turn != 1 or query != self.question or self.used:
+            raise IdentityError('Windows离线结果只可用于同题首轮；不能用它执行Gap补检索')
+        self.used = True
+        return self.hits
+
+
+from medical_conflict_rag.model_ports import ModelPorts
+
+
+class OfflineSingleRoundPorts(ModelPorts):
+    """复用ModelPorts全部下游方法；调用者另获批准后提供已加载的真实后端。"""
+    def __init__(self, row, selector, roles):
+        if (getattr(selector.backend, 'model_weights_loaded', False) is not True or
+                getattr(roles.backend, 'model_weights_loaded', False) is not True):
+            raise ValueError('实际运行须显式提供已加载的真实SetR和Qwen；本适配器不加载模型')
+        self.retriever = OfflineSingleRoundRetriever(row)
+        self.selector, self.roles = selector, roles
+        self.runtime = {'model_weights_loaded': True, 'gpu_used': True}
+
+
 REVISION = '74b6f2246dd44df0612e3e1b24d56f6837d6428c'
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--output', default=DEFAULT_OUTPUT)
     p.add_argument('--restore', type=Path, help='回传的retrieval_results.jsonl；只恢复输入，不跑模型')
+    p.add_argument('--check', action='store_true', help='只检查现有包与原文/冻结数据，不写文件或联网')
     p.add_argument('--bundle', default=DEFAULT_OUTPUT)
     p.add_argument('--scope', choices=['smoke', 'full'], default='smoke')
     args = p.parse_args()
+    if args.check:
+        if args.restore:
+            p.error('--check不能与--restore同时使用')
+        result = check_export(args.bundle)
+        print('本地Full检查通过：', result['documents'], '篇 /', result['chunks'],
+              '块 /', result['queries'], '题；原文、顺序、来源与冻结数据一致；未联网或用GPU。')
+        raise SystemExit(0)
     if args.restore:
         if args.output == DEFAULT_OUTPUT:
             p.error('--restore时必须指定新的--output文件路径')

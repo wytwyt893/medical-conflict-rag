@@ -1,7 +1,7 @@
 schema_version = 1
 dataset = "medevidence"
-prepared_root = "artifacts/data/derived/medevidence_preparation_candidate_v1/fulltext"
-runtime_data = "artifacts/data/derived/medevidence_retrieved_v1"
+prepared_root = "artifacts/data/derived/medevidence/preparation_v1/fulltext"
+runtime_data = "artifacts/data/derived/medevidence/retrieved_v1"
 protocol = "retrieved"
 hide_publisher_annotations = true
 description = "284题从329篇统一库检索；本工程适配，另支持Oracle输入检查，不冒充官方复现。"

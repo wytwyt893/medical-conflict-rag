@@ -1,6 +1,6 @@
 # 本批已完成；原授权保存在运行快照，后续新批次须重新批准。
 purpose = "gap_query_comparison"
-prepared_data = "artifacts/data/derived/tempomed_mcq_v1"
+prepared_data = "artifacts/data/derived/tempomed/mcq_v1"
 index_output = "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01"
 question_count = 10  # 每组10题，共20次完整QA。
 variants = ["original"]

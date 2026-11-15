@@ -8,6 +8,7 @@ import tempfile
 import tomllib
 import unittest
 from unittest.mock import patch
+from copy import deepcopy
 
 ROOT = Path(__file__).resolve().parents[2]
 SPEC = importlib.util.spec_from_file_location('classification_runtime',
@@ -21,6 +22,89 @@ from medical_conflict_rag.data import CorpusItem, Question
 
 
 class ClassificationRuntimeTests(unittest.TestCase):
+    def test_med_partner_full_retains284_ids_and_original_budgets(self):
+        cfg,_,frozen=M.load_config('experiments/03_benchmark/medevidence/partner_full.toml')
+        previous,_,old=M.load_config('experiments/03_benchmark/medevidence/full.toml')
+        self.assertEqual((cfg['question_count'],cfg['physical_gpus'],cfg['generation_batch_size']),(284,[0,1],1))
+        self.assertEqual(M.role_budgets(cfg,frozen),M.role_budgets(previous,old))
+        self.assertEqual(cfg['runtime']['authorization_scope'], 'per_run_explicit_approval_required')
+        self.assertNotIn('resume_from',cfg)
+
+    def test_pending_med_api_template_cpu_check_cannot_grant_execution(self):
+        cfg,ev,_=M.load_config('experiments/03_benchmark/medevidence/partner_full.toml')
+        import online_retriever as online
+        corpus=self.corpus();questions=(Question('q1','one','en'),Question('q2','two','en'))
+        manifest={'dataset':'medevidence','files':{
+            'chunks.jsonl':{'sha256':'chunks'},'queries.jsonl':{'sha256':'queries'}}}
+        pending={'approved':False,'data_transfer_approved':True,
+            'schema':'text_evidence_partner_execution_approval_v1','dataset':'medevidence',
+            'collection':cfg['partner']['collection'],'base_url':'http://127.0.0.1:18191',
+            'embedding_model':'qwen3-embedding-0.6B','approved_operations':['retrieve'],
+            'approved_query_ids':['q1','q2'],'max_retrieve_requests':8,
+            'chunks_sha256':'chunks','queries_sha256':'queries'}
+        with patch.object(M,'local',side_effect=lambda v,*a:ROOT/v), \
+             patch.object(online,'load_catalog',return_value=(manifest,None,{k:r.candidate for k,r in corpus.items()})), \
+             patch.object(M.task,'runtime_inputs',return_value=(corpus,questions)), \
+             patch.object(Path,'read_text',return_value=json.dumps(pending)), \
+             patch.object(Path,'write_text') as write, \
+             patch.object(online.client,'check_full_package_scope') as package, \
+             patch.object(online.client,'require_operation',side_effect=ValueError('not approved')) as operation, \
+             patch.object(online.client,'require_completed_import') as receipt, \
+             patch.object(M,'fingerprint',return_value={'bytes':1,'sha256':'fixture'}):
+            files=M.partner_full_files(cfg,ev,questions,allow_pending_approval=True)
+            self.assertIn(cfg['partner']['approval_file'],files)
+            package.assert_called_once();receipt.assert_called_once();operation.assert_not_called()
+            self.assertFalse(pending['approved']);write.assert_not_called()
+            with self.assertRaises(ValueError):M.partner_full_files(cfg,ev,questions)
+            operation.assert_called_once()
+
+    def test_partner_full_is_health81_with_unchanged_role_budgets(self):
+        cfg,_,frozen=M.load_config('experiments/03_benchmark/healthcontradict/partner_full.toml')
+        smoke,_,old=M.load_config('experiments/03_benchmark/healthcontradict/smoke_48k.toml')
+        self.assertEqual((cfg['dataset'],cfg['question_count'],cfg['physical_gpus'],cfg['generation_batch_size']),
+                         ('healthcontradict',81,[0,1],1))
+        self.assertEqual(M.role_budgets(cfg,frozen),M.role_budgets(smoke,old))
+        self.assertEqual(cfg['retrieval_backend'],'partner')
+        self.assertNotIn('execution_question_ids',cfg)
+        self.assertNotIn('resume_from',cfg)
+
+    def test_partner_full_rejects_wrong_query_scope_before_any_api(self):
+        cfg,ev,_=M.load_config('experiments/03_benchmark/healthcontradict/partner_full.toml')
+        import online_retriever as online
+        corpus=self.corpus();questions=(Question('q1','one','en'),Question('q2','two','en'))
+        good={'approved_query_ids':['q1','q2'],'max_retrieve_requests':8}
+        cases=[good,{'approved_query_ids':['q1'],'max_retrieve_requests':8},
+               {'approved_query_ids':['q2','q1'],'max_retrieve_requests':8},
+               {'approved_query_ids':['q1','q2'],'max_retrieve_requests':324}]
+        for case in cases:
+            with self.subTest(case=case), \
+                patch.object(M,'local',side_effect=lambda v,*a:ROOT/v), \
+                patch.object(online,'load_catalog',return_value=({'dataset':'healthcontradict'},None,
+                    {k:r.candidate for k,r in corpus.items()})), \
+                patch.object(M.task,'runtime_inputs',return_value=(corpus,questions)), \
+                patch.object(Path,'read_text',return_value=json.dumps(case)), \
+                patch.object(online.client,'require_operation') as operation, \
+                patch.object(online.client,'require_completed_import') as receipt, \
+                patch.object(M,'fingerprint',return_value={'bytes':1,'sha256':'fixture'}):
+                if case==good:
+                    files=M.partner_full_files(cfg,ev,questions)
+                    self.assertIn(cfg['partner']['approval_file'],files)
+                    operation.assert_called_once();receipt.assert_called_once()
+                else:
+                    with self.assertRaises(M.IdentityError):M.partner_full_files(cfg,ev,questions)
+                    operation.assert_not_called();receipt.assert_not_called()
+
+    def test_unapproved_partner_full_cannot_start_or_load_models(self):
+        for dataset in ('healthcontradict', 'medevidence'):
+            config=f'experiments/03_benchmark/{dataset}/partner_full.toml'
+            cfg,ev,frozen=M.load_config(config)
+            cfg=deepcopy(cfg);cfg['runtime']['gpu_execution_approved']=False
+            with self.subTest(dataset=dataset), \
+                 patch.object(D.worker,'load_config',return_value=(cfg,ev,frozen)), \
+                 patch.object(D,'prepare') as prepare,patch.object(D.subprocess,'Popen') as start:
+                with self.assertRaises(ValueError):D.run(config,cfg['runtime']['planned_run'])
+                prepare.assert_not_called();start.assert_not_called()
+
     def corpus(self):
         candidate = Candidate('chunk1', 'Heading\nOriginal sentence.',
             SourceRef('doc1', section_path=('Heading',)),

@@ -838,7 +838,7 @@ artifacts/envs/inference/bin/python -I -B experiments/03_benchmark/tempomed/benc
 - 正式评分以五分类Accuracy为主；原文回答包含rationale、full answer与类别，不只有Yes/No。作者arXiv v1报告DeepSeekV3 62.40%、GPT-4.1 60.40%，不是本工程预测；仓库未提供完整24模型逐题原始结果供本轮全部重算。
 - `fulltext`与`abstract`视图的284题、答案和对应PMID完全一致；**75篇来源的内容变化，影响127题**。3道标记需全文的题215/216/218，在两份公开文件中来源没有变化，保持原标记不推断原因。不能把论文“114篇有全文”直接当成当前文件里114篇发生视图变化。
 - HF初次上传版 `5ffb1a8…` 与当前版仍为284行，只有4行的question修改（0-based行18、19、273、277），标签未变。当前HF CSV与GitHub fulltext CSV**字节完全相同**。
-- 代码根LICENSE为MIT；HF卡只有简短说明，没有独立清楚的数据许可，329篇原研究各自权利不能由代码MIT代替。本轮仅只读研究，不重新发布全文。
+- **2026-11-09更正：代码根LICENSE及HF数据卡均明确标MIT**；此前“HF没有明确数据许可”的表述漏读了已有metadata中的`cardData.license=mit`，不是本次才新增许可。数据集MIT声明是使用依据，但公开材料尚未说明其对所收录第三方原文的再授权范围；不能直接将每篇原文自带条款统一改作MIT。原文检查见13.3.5，未上传正文。
 - 辅助`source_level_agreement.py`仍按旧的review→`question_data`嵌套结构加载，而当前发布的是逐题flat记录；原样重算辅助一致性metadata存在结构不兼容，不能冒充已经独立复现了该标注生成过程。
 
 只读本地tokenizer检查（无模型/无GPU）：
@@ -851,6 +851,21 @@ artifacts/envs/inference/bin/python -I -B experiments/03_benchmark/tempomed/benc
 | abstract视图最大单篇token | 1015 | 1031 | 1165 |
 
 上表不含问题、Prompt或额外检索候选，不能当作完整输入预算通过。全文需审核可追踪切段；**不能默默改用摘要或截断超长原文后仍声称同一协议**。摘要适合低成本工程联调候选，但正式主视图由用户决定。
+
+#### 13.3.5 MedEvidence原文许可范围（2026-11-09，仅公开说明和现有数据）
+
+| 检查对象 | 找到的依据 | 对本项目意味着什么 |
+|---|---|---|
+| 数据集发布 | [HF卡](https://huggingface.co/datasets/clcp/med-evidence)标MIT，[GitHub LICENSE](https://github.com/zy-f/med-evidence/blob/8eb2af0d9c26f70c9cdf123bf071c2341c09f60c/LICENSE)也为MIT；README明确提供研究评测与API模型使用方法 | 不能再说数据集没有许可；但未找到覆盖329篇第三方原文、合作方存储/建库的专门范围说明 |
+| 作者获取流程 | [下载脚本](https://github.com/zy-f/med-evidence/blob/8eb2af0d9c26f70c9cdf123bf071c2341c09f60c/download_pubmed_data.py)从PubMed取得摘要，从Biomedica/PMC取得NXML；遍历commercial/noncommercial/other三类 | 取得数据的流程不等于所有正文具有相同许可；本地source只保留article_id/content/title/date，缺独立许可字段 |
+| 329篇的实际视图 | fulltext与abstract的75篇内容不同，254篇完全相同；生成代码在可取得全文时才替换摘要 | 是全文/摘要混合视图，不能把329篇都当作获统一授权的全文；不能自动切换摘要版并沿用原成绩 |
+| 乳腺癌筛查研究，PMID34406400 | 发布数据包的原文开头明确CC BY 4.0 | 按原文许可处理，保留署名、许可链接及改动说明，不直接标成MIT |
+| RECOPANC胰腺手术研究，PMID26135690 | 原文及[PMC许可区](https://pmc.ncbi.nlm.nih.gov/articles/PMC4741417/)明确CC BY-NC-ND 4.0 | 许可包含非商业及禁止分享改编作品的条件，不是MIT式无限制；具体切块/Embedding/合作存储场景仍须确认，不能仅据NC/ND直接判定禁止科研 |
+| 摘要使用 | [NLM说明](https://www.nlm.nih.gov/databases/download.html)明确摘要可能有第三方版权 | 全文换成摘要也不自动消除授权问题，且会改变当前实验条件 |
+
+本地329篇文字扫描在45篇前8000字符中发现CC许可URL，其中有BY、NC及NC-ND；这是定位线索，不是45篇全部获准上传。未从其余记录找到URL也不代表没有许可。CC0有时仅针对文章附带数据，不能将整篇论文直接判为CC0。[CC BY说明](https://creativecommons.org/licenses/by/4.0/)、[CC BY-NC-ND说明](https://creativecommons.org/licenses/by-nc-nd/4.0/)要求按各自条款处理；单纯格式变换不自动构成改编，是否涉及受限使用须看实际操作，不把切块或Embedding一概判为违法。
+
+**当前结论：MIT是积极且明确的发布方许可声明，但尚不能确认完整原文库转交合作方的许可覆盖范围。** 最值得向作者确认：数据集MIT是否包括sources中的第三方全文/摘要，是否允许研究合作方保存、切块、生成Embedding和建立索引，以及如何保留原文章许可或说明额外授权依据。此处只准备问题，没有联系作者、上传、下载全文、修改语料或改变Benchmark选择。
 
 ### 13.4 TRIAGE-Bench：病例与双来源裁决，但需谨慎核对证据
 

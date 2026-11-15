@@ -1,0 +1,13 @@
+# 独立在线接口检查；不替换BGE，不上传，不运行SetR/Qwen。
+bundle = "artifacts/data/exports/partner_rag/tempomed/v2"
+base_url_env = "PARTNER_RAG_BASE_URL"
+collection_env = "PARTNER_RAG_COLLECTION"
+expected_base_url = "http://127.0.0.1:18191"
+topk = 20
+timeout_seconds = 30
+max_requests = 3
+
+# 普通Query → 人工预设完整Gap → 另一条Query；不是实际Judge的反馈。
+question = "What do clinical guidelines recommend about insulin therapy in adults with diabetes?"
+gap_description = "Find passages describing when insulin should be started, including clinical conditions and any stated numerical thresholds; preserve exceptions."
+other_question = "What guidance is available on HIV pre-exposure prophylaxis?"

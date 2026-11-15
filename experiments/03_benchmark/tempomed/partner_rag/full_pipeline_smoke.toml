@@ -1,0 +1,76 @@
+# 完整35,906块语料，原Smoke同5题；单轮走完所有模型，不补检索。
+purpose = "partner_full_single_round_engineering_smoke_not_benchmark_score"
+run_kind = "smoke"
+scope = "full"
+backend = "partner"
+bundle = "artifacts/data/exports/partner_rag/tempomed/v2"
+source_catalog = "artifacts/data/derived/tempomed/preparation_v2"
+downstream_reference = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+comparison_config = "experiments/03_benchmark/tempomed/partner_rag/bge_single_full.toml"
+evaluation_labels = "artifacts/data/derived/tempomed/mcq_v1/evaluation/labels.jsonl"
+question_count = 5
+question_source = "existing_smoke_queries"
+# Smoke查询文件第1—5条，对应原始idx0/182/365/547/730。
+question_indices = [0, 1, 2, 3, 4]
+# CPU准备时占位；启动器选卡后写入实际物理卡编号0或1。
+physical_gpu = 1
+device = "cuda:0"
+compute_dtype = "bfloat16"
+generation_batch_size = 1
+source_metadata_mode = "source_metadata_v1"
+setr_gap_mode = "full_gap_v1"
+extractor_gap_mode = "full_gap_v1"
+setr_output_mode = "numeric_concise_v1"
+empty_selection_policy = "explicit_empty_v1"
+
+[retriever]
+base_url_env = "PARTNER_RAG_BASE_URL"
+collection_env = "PARTNER_RAG_COLLECTION"
+expected_base_url = "http://127.0.0.1:18191"
+expected_collection = "smk_tempomed_full_v2_20261110_test"
+embedding_model = "qwen3-embedding-0.6B"
+approval_file = "artifacts/cache/partner_rag/full_pipeline_smoke_20261112_02_approval.json"
+import_log = "artifacts/runs/03_benchmark/tempomed/partner_full_import_20261110_01/raw_responses.jsonl"
+topk = 20
+timeout_seconds = 120
+max_requests = 5
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+planned_run = "artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_02"
+allowed_physical_gpus = [0, 1]
+gpu_selection = "first_idle_single_gpu"
+user_instruction = "2026-11-12用户批准同5题后明确改为GPU0/1哪个空就用哪个。启动器选定一张物理卡并更新physical_gpu；完整35906块库、单轮、最多5次检索/20次生成，原权重与预算，不追加721题或自动重试。"
+training = false
+automatic_retry = false
+
+[loop]
+strategy = "A"
+candidate_limit = 20
+old_max = 0
+new_min = 4
+pool_order = "old_first"
+novelty = "retrieval_batch"
+max_turns = 1
+query_mode = "full_gap_v1"
+
+[generation]
+input_limit = 16384
+context_limit = 20480
+setr_max_new_tokens = 4096
+extractor_max_new_tokens = 1024
+judge_max_new_tokens = 1024
+reasoner_max_new_tokens = 1024
+citation_id_mode = "call_local"
+document_order_mode = "per_turn"
+
+[generation.role_limits.extractor]
+input_limit = 32768
+context_limit = 36864
+
+[generation.role_limits.judge]
+input_limit = 32768
+context_limit = 36864

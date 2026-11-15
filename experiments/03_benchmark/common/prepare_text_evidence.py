@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'src'))
 from medical_conflict_rag.contracts import IdentityError
 from medical_conflict_rag.data import fingerprint, _write_rows, _write_json
+from medical_conflict_rag.paths import resolve_data_path, verify_recorded_input
 
 # 复用本工程已经检查过的句界/长句回退逻辑，不执行上游代码。
 ENTRY = ROOT / 'experiments/03_benchmark/tempomed/prepare_tempomed_context.py'
@@ -93,7 +94,7 @@ def document_chunks(doc, dataset, view, chunker):
 
 
 def prepare(dataset, revision, view, questions, documents, labels, source_paths, output, *, notes, entry):
-    output = (ROOT / output).resolve(); output.relative_to(ROOT / 'artifacts/data/derived')
+    output = resolve_data_path(output, ROOT); output.relative_to(ROOT / 'artifacts/data/derived')
     if output.exists(): raise FileExistsError('派生目录已存在；不能覆盖，请用--check或新版本')
     qids = [q['question_id'] for q in questions]
     if len(qids) != len(set(qids)) or set(qids) != {l['question_id'] for l in labels}:
@@ -139,10 +140,10 @@ def prepare(dataset, revision, view, questions, documents, labels, source_paths,
 
 
 def check(output):
-    output = (ROOT / output).resolve(); output.relative_to(ROOT / 'artifacts/data/derived')
+    output = resolve_data_path(output, ROOT); output.relative_to(ROOT / 'artifacts/data/derived')
     manifest = json.loads((output / 'manifest.json').read_text())
     for rel, expected in manifest['inputs'].items():
-        if fingerprint(ROOT / rel) != expected: raise IdentityError('准备输入变化：' + rel)
+        verify_recorded_input(rel, expected, ROOT)
     for rel, expected in manifest['outputs'].items():
         if fingerprint(output / rel) != expected: raise IdentityError('派生文件变化：' + rel)
     print('CPU文件检查通过：', manifest['dataset'], manifest['view'], manifest['counts'])

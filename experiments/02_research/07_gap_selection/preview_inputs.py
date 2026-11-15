@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / 'src'))
 from medical_conflict_rag.adapters import build_setr_messages, parse_verdict
 from medical_conflict_rag.contracts import Candidate, IdentityError, RawOutput, SourceRef
 from medical_conflict_rag.data import Question, fingerprint, read_rows
+from medical_conflict_rag.paths import resolve_data_path
 from medical_conflict_rag.pipeline import run_pipeline
 
 GOAL_NOTE = """
@@ -133,7 +134,7 @@ def run_gap_pipeline(question_id, question, config, ports, *, trace_sink=None):
 
 
 def project_path(value):
-    path = (ROOT / value).resolve()
+    path = resolve_data_path(value, ROOT)
     path.relative_to(ROOT)
     return path
 

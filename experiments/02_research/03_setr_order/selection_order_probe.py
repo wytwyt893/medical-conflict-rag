@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from medical_conflict_rag.adapters import parse_selection
 from medical_conflict_rag.contracts import IdentityError, OutputFormatError
 from medical_conflict_rag.data import fingerprint, load_inputs
+from medical_conflict_rag.paths import resolve_data_path
 from medical_conflict_rag.generation import GenerationConfig, TransformersChatBackend
 from medical_conflict_rag.model_ports import SetRSelector
 
@@ -73,7 +74,7 @@ def main():
     manifest = json.loads((source / "manifest.json").read_text())
     if json.loads((source / "status.json").read_text())["state"] != "completed":
         raise ValueError("Source run is not complete")
-    items, questions = load_inputs(ROOT / manifest["config"]["prepared_data"] / "inputs")
+    items, questions = load_inputs(resolve_data_path(manifest["config"]["prepared_data"], ROOT) / "inputs")
     corpus = {key: item.candidate for key, item in items.items()}
     question_map = {row.question_id: row.question for row in questions}
     originals = [json.loads(line) for line in (source / "traces.jsonl").read_text().splitlines()]

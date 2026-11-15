@@ -46,6 +46,39 @@ def digest(path):
     return {'bytes': path.stat().st_size, 'sha256': h.hexdigest()}
 
 
+def remove_aliases(root=ROOT, apply=False):
+    """仅删迁移表登记的旧目录入口；保留真实目录和共享corpus文件链接。"""
+    ledger = root / LEDGER
+    original = ledger.read_text(encoding='utf-8')
+    saved = json.loads(original)
+    aliases = []
+    for old, new in saved['file_moves'].items():
+        path, target = root / old, root / new
+        if not path.is_symlink():
+            continue
+        if not target.is_dir() or path.resolve() != target.resolve():
+            raise ValueError('旧入口指向与迁移表不一致，停止：' + old)
+        target.resolve().relative_to((root / 'artifacts/data').resolve())
+        aliases.append({'path': old, 'target': str(path.readlink()), 'canonical': new})
+    if not apply or not aliases:
+        return aliases
+    removed = []
+    try:
+        for item in aliases:
+            (root / item['path']).unlink()
+            removed.append(item)
+        organize(root)  # 原699文件指纹和三份共享corpus链接必须仍然正确。
+        saved['removed_directory_aliases'] = [*saved.get('removed_directory_aliases', []), *aliases]
+        temporary = ledger.with_suffix('.json.tmp')
+        temporary.write_text(json.dumps(saved, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        temporary.replace(ledger)
+    except BaseException:
+        for item in removed:
+            (root / item['path']).symlink_to(item['target'], target_is_directory=True)
+        raise
+    return aliases
+
+
 def organize(root=ROOT, apply=False):
     base = root / 'artifacts/data'
     ledger = root / LEDGER
@@ -135,5 +168,12 @@ def organize(root=ROOT, apply=False):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--apply', action='store_true', help='实际移动；不带参数仅显示计划')
-    result = organize(apply=parser.parse_args().apply)
-    print('已整理并检查' if result['applied'] else '待整理', len(result['file_moves']), '个目录；未删除数据。')
+    parser.add_argument('--remove-aliases', action='store_true', help='仅清理已经迁移的冗余目录链接')
+    args = parser.parse_args()
+    if args.remove_aliases:
+        aliases = remove_aliases(apply=args.apply)
+        for item in aliases: print(item['path'], '→', item['canonical'])
+        print('已删除' if args.apply else '待删除', len(aliases), '个旧目录入口；真实文件和共享corpus链接保留。')
+    else:
+        result = organize(apply=args.apply)
+        print('已整理并检查' if result['applied'] else '待整理', len(result['file_moves']), '个目录；未删除数据。')

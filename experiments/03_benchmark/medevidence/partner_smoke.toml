@@ -1,0 +1,14 @@
+# 同题单/双卡完整问答；长输入/batch只重放历史消息，不计新QA成绩。
+dataset = "medevidence"
+reference_config = "experiments/03_benchmark/medevidence/smoke.toml"
+source_run = "artifacts/runs/03_benchmark/medevidence/v2_full_A_20261108_02"
+bundle = "artifacts/data/exports/partner_rag/medevidence/v1"
+collection = "smk_medevidence_full_v1_test"
+approval_file = "artifacts/data/exports/partner_rag/medevidence/v1/suite_approval_20261115_01.json"
+import_log = "artifacts/runs/03_benchmark/medevidence/partner_suite_20261115_01/import/raw_responses.jsonl"
+groups = ["single", "dual", "long", "batch"]
+timing_questions = 10
+replay_questions = 8
+longest_per_role = 2
+# 2026-11-15用户取消尚未运行的batch8。
+batch_sizes = [1, 2, 4]

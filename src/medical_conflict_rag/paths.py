@@ -32,3 +32,30 @@ def resolve_data_path(value, root=ROOT):
                 path = root / (new + relative[len(old):])
                 break
     return path.resolve()
+
+
+def verify_recorded_input(value, expected, root=ROOT):
+    """数据指纹必须相同；准备代码/配置只接受迁移表明确登记的路径更新。"""
+    from .contracts import IdentityError
+    from .data import fingerprint
+
+    root = Path(root).resolve()
+    path = resolve_data_path(value, root)
+    actual = fingerprint(path)
+    if actual == expected:
+        return 'unchanged'
+    # 历史manifest不回写；此例外绝不适用于正文、标签、索引或模型。
+    relative = path.relative_to(root)
+    ledger = root / 'artifacts/data/layout.json'
+    if (relative.parts[0] in {'src', 'scripts', 'experiments', 'configs'}
+            and path.suffix in {'.py', '.toml', '.sh'} and ledger.exists()):
+        saved = json.loads(ledger.read_text(encoding='utf-8'))
+        changes = [saved.get('path_reader_changes', {}),
+                   saved.get('directory_alias_cleanup', {}).get('path_reader_changes', {})]
+        edges = [entry[str(relative)] for entry in changes if str(relative) in entry]
+        reached = {expected['sha256']}
+        for _ in edges:
+            reached.update(e['after_sha256'] for e in edges if e['before_sha256'] in reached)
+        if actual['sha256'] in reached:
+            return 'recorded_path_update'
+    raise IdentityError('原始输入或未登记的准备文件改变：' + str(value))

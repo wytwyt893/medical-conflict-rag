@@ -1,0 +1,15 @@
+# 只替换Retriever；不训练、不跑81题正式全量。逐卡配置由共用队列登记。
+dataset = "healthcontradict"
+reference_config = "experiments/03_benchmark/healthcontradict/smoke_48k.toml"
+source_run = "artifacts/runs/03_benchmark/healthcontradict/v2_full_A_20261108_02"
+bundle = "artifacts/data/exports/partner_rag/healthcontradict/v1"
+collection = "smk_healthcontradict_full_v1_test"
+approval_file = "artifacts/data/exports/partner_rag/healthcontradict/v1/suite_approval_20261115_01.json"
+import_log = "artifacts/runs/03_benchmark/healthcontradict/partner_suite_20261115_01/import/raw_responses.jsonl"
+cpu_retrieval_reference = "artifacts/runs/03_benchmark/healthcontradict/partner_suite_20261115_01/cpu_retrieval/retrieval_results.jsonl"
+groups = ["single", "dual", "long", "batch"]
+timing_questions = 10
+replay_questions = 8
+longest_per_role = 2
+# 2026-11-15用户取消batch8；已保存的历史OOM记录不改。
+batch_sizes = [1, 2, 4]

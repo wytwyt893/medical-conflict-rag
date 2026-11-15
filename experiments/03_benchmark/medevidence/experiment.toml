@@ -5,8 +5,8 @@ title = "MedEvidence：多研究综合问答数据准备"
 purpose = "284题/329篇研究全库盲检索；隐藏答案及相关文献名单；全文主视图、摘要候选保留，准备独立CPU输入版本。"
 results = "artifacts/runs/03_benchmark/medevidence"
 entrypoints = ["experiments/03_benchmark/medevidence/prepare.py"]
-shared_entrypoints = ["experiments/03_benchmark/common/prepare_text_evidence.py", "experiments/03_benchmark/common/classification_qa.py", "experiments/03_benchmark/common/run_classification.py", "experiments/03_benchmark/common/run_dual_classification.py"]
-configs = ["experiments/03_benchmark/medevidence/evaluation.toml", "experiments/03_benchmark/medevidence/smoke.toml", "experiments/03_benchmark/medevidence/dual_smoke.toml", "experiments/03_benchmark/medevidence/full.toml"]
+shared_entrypoints = ["experiments/03_benchmark/common/prepare_partner.py", "experiments/03_benchmark/common/prepare_text_evidence.py", "experiments/03_benchmark/common/classification_qa.py", "experiments/03_benchmark/common/run_classification.py", "experiments/03_benchmark/common/run_dual_classification.py", "experiments/03_benchmark/common/partner_suite.py"]
+configs = ["experiments/03_benchmark/medevidence/partner_full.toml", "experiments/03_benchmark/medevidence/partner_smoke.toml", "experiments/03_benchmark/medevidence/evaluation.toml", "experiments/03_benchmark/medevidence/smoke.toml", "experiments/03_benchmark/medevidence/dual_smoke.toml", "experiments/03_benchmark/medevidence/full.toml"]
 depends_on = ["03_benchmark/common", "03_benchmark/tempomed"]
 cleanup_notes = "复用现有句界切块函数；原始与派生数据位于artifacts/data，不重新发布原研究。"
 

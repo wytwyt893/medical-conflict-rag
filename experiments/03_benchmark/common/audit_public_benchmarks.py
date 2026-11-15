@@ -33,6 +33,7 @@ def raw(name):
 
 
 def sha(path):
+    path = resolve_data_path(path, ROOT)
     h = hashlib.sha256()
     with path.open('rb') as f:
         for chunk in iter(lambda: f.read(1024 * 1024), b''):
@@ -41,12 +42,14 @@ def sha(path):
 
 
 def jsonl(path):
+    path = resolve_data_path(path, ROOT)
     # str.splitlines also splits literal U+2028/U+0085 inside valid JSON strings.
     with path.open(encoding='utf-8') as f:
         return [json.loads(line) for line in f if line.strip()]
 
 
 def csv_rows(path):
+    path = resolve_data_path(path, ROOT)
     csv.field_size_limit(sys.maxsize)
     with path.open(encoding='utf-8', newline='') as f:
         return list(csv.DictReader(f))
@@ -145,7 +148,7 @@ def medkit():
         groups[tuple(r[k] for k in KEYS)].append((i, r))
     conflicting = {k: vs for k, vs in groups.items() if len({r['answer'] for _,r in vs}) > 1}
     assert all(r['conflicting_edit'] == (tuple(r[k] for k in KEYS) in conflicting) for r in rows)
-    refs = csv_rows(ROOT / 'artifacts/data/raw/medkit_sources/b520969b368974fb0496a7c592058b5c3386160d/data_construction/raw_hemonc/ref.table.csv')
+    refs = csv_rows(ROOT / 'artifacts/data/raw/暂时不用/medkit/sources/b520969b368974fb0496a7c592058b5c3386160d/data_construction/raw_hemonc/ref.table.csv')
     pmid_dates = defaultdict(set)
     for r in refs:
         if re.fullmatch(r'\d+', r['pmid']) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', r['pub.date']):

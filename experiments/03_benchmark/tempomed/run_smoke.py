@@ -195,12 +195,17 @@ def source_paths(cfg_path):
     return list(dict.fromkeys([*paths, reference]))
 
 
+def config_value(cfg, key):
+    # 旧记录与新配置可用不同入口表达同一份数据，其他实验参数仍严格比较。
+    return task.local(cfg[key]) if key in {'prepared_data', 'source_catalog'} else cfg[key]
+
+
 def check_baseline_config(cfg):
     if 'baseline_version' in cfg:
         return check_frozen_config(cfg)
     frozen = tomllib.loads((Path(__file__).resolve().parent / 'smoke.toml').read_text())
     keys = ('prepared_data', 'index_output', 'device', 'compute_dtype', 'retrieval', 'loop', 'generation')
-    if (cfg['purpose'] != 'benchmark_baseline' or any(cfg[k] != frozen[k] for k in keys) or cfg['physical_gpus'] != [0, 1]
+    if (cfg['purpose'] != 'benchmark_baseline' or any(config_value(cfg, k) != config_value(frozen, k) for k in keys) or cfg['physical_gpus'] != [0, 1]
             or cfg['generation_batch_size'] != 1 or cfg['reuse_index'] is not True
             or cfg['runtime']['training'] or cfg['runtime']['automatic_retry']):
         raise ValueError('当前只准备双卡分题、每卡batch1、原Baseline参数；不能训练或重试')
@@ -210,7 +215,7 @@ def check_frozen_config(cfg):
     reference = tomllib.loads(Path(__file__).with_name('gap_extraction_32k.toml').read_text())
     fields = ('prepared_data', 'index_output', 'device', 'compute_dtype', 'retrieval', 'generation')
     if (cfg.get('baseline_version') != 'bge_frozen_v2' or cfg['purpose'] != 'benchmark_baseline'
-            or any(cfg[k] != reference[k] for k in fields)
+            or any(config_value(cfg, k) != config_value(reference, k) for k in fields)
             or cfg['loop'] != {**reference['loop'], 'query_mode': 'full_gap_v1'}
             or cfg.get('setr_gap_mode') != 'full_gap_v1'
             or cfg.get('extractor_gap_mode') != 'full_gap_v1'
@@ -221,7 +226,7 @@ def check_frozen_config(cfg):
             or cfg['reuse_index'] is not True or cfg.get('resume_from')
             or cfg['runtime']['training'] or cfg['runtime']['automatic_retry']):
         raise ValueError('冻结版固定721道shuffle_1、双卡batch1、第四组完整Gap和32K预算；来源模式需明确')
-    if cfg.get('source_catalog') != 'artifacts/data/derived/tempomed_preparation_candidate_v2':
+    if task.local(cfg.get('source_catalog', '')) != ROOT / 'artifacts/data/derived/tempomed/preparation_v2':
         raise ValueError('来源只能来自已检查的BioC登记表')
 
 
@@ -262,7 +267,7 @@ def check_gap_comparison_config(cfg):
     """固定前10原题，两组只改变Gap→Query；长度、Prompt和候选预算不变。"""
     frozen = tomllib.loads((Path(__file__).resolve().parent / 'smoke.toml').read_text())
     same = ('prepared_data', 'index_output', 'device', 'compute_dtype', 'retrieval', 'loop', 'generation')
-    if (cfg['purpose'] != 'gap_query_comparison' or any(cfg[k] != frozen[k] for k in same)
+    if (cfg['purpose'] != 'gap_query_comparison' or any(config_value(cfg, k) != config_value(frozen, k) for k in same)
             or cfg['question_count'] != 10 or type(cfg['question_count']) is not int
             or cfg['physical_gpu'] != 0 or cfg['variants'] != ['original']
             or cfg['query_modes'] != list(GAP_QUERY_MODES) or cfg['generation_batch_size'] != 1
@@ -489,7 +494,7 @@ def resume_predictions(cfg, questions):
         raise IdentityError('只能从同一题单的已停止失败批次续接')
     fields = ('purpose', 'prepared_data', 'index_output', 'question_count', 'variants', 'physical_gpus',
               'generation_batch_size', 'reuse_index', 'device', 'compute_dtype', 'retrieval', 'loop', 'generation')
-    if any(old['config'][k] != cfg[k] for k in fields):
+    if any(config_value(old['config'], k) != config_value(cfg, k) for k in fields):
         raise IdentityError('续接不能更换Baseline设置或题单')
     local = tomllib.loads((ROOT / 'configs/local.toml').read_text())
     if any(local['models'][k] != value for k, value in old['models'].items()):
