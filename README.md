@@ -2,9 +2,9 @@
 
 当前任务以[唯一队列](docs/plan.md)为准；正式Benchmark结果集中在[Benchmark实验记录](docs/benchmark实验记录/README.md)，下列带日期内容保留此前工程过程。
 
-2026-11-09：三套BGE Baseline全量均已完成。TempoMed r2为75.73%，HealthContradict r1为70.37%（57/81），MedEvidence r1为48.59%（138/284）；独立复算及中间记录检查通过，正式记录见上方索引，本批GPU批准清空。下一由Windows经VPN测试合作方单轮检索；Smoke下载包`artifacts/data/exports/partner_rag/tempomed/v2/tempomed_windows_smoke.zip`，仅20块/5题及运行脚本，尚未实际上传。四个TempoMed raw旧软链接已在全量结束后清理，真实数据保留。
+2026-11-09：三套BGE Baseline全量均已完成。TempoMed r2为75.73%，HealthContradict r1为70.37%（57/81），MedEvidence r1为48.59%（138/284）；独立复算及中间记录检查通过，正式记录见上方索引，本批GPU批准清空。合作方Windows Smoke回传已验收，下一确认Full上传条件和单轮对照设置；未上传Full或运行新GPU任务。四个TempoMed raw旧软链接已在全量结束后清理，真实数据保留。
 
-合作方当前使用[Windows v2适配说明](experiments/03_benchmark/tempomed/partner_rag/README.md)：复用已有文段，六字段、char_ranges=[]，XML节点位置完整留Linux；Smoke20块/5题、Full35906块/721题，本地检查通过。完整包上传暂锁住，许可和空数组行为待确认；尚未请求服务或新增GPU任务。复制`artifacts/data/exports/partner_rag/tempomed/v2/windows/`到电脑，v1仅留作旧草稿。
+合作方当前使用[Windows v2适配说明](experiments/03_benchmark/tempomed/partner_rag/README.md)：用户已完成20块/5题真实Smoke，Linux回传检查通过，100条候选准确恢复原来源/位置，5题Query与BGE首轮一致。SetR格式及CPU输入长度通过，未加载模型或用GPU；`char_ranges=[]`在radius0下可用。Full35906块/721题仍锁住上传，304篇许可/用途及服务版本/容量待确认，窗口扩展未测；v1仅留作旧草稿。
 
 2026-11-08数据整理：`artifacts/data/raw/`和`derived/`按TempoMed、MedEvidence、HealthContradict归类，其余集中在`暂时不用/`；按用户最新指令保留ConflictMedQA，不删除。699个文件内容不变，当前数据旧入口保留相对链接，迁移表在`artifacts/data/layout.json`。合作方[Windows离线适配](experiments/03_benchmark/tempomed/partner_rag/README.md)已准备：Smoke20块/5题、完整35906块/721题；只检查格式，未联网或新增GPU任务。上传字段表和范围待用户确认。
 

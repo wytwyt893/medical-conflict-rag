@@ -1,5 +1,13 @@
 # Medical Conflict RAG：新会话交接
 
+### 2026-11-09 合作方Windows真实Smoke回传已验收（仅CPU）
+
+用户把raw_responses.jsonl及retrieval_results.jsonl放在`artifacts/data/exports/partner_rag/tempomed/v2/smoke_results/`。13条原始HTTP记录包含新集合404探测、一次导入、任务轮询和5次成功检索；集合smk_tempomed_v2_20261109_131956_test，20条全部新增/0跳过，服务记建库14.85秒。5题idx0/182/365/547/730各20候选，100条原chunk_id、正文、分数、文章ID、章节、排序均与原始result/debug及本地文段对应；无按下标猜配、遗漏或重排。source/source_name/cite_id为空，但metadata.document_id/section_path可用；char_ranges返回字符串[]，radius0下入库/检索通过，不能扩展为窗口>0已通过。每题返回全20块，仅为接口成功，不代表检索准确率或冲突识别能力。
+
+Query含A—E，5题与r2真实首轮Query逐字一致，Full721题也保持冻结shuffle_1可见题面；不传Correct/Explanation/题目PMID名单。现有partner_rag/export.py --restore已足够，无需改原Pipeline；恢复`artifacts/runs/03_benchmark/tempomed/partner_smoke_20261109_01/setr_inputs.jsonl`，5题100候选保留原source/structure_refs及770个位置片段，消息构造通过，CPU只读本地tokenizer为5801/5725/5769/5655/5901 token，均小于SetR16384预算。未加载权重、请求网络、用GPU或启动多轮。回传原件及历史包均未改。
+
+Full本地35906块/557篇/721题约90.34MB，格式检查通过，但实际上传仍锁住。许可标记251篇CC BY、2篇CC0；304篇待确认（142 CC BY-NC、72 CC BY-NC-ND、47 CC BY-NC-SA、43 NO-CC CODE），不能以可下载代替传给合作方处理/存储的授权。服务实际embedding revision、建库/查询配置、容量与超时也尚未由响应确认，下一向用户/合作方确认，不能擅自开放Full。原数据7题显式年份差异、表格/长句上下文等复查提示保留；有发表年不等于指南/生效年，版本关系未知不补造。正式单轮需与BGE单轮保持Query/语料/候选及下游预算，不能用与四轮r2的差值声称纯检索器增益。详细操作现状见partner_rag/README.md；没有新增结果总结JSON或单独MD报告。
+
 ### 2026-11-09 三套Baseline已完成；下一由Windows测试合作方
 
 Health→Med的_02队列于11-08 23:59正常结束。Health57/81、ACC70.37%（15有效错答/9无效）；Med138/284、48.59%（140有效错答/6无效）。Health合并_01的52题和_02新增29题，不是重跑81题；Med全284题新算。独立评分、365题覆盖、834轮候选、最终原文位置/引用及数据/索引/源码归档检查通过，原始记录不改。Health的5题输入超长/3题提取输出耗尽/1题重复编号，Med3题输入超长/2题未知Gap类别/1题SetR格式，均保留分母。各自r1文档及索引在`docs/benchmark实验记录/`；TempoMed仍为r2的75.73%，本次没重跑。`healthcontradict/resume.toml`与`medevidence/full.toml`本批批准已清空；不新增GPU、不继续逐题优化。
