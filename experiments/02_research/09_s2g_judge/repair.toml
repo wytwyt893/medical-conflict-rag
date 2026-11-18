@@ -1,0 +1,40 @@
+purpose = "partner_lora_failed_questions_qa_repair"
+source_config = "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/full.toml"
+source_attempts = ["artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02", "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_03", "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01"]
+repair_profile = "experiments/03_benchmark/common/partner_generation_repair.toml"
+planned_run = "artifacts/runs/02_research/09_s2g_judge/partner_repair_20261118_03"
+failed_call_count = 32
+qa_question_count = 32
+max_retrieve_requests = 128
+max_generation_calls = 416
+physical_gpus = [0, 1]
+generation_batch_size = 1
+compute_dtype = "bfloat16"
+judge_input_profile = "official_text_sources_v1"
+base_url_env = "PARTNER_RAG_BASE_URL"
+expected_base_url = "http://127.0.0.1:18191"
+
+[expected_invalid]
+tempomed = 13
+healthcontradict = 14
+medevidence = 5
+
+[expected_qa]
+tempomed = 13
+healthcontradict = 14
+medevidence = 5
+
+[judge_budget]
+input_limit = 73728
+context_limit = 77824
+max_new_tokens = 2048
+
+[runtime]
+gpu_execution_approved = true
+api_execution_approved = true
+approved_run = "artifacts/runs/02_research/09_s2g_judge/partner_repair_20261118_03"
+approved_config = "experiments/02_research/09_s2g_judge/repair.toml"
+user_instruction = "2026-11-18用户明确“批准32题全部完整问答补跑”。仅原TempoMed13/Health14/Med5无效题全部从第1轮完整QA，不作单模块GPU重放；GPU0/1任意一张严格空闲A10080GB、batch1/BF16/SDPA/greedy，原模型/epoch3独立LoRA/4轮Top20不变，修复预算按本配置，SetR仅生成部分惩罚1.05。最多128次retrieve/416次生成尝试；普通异常保留继续，新OOM/连接/身份/I/O关键错误停止不自动重启。不训练、不上传、不追加BGE或全量、不提交。 续跑依据：用户明确“已恢复，批准同范围32题续跑”；Windows健康检查已成功，2026-11-18 11:32:00北京时间Linux单次healthz HTTP200、ready=true、0.158秒，按原32题配置在新03目录执行，保留02失败。"
+training = false
+automatic_retry = false
+authorization_scope = "per_run_explicit_approval_required"

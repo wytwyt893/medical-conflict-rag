@@ -1,0 +1,59 @@
+# 独立工程修复：先重放40次失败模块输入，不是40题完整QA，也不计算新ACC。
+purpose = "partner_failed_call_engineering_repair"
+profile = "strict_output_v1"
+request_count = 40
+generation_batch_size = 1
+compute_dtype = "bfloat16"
+physical_gpus = [0, 1] # 获批后任选一张严格空卡；不同时占用两卡。
+setr_repetition_penalty = 1.05
+repetition_scope = "generated_tokens_only"
+network_requests = 0
+planned_run = "artifacts/runs/03_benchmark/common/partner_repair_calls_20261116_01"
+
+[runtime]
+gpu_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+training = false
+automatic_retry = false
+
+[budgets.setr]
+input_limit = 32768
+context_limit = 40960
+max_new_tokens = 8192
+
+[budgets.extractor]
+input_limit = 65536
+context_limit = 69632
+max_new_tokens = 2048
+
+[budgets.judge]
+input_limit = 65536
+context_limit = 69632
+max_new_tokens = 2048
+
+[budgets.reasoner]
+input_limit = 32768
+context_limit = 36864
+max_new_tokens = 2048
+
+[health_reasoner]
+input_limit = 49152
+context_limit = 53248
+max_new_tokens = 2048
+
+[sources.tempomed]
+final = "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full"
+attempts = ["artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full", "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full", "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full"]
+expected_invalid = 22
+
+[sources.healthcontradict]
+final = "artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01"
+attempts = ["artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01"]
+expected_invalid = 11
+
+[sources.medevidence]
+final = "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01"
+attempts = ["artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01"]
+expected_invalid = 7

@@ -3,10 +3,13 @@
 [paths]
 artifacts = "artifacts"
 third_party = "third_party"
+# Optional read-only workspace delivering the independently trained Qwen Judge.
+s2g_finetune = ""
 
 [models]
 bge_m3 = ""
 qwen3_4b_instruct_2507 = ""
+s2g_qwen_judge_adapter_epoch3 = ""
 qwen3_embedding_4b = "/data/setr_repro/models/Qwen3-Embedding-4B"
 setr_round2_epoch1 = "/data/setr_repro/outputs/medical_setr/checkpoints/e1_medical_replay_70_30/checkpoint-287"
 setr_round3_epoch1 = "/data/setr_repro/outputs/medical_setr/checkpoints/round3_zh_e1_parent_ep1_v1/checkpoint-602"

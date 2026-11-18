@@ -1,0 +1,15 @@
+purpose = "partner_lora_full_after_smoke"
+source_workflow = "artifacts/runs/02_research/09_s2g_judge/workflow_20261117_01"
+planned_run = "artifacts/runs/02_research/09_s2g_judge/auto_partner_full_20261117_01"
+dataset_order = ["tempomed", "healthcontradict", "medevidence"]
+full_cards = 2
+qa_batch_supported = [1]
+module_batch_candidates = [1, 2, 4]
+poll_seconds = 30
+stop_after_medevidence = true
+gpu_execution_approved = true
+api_execution_approved = true
+training = false
+new_upload = false
+automatic_retry = false
+user_instruction = "2026-11-17用户先明确等batch结束后直接从TempoMed全量跑到MedEvidence，中间不需批准；随后明确：那就做双卡*每卡batch1的完整问答 三个benchmark。仅合作方Retriever＋epoch3 LoRA Judge，GPU0/1两张A100 80GB，各自QA batch1，顺序TempoMed721→HealthContradict81→MedEvidence284，共1086题、最多4344次retrieve/14118条生成尝试。原模型/预算/4轮Top20不变，BF16/SDPA/greedy；等原Smoke正常结束及双卡严格归零两次确认后自动执行。不上传、不训练、不测batch8；关键错误停止，不自动重试。30秒监测在Smoke结束退出。本批夜间队列在MedEvidence全量结束后停止，BGE另留后续。"

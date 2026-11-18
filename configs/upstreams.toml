@@ -27,6 +27,8 @@ notes = "Original 11-file MCP snapshot retained. Separate fixed-commit sparse ch
 [repositories.tree_backend]
 url = ""
 revision = ""
-status = "awaiting_verified_official_repository"
+status = "fixed_chunk_adaptation_preparation"
 license_status = "pending_audit"
-notes = "User confirmed independent reproduction is needed. ACL 2025 Findings paper identity and Algorithm 1 rechecked 2026-11-05; no official author repository verified in paper/ACL/GitHub title search. Repository used by the team remains missing. Unrelated same-name GitHub projects are not substituted. Experimental provenance adapter is not an official TreeRAG implementation."
+paper = "https://aclanthology.org/2025.findings-acl.20.pdf"
+reproduction_directory = "experiments/02_research/07_treerag_reproduction"
+notes = "2026-11-16 user selects fixed existing chunks first, then a separate paper Tree-Chunking reproduction. Paper Sections 3.1/3.2, Algorithm 1, Figures 9/10 and model settings rechecked; author source remains unverified, not declared unavailable. No unrelated same-name repository substituted. Existing supplied-index fixture is not complete TreeRAG. Preparation directory has read-only CPU checks; construction/intent LLM, reranker and expansion budgets remain pending, no model/API execution. Fixed-chunk adaptation must be named separately from original-paper reproduction."

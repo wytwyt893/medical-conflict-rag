@@ -1,0 +1,71 @@
+schema_version = 1
+id = "03_benchmark/evidence_audit_v1"
+stage = "2.3.2"
+title = "三组冻结Baseline的分层证据检索与覆盖评估"
+purpose = "Frozen G1/G2/G3 evidence retrieval and coverage evaluation; CPU only"
+entry = "experiments/03_benchmark/evidence_audit_v1/run.py"
+results = "artifacts/runs/03_benchmark/evidence_audit_v1"
+planned_run = "artifacts/runs/03_benchmark/evidence_audit_v1/freeze_20261118_02"
+report = "reports/evidence_metrics_audit_v1.md"
+entrypoints = ["experiments/03_benchmark/evidence_audit_v1/run.py", "experiments/03_benchmark/evidence_audit_v1/paired_diagnosis.py"]
+shared_entrypoints = ["experiments/03_benchmark/common/classification_qa.py"]
+configs = ["experiments/03_benchmark/evidence_audit_v1/experiment.toml"]
+depends_on = ["03_benchmark/tempomed", "03_benchmark/healthcontradict", "03_benchmark/medevidence", "02_research/09_s2g_judge"]
+used_by = ["future Claim Builder", "future Conflict Analyzer", "future Evidence State"]
+gpu = false
+api = false
+training = false
+seed = 20261118
+sample_per_benchmark = 24
+
+[data]
+tempomed = "artifacts/data/derived/tempomed/mcq_v1"
+healthcontradict = "artifacts/data/derived/healthcontradict/retrieved_v1"
+medevidence = "artifacts/data/derived/medevidence/retrieved_v1"
+
+[G1.tempomed]
+roots = ["artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01"]
+final = "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl"
+expected = [546, 143, 23, 9]
+
+[G1.healthcontradict]
+roots = ["artifacts/runs/03_benchmark/healthcontradict/v2_full_A_20261108_01", "artifacts/runs/03_benchmark/healthcontradict/v2_full_A_20261108_02"]
+expected = [57, 15, 9, 0]
+
+[G1.medevidence]
+roots = ["artifacts/runs/03_benchmark/medevidence/v2_full_A_20261108_02"]
+expected = [138, 140, 6, 0]
+
+[G2.tempomed]
+roots = ["artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full", "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full", "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full"]
+final = "artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/predictions.jsonl"
+qa_repair = "artifacts/runs/03_benchmark/tempomed/partner_repair_qa_20261116_01"
+answer_repair = "artifacts/runs/03_benchmark/tempomed/partner_repair_calls_20261116_01/model_calls.jsonl"
+expected = [574, 140, 3, 4]
+
+[G2.healthcontradict]
+roots = ["artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01"]
+final = "artifacts/runs/03_benchmark/healthcontradict/partner_full_A_20261115_01/predictions.jsonl"
+qa_repair = "artifacts/runs/03_benchmark/healthcontradict/partner_repair_qa_20261116_01"
+answer_repair = "artifacts/runs/03_benchmark/healthcontradict/partner_repair_calls_20261116_01/model_calls.jsonl"
+expected = [68, 10, 3, 0]
+
+[G2.medevidence]
+roots = ["artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01"]
+final = "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/predictions.jsonl"
+qa_repair = "artifacts/runs/03_benchmark/medevidence/partner_repair_qa_20261116_01"
+answer_repair = "artifacts/runs/03_benchmark/medevidence/partner_repair_calls_20261116_01/model_calls.jsonl"
+expected = [142, 141, 1, 0]
+
+[G3]
+root = "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01"
+attempts = ["artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02", "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_03", "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01"]
+repair = "artifacts/runs/02_research/09_s2g_judge/partner_repair_20261118_03"
+adapter = "/data/wyt/S2G-finetune/checkpoint/qwen_full_gpu1_20261116/adapter"
+
+[G3.tempomed]
+expected = [569, 145, 2, 5]
+[G3.healthcontradict]
+expected = [64, 12, 5, 0]
+[G3.medevidence]
+expected = [136, 148, 0, 0]

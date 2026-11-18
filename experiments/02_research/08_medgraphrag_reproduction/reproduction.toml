@@ -1,0 +1,44 @@
+# 只供CPU检查的准备清单，不执行官方run.py或清库入口。
+schema_version = 1
+backend = "medgraphrag_pinned_source"
+status = "cpu_preparation_only"
+paper = "https://arxiv.org/abs/2408.04187"
+upstream_registry = "configs/upstreams.toml"
+upstream_key = "medgraphrag"
+upstream_revision = "d8040c7485ffbc74ef3cce07492beabb68ae150b"
+planned_environment = "artifacts/envs/medgraphrag"
+planned_indexes = "artifacts/indexes/medgraphrag"
+steps = ["独立环境与数据库", "建图时保留原文Chunk ID", "检索图节点并恢复原文", "至多20个原文候选接SetR"]
+
+[paper_reference]
+environment_file = "third_party/Medical-Graph-RAG-checkout/medgraphrag_gpu.yml"
+construction_llm_in_code = "gpt-4-1106-preview"
+embedding_in_code = "text-embedding-3-small"
+extra_resources = ["MedC-K文献与书籍", "UMLS"]
+note = "仅记录固定源码/README设置；不自动调用、下载或把额外资料加入Benchmark。"
+
+[pending_decisions]
+construction_llm = ""
+embedding = ""
+database_uri = ""
+database_name = ""
+reproduction_scope = "先区分官方三层资源复现与同Benchmark语料适配，再确定实际建库方案。"
+source_mapping = "seq_ret返回gid，ret_context/link_context返回关系描述；须在建图时保存原文映射，不能事后猜配。"
+
+[comparison]
+baseline_tempomed = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+baseline_healthcontradict = "experiments/03_benchmark/healthcontradict/full.toml"
+baseline_medevidence = "experiments/03_benchmark/medevidence/full.toml"
+judge = "frozen_prompt_only"
+loop_strategy = "A"
+max_turns = 4
+setr_candidate_limit = 20
+canonical_original_text_required = true
+keep_source_version_identity = true
+generated_text_is_original_evidence = false
+
+[execution]
+gpu_execution_approved = false
+api_execution_approved = false
+database_writes_approved = false
+training = false

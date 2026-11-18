@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/07_treerag_reproduction"
+stage = "2.1.15"
+title = "TreeRAG固定文段适配与论文复现准备"
+purpose = "用户确定先固定既有Chunk，再补论文分块；细节集中docs/plan.md 2.1.15。先恢复章节并定义LLM分组、标题编码、意图/双向遍历、重排与原文契约；小样本和重排对照待批准。当前只有CPU准备检查，不是可运行的TreeRAG。"
+results = "artifacts/runs/02_research/07_treerag_reproduction"
+entrypoints = ["experiments/02_research/07_treerag_reproduction/prepare.py"]
+configs = ["experiments/02_research/07_treerag_reproduction/reproduction.toml"]
+shared_entrypoints = ["experiments/02_research/06_conflict_provenance/retriever_preflight.py"]
+depends_on = ["02_research/05_treerag_interface", "02_research/06_conflict_provenance"]
+cleanup_notes = "旧遍历草案不搬动；新索引与运行记录独立保存，不能随脚本删除原始数据或冻结Baseline。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

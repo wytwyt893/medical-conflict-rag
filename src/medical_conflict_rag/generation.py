@@ -45,6 +45,10 @@ class TransformersChatBackend:
     model_weights_loaded = True
     gpu_used = True
 
+    def generation_options(self, role: str, input_tokens: int) -> tuple[dict, dict]:
+        """Independent variants may opt in; baseline kwargs and records stay unchanged."""
+        return {}, {}
+
     @classmethod
     def from_local(cls, directory: Path, *, asset_id: str, model_type: str, device: str,
                    compute_dtype: str, call_sink: Callable[[dict], None]) -> TransformersChatBackend:
@@ -101,13 +105,16 @@ class TransformersChatBackend:
                 stop_ids.add(self.tokenizer.convert_tokens_to_ids("<|eot_id|>"))
             if not stop_ids:
                 raise IdentityError("No valid EOS token identity")
+            extra_kwargs, option_record = self.generation_options(role, count)
+            if option_record:
+                record["generation_options"] = option_record
             inputs = {key: value.to(self.device) for key, value in inputs.items()}
             with self.torch.inference_mode():
                 generated = self.model.generate(**inputs, do_sample=False,
                     max_new_tokens=config.max_new_tokens, eos_token_id=sorted(stop_ids),
                     pad_token_id=(self.tokenizer.pad_token_id if self.tokenizer.pad_token_id is not None
                                   else self.tokenizer.eos_token_id),
-                    temperature=None, top_p=None, top_k=None, use_cache=True)
+                    temperature=None, top_p=None, top_k=None, use_cache=True, **extra_kwargs)
             token_ids = generated[0, count:].tolist()
             raw = RawOutput(self.tokenizer.decode(token_ids, skip_special_tokens=True),
                             "stop" if token_ids and token_ids[-1] in stop_ids else "length")

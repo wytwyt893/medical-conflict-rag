@@ -1,0 +1,194 @@
+{
+  "type": "object",
+  "properties": {
+    "claim_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "document_id": {
+          "type": "string"
+        },
+        "chunk_id": {
+          "type": "string"
+        },
+        "quote": {
+          "type": "string"
+        },
+        "span": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2
+        }
+      },
+      "required": [
+        "document_id",
+        "chunk_id",
+        "quote",
+        "span"
+      ],
+      "additionalProperties": false
+    },
+    "supports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "chunk_id": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "span": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 2
+          }
+        },
+        "required": [
+          "document_id",
+          "chunk_id",
+          "quote",
+          "span"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "claim_kind": {
+      "enum": [
+        "trial_result",
+        "guideline_recommendation",
+        "systematic_review_conclusion",
+        "other",
+        "unknown"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "population": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intervention": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "comparator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outcome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dosage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "disease_stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "follow_up": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "guideline_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "population",
+        "intervention",
+        "comparator",
+        "outcome",
+        "dosage",
+        "disease_stage",
+        "follow_up",
+        "guideline_version"
+      ],
+      "additionalProperties": false
+    },
+    "finding": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "enum": [
+            "higher",
+            "lower",
+            "no_significant_difference",
+            "uncertain_effect",
+            "insufficient_evidence",
+            "not_reported",
+            "unknown"
+          ]
+        },
+        "statistical_status": {
+          "type": "string"
+        },
+        "direction_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "statistical_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "direction",
+        "statistical_status",
+        "direction_evidence",
+        "statistical_evidence"
+      ],
+      "additionalProperties": false
+    },
+    "human_verified": {
+      "const": false
+    },
+    "provenance_verified": {
+      "const": true
+    }
+  },
+  "required": [
+    "claim_id",
+    "source",
+    "supports",
+    "claim_kind",
+    "context",
+    "finding",
+    "human_verified",
+    "provenance_verified"
+  ]
+}

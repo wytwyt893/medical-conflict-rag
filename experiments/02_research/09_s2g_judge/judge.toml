@@ -1,0 +1,43 @@
+schema_version = 1
+status = "cpu_preparation_only_protocol_pending_review"
+base_model_key = "qwen3_4b_instruct_2507"
+adapter_model_key = "s2g_qwen_judge_adapter_epoch3"
+workspace_path_key = "s2g_finetune"
+official_script = "third_party/S2G-RAG-checkout/training/train_s2g_judge_lora.py"
+official_system_sha256 = "5747dc537047d5f066c20013a1be80d2ca0d1f023a837dbd28f8da57efca1377"
+adapter_config_sha256 = "c1fef387f22ca31874529443a06407604b680d9546d16c273acf1bc3bd522556"
+adapter_weights_sha256 = "313ca56b9e20937ad6f97149ef748258f8ec42adc196221bc3d34435618d1588"
+development_batch = "experiment/judge_greedy_20261116"
+training_length = 2048
+checkpoint_selection = "final_epoch3_not_selected_best"
+profiles = ["pipeline_json", "official_text_sources_v1"]
+proposed_arms = ["base_pipeline_json_reference", "base_official_text_sources", "lora_official_text_sources"]
+formal_benchmark_supervision_allowed = false
+
+[length_profiles.training_ceiling]
+input_limit = 1536
+context_limit = 2048
+max_new_tokens = 512
+
+[length_profiles.pipeline_32k]
+input_limit = 32768
+context_limit = 36864
+max_new_tokens = 1024
+
+[length_profiles.health_48k]
+input_limit = 49152
+context_limit = 53248
+max_new_tokens = 1024
+
+[length_profiles.repair_64k]
+input_limit = 65536
+context_limit = 69632
+max_new_tokens = 2048
+
+[runtime]
+gpu_execution_approved = false
+approved_run = ""
+approved_config = ""
+api_execution_approved = false
+training = false
+automatic_retry = false

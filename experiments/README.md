@@ -1,6 +1,10 @@
 # 实验目录导航
 
-当前任务：**2.1.3.2.10，TempoMed同10题Smoke完成（8/10正确、7题轮数上限），来源/调用/重放检查通过；错题/Gap检查已完成，下一审核对照和全量准备，不自动用卡**。
+2026-11-18最新：[72题Silver与Evidence State](02_research/11_medical_evidence_state/README.md)已完成独立预标注/CPU回放，未改在线Pipeline；下一2.3.4人工复核。下方带日期状态保留历史，以[plan](../docs/plan.md)文首为准。
+
+2026-11-18最新：[Evidence Retrieval & Coverage v1](03_benchmark/evidence_audit_v1/README.md)完成CPU冻结、指标与72题标注准备；下一步人工筛查。下列带日期任务保留历史，当前队列看[plan](../docs/plan.md)。
+
+当前任务（2026-11-16）：**2.2.4.3.2，合作方＋微调Judge Smoke已挂tmux。** [09_s2g_judge](02_research/09_s2g_judge/README.md)按“合作方Smoke→人工选全量→合作方Full→BGE Smoke→人工选全量→BGE Full”运行；两个Full均未批准。每套Smoke含单/双卡、batch1/2/4与long；旧三套全量和32题补跑结果不改，不重跑开发集或训练。树／图准备保留，当前队列以[plan](../docs/plan.md)为准。
 `01_baseline`放工程基线，`02_research`放方法准备，`03_benchmark/<名称>`放各Benchmark的专用脚本/配置；`03_benchmark/common`放共用工具。模型、数据和结果放`artifacts/`。
 
 ## 当前主要看这些文件
@@ -40,6 +44,11 @@
 | 后续准备 | [02_research/04_medgraph_interface](02_research/04_medgraph_interface/experiment.toml) | MedGraph源码接口检查；未接入正式流程 |
 | 后续准备 | [02_research/05_treerag_interface](02_research/05_treerag_interface/experiment.toml) | TreeRAG遍历接口草案；不等于官方复现 |
 | 后续准备 | [02_research/06_conflict_provenance](02_research/06_conflict_provenance/experiment.toml) | 原文位置和冲突记录接口草案 |
+| **当前复现准备** | [02_research/07_treerag_reproduction](02_research/07_treerag_reproduction/experiment.toml) | 按TreeRAG论文自行复现，CPU检查和待定模型配置；完整后端未实现 |
+| **当前复现准备** | [02_research/08_medgraphrag_reproduction](02_research/08_medgraphrag_reproduction/experiment.toml) | 固定MedGraph源码、独立建库及原文返回接口准备；完整后端未运行 |
+| 历史运行 | [02_research/09_s2g_judge](02_research/09_s2g_judge/experiment.toml) | 最终epoch3独立Judge，全量及32题修复已完成冻结；剩7题停止追加 |
+| 分层评估 | [03_benchmark/evidence_audit_v1](03_benchmark/evidence_audit_v1/experiment.toml) | 三组冻结、来源代理指标、72题初始模板、G2/G3配对诊断与SetR排序接口 |
+| 当前交付 | [02_research/11_medical_evidence_state](02_research/11_medical_evidence_state/experiment.toml) | 72题Silver、Claim/关系/State、双模式历史回放与人工复核卡；已结束GPU，未在线启用 |
 
 ## 结果与清理记录
 

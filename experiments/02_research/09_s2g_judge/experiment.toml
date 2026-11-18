@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/09_s2g_judge"
+stage = "2.2"
+title = "独立Qwen S2G Judge接入与四板块评测"
+purpose = "最终epoch3独立LoRA；合作方三套全量完成。11-18用户要求32道无效题全部从第一轮完整QA，不再单独GPU重放失败模块；原结果不改，具体GPU/API批次另行确认。暂停新batch Smoke与树图执行，BGE/医疗二次微调等修复分析后决定。"
+results = "artifacts/runs/02_research/09_s2g_judge"
+entrypoints = ["experiments/02_research/09_s2g_judge/prepare.py", "experiments/02_research/09_s2g_judge/smoke.py", "experiments/02_research/09_s2g_judge/workflow.py", "experiments/02_research/09_s2g_judge/auto_full.py", "experiments/02_research/09_s2g_judge/repair.py"]
+shared_entrypoints = ["src/medical_conflict_rag/s2g_judge.py", "scripts/watch_experiment.py"]
+configs = ["experiments/02_research/09_s2g_judge/judge.toml", "experiments/02_research/09_s2g_judge/smoke.toml", "experiments/02_research/09_s2g_judge/workflow.toml", "experiments/02_research/09_s2g_judge/auto_full.toml", "experiments/02_research/09_s2g_judge/repair.toml"]
+depends_on = ["01_baseline/04_pipeline_qa", "03_benchmark/common"]
+cleanup_notes = "LoRA与训练数据只读留在S2G-finetune，不移动/合并底座；旧Baseline与API实验不改。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

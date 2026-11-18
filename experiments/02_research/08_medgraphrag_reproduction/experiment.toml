@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/08_medgraphrag_reproduction"
+stage = "2.1.13"
+title = "MedGraphRAG固定源码复现与适配"
+purpose = "准备独立环境、建图来源映射和Retriever输出；区分官方三层方案与同语料适配，当前仅CPU检查。"
+results = "artifacts/runs/02_research/08_medgraphrag_reproduction"
+entrypoints = ["experiments/02_research/08_medgraphrag_reproduction/prepare.py"]
+configs = ["experiments/02_research/08_medgraphrag_reproduction/reproduction.toml"]
+shared_entrypoints = ["experiments/02_research/06_conflict_provenance/retriever_preflight.py"]
+depends_on = ["02_research/04_medgraph_interface", "02_research/06_conflict_provenance"]
+cleanup_notes = "上游源码不直接改；只用独立数据库。旧接口、历史结果、原始语料和冻结Baseline保留。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

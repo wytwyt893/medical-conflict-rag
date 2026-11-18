@@ -1,0 +1,80 @@
+# 只供CPU检查的准备清单，不是建库或GPU实验批准。
+schema_version = 1
+backend = "treerag_fixed_chunk_adaptation"
+status = "cpu_preparation_only"
+paper = "https://aclanthology.org/2025.findings-acl.20.pdf"
+implementation_mode = "fixed_chunk_adaptation_then_paper_reimplementation"
+planned_environment = "artifacts/envs/treerag"
+planned_indexes = "artifacts/indexes/treerag"
+steps = ["固定已有Chunk并检查原文映射", "按文献建层级树并保存标题来源", "标题辅助编码到独立索引", "查询意图判断及双向遍历", "重排后至多20个原文块交给SetR"]
+
+[adaptation]
+chunking_protocol = "2026-11-16用户确定首版固定既有Chunk；以后再补独立论文分块版，不覆盖原数据。"
+original_chunk_ids_and_text_immutable = true
+separate_tree_per_source_document = true
+generated_titles_are_original_evidence = false
+
+[paper_reference]
+embedding = "BGE-M3"
+reranker = "bge-reranker-large"
+llm = "Qwen-max"
+note = "论文中的设置记录，不代表已经下载、配置或批准调用。"
+
+[pending_decisions]
+construction_llm = ""
+intent_llm = ""
+reranker = ""
+expanded_pool_policy = "扩展可能超过20块；具体重排和预算方案待确定，不静默截断。"
+
+# 以下只是待实现的接口与小样本建议，不是可运行索引或实验批准。
+[cpu_design]
+plan_document = "docs/plan.md"
+plan_section = "2.1.15"
+native_tree_is_only_structural_scaffold = true
+node_fields = ["node_id", "parent_id", "document_id", "kind", "title", "title_origin", "source_locator", "chunk_id", "order"]
+native_and_generated_titles_separate = true
+canonical_embedding_text_immutable = true
+augmented_text_field = "index_text"
+dynamic_traversal_in_candidate_identity = false
+intent_zero_expands = false
+leaf_expansion_scope = "immediate_parent_leaf_descendants"
+generated_group_node_can_be_final_evidence = false
+unknown_date_or_version_stays_unknown = true
+
+[pilot_proposal]
+approved = false
+selection_basis = "只按原语料每篇Chunk数10%/50%/90%分位，不读取问题、答案或关联PMID；真实样本及模型预算仍需确认。"
+document_ids = ["pubmed:21686296", "pubmed:37088423", "pubmed:33068941"]
+expected_chunk_counts = [16, 51, 119]
+whole_document_single_llm_call_assumed = false
+reranker_revision = ""
+generation_budget = "待检查分批输入和模型输出长度后确定"
+
+[retrieval_proposal]
+approved = false
+initial_top_k_proposal = 20
+final_top_k = 20
+intent_input = "current_retrieval_query"
+expansion_limit = "待小样本成本检查及用户确认，不静默裁剪"
+dedup_key = "candidate_id"
+comparison_groups = ["BGE_frozen_reference", "BGE_same_reranker", "prefix_same_reranker", "prefix_tree_same_reranker"]
+rerank_candidate_budget_matched = true
+scores_from_different_stages_added = false
+
+[comparison]
+baseline_tempomed = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+baseline_healthcontradict = "experiments/03_benchmark/healthcontradict/full.toml"
+baseline_medevidence = "experiments/03_benchmark/medevidence/full.toml"
+judge = "frozen_prompt_only"
+loop_strategy = "A"
+max_turns = 4
+setr_candidate_limit = 20
+canonical_original_text_required = true
+keep_source_version_identity = true
+generated_text_is_original_evidence = false
+
+[execution]
+gpu_execution_approved = false
+api_execution_approved = false
+database_writes_approved = false
+training = false

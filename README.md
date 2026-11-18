@@ -2,12 +2,14 @@
 
 当前任务以[唯一队列](docs/plan.md)为准；正式Benchmark结果集中在[Benchmark实验记录](docs/benchmark实验记录/README.md)，下列带日期内容保留此前工程过程。
 
+2026-11-18：三组Baseline冻结后的[72题医学证据检查](reports/72_questions_evidence_audit.md)与[Evidence State旁路](reports/evidence_state_v1.md)已完成：822条Claim候选、310条逐轮快照、72份复核卡，602项CPU测试通过。全部为待人工确认的Silver；历史QA成绩未改，未接入在线流程。入口见[独立研究目录](experiments/02_research/11_medical_evidence_state/README.md)。
+
 **2026-11-09科研路线v1.0：医学证据冲突、知识更新与多轮检索决策。** 当前BGE-M3→SetR→Qwen提取→S2G-style Judge→Qwen回答已运行；三套冻结成绩为TempoMed75.73%、HealthContradict70.37%、MedEvidence48.59%。它们是自建全库检索适配协议，原配置、输入、Trace及评分不追改，不宣称全部严格复现官方协议。
 
 | 顺序 | 下一步 | 边界 |
 |---|---|---|
 | P0／2.1 | 合作方完整RAG单轮检索，与同口径BGE比较 | Full许可、合作方存储/容量/模型配置/删除方式确认前不上传 |
-| P1／2.2 | 独立[S2G-finetune](/data/wyt/S2G-finetune/README.md)已建，官方通用监督与Qwen接口CPU准备完成 | train3000条／validation300条；医疗延后，训练环境与训练入口未就绪，未用GPU；只读复用Qwen |
+| P1／2.2 | [S2G Qwen Judge接入准备](experiments/02_research/09_s2g_judge/README.md)：独立epoch3 LoRA及greedy开发评测已交付 | 本项目只读检查及CPU适配完成；无医疗监督。先完成合作方对照，再单独申请Judge小批GPU与消融，不重复训练/开发集推理 |
 | P2／2.3 | Evidence Claim Builder及Conflict/Coverage最小设计 | 先查方法及已有Trace，再由用户审核；冲突存在与证据不足分别判断，效果未验证 |
 
 详细职责、Full条件表及S2G差异检查步骤见[计划第2节](docs/plan.md#2-后续科研与开发的唯一队列)。优先候选A“结构表示不变的证据集合选择”继续保留；不把模块组合、信息增加或已有相关性选择当成创新成立。本次规划不授权GPU、训练、全量/API运行或上传；提交与推送仍由用户单独确认。

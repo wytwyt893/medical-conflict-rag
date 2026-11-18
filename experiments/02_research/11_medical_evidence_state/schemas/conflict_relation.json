@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "properties": {
+    "relation_id": {
+      "type": "string"
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2
+    },
+    "relation_type": {
+      "enum": [
+        "supports",
+        "contradicts",
+        "context_differs",
+        "updates_or_supersedes",
+        "insufficient_comparison",
+        "unrelated",
+        "unknown"
+      ]
+    },
+    "comparability": {
+      "type": "string"
+    },
+    "mismatched_slots": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "population",
+          "intervention",
+          "comparator",
+          "outcome",
+          "dosage",
+          "disease_stage",
+          "follow_up",
+          "guideline_version"
+        ]
+      }
+    },
+    "verification": {
+      "const": "semantic_review_needed"
+    },
+    "human_verified": {
+      "const": false
+    }
+  },
+  "required": [
+    "relation_id",
+    "claim_ids",
+    "relation_type",
+    "comparability",
+    "mismatched_slots",
+    "verification",
+    "human_verified"
+  ]
+}

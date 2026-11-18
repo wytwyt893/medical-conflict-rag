@@ -12,12 +12,16 @@ entrypoints = [
   "experiments/03_benchmark/common/classification_qa.py",
   "experiments/03_benchmark/common/run_classification.py",
   "experiments/03_benchmark/common/run_dual_classification.py",
+  "experiments/03_benchmark/common/repair_generation.py",
+  "experiments/03_benchmark/common/repair_qa.py",
 ]
 shared_entrypoints = []
 configs = [
   "experiments/03_benchmark/common/benchmark_sources.json",
   "experiments/03_benchmark/common/evidence_benchmark_sources.json",
   "experiments/03_benchmark/common/knowledge_change.schema.json",
+  "experiments/03_benchmark/common/partner_generation_repair.toml",
+  "experiments/03_benchmark/common/partner_repair_qa.toml",
 ]
 depends_on = []
 cleanup_notes = "TempoMed仍导入这里的读取/统计函数，不能作为旧调研脚本直接删除。"
@@ -26,3 +30,5 @@ cleanup_notes = "TempoMed仍导入这里的读取/统计函数，不能作为旧
 default = "artifacts/envs/benchmark_audit"
 "experiments/03_benchmark/common/run_classification.py" = "artifacts/envs/inference"
 "experiments/03_benchmark/common/run_dual_classification.py" = "artifacts/envs/inference"
+"experiments/03_benchmark/common/repair_generation.py" = "artifacts/envs/inference"
+"experiments/03_benchmark/common/repair_qa.py" = "artifacts/envs/inference"

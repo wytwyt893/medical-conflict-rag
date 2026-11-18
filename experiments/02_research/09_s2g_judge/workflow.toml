@@ -1,0 +1,12 @@
+purpose = "judge_four_stage_evaluation"
+planned_run = "artifacts/runs/02_research/09_s2g_judge/workflow_20261116_01"
+prepared_template = "artifacts/runs/02_research/09_s2g_judge/smoke_20261116_01"
+stage_order = ["partner_smoke", "partner_full", "bge_smoke", "bge_full"]
+datasets = ["tempomed", "healthcontradict", "medevidence"]
+smoke_order = ["single", "dual", "long", "batch"]
+smoke_authorized = true
+bge_smoke_requires_partner_full = true
+pause_before_every_full = true
+training = false
+automatic_retry = false
+user_instruction = "2026-11-16用户明确：按合作方Smoke→合作方全量→BGE Smoke→BGE全量顺序；每个Smoke后停，由用户按GPU情况选择全量配置；其他板块间直接衔接无需再批准。脚本准备好即可启动合作方Smoke，现在卡空。本次不授权任何全量配置，不训练、不上传新语料。"

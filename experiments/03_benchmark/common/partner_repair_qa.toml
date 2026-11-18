@@ -1,0 +1,30 @@
+# 剩余32题从原问题完整重跑；不复用40次模块重放的中间结果。
+purpose = "partner_failed_questions_full_qa_repair"
+repair_profile = "experiments/03_benchmark/common/partner_generation_repair.toml"
+source_run = "artifacts/runs/03_benchmark/common/partner_repair_calls_20261116_01"
+planned_run = "artifacts/runs/03_benchmark/common/partner_repair_qa_20261116_01"
+question_count = 32
+physical_gpus = [0, 1] # 任选一张；串行三套数据，每卡batch1。
+generation_batch_size = 1
+compute_dtype = "bfloat16"
+max_retrieve_requests = 128
+max_generation_calls = 416
+base_url_env = "PARTNER_RAG_BASE_URL"
+expected_base_url = "http://127.0.0.1:18191"
+embedding_model = "qwen3-embedding-0.6B"
+timeout_seconds = 120
+
+[counts]
+tempomed = 18
+healthcontradict = 9
+medevidence = 5
+
+[runtime]
+gpu_execution_approved = false
+api_execution_approved = false
+authorization_scope = "per_run_explicit_approval_required"
+approved_run = ""
+approved_config = ""
+user_instruction = "可以 完整补跑一下32题"
+training = false
+automatic_retry = false

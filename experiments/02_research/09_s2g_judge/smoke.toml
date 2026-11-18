@@ -1,0 +1,31 @@
+# 只准备，不启动；正式执行前填写本批批准，approved_jobs只列明确批准的组。
+purpose = "s2g_judge_retriever_performance_smoke"
+planned_run = "artifacts/runs/02_research/09_s2g_judge/smoke_20261116_01"
+datasets = ["tempomed", "healthcontradict", "medevidence"]
+retrievers = ["bge", "partner"]
+qa_variants = ["lora"] # 可另版加入base，须同一文字输入／预算；不是历史JSON的等价对照。
+groups = ["single", "dual", "batch", "long"]
+question_count = 10
+batch_sizes = [1, 2, 4]
+fixed_per_role = 8
+long_per_role = 2
+judge_profile = "official_text_sources_v1"
+physical_gpus = [0, 1]
+compute_dtype = "bfloat16"
+generation_batch_size = 1
+partner_base_url_env = "PARTNER_RAG_BASE_URL"
+expected_base_url = "http://127.0.0.1:18191"
+partner_reference = "artifacts/runs/03_benchmark/common/partner_repair_qa_20261116_01/manifest.json"
+history_config = "experiments/03_benchmark/common/partner_generation_repair.toml"
+stress_budget_config = "experiments/03_benchmark/common/partner_generation_repair.toml"
+
+[runtime]
+gpu_execution_approved = false
+api_execution_approved = false
+approved_run = ""
+approved_config = ""
+approved_jobs = []
+user_instruction = "仅CPU准备。不得复用旧批次GPU/API批准，不上传、不训练、不自动全量或重试。"
+training = false
+automatic_retry = false
+full_benchmark = false
