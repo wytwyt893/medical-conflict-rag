@@ -8,6 +8,13 @@ planned_environment = "artifacts/envs/treerag"
 planned_indexes = "artifacts/indexes/treerag"
 steps = ["固定已有Chunk并检查原文映射", "按文献建层级树并保存标题来源", "标题辅助编码到独立索引", "查询意图判断及双向遍历", "重排后至多20个原文块交给SetR"]
 
+[engineering_status]
+native_tree_run = "artifacts/runs/02_research/07_treerag_reproduction/native_structure_20261120_01"
+native_tree_is_llm_reproduction = false
+grouping_contract = "tree_index.py:GROUP_SCHEMA / grouping_request / grouped"
+retriever_port = "retrieve.py:TreeRetriever"
+real_model_smoke_approved = false
+
 [adaptation]
 chunking_protocol = "2026-11-16用户确定首版固定既有Chunk；以后再补独立论文分块版，不覆盖原数据。"
 original_chunk_ids_and_text_immutable = true
@@ -23,7 +30,7 @@ note = "论文中的设置记录，不代表已经下载、配置或批准调用
 [pending_decisions]
 construction_llm = ""
 intent_llm = ""
-reranker = ""
+reranker = "BAAI/bge-reranker-v2-m3（用户已选；下载与运行待本批确认）"
 expanded_pool_policy = "扩展可能超过20块；具体重排和预算方案待确定，不静默截断。"
 
 # 以下只是待实现的接口与小样本建议，不是可运行索引或实验批准。
@@ -47,7 +54,7 @@ selection_basis = "只按原语料每篇Chunk数10%/50%/90%分位，不读取问
 document_ids = ["pubmed:21686296", "pubmed:37088423", "pubmed:33068941"]
 expected_chunk_counts = [16, 51, 119]
 whole_document_single_llm_call_assumed = false
-reranker_revision = ""
+reranker_revision = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
 generation_budget = "待检查分批输入和模型输出长度后确定"
 
 [retrieval_proposal]

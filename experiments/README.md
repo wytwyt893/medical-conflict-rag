@@ -1,5 +1,15 @@
 # 实验目录导航
 
+2026-11-20当前主线：算法暂挂，恢复07树/08图工程。07的tree_index.py/retrieve.py已补原章节树、分组协议和检索端口；08的source_ledger.py补图单元原文映射。Tree原章节结构和三套Graph来源目录仅CPU生成，尚无真实LLM树/医学图/增强Embedding；后续模型、数据库和GPU任务另行确认。
+
+2026-11-20当前：[18 G2 Extractor流转检查](02_research/18_extractor_failure_attribution/README.md)完成CPU检查和28题复查队列；302题/840轮原文可追溯，旧22条不能算医学确认失败。V4.1暂停，下一先人工确认必要证据，不启动GPU/API/训练。详见[结果](../reports/extractor_failure_attribution_audit.md)。
+
+2026-11-19当前：[17 Claim V4.1账本与Gate](02_research/17_claim_v41_ledger_gate/README.md)完成2次B，冻结A的4个Result全部有响应，仍0Claim。生成后汇总文件冲突已CPU独立恢复，未重跑GPU；774项检查通过、247旧文件不变，批准关闭。下一仅CPU职责/字段协议与人工复核，见plan的2.3.4.7—2.3.4.8。[16 V4](02_research/16_claim_v4_decoupled/README.md)、[15 V3](02_research/15_claim_v3_smoke/README.md)、[14 V2](02_research/14_claim_v2_smoke/README.md)、13及G2保持原样。
+
+2026-11-19最新：qid3固定输入11次GPU调用结束，显存已释放；Claim接收和空证据问题见[提取报告](../reports/multispan_claim_extraction.md)，不追加调用。下一2.3.4.3人工审核及CPU改进。
+
+2026-11-19此前CPU准备：[12题人工审核与Multi-span/Judge Pilot](02_research/12_multispan_review_pilot/README.md)已完成CPU准备、可编辑/导出工作台；人工语义pending，qid3 GPU Smoke待明确批准，不自动衔接X3。
+
 2026-11-18最新：[72题Silver与Evidence State](02_research/11_medical_evidence_state/README.md)已完成独立预标注/CPU回放，未改在线Pipeline；下一2.3.4人工复核。下方带日期状态保留历史，以[plan](../docs/plan.md)文首为准。
 
 2026-11-18最新：[Evidence Retrieval & Coverage v1](03_benchmark/evidence_audit_v1/README.md)完成CPU冻结、指标与72题标注准备；下一步人工筛查。下列带日期任务保留历史，当前队列看[plan](../docs/plan.md)。
@@ -48,7 +58,8 @@
 | **当前复现准备** | [02_research/08_medgraphrag_reproduction](02_research/08_medgraphrag_reproduction/experiment.toml) | 固定MedGraph源码、独立建库及原文返回接口准备；完整后端未运行 |
 | 历史运行 | [02_research/09_s2g_judge](02_research/09_s2g_judge/experiment.toml) | 最终epoch3独立Judge，全量及32题修复已完成冻结；剩7题停止追加 |
 | 分层评估 | [03_benchmark/evidence_audit_v1](03_benchmark/evidence_audit_v1/experiment.toml) | 三组冻结、来源代理指标、72题初始模板、G2/G3配对诊断与SetR排序接口 |
-| 当前交付 | [02_research/11_medical_evidence_state](02_research/11_medical_evidence_state/experiment.toml) | 72题Silver、Claim/关系/State、双模式历史回放与人工复核卡；已结束GPU，未在线启用 |
+| 已有交付 | [02_research/11_medical_evidence_state](02_research/11_medical_evidence_state/experiment.toml) | 72题Silver、Claim/关系/State、双模式历史回放与人工复核卡；已结束GPU，未在线启用 |
+| 当前准备 | [02_research/12_multispan_review_pilot](02_research/12_multispan_review_pilot/experiment.toml) | 12题审核工作台、独立人工记录/裁决、多Span与qid3固定输入对照；新GPU未批准 |
 
 ## 结果与清理记录
 

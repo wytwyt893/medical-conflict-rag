@@ -1,0 +1,14 @@
+schema_version = 1
+id = "02_research/18_extractor_failure_attribution"
+stage = "2.3.4.8"
+title = "G2 Extractor流转与错因检查（CPU）"
+entry = "experiments/02_research/18_extractor_failure_attribution/audit.py"
+snapshot = "artifacts/runs/03_benchmark/evidence_audit_v1/freeze_20261118_02"
+results = "artifacts/runs/02_research/18_extractor_failure_attribution"
+planned_run = "artifacts/runs/02_research/18_extractor_failure_attribution/audit_20261120_01"
+report = "reports/extractor_failure_attribution_audit.md"
+depends_on = ["03_benchmark/evidence_audit_v1", "02_research/12_multispan_review_pilot"]
+used_by = ["Extractor-first / Claim-first architecture discussion"]
+gpu = false
+api = false
+training = false

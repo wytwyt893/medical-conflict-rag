@@ -18,6 +18,16 @@ download_status = "complete_content_verified_no_inference"
 download_manifest = "experiments/01_baseline/01_assets_and_environment/public_downloads.json"
 notes = "Downloaded via ModelScope and verified against pinned HF LFS/Git blob identities. Dense-only baseline; no model loading, deployment or task benchmark yet."
 
+[models.bge_reranker_v2_m3]
+role = "treerag_candidate_reranking"
+source = "BAAI/bge-reranker-v2-m3"
+revision = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+status = "selected_for_tree_pilot"
+planned_directory = "artifacts/models/bge_reranker_v2_m3/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+download_manifest = "experiments/02_research/07_treerag_reproduction/reranker_asset.json"
+download_status = "local_receipt_and_file_hashes_required_before_execution"
+notes = "用户选择长输入适配版；官方公开版本/6份文件身份已只读核对。实际下载状态以本地DOWNLOAD.json及文件Hash检查为准；独立于SetR，分词器配置8192，精确输入仍需检查，不静默截断。"
+
 [models.qwen3_embedding_4b]
 role = "embedding"
 source = "Qwen/Qwen3-Embedding-4B"

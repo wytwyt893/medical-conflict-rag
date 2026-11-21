@@ -1,10 +1,10 @@
 schema_version = 1
 id = "02_research/08_medgraphrag_reproduction"
-stage = "2.1.13"
+stage = "2.1.16"
 title = "MedGraphRAG固定源码复现与适配"
-purpose = "准备独立环境、建图来源映射和Retriever输出；区分官方三层方案与同语料适配，当前仅CPU检查。"
+purpose = "用户确定只用既有Benchmark语料；CPU来源目录和图单元到原文的Adapter已补，尚无临床图/数据库，模型与建图配置待确认。"
 results = "artifacts/runs/02_research/08_medgraphrag_reproduction"
-entrypoints = ["experiments/02_research/08_medgraphrag_reproduction/prepare.py"]
+entrypoints = ["experiments/02_research/08_medgraphrag_reproduction/prepare.py", "experiments/02_research/08_medgraphrag_reproduction/source_ledger.py"]
 configs = ["experiments/02_research/08_medgraphrag_reproduction/reproduction.toml"]
 shared_entrypoints = ["experiments/02_research/06_conflict_provenance/retriever_preflight.py"]
 depends_on = ["02_research/04_medgraph_interface", "02_research/06_conflict_provenance"]

@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MCR raw model Claim output v2",
+  "type": "object",
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      },
+      "maxItems": 3
+    }
+  },
+  "required": [
+    "claims"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "span_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "anchor": {
+      "type": "object",
+      "properties": {
+        "span_id": {
+          "$ref": "#/$defs/span_id"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "span_id",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "context_field": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "value",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "direction_field": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            null,
+            "higher",
+            "lower",
+            "no_significant_difference",
+            "uncertain_effect",
+            "insufficient_evidence",
+            "not_reported",
+            "unknown"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "value",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "statistics_field": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            null,
+            "significant",
+            "not_significant",
+            "uncertain",
+            "not_reported",
+            "unknown"
+          ]
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "value",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "fields": {
+      "type": "object",
+      "properties": {
+        "population": {
+          "$ref": "#/$defs/context_field"
+        },
+        "intervention": {
+          "$ref": "#/$defs/context_field"
+        },
+        "comparator": {
+          "$ref": "#/$defs/context_field"
+        },
+        "outcome": {
+          "$ref": "#/$defs/context_field"
+        },
+        "dosage": {
+          "$ref": "#/$defs/context_field"
+        },
+        "disease_stage": {
+          "$ref": "#/$defs/context_field"
+        },
+        "follow_up": {
+          "$ref": "#/$defs/context_field"
+        },
+        "guideline_version": {
+          "$ref": "#/$defs/context_field"
+        },
+        "direction": {
+          "$ref": "#/$defs/direction_field"
+        },
+        "statistical_status": {
+          "$ref": "#/$defs/statistics_field"
+        },
+        "outcome_measurement": {
+          "$ref": "#/$defs/context_field"
+        }
+      },
+      "required": [
+        "population",
+        "intervention",
+        "comparator",
+        "outcome",
+        "dosage",
+        "disease_stage",
+        "follow_up",
+        "guideline_version",
+        "direction",
+        "statistical_status",
+        "outcome_measurement"
+      ],
+      "additionalProperties": false
+    },
+    "study_scope": {
+      "type": "object",
+      "properties": {
+        "study_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "comparison_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "subgroup_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "study_id",
+        "comparison_id",
+        "subgroup_id"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "atomic_proposition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_span_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/span_id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "fields": {
+          "$ref": "#/$defs/fields"
+        },
+        "study_scope": {
+          "$ref": "#/$defs/study_scope"
+        }
+      },
+      "required": [
+        "atomic_proposition",
+        "source_span_ids",
+        "fields",
+        "study_scope"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

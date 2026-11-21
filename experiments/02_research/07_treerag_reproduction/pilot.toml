@@ -1,0 +1,46 @@
+# 小库技术检查草案；不是GPU授权。小库仅三个章节组，不是三篇全文。
+schema_version = 1
+run = "artifacts/runs/02_research/07_treerag_reproduction/small_library_20261120_04"
+grouping_protocol = "boundaries_v1"
+corpus = "artifacts/data/derived/tempomed/mcq_v1/inputs/corpus.jsonl"
+questions = "artifacts/data/derived/tempomed/mcq_v1/inputs/questions.jsonl"
+preview = "artifacts/runs/02_research/07_treerag_reproduction/native_structure_20261120_01/grouping_preview.jsonl"
+question_variant = "shuffle_1"
+question_count = 5
+expected_chunks = 56
+expected_groups = 3
+embedding_asset = "bge_m3"
+embedding_revision = "5617a9f61b028005a4858fdac845db406aefb181"
+qwen_asset = "qwen3_4b_instruct_2507"
+qwen_revision = "cdbee75f17c01a7cc42f958dc650907174af0554"
+reranker = "BAAI/bge-reranker-v2-m3"
+reranker_revision = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+reranker_local_key = "bge_reranker_v2_m3"
+compute_dtype = "bfloat16"
+generation_batch_size = 1
+embedding_batch_size = 8
+embedding_max_length = 8192
+reranker_batch_size = 1
+reranker_max_length = 8192
+initial_top_k = 20
+final_top_k = 20
+max_expanded = 56
+max_generation_calls = 8
+hard_limit_seconds = 1200
+
+[grouping]
+input_limit = 16384
+context_limit = 20480
+max_new_tokens = 4096
+
+[intent]
+input_limit = 8192
+context_limit = 9216
+max_new_tokens = 128
+
+[execution]
+gpu_execution_approved = false
+api_execution_approved = false
+training = false
+full_qa = false
+automatic_retry = false

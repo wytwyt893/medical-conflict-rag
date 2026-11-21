@@ -10,6 +10,15 @@ planned_environment = "artifacts/envs/medgraphrag"
 planned_indexes = "artifacts/indexes/medgraphrag"
 steps = ["独立环境与数据库", "建图时保留原文Chunk ID", "检索图节点并恢复原文", "至多20个原文候选接SetR"]
 
+[adaptation]
+scope = "2026-11-20用户确定：首版只用既有Benchmark语料，不加MedC-K/UMLS等外部资料。"
+original_chunks_immutable = true
+benchmark_collections_separate = true
+clinical_graph_built = false
+source_catalog_run = "artifacts/runs/02_research/08_medgraphrag_reproduction/source_catalog_20261120_01"
+source_adapter = "source_ledger.py:GraphSourceLedger / GraphRetriever"
+generated_relations_are_original_evidence = false
+
 [paper_reference]
 environment_file = "third_party/Medical-Graph-RAG-checkout/medgraphrag_gpu.yml"
 construction_llm_in_code = "gpt-4-1106-preview"
@@ -22,7 +31,7 @@ construction_llm = ""
 embedding = ""
 database_uri = ""
 database_name = ""
-reproduction_scope = "先区分官方三层资源复现与同Benchmark语料适配，再确定实际建库方案。"
+reproduction_scope = "已选固定Benchmark语料适配；官方三层方案暂不实施。"
 source_mapping = "seq_ret返回gid，ret_context/link_context返回关系描述；须在建图时保存原文映射，不能事后猜配。"
 
 [comparison]

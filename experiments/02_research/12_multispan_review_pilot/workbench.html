@@ -1,0 +1,101 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCR 医学证据审核</title>
+<style>
+:root{font:15px/1.65 system-ui,sans-serif;color:#17313a;background:#f4f6f8}body{max-width:1320px;margin:24px auto;padding:0 20px}h1{font-size:25px}h2{font-size:21px}h3{font-size:17px}button,select,input,textarea{font:inherit;border:1px solid #aabac2;border-radius:5px;padding:6px;background:white}button{cursor:pointer;margin:4px}button:disabled{opacity:.45;cursor:default}textarea{width:97%;min-height:70px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f6;padding:12px}section,.card{background:white;padding:18px;margin:15px 0;border:1px solid #d8e1e5;border-radius:8px}.notice{background:#fff5dc;padding:12px}.muted{color:#61747c}.tag{display:inline-block;padding:1px 8px;background:#e7f0f5;border-radius:10px;margin:3px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;margin:8px 0}details{margin:12px 0}summary{cursor:pointer;overflow-wrap:anywhere}blockquote{border-left:3px solid #4b8d9c;padding-left:12px;margin:10px 0}table{border-collapse:collapse;width:100%;overflow-wrap:anywhere}td,th{border-bottom:1px solid #dde5e9;text-align:left;padding:7px;vertical-align:top}code{overflow-wrap:anywhere}mark{background:#fff1b8}#toolbar{position:sticky;top:0;background:#edf3f5;padding:8px;z-index:2}#status{color:#196478}@media(max-width:800px){.grid{display:block}}
+</style>
+<h1>医学证据人工审核 Pilot</h1>
+<p class="notice">先看问题和原文，再核对答案。自动字段与关系都是 Silver 候选。请用“导出审核JSONL”保存修改；浏览器缓存仅用于防误操作，不代替文件。</p>
+<div id="toolbar"><select id="questionPicker"></select><button id="prev">上一题</button><button id="next">下一题</button><input id="annotator" placeholder="审核者代号，例如 reviewer_A"><button id="export">导出审核JSONL</button><label style="display:inline">导入已有审核文件 <input type="file" id="import" accept=".jsonl,.json"></label><span id="status"></span></div>
+<div id="page"></div>
+<script id="bundle" type="application/json">__BUNDLE__</script>
+<script id="templates" type="application/json">__TEMPLATES__</script>
+<script id="references" type="application/json">__REFERENCES__</script>
+<script>
+'use strict';
+const B=JSON.parse(document.getElementById('bundle').textContent),T=JSON.parse(document.getElementById('templates').textContent),REF=JSON.parse(document.getElementById('references').textContent);
+let R=Object.fromEntries(T.map(x=>[x.question_id,x])),index=0;
+const clone=value=>JSON.parse(JSON.stringify(value));
+const cacheKey='mcr-review-'+B.bundle_id,$=id=>document.getElementById(id),now=()=>new Date().toISOString();
+function el(tag,text,parent,cls){let x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;if(parent)parent.appendChild(x);return x}
+function notify(msg){$('status').textContent=msg}
+function save(){try{localStorage.setItem(cacheKey,JSON.stringify({records:R,index,annotator:$('annotator').value}));notify('草稿已缓存，仍请导出文件')}catch(e){notify('缓存不可用，请立即导出文件')}}
+function touch(rec){rec.annotator=$('annotator').value.trim();if(rec.status==='pending')rec.status='in_progress';save()}
+function choice(parent,label,values,value,change){let l=el('label',label,parent),s=el('select',undefined,l);for(let v of values){let a=Array.isArray(v)?v:[v,v],o=el('option',a[1],s);o.value=a[0]}s.value=value;s.onchange=()=>change(s.value);return s}
+function textfield(parent,label,value,change){let l=el('label',label,parent),x=el('textarea',undefined,l);x.value=value||'';x.onchange=()=>change(x.value);return x}
+function jsonfield(parent,label,value,change){let x=textfield(parent,label,JSON.stringify(value,null,2),v=>{try{change(JSON.parse(v));x.style.borderColor=''}catch(e){x.style.borderColor='red';notify('JSON格式错误，未保存该字段：'+e.message)}});return x}
+function checkbox(parent,label,value,change){let l=el('label',undefined,parent),x=el('input',undefined,l);x.type='checkbox';x.checked=value;l.appendChild(document.createTextNode(' '+label));x.onchange=()=>change(x.checked);return x}
+function table(parent,headers,rows){let t=el('table',undefined,parent),h=el('tr',undefined,t);headers.forEach(x=>el('th',x,h));for(let row of rows){let tr=el('tr',undefined,t);row.forEach(x=>el('td',x===null?'未知':String(x),tr))}return t}
+function pendingEvidence(){return {review_status:'pending',relevance:'unknown',pico_correct:'unknown',outcome_measurement_correct:'unknown',direction_significance_correct:'unknown',span_completeness:'unknown',missing_key_result:'unknown',corrected_claims:[],review_notes:''}}
+function renderCandidate(c,u,parent){let rec=R[c.question_id],review=rec.evidence_reviews[u.unit_id]||pendingEvidence(),card=el('div',undefined,parent,'card');
+  el('h3',u.unit_id,card);el('p',(u.highlight_reasons||['展开补充候选']).join('；'),card,'muted');
+  el('blockquote',u.source.quote,card);el('p',`${u.source.document_id} / ${u.source.chunk_id} [${u.source.span[0]}, ${u.source.span[1]})`,card,'muted');
+  if(u.source.document_id.startsWith('pubmed:')){let a=el('a','打开PubMed来源',card);a.href='https://pubmed.ncbi.nlm.nih.gov/'+u.source.document_id.split(':')[1]+'/';a.target='_blank';a.rel='noopener noreferrer'}
+  el('p','路径：'+u.origins.map(e=>`${e.group||'PoolB'} / 轮${e.round||'—'} / ${e.component}`).filter((x,i,a)=>a.indexOf(x)===i).join('；'),card,'muted');
+  let detail=el('details',undefined,card);el('summary','展开完整Chunk、其他支持位置与Span ID',detail);
+  for(let s of u.support_spans){el('p',s.span_id+' / '+s.chunk_id+' ['+s.span.join(', ')+')',detail);let text=B.chunks[s.chunk_id].text,a=s.span[0],b=s.span[1],pre=el('pre',undefined,detail);pre.appendChild(document.createTextNode(text.slice(0,a)));el('mark',text.slice(a,b),pre);pre.appendChild(document.createTextNode(text.slice(b)))}
+  let claim=c.silver_claims.find(x=>x.claim_id===u.claim_id),proposal=claim||u.sentence_proposal;
+  el('p',claim?'Qwen候选字段如下：':'此句尚无Qwen结构化输出；下方为原句容器，医学字段保持未知。',card);
+  table(card,['字段','候选值','条件出处'],Object.entries(proposal.context).map(([k,v])=>[k,v,(proposal.field_provenance[k]||[]).map(a=>a.span_id+' → '+a.quote).join('；')||'无已定位依据']));
+  table(card,['方向','统计状态','测量方式'],[[proposal.finding.direction,proposal.finding.statistical_status,proposal.outcome_measurement]]);
+  if(u.rejected_fields&&u.rejected_fields.length)el('p','原模型字段被拒收记录（不是文献事实）：'+JSON.stringify(u.rejected_fields),card,'notice');
+  function set(k,v){review[k]=v;rec.evidence_reviews[u.unit_id]=review;touch(rec)}
+  let grid=el('div',undefined,card,'grid');choice(grid,'相关性',[['unknown','未知'],['relevant','相关'],['partial','部分相关'],['irrelevant','不相关']],review.relevance,v=>set('relevance',v));
+  for(let [key,label] of [['pico_correct','人群／干预／比较组'],['outcome_measurement_correct','结局与测量方式'],['direction_significance_correct','效果方向与显著性']])choice(grid,label,[['unknown','未确认'],['correct','正确'],['incorrect','错误'],['not_applicable','不适用']],review[key],v=>set(key,v));
+  choice(grid,'当前Span是否完整',[['unknown','未确认'],['complete','完整'],['incomplete','不完整']],review.span_completeness,v=>set('span_completeness',v));
+  choice(grid,'是否漏掉关键结果',[['unknown','未确认'],['yes','是'],['no','否']],review.missing_key_result,v=>set('missing_key_result',v));
+  textfield(card,'审核意见；拿不准时说明需要核对什么',review.review_notes,v=>set('review_notes',v));
+  let edit=el('details',undefined,card);el('summary','修改／拆分Claim，或补同篇其他段落的Span',edit);
+  el('p','corrected_claims是数组：一原句可拆多条。引用其他候选时复制其Span及ID；每个字段的field_provenance须指向真实来源。暂不跨文献合并一个研究Claim。',edit);
+  let input=jsonfield(edit,'修改后的Claim数组（可先复制当前候选）',review.corrected_claims,v=>{if(!Array.isArray(v))throw Error('必须为数组');set('corrected_claims',v)});
+  let copy=el('button','复制当前候选到修改区',edit);copy.onclick=()=>{review.corrected_claims=[clone(proposal)];input.value=JSON.stringify(review.corrected_claims,null,2);set('corrected_claims',review.corrected_claims)};
+  checkbox(card,'我已检查本条证据（仍可保留未知，需写原因）',review.review_status==='reviewed',v=>set('review_status',v?'reviewed':'pending'));
+}
+function render(){let c=B.cases[index],rec=R[c.question_id],page=$('page');page.replaceChildren();$('questionPicker').value=String(index);
+  let intro=el('section',undefined,page);el('h2',`${c.dataset} · ${c.official_id} · ${c.cohort_role==='review_pilot'?'12题审核Pilot':'独立开发诊断'}`,intro);el('p',c.question_id,intro,'muted');el('pre',c.question,intro);
+  el('p','覆盖意图：'+c.coverage_intent+'；实际医学类型仍待人工确认。',intro,'muted');
+  let q=el('details',undefined,intro);el('summary','题目条件候选与G2路径（默认不显示答案／正误）',q);el('pre',JSON.stringify(c.question_requirements,null,2),q);
+  table(q,['轮','召回','SetR选中','Extractor原句','Judge充分'],c.g2_path.map(t=>[t.round,t.retrieved,t.selected,t.extracted,t.sufficient]));
+  choice(intro,'本题审核状态',[['pending','未开始'],['in_progress','进行中'],['submitted','已提交本次意见']],rec.status,v=>{rec.status=v;rec.annotator=$('annotator').value.trim();rec.reviewed_at=v==='submitted'?now():null;save()});
+  textfield(intro,'本题总体审核备注',rec.review_notes,v=>{rec.review_notes=v;touch(rec)});
+  el('h2','优先查看的原句（还可展开其余候选）',page);for(let uid of c.highlight_unit_ids)renderCandidate(c,c.candidates.find(u=>u.unit_id===uid),page);
+  let all=el('details',undefined,page);el('summary',`展开其余${c.candidates.length-c.highlight_unit_ids.length}条候选：检查此前12句预选是否漏掉证据`,all);
+  let search=el('input',undefined,all);search.placeholder='在原句／文献ID中筛选';let list=el('div',undefined,all);
+  function others(){list.replaceChildren();let needle=search.value.toLowerCase();for(let u of c.candidates){if(c.highlight_unit_ids.includes(u.unit_id)||!((u.source.quote+' '+u.source.document_id).toLowerCase().includes(needle)))continue;let d=el('details',undefined,list);el('summary',u.source.document_id+' · '+u.source.quote.slice(0,180),d);d.ontoggle=()=>{if(d.open&&!d.dataset.loaded){d.dataset.loaded='1';renderCandidate(c,u,d)}}}}
+  let loaded=false;all.ontoggle=()=>{if(all.open&&!loaded){others();loaded=true}};search.oninput=others;
+  let rel=el('section',undefined,page);el('h2','候选Claim关系',rel);el('p','原候选关系不是标准答案。先确认人群、比较组、结局和测量方式是否可比。',rel);
+  for(let r of c.silver_relations){let box=el('div',undefined,rel,'card'),rv=rec.relation_reviews[r.relation_id];el('h3',r.relation_id,box);el('p','自动建议：'+r.relation_type+'；'+r.unresolved_reason,box);
+    let sourceSpans=[];for(let cid of r.claim_ids){let cl=c.silver_claims.find(x=>x.claim_id===cid);el('p',cid,box,'muted');if(cl){el('blockquote',cl.atomic_proposition,box);sourceSpans.push(...cl.source_spans)}}
+    function set(k,v){rv[k]=v;touch(rec)}
+    choice(box,'人工关系',[['unknown','未知'],['supports','支持'],['comparable_disagreement','同条件可比但结论分歧'],['context_differs','条件不同'],['temporal_update','时间／版本更新'],['insufficient_comparison','无法充分比较'],['unrelated','无关']],rv.relation_type,v=>set('relation_type',v));
+    checkbox(box,'我已确认临床比较条件可比',rv.comparability_confirmed,v=>set('comparability_confirmed',v));
+    for(let s of sourceSpans)checkbox(box,'引用 '+s.span_id+'：'+s.quote.slice(0,100),rv.source_span_ids.includes(s.span_id),v=>set('source_span_ids',v?[...new Set([...rv.source_span_ids,s.span_id])]:rv.source_span_ids.filter(x=>x!==s.span_id)));
+    textfield(box,'关系判断依据／尚不能比较的原因',rv.review_notes,v=>set('review_notes',v));checkbox(box,'我已检查这对关系',rv.review_status==='reviewed',v=>set('review_status',v?'reviewed':'pending'));
+  }
+  if(!c.silver_relations.length)el('p','没有已通过输出检查的模型关系；不代表没有可比较证据。',rel);
+  let extra=el('details',undefined,rel);el('summary','新增Claim／关系（JSON编辑）',extra);jsonfield(extra,'additional_claims',rec.additional_claims,v=>{rec.additional_claims=v;touch(rec)});jsonfield(extra,'additional_relations：relation_id、claim_ids、review',rec.additional_relations,v=>{rec.additional_relations=v;touch(rec)});
+  let qr=el('section',undefined,page);el('h2','本题证据是否足够',qr);let v=rec.question_review;
+  function qset(k,x){v[k]=x;touch(rec)}
+  choice(qr,'充分性',[['unknown','未确认'],['sufficient','足够支持一个结论'],['insufficient','仍缺必要资料']],v.sufficiency,x=>qset('sufficiency',x));
+  textfield(qr,'当前证据支持什么结论（可以是不确定）',v.conclusion_text,x=>qset('conclusion_text',x));
+  textfield(qr,'问题必要条件，一行一项',v.requirements.join('\n'),x=>qset('requirements',x.split('\n').filter(x=>x.trim())));
+  textfield(qr,'尚缺什么，一行一项',v.missing_requirements.join('\n'),x=>qset('missing_requirements',x.split('\n').filter(x=>x.trim())));
+  jsonfield(qr,'必要证据组合：同一数组表示都需要，不同数组表示替代方案；填写Unit／Claim／Span ID',v.sufficient_evidence_sets,x=>qset('sufficient_evidence_sets',x));
+  textfield(qr,'为什么应回答不确定／证据不足',v.uncertainty_reason,x=>qset('uncertainty_reason',x));
+  choice(qr,'本次查看范围',[['highlighted','仅优先候选'],['expanded_candidates','已展开其余候选'],['independent_fulltext','另行检查完整可用原文']],v.reviewed_search_scope,x=>qset('reviewed_search_scope',x));
+  checkbox(qr,'我已确认必要证据集合完整（仅看优先候选不能勾选）',v.evidence_complete,x=>qset('evidence_complete',x));
+  textfield(qr,'充分性／完整性判断依据',v.review_notes,x=>qset('review_notes',x));
+  let reference=el('section',undefined,page);el('h2','独立离线参考核对区',reference);el('p','完成初步证据审核后再打开。页面隐藏是减少标签偏见，不是访问控制；不能把此区内容发给模型。',reference,'muted');
+  let reveal=el('button','显示参考答案与发布方解释',reference);reveal.disabled=!rec.initial_review_completed_at;
+  checkbox(reference,'我已完成第一轮原文审核，可以核对参考',!!rec.initial_review_completed_at,x=>{if(x&&!rec.initial_review_completed_at)rec.initial_review_completed_at=now();reveal.disabled=!x;touch(rec)});
+  let answers=el('div',undefined,reference);reveal.onclick=()=>{if(!rec.reference_revealed_at)rec.reference_revealed_at=now();el('pre',JSON.stringify(REF[c.question_id],null,2),answers);reveal.disabled=true;touch(rec)};
+  notify(`${index+1}/${B.cases.length}；修改后请导出`);
+}
+$('questionPicker').onchange=e=>{index=Number(e.target.value);render();save()};
+B.cases.forEach((c,i)=>{let o=el('option',`${c.cohort_role==='review_pilot'?'审核':'诊断'} · ${c.dataset} ${c.official_id}`,$('questionPicker'));o.value=String(i)});
+$('prev').onclick=()=>{index=Math.max(0,index-1);render();save()};$('next').onclick=()=>{index=Math.min(B.cases.length-1,index+1);render();save()};$('annotator').onchange=save;
+$('export').onclick=()=>{let actor=$('annotator').value.trim();if(!actor){notify('先填写审核者代号');return}for(let r of Object.values(R))r.annotator=actor;
+  let content=Object.values(R).map(r=>JSON.stringify(r)).join('\n')+'\n',url=URL.createObjectURL(new Blob([content],{type:'application/x-ndjson;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='human_reviews_'+actor.replace(/[^a-zA-Z0-9_-]/g,'_')+'.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);save();notify('已导出，请将JSONL带回项目检查／合并')};
+$('import').onchange=async e=>{try{let text=await e.target.files[0].text(),rows=text.trim().split(/\r?\n/).map(x=>JSON.parse(x)),next=clone(R),seen=new Set();for(let r of rows){if(r.bundle_id!==B.bundle_id||!next[r.question_id]||seen.has(r.question_id)||r.human_verified!==false)throw Error('题目／版本／人工状态不匹配或重复');seen.add(r.question_id);next[r.question_id]=r}R=next;$('annotator').value=rows.length?rows[0].annotator:'';render();save();notify('已导入；正式检查仍需运行validate_reviews.py')}catch(err){notify('导入失败，未覆盖草稿：'+err.message)}};
+try{let saved=JSON.parse(localStorage.getItem(cacheKey)||'null');if(saved){for(let [qid,r] of Object.entries(saved.records||{}))if(R[qid]&&r.bundle_id===B.bundle_id&&r.human_verified===false)R[qid]=r;index=Math.min(saved.index||0,B.cases.length-1);$('annotator').value=saved.annotator||''}}catch(e){}
+render();
+</script></html>

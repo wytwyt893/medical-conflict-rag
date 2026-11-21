@@ -1,6 +1,32 @@
 # Medical Conflict RAG
 
+2026-11-21：[Tree04最终T2-Direct对照](reports/t2_direct_comparison.md)完成CPU验证。复用缓存，无模型/GPU新增调用；原文交付效率改善，但人工Gold仍0，最终INCONCLUSIVE。927项CPU检查通过；停止扩大Tree实验，保留T2/Direct资产。[最终决策](reports/t2_final_decision.md)。
+
+2026-11-21：[Tree04双路线真实Smoke已验收](reports/tree04_parallel_smoke_results.md)。A完成129段BGE编码与96份检索对照，4K下未见总体优势，宽预算有待人工核查的来源提示收益；B单行4/4格式通过但0/4来源门控通过，仍有错引用/无据条件。907项CPU检查、100历史Hash通过，GPU已释放；本批结束，不自动扩106行或QA。
+
+2026-11-21：[Tree04两条独立验证准备](experiments/02_research/07_treerag_reproduction/tree04_parallel_v1/README.md)已完成CPU阶段：A保留106行/56Chunk，准备同16查询的行级检索；B准备4条单行稀疏抽取。903项工程检查通过，历史Hash不变；两支均待独立GPU批准，尚无新检索或语义收益结论。
+
+2026-11-21：[Tree04语义审计与最小修复](experiments/02_research/07_treerag_reproduction/tree04_semantic_audit_v1/README.md)完成CPU阶段。25组/5检索Trace对应，未发现工程映射错位；原表格恢复106条推荐行＋4图注，原56块保留。T3只生成有限字面规则候选，新Qwen与检索收益尚未验证；844项CPU检查通过，下一为有限GPU小测及目标证据审核，不扩全库。
+
+2026-11-20最新：**先集中TreeRAG**。从原章节树到真实建库/检索，再到完整Pipeline、全库Smoke与721题评测的计划已集中到[plan 2.1.15.4—.12](docs/plan.md)。现有端口还不能直接代替正式合作方运行入口；下一先确认模型/重排与预算。图和算法暂挂，无新增运行授权。
+
+2026-11-20当前主线：**算法暂挂，先补树/图Retriever工程**。Tree原章节结构、分组/遍历端口及Graph来源映射接口已补；图首版只用既有Benchmark语料，不加外部资料。纯CPU材料准备不代表真实LLM建树、医学图或Embedding索引已完成。模型/数据库/真实Smoke范围待确认，见[当前队列](docs/plan.md#21-p0合作方full单轮检索与公平对照)。
+
+2026-11-20：[G2 Extractor检查](reports/extractor_failure_attribution_audit.md)完成302道未答对题的CPU流转重建。旧22条只是来源预警；另37题有部分已选关联研究未摘录，仍待人工确认。没有发现已摘原句从累计视图丢失；关键证据漏检率NA。28题人工复查队列已准备，786项检查通过。暂停V4.1，不启动模型/API或改变冻结Baseline。
+
 当前任务以[唯一队列](docs/plan.md)为准；正式Benchmark结果集中在[Benchmark实验记录](docs/benchmark实验记录/README.md)，下列带日期内容保留此前工程过程。
+
+2026-11-19当前：[Claim V4.1账本与Gate](reports/claim_v41_ledger_gate_audit.md)完成2次B，冻结A不重跑。4个Result全部有响应，仍0条Claim：40字段漏写、2字段重复、2个literal links不合格。模型仍按问题相关性筛选，尚不能评价完整跨句条件关联。汇总文件冲突已在独立CPU子目录恢复，未追加GPU；774项检查通过，GPU释放/批准关闭。下一仅CPU设计与人工复核，不改G2或历史。
+
+2026-11-19当前：[Claim V4解耦](reports/claim_v4_decoupled_results.md)已完成A2/B2次真实生成。26句完整，A4条ID通过、初看排除1条方法句；B漏必填字段且已有值与原文不一致，0条接收。735项检查及原始输出CPU重放通过；GPU释放、批准关闭。下一仅CPU协议诊断及人工复核，不追加Judge/API/训练，不改G2或历史。
+
+2026-11-19最新：[Claim V3完整输入](reports/claim_v3_smoke_results.md)完成两篇26句、2次真实生成，接收0。输入覆盖已修好，但第一篇JSON坏，第二篇把医生结果写成患者结果且引用清单不一致；不是超长/OOM。GPU已释放、批准关闭，下一先CPU设计结果句与测量者的可检查绑定，不追加调用或修改正式Pipeline。
+
+2026-11-19此前：[Claim V2四窗口](reports/claim_v2_smoke_results.md)已完成4次真实生成：7条格式通过、5条出处通过、0条字段支持通过，最终接收0。旧窗口仅提供13/26句，部分关键结果未进入输入；不能声称医学提取有效。GPU已释放、批准关闭，下一只做CPU覆盖/引用组织检查与人工复核，不追加GPU/Judge/API。
+
+2026-11-19最新：[qid3提取对照](reports/multispan_claim_extraction.md)和[Judge依据](reports/judge_grounding_pilot.md)已完成11次固定输入调用，约4.12分钟；当前主要发现为Claim格式/出处接收失败和X2空集合，尚不能声称多Span提取或Judge质量提升。GPU已释放且批准开关关闭，先人工审核与CPU改进，不追加GPU。
+
+2026-11-19此前CPU准备：[12题人工证据工作台](reports/human_annotation_pilot.md)已准备，含原句/上下文、多Span字段与关系审核、JSONL导出/导入和合并验证；另有3个独立开发案例，原72身份不变。qid3提取/Judge依据对照脚本已过CPU检查，GPU尚未获本批批准，当前没有新模型成绩或人工Gold。代码见[12_multispan_review_pilot](experiments/02_research/12_multispan_review_pilot/README.md)。
 
 2026-11-18：三组Baseline冻结后的[72题医学证据检查](reports/72_questions_evidence_audit.md)与[Evidence State旁路](reports/evidence_state_v1.md)已完成：822条Claim候选、310条逐轮快照、72份复核卡，602项CPU测试通过。全部为待人工确认的Silver；历史QA成绩未改，未接入在线流程。入口见[独立研究目录](experiments/02_research/11_medical_evidence_state/README.md)。
 

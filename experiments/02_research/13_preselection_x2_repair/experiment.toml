@@ -1,0 +1,15 @@
+schema_version = 1
+id = "02_research/13_preselection_x2_repair"
+stage = "2.3.4.3"
+title = "12句预选检查与X2逐Claim接收修复"
+purpose = "复算既有候选；只重解析历史11次调用；不改旧包、不加载模型"
+entrypoints = ["experiments/02_research/13_preselection_x2_repair/audit.py"]
+configs = ["experiments/02_research/13_preselection_x2_repair/experiment.toml"]
+depends_on = ["02_research/11_medical_evidence_state", "02_research/12_multispan_review_pilot"]
+results = "artifacts/runs/02_research/13_preselection_x2_repair"
+run = "artifacts/runs/02_research/13_preselection_x2_repair/cpu_repair_20261119_02"
+supplement_candidates_per_question = 12
+gpu_approved = false
+api = false
+training = false
+online_enabled = false
