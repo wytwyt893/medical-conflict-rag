@@ -1,5 +1,225 @@
 # Medical Conflict RAG：新会话交接
 
+### 2026-11-25：GPU1的15题Llama3.1医学Smoke获批并启动
+
+用户明确“可以先跑smoke”，仅bge_medical_llama31_smoke_20261125_02，plan SHA256 543791620908dcb29ef04157a7ab7abbcb6f8c0fe81e23ffbe0bf84db6a59607；批准前JSON独立保留，新批准绑定该plan及三库各5题名单。当前源码/数据/角色预算CPU复查再次通过，原1062项测试及cpu_acceptance保留。单GPU1 A100、batch1/BF16/SDPA/greedy、原4轮Top20，原BGE索引与SetR602/原Qwen4B Judge不变，仅提取与回答换Llama3.1-8B，无LoRA/Tree/独立reranker/API/训练。原各库预算不变；最多60检索/195生成，预计30—90分钟、活动含加载硬3小时、单操作600秒；关键错误停止不自动重试，15题结束离线评分关闭批准，不衔接Full或其他组。
+
+tmux=bge_medical_llama31_smoke_20261125_02，PID2044549；socket/PID/run.log在同名artifacts/tmux目录。启动确认时进程存活，正在执行前的CPU数据/源码身份复查，尚未将它当作已开始模型推理或已完成QA；执行器随后检查GPU1两次严格空闲、项目锁及加载前UUID/占用，现有GPU0 Tree32题补跑独立继续。运行状态最终以正式run/gpu_run_01/status.json及逐题预测为准。launch_receipt已保存，启动确认后不持续轮询，按用户请求查进度。
+
+### 2026-11-25：GPU0 Tree32题补跑已启动；GPU1只准备Llama3.1医学Smoke
+
+用户已明确“批准GPU0本批32题补跑”。tree_a_repair_20261125_01 manifest SHA256 80814870d2aefbf7505369d300a6528b218204803244d9e1d951c690cffdb9b4，原32无效全部从第1轮重新检索到回答，其余689题和原721结果只读。单GPU0原BGE/Tree/独立重排器/SetR602/原Qwen4B，无LoRA/运行时27B/API；4轮/Top20、QA batch1/BF16/SDPA/greedy。SetR32K/40K/8K，提取/Judge64K/68K/2K，回答32K/36K/2K；仅SetR新生成内容惩罚1.05，复用已有格式约束，不放宽Parser。32原失败输入加入说明后均能放下；1056项本批启动前CPU检查通过。最多128检索/416生成/16384重排对，估1.5—3小时/含加载硬6小时/单操作600秒，关键错误停止、不重试。原批准false另存，新批准绑定manifest。tmux tree_a_repair_20261125_01，socket/PID/run.log在同名artifacts/tmux目录；严格空闲检查及加载前复查通过，12:36:36进入真实QA。之后按用户请求查进度，不持续轮询，完成32仅离线合并评分并停止。
+
+GPU1任务按用户要求先准备脚本。用户进一步询问是否可用长上下文同系列8B，允许替换；CPU核查已有/data/setr_repro/models/Llama-3.1-8B-Instruct，12个推理/许可文件与Meta官方revision 0e9e39f249a16976918f6564b8830bc894c89659匹配，291张量/8030261248参数/BF16/原生131072，未下载或加载模型。只读外部资产路径新增在configs/local.toml，原路径不变。验证收据19/llama31_validation_20261125_01，HF只读取公开文件元数据，不代表账号已获访问。原Llama3 8K资产和19/ports.py/公开多跳运行器均不改。
+
+新独立run_medical_smoke.py/bge_medical_smoke.toml：BGE→SetR602→Llama3.1提取→原Qwen Judge→Llama3.1回答，无Tree/额外reranker/合作方API/LoRA。TempoMed、Health、Med模型输入顺序前5题，15题；原shuffle_1/全库语料/既有索引、4轮/Top20及各数据集原角色预算保留：SetR16K/20K/4K；Tempo/Med提取与Judge32K/36K/1K、回答16K/20K/1K；Health48K/52K/1K及回答32K/36K/1K。拟GPU1单A100 batch1/BF16/SDPA/greedy，最多60检索/195生成，粗估30—90分钟、含加载硬3小时/单操作600秒。正式CPU包bge_medical_llama31_smoke_20261125_02，01为保留的CPU草稿；GPU批准false、无gpu_run。1062项CPU检查通过，实际未批准CLI在设备/输出目录前拒绝；不要沿用Tree批准或自动运行GPU1/Full。后续新GPU仍按本批具体预算另批。
+
+历史上下文CPU检查在19/medical_context_audit_20261125_01：冻结G1/G2/G3每库前5题，共45题137次Extractor/Reasoner调用，使用原Llama3 Tokenizer与7168输入+1024输出预算，分别17/48、10/44、9/45次超限，共涉及18题，最长41030；这不是Llama模型成绩，也不是全量发生率，原Qwen成绩不受新8K限制影响。长上下文版是新的模型版本消融，不能将差异只归因于扩容。
+
+### 2026-11-25：Tree A全量721题已完成，CPU验收已完成，保持停止
+
+用户前条要求先停、明早再挂，随后要求验收结果；实际日志显示本批未停在中途，于10:54:19正常跑完721题，当前两卡均0MiB/0%/无计算进程、tmux退出、gpu_approval=false/closed。不推断停机请求与结束的先后原因，不把当前验收当作重启授权；无任何新GPU/API/补跑或后续自动任务。
+
+正式tree_a_qa_dual_20261124_01：537正确/145错答/32无效/7E，ACC74.48%；两卡361/360均完成，原顺序合并及评分重算一致。总10小时3分38秒、1717检索/5818生成/81014重排对，输入33042926/输出3212696Token；GPU0 allocated31.29/reserved36.76GiB，GPU1 allocated31.45/reserved35.31GiB。无OOM/超时/批次关键中止，普通异常按批准要求保留。
+
+CPU独立产物仅原run/cpu_acceptance_01/audit.py、receipt.json及invalid_cases.jsonl。复核34340候选原ID/正文/来源/排序分数、6588选中ID、89315句位置、6878摘录原文及9452来源片段、1717完整原题＋最新Gap链、5818角色预算与689份有效回答引用；6条仅格式展示的摘录单列，不算医学原文支持。源文件/GPU输出Hash未改，医学支持正确率及Gold Recall仍NA。
+
+32无效：10输入超长（Reasoner7/Extractor2/Judge1），10SetR达到4096输出上限；12格式错误＝SetR越界/畸形或冲突最终选择各1、Extractor重复句ID1、Judge非法Gap类别5、Reasoner引用原Chunk ID而非当前E编号3。互斥原因与角色位置已在invalid_cases保留全部32题。7E为合法弃答。当前不要自动补跑、加预算或放宽引用校验。
+
+与冻结G1比较：546→537，净少9（−1.25个百分点）；37题从未答对变正确、46题原正确变未答对，其中18转无效。G2/G3修复后574/569，较本轮分别多37/32，但其补跑协议不同，不视为纯树因果比较。Tree本轮未补跑，旧G2/G3与历史预测保持不变。
+
+真实组合：BGE-M3→原章节结构/既有106行27B标签辅助导航→128池限额→bge-reranker-v2-m3→原SetR医学checkpoint602→原Qwen3-4B提取/原Judge/回答，无S2G LoRA、运行时不加载27B、不调用合作方服务。10次检索触发128池限额/共470邻居未纳入，10次实际使用辅助主题导航；不能将模型组合或来源命中当医学召回改进。
+
+### 2026-11-25：Hotpot合作方全库建库已完成，固定5题检索检查通过
+
+本次用户要求查s2g_hotpot进度，仅只读本地日志/收据及tmux，无新增API/GPU。partner_full_import_20261124_01于00:58:55正常结束：53/53片、5233329/5233329段，任务状态全部成功；completion.status=full_import_and_retrieval_passed，总35526.86秒（9小时52分7秒）、604次API调用。本任务gpu_used=false、model_calls=0；后台tmux退出、approved_api=false/closed。随后固定5个原问题检索全部成功，各Top6共30候选，ID/正文/来源/顺序映射通过，5份SetR消息已保存但model_invoked=false。未启动5题GPU问答或全量QA；qa_plan/gpu_approval仍false，不沿用导入批准启动模型。
+
+事实边界：以上为API任务成功及5题候选映射，不是检索医学/QA正确率、也不是新做的Collection持久化全量核验。请求Embedding为qwen3-embedding-0.6B，实际revision仍null，不补造服务配置确认。正式结果见原run/completion.json、status.json、retrieval_check/retrieval_results.jsonl和setr_inputs.jsonl；原始响应与逐片任务过程在session下，未改原输出。
+
+### 2026-11-25 00:50：Tree A双卡721题全量已获批并挂tmux
+
+用户明确“可以启动全量 预估双卡时间为？”。已核对tree_a_qa_dual_20261124_01原manifest SHA256 99a1220482a95203c4ff96e369cd20a41dbc0b1aecefbaf1dfa2a53c7ae08b97、721原题/361+360分片和完整语料及旧SmokeHash；00:50:01绑定批准并保留批准前JSON。沿用原提交全部参数：双A100每卡QA batch1、原SetR602/Qwen4B无LoRA、4轮/20种子/128池/重排后20、16K/32K输入及4096/1024输出；最多2884检索/9373生成尝试/369152重排对。估8—16小时、整批硬36小时/单操作300秒、等卡最多12小时。无新语料编码、27B运行时、API、训练或另Benchmark授权，721结束停止，不自动重试关键错误。
+
+宿主初查两卡均0MiB/0%/无计算进程，仍由父进程双次30秒检查/项目锁及worker加载前复查决定启动；尚未把批准登记视为开始推理。准备使用artifacts/tmux/tree_a_qa_dual_20261124_01/start.sh，socket同目录tmux.sock，session tree_a_qa_dual_20261124_01；两卡具体进度在正式run/gpu_run_01/gpu0、gpu1/run.log与status.json，总进度在gpu_run_01/status.json。
+
+00:50:41北京时间已由宿主tmux单次启动，父PID2009912，启动确认存活、state=running/stage=waiting_for_both_gpus、0/721；两卡通过第1/2次严格空闲检查，尚未加载权重、无报错。此为已启动队列，不是已完成GPU推理；之后自动完成第二次检查并分卡执行。启动确认后不持续轮询，按用户请求检查；预计8—16小时，若立即开跑约当日09:00—17:00完成，受全量实际轮次/长度影响。
+
+00:51:11两卡完成第2/2次严格空闲检查，父进程持锁后实际启动两个worker PID2010015/2010016；总stage=workers，GPU0=0/361、GPU1=0/360，均在prepare_inputs且无报错。之后各自权重检查、加载前复查及QA由原脚本执行，不自动追加任务。
+
+### 2026-11-24 23:35：Tree A双卡721题全量CPU配置完成，未启动
+
+用户要求“继续全量配置”。新增独立tree04_full_dual_v1/run_full.py及full.toml，不修改已通过Smoke的full_v1源码/旧结果；正式包tree_a_qa_dual_20261124_01，manifest SHA256 99a1220482a95203c4ff96e369cd20a41dbc0b1aecefbaf1dfa2a53c7ae08b97，gpu_approval=false。721题原顺序交错GPU0 361/GPU1 360，5题重新完整作答；同557篇/35906块、原BGE索引、结构扩展/128池/reranker/原ID Top20，原SetR602及原Qwen4B Extractor/Judge/Reasoner，无LoRA/27B运行时调用。原Prompt、完整Gap、4轮、输入输出预算保持Smoke配置。
+
+拟双A10080GB每卡QA batch1/BF16/SDPA/greedy，总最多2884检索/9373生成尝试/369152重排对；粗估8—16小时（5题均值线性双卡约6小时，但样本4题只1轮，不当作全量预测），双卡就绪后硬36小时，单次检索/生成300秒，等卡最多12小时。父进程两卡严格空闲两次30秒后持本项目GPU锁，worker校验权重后加载前复查UUID/占用。逐卡原始输入输出/Query/Trace/Token/allocated及reserved/耗时落盘、父进程总进度；普通逐题异常保留继续，关键错误终止本批自建worker且不自动重试；正常完成后按原721顺序合并并离线评分。不会调用合作方API，不编码新语料、不训练、不衔接其他Benchmark。
+
+新增17项及全仓1048项CPU测试通过；真实721题/全语料/原始输入指纹一致、题目输入只含ID/原题/语言，原问题BGE长度177—541；此测长不代表未来多轮上下文都可容纳。旧Smoke文件Hash未改、真实CLI未批准拒绝在GPU/执行目录之前通过。cpu_preflight.json/cpu_tests.log/cpu_unapproved_guard.log及源码快照均在正式包；所有新增模型/GPU/API调用0。artifacts/tmux/tree_a_qa_dual_20261124_01/start.sh仅准备、尚未启动tmux或监测，也无gpu_run_01。下一步向用户提交明确双卡预算，获批后绑定本manifest并单次启动；不可批准或启动旧单卡full_04代替此批。
+
+### 2026-11-24 23:22：Tree A全库5题完整QA验收通过，721尚未批准
+
+正式run tree_a_qa_smoke_20261124_04于23:10:33在GPU0正常结束：5正确/0错误/0无效；idx0—4分别C/D/D/C/A，轮次1/4/1/1/1，4题sufficient、1题max_turns。8次检索、29次生成、257重排对，worker497.08秒（其中QA301.95秒）、163197输入/13303输出，记录的PyTorch allocated峰值27.58GiB；reserved未落盘，记NA。无格式/长度异常、截断/OOM/超时。两卡均已0MiB/0%/无计算进程、tmux正常退出、gpu_approval=false/closed。
+
+CPU验收仅新增原run/cpu_acceptance_01/receipt.json，不修改模型调用或旧结果。160候选ID/原文/来源/排序分数、35选中ID、433句位置、47摘录原文及51出处片段、8次原题+完整Gap传递、5答案引用和29生成预算均通过；离线评分重算一致，原运行文件Hash不变。8次池24—49块、0限额丢弃，最终Top20每次含4—12个种子外候选；这些只是结构扩展进入结果，不是已确认关键证据收益。5题未触发27B辅助表格主题导航分支，因此不声称已验证该分支效果。医学支持正确性/Recall仍NA。Smoke技术链已通过，721正式执行仍需选卡/预算并新批准，不自动衔接；基于5题平均1.6轮的耗时外推有明显样本局限。
+
+### 2026-11-24 23:01：Tree A全库前5题完整QA Smoke已获批并挂tmux
+
+用户明确“可以继续GPUsmoke”，批准刚提交的tree_a_qa_smoke_20261124_04固定5题及128池策略；manifest SHA256 b0b90612f98ebc9b121e2b5cd9a2bf3379123196cbd5a636505ca25ea3be2e04。gpu_approval已绑定原manifest/题ID，批准前JSON另存；完整721模板仍false。本批单张严格空闲A100、4轮/20候选、原SetR602及Qwen4B无LoRA，最多20检索/65生成/2560重排对、含校验加载硬2700秒、单次及相邻处理300秒。运行时无27B、合作方API、新语料编码或训练，结束不衔接全量；关键错误停、不自动重试。宿主nvidia-smi初查GPU0/1均0MiB/0%/无计算进程，真实选卡仍由双次30秒检查及加载前复查决定。受限终端不见驱动，使用宿主执行权限，未改驱动/网络或其他进程。启动状态以对应tmux日志及gpu_run_01/status.json为准，不把获批当成已完成。
+
+23:01:45北京时间已在宿主tmux tree_a_qa_smoke_20261124_01单次启动，PID2000082；socket/start.sh/run.pid/run.log均位于artifacts/tmux/tree_a_qa_smoke_20261124_01。启动确认时两卡通过第1/2次空闲检查，尚未加载权重；进程存活，无报错。后续自动完成空卡确认并执行本批5题，不持续轮询，按用户后续请求查进度；721仍未批准。
+
+### 2026-11-24：用户选Tree A，完整语料/索引/模型CPU检查通过，5题GPU与721均未批准
+
+用户要求尽快推进全量前检查；解释A原目录适配/B正文27B语义分组后，用户明确选“A：原目录适配版，优先全量”。只恢复本地TempoMed557篇/35906块：正文沿用原Chunk与章节，已验证表格按行组织，其他表格保持原块，27B已有标签仅辅助导航；不做全篇27B语义分组，不同时改下游。
+
+独立tree04_full_v1有preflight/source_reader/cached_wire_check/labels/retriever/pipeline，旧Tree/ModelPorts/bge/partner运行器及Baseline不改。正式数据检查tree_a_full_readiness_20261124_03：557源文件/348986原文片段/原章节树/BGE索引均一致，旧35906×1024向量可复用；23195正文＋6103表格＋6608图注注释全留。2657表记录中8个完全匹配已验证表头，恢复120行并保留全部原位置，覆盖56表格Chunk，其余6047表格Chunk回退原文，106旧行全找到。01因旧recover返回4项却接3项的CPU错误、02因旧读取器假设首段有PMID停止，均保留；新FullSourceReader只按既有来源清单的原文件Hash/明确BioC ID兜底33篇缺PMID文献，不猜文件名、不接受冲突/多义ID、不改原文或声称新外部认证。03最终47.12秒CPU完成。
+
+tree_a_cached_contract_20261124_01复用16真实历史Query向量查全库，回放旧小库ID/分数一致；SetR输入均在原16K内、最大8540。整父章节池41—76，13题超旧56；新StructuredRetriever提议种子20保留、原父级及同来源主题补候选、按同BGE分数明示限额128、独立bge-reranker-v2-m3后原ID/原文Top20交SetR，超额ID记录而不静默截断。无标签/条件不全不排除，版本/来源检查严格，不用标签合并医学结论；运行时不用27B意图模型。独立V2标签只修真实主题词面变体，tree_a_navigation_20261124_01有106来源检查通过，旧100通过/6拒收及原输出不改，3条件遗漏仍标记，医学指标NA。
+
+pipeline.py复用原循环、SetR602、原Qwen4B Extractor/原Judge/Reasoner（无LoRA）、完整Gap/来源包装及离线评分。5题与721正式CPU包为tree_a_qa_smoke_20261124_04、tree_a_qa_full_20261124_04；01—03是CPU草稿不执行，两份gpu_approval均false且无gpu_run_01。4模型完整Hash检查、1031项CPU检查通过；无新编码/模型/GPU/API/训练。5题拟单空闲A100、QA batch1/BF16/SDPA/greedy、4轮20候选，20检索/65生成/2560重排对，估10—25分钟/含检查加载硬45分钟，单次及相邻处理≤300秒。全量模板的单卡不是最终选择，需先实测再选卡并另批721；不自动衔接另Benchmark。实际策略需在GPU批次中明确批准（含128限额）。正式原Baseline不覆盖。
+
+artifacts/tmux/tree_a_qa_smoke_20261124_01/start.sh已备但未启动；批准后先核对批准绑定，再30秒监测任意严格空卡（最多等12h），随后独立单次execute；运行器两次30秒空卡后做CPU权重检查，并在首次GPU加载前再查一次，变忙则停、不抢占。普通逐题格式/长度异常留存继续，OOM/超时/设备/身份/I/O停止不重启。结束关闭批准，无新的GPU授权前不得启动。方法含新增重排器，正式成绩不能声称是纯树因果收益；同重排器Flat控制仍是后续消融。
+
+### 2026-11-24：102条已完成，M4.3只读CPU复核完成
+
+GPU批在17:51:43正常结束：新增102条全部格式合法，96来源通过/6拒收；加复用4条为106条唯一身份、100通过/6拒收。输入128819/输出17012、生成1243.72秒、worker1505.86秒、reserved峰值52.00GiB；无截断/OOM/超时。批准false/closed，两卡已释放，无自动下一阶段。
+
+用户同意继续CPU复核。独立qwen38_local/review_rows.py逐条重走原Parser/Validator，并从原T2/XML恢复引用；未修改旧grouping、Prompt、Schema、Validator、输出或接受决定。6拒收均为rapid antigen test/tests/detection testing的精确原文变体（6位置/4组），旧主题规则仅匹配rapid antigen testing；这是已定位的词面规则误拒收，不是已证明医学错误，原统计仍100/6。有限字面清单发现3位置/2组未输出可表达的条件：37088423一推荐两位置漏symptomatic，另一推荐一位置漏with_risk；相同原文53组有52组标签一致，1组风险标签差异已计入上述3条。癌症人群、原文明确感染、插管/ECMO、具体年龄等是当前字段边界，不能把没有枚举解释成模型漏提或临床不适用；未自动添加任何字段或标签。
+
+结果仅在原run独立cpu_review_01：unit_review.jsonl、review.html、receipt.json及CPU测试日志；全106卡片、28重点样本覆盖23组，助手检查/有限词面候选均非人工Gold，human_verified=false，医学Recall/准确率NA。2346原Chunk片段、100历史文件及原6运行文件Hash通过；1015项CPU检查及HTML卡片/无外链检查通过。新模型/GPU/API调用0，无新增MD报告，不重跑6条、不建索引、不接QA/训练；当前建议下一阶段小库检索对照保留原文、标签仅辅助，不直接硬筛，尚未实施或获得新GPU批准。
+
+### 2026-11-24 17:26：102条新增GPU已获批并挂tmux，复用原4条
+
+用户明确“批准这批102条GPU抽取”。再次通过正式包CPU检查、读取原锁定预算与源文件Hash后，17:26:36登记gpu_approval（scope=remaining_102_single_unit，manifest SHA256=46554b204c4ac6e86abf5b51cf483c168ac691500b6638628ca89bacc6f7cfe3，保留批准前JSON），在独立tmux tree_qwen38_rows_20261124_01启动原start.sh。运行前瞬时两卡均0MiB/0%；真正选卡仍由脚本两次30秒检查和项目锁完成。启动不是完成，不连续轮询或自动追加。
+
+仅qwen38_rows_20261124_03的剩102条，复用旧4条，最多102次原27B单行生成；模型/revision/Prompt/Schema/Validator、8K/10K/512、BF16/SDPA/greedy/关闭thinking及整批3600秒/单次180秒均按提交预算。普通格式/无据标签/截断留存继续，OOM/超时/身份/设备/I/O停、不重试；无索引/检索/API/SetR/QA/训练或后续阶段授权。socket/start.sh/run.pid/run.log在artifacts/tmux/tree_qwen38_rows_20261124_01；进度及原始调用在该run/gpu_run_01，最终账本覆盖106行，结束自动关闭批准。合作方Full不改、不停。
+
+### 2026-11-24：106行完整抽取已完成CPU准备，102次新GPU仍待批准
+
+用户在原4条完成后同意继续。仅准备原小库106条推荐行：pubmed:33068941为76条、pubmed:37088423为30条，53组等价正文保留全部原位置，不含4图注；原4条生成/Prompt/参数/来源经原Parser及Validator重放一致后只读复用，另102条单行。原Backend及T3-Lite的messages/schema/parse不变；新独立入口qwen38_local/run_rows.py，包qwen38_rows_20261124_03；01/02是CPU草稿，保留不执行。发现并修正不同实验run_smoke同名模块缓存冲突，使用完整包名；未修改原4条运行器或原后端。
+
+CPU原2346个Chunk片段、3074行级上下文片段及100历史Hash通过；新102条共128819输入Token，单条1200—1577，完整原文不截断。全仓1008项CPU及新环境20项专项通过，包括无权重/无GPU的102次模拟循环、普通长度异常保留继续、第三次超时停止并保留99条未执行、4条复用及全部106身份账本。模拟结果不进入真实语义结果。真实执行批准拒绝检查在GPU探测/加载和输出目录创建前停止；当前gpu_approval=false，无新GPU/API/模型调用、无tmux监测。脚本和bash语法检查已备在artifacts/tmux/tree_qwen38_rows_20261124_01/start.sh，但未启动。
+
+拟申请102次、原27B BF16无LoRA/关闭thinking/SDPA/greedy/batch1、GPU0/1任一严格空闲A10080GB两次30秒确认；输入8192/上下文10240/输出512，总输出52224；估20—40分钟、含权重校验加载整批硬60分钟、单次180秒。普通格式/不支持标签/截断逐行拒收留存后继续，不改引用/字段、不重试；OOM/超时/身份/设备/I/O关键错误停止，结束关闭批准。不沿用原4次授权，不接Embedding/索引/检索/SetR/QA/API/训练；合作方Full独立导入未改。最终验收需区分有限字段来源通过和医学完整性，医学Recall/准确率NA。
+
+### 2026-11-24 16:28：27B原4条修复重跑已完成，来源门控4/4
+
+用户询问是否卡在Loading weights。实际修复批在GPU0完成4次，16:28:36北京时间结束；run.log只打印加载，逐条生成写入JSONL而未打印进度，故终端停留在加载行。completion=completed/calls4/source_gate_passed4，批准false/closed；宿主检查两卡0MiB/0%。无截断/OOM/超时，不自动追加。
+
+固定4条新27B与旧4B的输入、Prompt及Validator未变：Schema/ID/来源门控均4/4，旧4B来源0/4。主题本次均引用T1；未重复旧门诊行无据加重症、住院COVID行无据加未感染的问题。按原文能定位未感染WHO0、门诊WHO1–2、住院且不吸氧WHO3；这是有限字段/原文字面门控，不是完整医学正确率。癌症人群、正向COVID感染等不在当前字段枚举中，原文仍保留，不宣称已完整结构化；human_verified=false、医学Recall/准确率NA。
+
+输入4891/输出595 Token，生成45.55秒、worker306.38秒（含空卡检查、权重校验和加载），allocated/reserved峰值51.53/51.74GiB。新cpu_finalization_01仅CPU重放4条原始输出，Parser/Validator结果与运行时完全一致，8份相关源/输出/旧4B/批准Hash不变。结果、逐条表及只读review.html在`artifacts/runs/02_research/07_treerag_reproduction/qwen38_repair_20261124_01/cpu_finalization_01/`。没有修改运行器或新增GPU调用；本批结束，不衔接106行、索引、QA或训练。合作方Full独立导入不受影响。
+
+### 2026-11-24：27B原4条在生成接口前停止；CPU修复后同范围重跑已获批并启动
+
+用户询问“4条样本报错？”。实际原smoke_plan/gpu_run_01/failure为Transformers5.8 ValueError：use_model_defaults不被generate接受。权重已加载到GPU，首次generate在参数校验处失败，1次尝试/0次成功生成/0输出Token，后3条未执行；不是医学语义或JSON失败，无OOM。原native日志中快速算子缺失是Torch回退提示，未造成这次参数拒绝。原批准已false/closed，宿主nvidia-smi确认两卡0MiB/0%；沙箱内驱动查询失败不当作宿主故障。
+
+只修改qwen38_local/backend.py：移除旧版use_model_defaults，集中显式greedy参数，保持do_sample=false/num_beams1/温度等显式禁采样；Prompt/4条输入/长度/模型均不改。真实5.8 GenerationConfig重放旧参数为unused，修复后unused={}、generation_mode=greedy_search；新环境7项专项及全仓995项CPU检查通过。新`07_treerag_reproduction/qwen38_repair_20261124_01`保存failure_attribution、原失败6文件Hash、cpu_acceptance及新smoke_plan；4条jobs逐字节与旧批一致，旧输出/批准/快照不改，资产仍复用原已验收55GB，不下载或训练。
+
+用户明确“批准修复后同4条重跑”。新smoke_plan已绑定更新代码快照并登记仅最多4次、同非思考原27B BF16/SDPA/greedy/单严格空闲A100/8K10K512、硬限20分钟单次180秒。tmux tree_qwen38_repair_20261124_01已启动，socket/start.sh/run.pid/run.log在同名artifacts/tmux目录；先两次30秒空卡与权重校验，再加载并生成，不自动扩大/重试。结果在新smoke_plan/gpu_run_01，不把启动当通过；后续按指令验收。合作方Full仍在原导入tmux继续，未改其源码或数据。
+
+### 2026-11-24：TreeRAG Qwen3.8-27B已准备，用户批准4次GPU小测并启动
+
+用户要求并行准备本地27B替代旧4B的Tree语义尝试，覆盖原“Tree只登记27B、不下载/运行”的停止点，仍不恢复Claim/医疗训练或图。发现`/data/setr_repro/models/Qwen3.8-27B`已有18片权重，官方Qwen/Qwen3.8-27B当前固定revision37561816e66b5b9153b1b64c10968c18c1e6f4a0；官方config确实沿用qwen3_5/Qwen3_5ForConditionalGeneration，不是错把3.5当3.8。CPU官方元数据通过已有网络取得，ModelScope清单独立核对。旧配套LICENSE/模板/Tokenizer配置与当前revision不同，未改旧目录；项目新`artifacts/models/qwen3_8_27b/<revision>/`只链接旧18分片、按固定版本补齐少量小文件，18片55563006776字节及1199 BF16张量全Hash/头部通过，0权重下载。初次metadata检查失败和Tokenizer LFS校验修正记录保留，不放宽一致性。
+
+新独立`artifacts/envs/treerag_qwen38`使用Transformers5.8.0、HF Hub1.5.0，仅新增9个已锁Hash小包，readonly复用原环境Torch2.8.0；原Baseline仍4.57.1/Hub0.36.0，不更改原env。新代码`07_treerag_reproduction/qwen38_local/`含asset/stage/backend/run_smoke，原Tree/S2G/SetR代码不改。Native配置/模型类/Tokenizer仅CPU通过，模板显式thinking开关，读取嵌套text_config EOS；后端只准tree_semantic_unit，禁止承接Judge/Extractor/Reasoner/SetR或S2G LoRA。
+
+记录`02_research/07_treerag_reproduction/qwen38_preparation_20261124_01`：asset_validation_02/asset_identity、native_compatibility、staging、依赖锁、cpu_acceptance；全仓994项CPU检查通过。smoke_plan复用原T3-Lite四条Unit/Prompt/来源及严格R.parse校验器不变，原生输入1202/1218/1223/1248 token，配套全代码Hash绑定；来源门控不等于医学正确。
+
+用户明确“批准这批4次27B小测”。仅原27B BF16/无LoRA/关闭thinking/greedy，任一严格空闲A10080GB，0MiB/0%/无进程两次30秒，batch1，输入8192/总上下文10240/输出512，总输出≤2048；本批复查/加载含在1200秒硬限、单次180秒，最多4次，无API/BGE/重排/QA/训练或106行。批准与源码快照已绑定smoke_plan；tmux tree_qwen38_smoke_20261124_01已启动，socket/start.sh/run.pid/run.log在`artifacts/tmux/tree_qwen38_smoke_20261124_01/`。启动不等于已完成，先空卡确认/55GB身份复查再加载。结束自动释放GPU/关闭本批批准，关键错误停不自动重启；后续按指令验收，不持续轮询。合作方Full导入仍在原tmux继续，未改其保护源码或数据；最近读取4片完成、第5片入库82944，非最终状态。
+
+### 2026-11-24 15:06：用户暂缓外部询问，已启动Hotpot全库建库
+
+用户明确“可以参考G1G2用合作方库的形式…来不及问了”，覆盖上条等待合作方回复的停止点，授权按已准备范围继续Full导入。仅Hotpot5233329段/53片/新独立Collection，语料不改、不重新切块，先全库后5题GPU的选择保持。新增s2g_partner_service的显式user_deferred_for_this_batch分支：用户决定和所有未知检查名必须齐全且绑定精确包/地址/集合/操作/配置，未知事实仍false/null；不把历史未出错当成实际容量或版本已确认。默认Full严格策略保留，新增5项相关测试后全仓988项CPU检查通过。
+
+新共用run_s2g_full_import.py复用Session/导入/规范化，单片串行、60秒轮询、每片6小时/全批48小时硬限、总HTTP≤3200，上传600秒、其他120秒、health15秒。错误即停、不自动重试，不训练/下载/删除Collection。结束Full后仅5次Top6检索与SetR输入CPU检查，不自动GPU。完整代码和数据身份、原始输出、任务进度及用户暂缓记录保存在`03_benchmark/hotpotqa/partner_full_import_20261124_01/`，同run的qa_plan已刷新源码Hash且gpu批准false；旧Full readiness的qa_plan仅历史CPU准备，不用旧代码指纹开跑。
+
+15:06:48 tmux后台运行并health ready=true，BEGIN shard1/53、首片上传请求已发出；启动确认时尚未取得task_id，不能记作首片完成。tmux session=`s2g_hotpot_full_import_20261124_01`，socket/start.sh/run.log/run.pid在`artifacts/tmux/s2g_hotpot_full_import_20261124_01/`；宿主pane PID1947128为本worker。按长任务要求启动确认后不持续轮询；后续检查先看日志/status/session事件，严禁再启动第二个导入进程。完成前不加载GPU，GPU新增批次仍按明确范围/预算要求确认。可用`tail -n60 -F artifacts/tmux/s2g_hotpot_full_import_20261124_01/run.log`看进度。
+
+### 2026-11-24：Hotpot全库及Full库5题GPU Smoke的本地准备完成
+
+用户要求继续全量建库准备和5题GPU Smoke；随后明确选择“等523万段全库建好后，再跑5题问答”，并确认合作方容量/配置尚无回复，当前“先完成本地准备和待确认清单”。本轮仅CPU，0新增API/GPU/模型加载，不启动20段小库GPU或全库上传，不等卡/不占卡。读取时GPU0/1均0MiB/0%/无进程，仅瞬时只读结果，不预留。
+
+正式准备`03_benchmark/hotpotqa/partner_full_readiness_20261124_02`：原5233329段/7405题、53片/2142639667字节、最大片48846228字节、末片33329段；按1024 float32原始向量21435715584字节，不含索引/副本等。原94个仅标题条目保留，最长可见内容8276字符。复用旧deep逐行校验并比对同manifest，重新校验全部包Hash及35份模型文件；53队列顺序/总数、Full绑定的固定5题、全部批准false检查通过。CPU脚本42.79秒；01因旧收据状态名断言写错停止，未进行上传/模型加载，保留脚本和cpu_failure，02修正后完成，无原始数据或生产代码改动。
+
+import_plan为真实本地转发地址及新独立Full集合，批准false；upload_queue全execute=false。qa_plan固定原SetR602＋原Qwen base Judge无LoRA＋Llama3-8B Extractor/Reasoner，单A100 batch1/BF16/SDPA/greedy、4轮Top6、≤20retrieve/65生成/QA活动30分钟为待批准草案，输入输出仍原7168/8192/1024等。全部53片成功才可进行这5题，不接受20段小库凭据；不扩1000题/全量QA。pending_confirmations保留null，不把一般任务授权当成合作方容量/版本已确认。19目录README末尾已有可复制的5项合作方问题：容量/资源时段、实际Embedding/英文/截断/索引设置、文件/请求/任务限制与恢复、保留/删除/备份日志、94个仅标题条目政策。收到回复后再具体登记Full上传及GPU批次，不自动衔接。
+
+### 2026-11-24 14:29：Hotpot20段/5题接口已恢复并通过
+
+用户再次要求检查恢复，独立run=`03_benchmark/hotpotqa/partner_interface_smoke_20261124_02`，同20段/5题、Top6、24次HTTP上限、原代码与预算，新独立集合；旧01四文件Hash不变。14:28:48 healthz ready=true，此前超时的新集合检查这次正常404；导入任务2c453cc19784472f82b0c4a67f79635b成功total20/inserted20/skipped0。14:29:20五题均成功，各6段共30候选，10次HTTP/32.83秒（含30秒轮询间隔），单次检索均0.325秒、最大0.451秒，仅小库观测。CPU独立核对原始响应与规范化结果的ID/逐字正文/来源/分数/排名、真实SetR输入及固定Query全部通过；30处char_ranges在响应中为字符串"[]"，原Adapter已支持严格JSON解析为空数组，无源码修改或原响应重写。cpu_postflight.json保留检查；初次独立检查误要求wire类型必须数组，已按原协议检查解析后语义，不将其记作接口失败。
+
+批准false/closed，0GPU/模型/完整QA，无全库上传；冻结Baseline三文件Hash未变，未删除合作方测试库。仅Hotpot小库接口通过，另外两库未新增请求，不把20段结果当检索准确率或全库容量证明。下一M1.3确认Full容量、英文Embedding/索引版本与截断、请求限制、保留删除及Hotpot94空正文策略，再另批新库导入与5题GPU问答；不自动衔接。
+
+### 2026-11-24 01:11：合作方问题定位后复查，当前新集合检查仍超时
+
+用户说明已定位为合作方接口问题并要求重试；该根因是用户报告，工程未独立确认。仅恢复同20段/5题接口范围到`03_benchmark/hotpotqa/partner_interface_smoke_20261124_01`，新集合/同代码与预算；旧03四文件Hash不变。01:09:07 GET healthz成功ready=true，随后对尚不存在集合的Top1 POST /retrieve仍在等待HTTP响应头120秒后超时，01:11:07停止。2次HTTP尝试/1响应，0上传/正式题目/GPU/模型；批准false/closed，不自动重试或绕过检查。保留failed_request.json和原响应/事件。当前仅证明健康路由可响应而新集合不存在检查未正常返回404，未验证既有集合的正式检索是否也受影响；需合作方核对该具体路径，不据此宣称整套服务已恢复或确定内部失败组件。
+
+### 2026-11-23 23:33：再次续跑仍为health成功、集合检查超时
+
+用户两次“继续任务”作为同范围恢复指令，仅新`03_benchmark/hotpotqa/partner_interface_smoke_20261123_03`，保留原20段/5题、Top6、24次HTTP上限、相同代码/预算；新集合，旧02四文件Hash不变。23:31:07 healthz成功ready=true，23:33:07在新集合检查POST /retrieve等响应头120秒超时；2次HTTP尝试/1响应，0导入/正式题目/模型/GPU，批准false/closed，停止无自动重试。保存failed_request.json及自包含windows_probe.ps1，后者需研究者下载Windows并指定BaseUrl，只发一次相同POST、记录HTTP/耗时/响应，不上传也未自动执行。需Windows直连结果或合作方排查后继续；不绕过新库检查，不衔接Full/GPU。
+
+### 2026-11-23 21:11：用户要求重试，health成功但新集合检查超时
+
+用户“重试一下？”明确恢复同20段/5题接口范围，新run=`03_benchmark/hotpotqa/partner_interface_smoke_20261123_02`，新独立集合，原01四文件Hash不变。18191已仅监听127.0.0.1；21:09:01 GET healthz成功ready=true/medical-prod-v1，但随后检查新集合不存在的POST /retrieve（Top1、预期404，不是正式测试题）在等HTTP响应头120秒后超时。共2次HTTP尝试/1成功响应，0上传、0正式5题检索、0GPU/模型；已停止并关闭批准，不重试、不绕过新库检查。failed_request.json保存确切请求，session保留原健康响应/事件，未改VPN/SSH或历史数据。无法凭health成功归因超时发生在SSH转发还是合作方检索后端；下一可由Windows直连同一请求排查，再明确恢复范围，不自动衔接Full或GPU。
+
+### 2026-11-23 21:07：Hotpot少量接口测试因SSH通道未建立停止
+
+用户明确“可以继续接口测试”，本批登记仅Hotpot现有20段/5题、新独立Collection、Top6、最多24次HTTP，无GPU/QA/Full上传。独立run=`03_benchmark/hotpotqa/partner_interface_smoke_20261123_01`保留批准、固定范围、执行脚本与日志。宿主只读ss显示18191无监听，单次GET localhost healthz立即ConnectionRefusedError；1次尝试、0成功响应、0上传/0retrieve、0模型/GPU。批准已false/closed，未自动重试，也未改VPN/SSH或全局网络。先由用户恢复Windows VPN及原SSH反向隧道；不能据此判断合作方服务或VPN本身是否失效。恢复后按新明确续跑指令处理，不运行完整库或5题GPU问答。
+
+### 2026-11-23最新完成：分片上传/查进度与5题文字问答脚本
+
+M1.2的CPU准备已完成，下一M1.3先确认合作方新库容量及配置，再申请少量接口/5题问答；未发起任何新上传/API/GPU/训练。新增`common/s2g_partner_service.py`复用原Transport、严格ID/正文/顺序核对：独立Collection、每次一片、inserted=预期且skipped=0才继续；已知task中断后只GET查询，上传回执丢失停止对账、不重传。实际执行须精确包/地址/集合/操作批准，Full另查容量/英文设置与版本/截断/请求限制/保留删除/空正文策略；项目内集合锁，不改全局网络。
+
+新增`19_llama_downstream_ablation/run_public_qa.py`：原SetR602＋原base Qwen Judge（pipeline_json、无LoRA），Llama仅提取/自由文字回答；复用原循环、完整Gap和来源包装，最多4轮/Top6、候选上限20。独立CPU模拟通过两轮Gap、文字答案及引用、长度异常保留分母、关键错误停止、false批准在网络/模型前拒绝。运行器不读offline答案；EM/F1在独立评分脚本中做。真实加载仍需另批，单卡batch1/BF16/SDPA/greedy，提取/回答7168/8192/1024，最多20次检索/65次生成/QA活动30分钟均为待批准草案，不自动执行或扩量。
+
+三库各已保存`03_benchmark/<dataset>/public_llama_5qa_preparation_20261123_03/{plan.json,expected_ids.json,gpu_approval.json}`及`partner_{smoke,full}_service_preparation_20261123_02/`；所有批准false，地址offline.invalid仅CPU占位。准备时绑定原模型身份收据，实际执行前复算权重/Tokenizer及源码Hash；原SetR类型是llama，非qwen3。Hotpot问答计划01因CPU取错检查返回字段dataset停止、0调用，保留cpu_failure.json，02为首版CPU计划；补充实际请求前重新检查包Hash后，正式本地计划是03，旧版保留不执行。最终983项CPU检查通过，日志`03_benchmark/common/s2g_runtime_preparation_20261123_01/cpu_tests_02.log`；三套计划代码Hash、题目及9份批准false检查通过，冻结Baseline三文件Hash未变。README有准备/未来获批执行命令；不把模拟通过当真实Llama或QA收益。
+
+### 2026-11-23最新完成：三库本地包验收＋文字答案评分＋Llama输入测长
+
+用户要求下一步说人话、写明实际动作与是否占GPU；当前先补文字答案的CPU评分，再检查Llama能否装下输入。三套导出已全部结束：Hotpot53片、2Wiki4片、Trivia13片；旧自动验收在Trivia Query读取时因read_text().splitlines()把题内U+2028/U+0085误拆为记录而失败，实际7993题中3题含该字符，不是数据损坏。新增物理逐行read_jsonl并配套回归；未重导/修改任何原文、包或旧失败记录。新验收在`03_benchmark/common/s2g_partner_20261123_01/cpu_acceptance_repair_01/acceptance.json`，六包、60处真实来源、15份模拟响应→SetR消息、冻结三文件Hash全部通过；导出与等待进程已退出，不再监测。
+
+新增`03_benchmark/common/score_open_qa.py`：复用固定官方S2G的EM/F1纯函数，评分只读offline标签；显式选s2g_csv/benchmark_aliases，未知/重复ID拒绝、缺失/报错/无效/弃答都计总分母，不截取或重写模型答案。三库各两套真实参考文件均成功读取，Trivia官方CSV因附带长文档超过默认128KiB，临时提高本进程读取限额后恢复，并有回归；仍只读取ID/答案用于评分。尚无新真实预测，不把单元测试当成绩。新增19目录check_public_budget.py，原Llama仅Tokenizer/无权重推理，3库×5题×3种六段组合×提取/回答=90份CPU输入，7K输入＋1K输出草案，原生8K；普通/偏长/极长组合分开记录，全原句Reasoner只是压力输入，不是真实提取结果。Hotpot/2Wiki极长组合超限，部分2Wiki/Trivia偏长Reasoner也超限；未截断、拆批或修改Prompt。正式8K处理策略需在真实检索/选句后确定。记录19/public_budget_20261123_01，最终全仓969项CPU检查通过，日志cpu_acceptance_repair_01/final_tests_02.log。
+
+下一步直白表述：①确认合作方能装下三库并补分片上传/进度脚本（我方无GPU，未获新上传/API授权）；②新库就绪后少量检索检查；③明确输入处理与预算、另批5题GPU完整问答（原Qwen Judge＋SetR＋Llama提取/回答）；④小测通过后再定同题同预算Qwen/Llama配对范围及EM/F1口径，不自动全量。下方“仍在导出/等待”的段落均为历史状态。
+
+### 2026-11-23最新：先整理S2G三库建库输入，再做原Judge＋合作方＋SetR＋Llama下游消融
+
+覆盖下方“先Med短输入Smoke”的当前顺序：用户最新要求优先三套公开数据的建库/整理。新增`03_benchmark/common/prepare_s2g_partner.py`，严格复用已有corpus与独立validation Query，不重下载、不重切、不读取offline标签；标题＋换行＋原正文的固定表示须由后续BGE控制同用。Full按10万行分片，Smoke20段/5题，SQLite只做CPU ID/原文字节位置查找，不是向量索引；原语料ID与精确正文保留，document_id明确是语料段身份而非已验证Wikipedia文章身份。短引用与原文恢复后复用既有windows_client.normalize并生成Candidate/SourceRef，可接原SetR消息构造器；不是实际在线检索/GPU QA验收。
+
+后台`artifacts/tmux/s2g_partner_export_20261123_01/`，exporter PID1892137，固定源码快照与Hash保留；本条写入时Hotpot 5233329段/7405题/53片、2Wiki398354段/12576题/4片均导出并逐条CPU检查通过；Trivia1207801段/7993题仍在生成，原始QA与corpus早已完整。结果`artifacts/data/exports/partner_rag/s2g_v1_20261123/<dataset>/{full,smoke}`。同socket的s2g_partner_cpu_acceptance每30秒只等本批CPU导出完成，随后一次执行`artifacts/runs/03_benchmark/common/s2g_partner_20261123_01/finalize.py`，检查六包、60条真实来源与15份模拟返回→SetR接口，再停止；不重试失败导出、不启动GPU或API。最新状态看`acceptance_status.json`，完整验收以该run的`acceptance.json`为准；不要仅凭本段历史进度判断仍在运行。
+
+全仓960项CPU检查通过，3个冻结Baseline关键文件Hash不变。Hotpot94条空正文保留为仅原标题且body_empty=true，不冒充有正文支持；Full上传前该策略仍待确认。三库共6839484段，1024维float32仅原始向量约28.01GB，不能据此假定合作方容量够。容量/英文索引、Embedding版本/截断、调用限制与新上传仍未确认；无Milvus/本地向量索引、GPU、API、QA、训练或Push执行。原TempoMed上传器写死旧包数量，不能直接对新包运行；当前只有分片导入清单，真实分片执行器待外部确认后补接。各Benchmark新增ablation_plan.toml是计划、不是QA运行配置；公开答案/EM-F1入口、Trivia别名口径、SetR训练污染检查和8K预算仍需落实。Judge固定原Qwen base/pipeline_json，不装S2G LoRA；仅替换Extractor/Reasoner，不能分别归因两者的收益。
+
+### 2026-11-23当前：已批准Llama下载/接口CPU准备，尚无新GPU批准
+
+最终完成状态覆盖下方传输过程：Llama下载04及CPU终检已正常结束，13文件/16.07GB全Hash、291张量/8030261248参数/BF16、Tokenizer/8K均通过；记录`19_llama_downstream_ablation/model_download_20261123_04/model_validation.json`，模型目录见study.toml。独立study只登记魔搭公开分发本地可用，HF申请被拒事实保留；GPU/API开关均false。新`preparation_20261123_03/cpu_manifest.json`已读取真实三套Data Manifest，数据不再列为缺失，索引/合作方容量与上传/8K预算/新GPU批次仍待确认。
+
+三套数据全部完成：Hotpot dev7405/语料5233329，2Wiki dev12576/语料398354，Trivia dev7993/语料1207801；后两套语料按锁定S2G源码的全split上下文并集整理。实际所有split的Query字段白名单、标签ID顺序一一对应、dev前1000唯一ID检查通过，记录`03_benchmark/common/s2g_data_20261123_01/final_queries_check.json`。未建任何检索索引/合作方新库、未调用GPU/QA/训练。950项CPU测试通过，新增模型/数据均未替换原Baseline资产。下一优先准备MedEvidence短输入、原Qwen Judge＋现SetR＋Llama两下游角色的有限GPU Smoke；范围/参数/显卡/预算明确后另获批准，不自动接全量。
+
+用户最新顺序：优先合作方Retriever＋现有SetR＋**原Qwen Judge（base/pipeline_json）**＋Llama提取/回答，再补公开多跳对照。独立19目录已实现角色路由、8K守卫和已有医学assemble复用，不改正式Pipeline；S2G LoRA不装到Llama或本次Judge。全仓948项CPU检查通过，后续公开CDN路由新增1项/13项数据专项通过；真实Tokenizer的BOS/EOT、聊天模板和无双BOS检查通过。真实G2各前5题共73请求的CPU测长：Tempo提取2/10超7168，Health提取7/8、回答1/5超限（最大27190/41030），Med提取0/11、回答0/5超限。未生成新预测；接口模拟通过不等于GPU Pipeline已通过。长输入不截断，建议先Med短输入Smoke，后续长上下文/拆批取舍单独确认。
+
+Llama固定13文件共16,069,769,266字节：下载01人为停止串行；02/03网络Timeout保留历史/断点。发现环境HTTP(S)代理均经127.0.0.1:18190；魔搭公开源直连HEAD和1MiB与本地前缀一致通过。当前04只对该下载客户端直连，不改全局网络，按128MiB明确Content-Range续传、4路/最终Hash；旧进度不重下。当前socket/log在`artifacts/tmux/llama_assets_20261123_04/`，状态`19_llama_downstream_ablation/model_download_20261123_04/status.json`。同socket的`llama_cpu_finalization`每30秒等04；完成后仅CPU全文件/张量头/Tokenizer核验，落盘同run的`model_validation.json`并停止，不衔接GPU/API。旧失败观察器已退出。
+
+三套数据CPU任务已挂`artifacts/tmux/s2g_data_20261123_01/`：common/prepare_s2g_data.py all，现有benchmark_audit环境的PyArrow，不新装依赖。目录raw按数据集/revision，derived按数据集/s2g_v1_20261123。锁Hotpot HF1908d6af、Trivia HF0f7faf33、BEIR镜像a7e8bab2；2Wiki官方April7 zip 258968175字节，无发布方Hash，仅保留观测Hash/CRC。QA和全库共约3.89GB；Hotpot原BEIR zip主站不可达，采用BEIR作者HF全库镜像，不宣称与未取得zip逐字节相同。Hotpot全库首次HTTP在202193484字节提前结束，未被接收；单字节206检查证实可续传，已启动独立`s2g_hotpot_resume_20261123_02`，只补本数据集，原01继续2Wiki/Trivia。原01执行源码和Hash已在其tmux目录保存，后续CLI新增显式`--resume-partials`及边界/Hash检查；两套输出不覆盖。
+
+Hotpot本地dev Parquet7405题/唯一ID7405已检，1题的官方Supporting Text无法对应，不能自动修为Gold；记录`artifacts/runs/03_benchmark/common/s2g_data_20261123_01/`，不影响答案评分，但该题支持事实定位完整性未确认。数据准备完成前不能标全套就绪；每题runtime问题文件不含答案/Supporting Facts/题目文档名单，标签只在offline。无合作方上传/检索、索引或GPU；大规模英文库容量/配置仍待合作方确认。
+
+后续数据进展覆盖上面的下载队列：2Wiki已完成，derived/2wikimultihopqa/s2g_v1_20261123/manifest.json；train167454/dev12576/test12576（test无答案）、语料398354段，train/dev ID及题面不重合，train/test题面有1条重复，原样记录。Hotpot补传02因URLError停止；原数据01已完成2Wiki，在Trivia下载阶段被手动停止保留partial。HF原站直连超时、公开us.aws.cdn.hf.co直连HEAD200已证实，因此数据03只在本客户端对公开HF CDN直连，HF元数据仍用既有代理；未修改全局网络。当前`artifacts/tmux/s2g_data_direct_cdn_20261123_03/run.log`只续Hotpot/Trivia，2Wiki不重建。原执行源码/Hash保留，具体当前下载成败以日志/derived Manifest为准。
+
+最新CPU数据结果：Hotpot也已完成，derived/hotpotqa/s2g_v1_20261123/manifest.json；train90447/dev7405、BEIR全库5233329段，94条原空正文保留，train/dev ID及题面无重合。Trivia在数据03继续下载（dev/test及前两片train已核对，其余进行中），不把partial当就绪。Llama下载04最后检查仍running，约5.72/16.07GB；下载及CPU终检会后台继续，未启动任何GPU任务。真实Pipeline Smoke尚未获批。
+
+### 2026-11-23：Llama下游对照准备与魔搭公开分发核对
+
+用户确认只替换Extractor＋Reasoner，Judge/SetR保留各组原配置；新G0/G1/G2分别对应历史G1/G2/G3，不重命名旧结果。独立准备目录`experiments/02_research/19_llama_downstream_ablation/`，多跳先Hotpot；合作方全Wikipedia语料容量、英文索引、调用限制及新上传授权未确认，不调用服务或上传。
+
+用户反馈HF官方Llama-3-8B申请被拒，要求检查魔搭。`LLM-Research/Meta-Llama-3-8B-Instruct`有魔搭平台文档推荐；公开API列出的4个safetensors分片大小/SHA256与既定Meta HF revision `8afb486c1db24fe5011ec46dfbe5b5dccdb575c2`全部一致，权重合计16,060,556,376字节。8个小文件实际读取后大小/SHA256及HF Git blob均匹配；配置为原版Llama3、BF16、8192上下文。权重首片/tokenizer的无凭据HEAD均HTTP200，未读取权重正文；不能把目录元数据匹配当本地权重完整校验。仓库发布方为LLM-Research，不冒称Meta官方账号；平台许可证元数据为空，但实际LICENSE为Meta Llama 3 Community License，已保留。另存`modelscope_preflight_20261123_01`，旧403/CPU记录保留。当前无权重下载、GPU、QA/训练或合作方API；下载/推理未自动启动。后续需锁定文件清单并本地校验，8K预算的公平Qwen对照与具体Smoke另行明确。
+
+### 2026-11-23最新：主线转为Multi-hop S2G，Phase 0完成后停止
+
+用户决定优先HotpotQA官方S2G基线，再同模型/语料/预算插入SetR；2Wiki、TriviaQA随后，MuSiQue可选。独立[Phase 0检查报告](../reports/multihop_s2g_phase0_audit_2026-11-23.md)有资产清单、协议差异、指标/Trace缺项及七天Go/No-Go。已核对官方main与本地commit均a891e5652a8521e4ddbea1fa76771ff6819819e7，27文本blob和6项纯函数CPU断言通过；现有医学是Qwen适配、retriever-first，非官方Llama judge-first。正式QA数据、BM25索引、Llama-3.2-3B/发布LoRA权重及Llama-3-8B仍缺，当前不能直接开官方Smoke。
+
+3258条历史最终结果无重复、9组计数一致、7333轮保留；历史名仍G1/G2/G3，用户新文案G0/G1/G2不据此重命名。SetR本地原复现/英文两版/中文checkpoint-602真实存在，静态旧README的“尚未训练”不作当前事实。医学Judge扩量、复杂Claim/Conflict、Tree/Graph与双数据集结构适配挂起，已有原件不改。EI2已获取txt/4454作者XML、Med固定20XML，适配仅草稿，无标准化/EDA验收，不继续原任务。
+
+Tree离线建库保留，未来尝试qwen3.8-27b仅记录：本地同名目录模型卡如此命名，config为qwen3_5/ConditionalGeneration，未来先核对revision与环境，当前不替换或加载。外部S2G-finetune只读，已审核医疗候选和Checkpoint全保留，不修改那边的批准记录。本轮仅Markdown路线同步，无Pipeline代码改动、GPU/Teacher/训练/合作方API或大型下载，不自动提交。下一先确认官方资产获取及Hotpot协议，再实施独立入口、另批Smoke；下方旧GPU批准和队列均不自动恢复。
+
 ### 2026-11-21 Tree04最终直接交付验证：到此停止
 
 2026-11-21 Tree04最终T2-Direct CPU验证完成：独立tree04_t2_direct_v1，正式run tree04_t2_direct_20261121_03；01缓存指纹读取CPU错误/02初版保留，03完整源路径与逐上下文缺失审计。复用原56Chunk、106临床行＋4图注、57向量组及16Query，新增BGE/Query编码、GPU/Qwen/API/SetR/QA/训练均0。三路48份4K对照，A/B32份与旧输出一致、16题行排序一致；2346原Chunk片段、772处行级上下文及原文脚注校验，161份历史Hash不变。C平均完整来源行PICO8.0/探针14.2，对比B2.0/2.2；预登记source hints全部交付为12/12及4/4，A/B各4/12及1/4，均不是医学Gold。门诊B已保8条条件/推荐，只缺topic_context；抗凝B/C均4提示，1种see before仍不完整（2重复位置）。新增20项、全仓927项CPU测试与离线HTML切换/草稿不升级Gold检查通过。最终INCONCLUSIVE：原文交付效率改善，医学必要性/独立可理解性未人工确认，Recall/临床错误率NA；冻结Tree主动扩大开发，保留T2/Direct资产，若研究者愿意仅人审现有4探针＋4固定PICO。不自动追加模型、数据、训练、全库或完整Pipeline，T3继续冻结。报告reports/t2_direct_comparison.md、reports/t2_final_decision.md。

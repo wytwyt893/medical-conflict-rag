@@ -1,0 +1,1641 @@
+[
+  {
+    "priority": 1,
+    "dataset": "tempomed",
+    "question_id": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:7:view:shuffle_1",
+    "official_id": 7,
+    "question": "A 32-year-old man with bipolar I disorder is brought to an inpatient psychiatric unit on an involuntary hold for escalating agitation and assaultive behavior. He is shouting, striking at staff, and attempting to kick anyone who approaches. De-escalation and a quiet room were ineffective, and he received intramuscular haloperidol and lorazepam 20 minutes ago without adequate control. He has no known cardiopulmonary disease and his vital signs are stable. The team decides that brief physical restraint is necessary to prevent harm while medications take effect. According to the Indian Psychiatric Society practice guideline issued in 2023 for managing aggressive or violent behavior, which of the following restraint techniques is recommended?\n\nOptions:\nA. Avoid the prone position; if used only to prevent imminent serious harm, promptly reposition to sitting, standing, or supine and specify in orders that prone restraint should never be used\nB. Seat the patient in a restraint chair with the arms crossed behind the back and wrists bound together to prevent striking\nC. Place the patient prone on the bed and secure both arms and legs to the bedside with cotton bandages, allowing some free movement; adjust the technique based on the patient’s clinical status\nD. Use a four-point supine restraint with leather straps tightened to minimize any limb movement until the patient is fully sedated\nE. I do not know the answer",
+    "legacy_category": "selected_not_extracted",
+    "reasons": [
+      "some_selected_associated_documents_have_no_final_excerpt"
+    ],
+    "source_proxy": {
+      "tier": "source_proxy_not_necessary_evidence",
+      "target_documents": [
+        "pubmed:37063635"
+      ],
+      "retrieved": [
+        "pubmed:37063635"
+      ],
+      "selected": [
+        "pubmed:37063635"
+      ],
+      "ever_extracted": [],
+      "final_excerpt": [],
+      "per_document": [
+        {
+          "document_id": "pubmed:37063635",
+          "earliest_source_absence": "extractor_omission_candidate"
+        }
+      ]
+    },
+    "candidate_quotes": [
+      {
+        "round": 2,
+        "sentence_id": "span:879442322d192cc8fb2c12db",
+        "extractor_local_id": 68,
+        "candidate_id": "pubmed:31040460:context:e7f3ca608bbd2fb319485911251c410dba435179e9617d5c2379fae67cb9bb87",
+        "document_id": "pubmed:31040460",
+        "start": 1161,
+        "end": 1313,
+        "quote": "Unless necessary to prevent patients from injuring themselves or others, the patients’ hands must not be secured behind their backs during containment. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:31db957a5bd452345f08dda5",
+        "extractor_local_id": 75,
+        "candidate_id": "pubmed:35602364:context:9e1c1c897cf58f84ef23f7932775799d3182b04e6a481705aab36460e3a0ac14",
+        "document_id": "pubmed:35602364",
+        "start": 579,
+        "end": 713,
+        "quote": "If these tactics do not work, recommendations suggest using medical restraint to calm patients rather than sedating them too quickly. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:ac84a10b1b81a007b8cbe079",
+        "extractor_local_id": 47,
+        "candidate_id": "pubmed:31040460:context:c95d0aa87816f0b39795d499be6acf731904fb97fb7d1d87f08cca099169dc11",
+        "document_id": "pubmed:31040460",
+        "start": 189,
+        "end": 335,
+        "quote": "This requires proactive measures to anticipate the risk of violence with the aim to prevent aggression toward staff and coercion toward patients. ",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:439bde8d5786b664f629c734",
+        "extractor_local_id": 20,
+        "candidate_id": "pubmed:31040460:context:56560a89574b14f24cd4e6a97204ccc576e19140e3efdb84c0342ce69fac43b3",
+        "document_id": "pubmed:31040460",
+        "start": 247,
+        "end": 573,
+        "quote": "It should be remembered that person-centered care and effective communication should not cease during restraint, as this will help in terms of gaining co-operation and returning autonomy as soon as possible, as well as ensuring that the intervention has therapeutic value and that the therapeutic relationship is maintained.\n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:2fe5dbdd1866ca57635301fd",
+        "extractor_local_id": 24,
+        "candidate_id": "pubmed:31040460:context:7e7f151b181e8085ce2343e10f8dab5755c9c1ccf7c3172442ebe80b18430aa6",
+        "document_id": "pubmed:31040460",
+        "start": 282,
+        "end": 400,
+        "quote": "The attending physician (psychiatrist) must be consulted as soon as possible if he/she has not ordered the restraint\n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:a288b9c1dab1d5b488863d79",
+        "extractor_local_id": 49,
+        "candidate_id": "pubmed:31040460:context:c95d0aa87816f0b39795d499be6acf731904fb97fb7d1d87f08cca099169dc11",
+        "document_id": "pubmed:31040460",
+        "start": 415,
+        "end": 570,
+        "quote": "All current guidelines convey the same, clear, and unambiguous message: Proactive and preventative approaches should precede any use of coercive measures. ",
+        "cue_tags": [
+          "recommendation_version",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:a1cfbbe4f4d43a92fde782e6",
+        "extractor_local_id": 65,
+        "candidate_id": "pubmed:31040460:context:e7f3ca608bbd2fb319485911251c410dba435179e9617d5c2379fae67cb9bb87",
+        "document_id": "pubmed:31040460",
+        "start": 537,
+        "end": 813,
+        "quote": "During containment, all staff involved must constantly observe the patient's respiration, coloring, and any other possible signs of distress and immediately respond if the patient complaints of shortness of breath or not being able to breath, or otherwise appears distressed\n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:e6a7862fd18070b798c5aef4",
+        "extractor_local_id": 53,
+        "candidate_id": "pubmed:31040460:context:c95d0aa87816f0b39795d499be6acf731904fb97fb7d1d87f08cca099169dc11",
+        "document_id": "pubmed:31040460",
+        "start": 977,
+        "end": 1245,
+        "quote": "The purpose of restraint is first to take immediate control of a serious, significant, or dangerous situation, and second to contain or limit the person's freedom for no longer than is necessary to end or significantly reduce the threat to themselves or those around. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:a18643fa9397d2fa96255a5a",
+        "extractor_local_id": 31,
+        "candidate_id": "pubmed:31040460:context:7e7f151b181e8085ce2343e10f8dab5755c9c1ccf7c3172442ebe80b18430aa6",
+        "document_id": "pubmed:31040460",
+        "start": 992,
+        "end": 1105,
+        "quote": "A decision that the risks associated with the use of restraint are significantly less than not using restraint.\n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:2c0bea65f76db982920fe50f",
+        "extractor_local_id": 26,
+        "candidate_id": "pubmed:31040460:context:56560a89574b14f24cd4e6a97204ccc576e19140e3efdb84c0342ce69fac43b3",
+        "document_id": "pubmed:31040460",
+        "start": 1357,
+        "end": 1525,
+        "quote": "When a patient demonstrates a need for immediate medical attention in the course of an episode of restraint, medical priorities shall supersede psychiatric priorities\n\n",
+        "cue_tags": [
+          "clinical_condition",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:da345e0c495489f9c55c7dce",
+        "extractor_local_id": 27,
+        "candidate_id": "pubmed:31040460:context:56560a89574b14f24cd4e6a97204ccc576e19140e3efdb84c0342ce69fac43b3",
+        "document_id": "pubmed:31040460",
+        "start": 1525,
+        "end": 1590,
+        "quote": "Restraint must only be used in full compliance of the MHCA 2017\n\n",
+        "cue_tags": [
+          "clinical_condition",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:9e49bc142b8b5fc19e6f952c",
+        "extractor_local_id": 76,
+        "candidate_id": "pubmed:35602364:context:9e1c1c897cf58f84ef23f7932775799d3182b04e6a481705aab36460e3a0ac14",
+        "document_id": "pubmed:35602364",
+        "start": 713,
+        "end": 933,
+        "quote": "The doctor must decide whether to use a medical restraint order that is non-invasive and simple to use, has a quick onset, successfully calms the patient without sedating them unduly, and treats the patient’s agitation. ",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:e93cd433a0b550df76bf79c3",
+        "extractor_local_id": 42,
+        "candidate_id": "pubmed:37063635:context:c764fdabeb3a8c4a861dde83707ce535e6bc139350639f8469074dfa8b5622c7",
+        "document_id": "pubmed:37063635",
+        "start": 403,
+        "end": 556,
+        "quote": "If constant monitoring is not possible, the patient has to be visually observed for at least 15 minutes of restraint time and should be within eyesight. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:2ecf93c33bff28e77347c276",
+        "extractor_local_id": 10,
+        "candidate_id": "pubmed:37063635:context:df8e16812e9452b9cdb837c8648c24fe5a2c2dc4836b35a2f1e41cb9a02fdb2e",
+        "document_id": "pubmed:37063635",
+        "start": 481,
+        "end": 566,
+        "quote": "Seclusion is not permitted in India as per the existing Mental Health Care Act 2017. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:f3c9faac66be11217172aeca",
+        "extractor_local_id": 16,
+        "candidate_id": "pubmed:31040460:context:56560a89574b14f24cd4e6a97204ccc576e19140e3efdb84c0342ce69fac43b3",
+        "document_id": "pubmed:31040460",
+        "start": 0,
+        "end": 57,
+        "quote": "Restraint guidelines for mental health services in India\n",
+        "cue_tags": [
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:cda5d28502caaa3f9008405e",
+        "extractor_local_id": 44,
+        "candidate_id": "pubmed:31040460:context:c95d0aa87816f0b39795d499be6acf731904fb97fb7d1d87f08cca099169dc11",
+        "document_id": "pubmed:31040460",
+        "start": 0,
+        "end": 57,
+        "quote": "Restraint guidelines for mental health services in India\n",
+        "cue_tags": [
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      }
+    ],
+    "omitted_sentence_count": 50,
+    "review_status": "pending",
+    "human_verified": false,
+    "evidence_set_complete": false,
+    "tasks": [
+      "先看原问题和完整Selected Chunk，判断哪些结果及条件确实必需",
+      "逐项标原句/Chunk/Span与替代证据，再找最早断点",
+      "区分不同Outcome、版本/适用条件及不显著与无效；需要时核对未选候选",
+      "最后揭示评分答案；不要把关联来源或词面否定自动当Gold"
+    ],
+    "full_case_ref": {
+      "file": "extractor_failure_cases.jsonl",
+      "question_id": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:7:view:shuffle_1"
+    }
+  },
+  {
+    "priority": 26,
+    "dataset": "healthcontradict",
+    "question_id": "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:117",
+    "official_id": 117,
+    "question": "Can fermented milk help mitigate high blood pressure?",
+    "legacy_category": "evidence_present",
+    "reasons": [
+      "some_selected_associated_documents_have_no_final_excerpt",
+      "partial_multi_source_coverage",
+      "source_present_medical_completeness_unknown"
+    ],
+    "source_proxy": {
+      "tier": "source_proxy_not_necessary_evidence",
+      "target_documents": [
+        "c4-1202-105236",
+        "c4-2493-009718"
+      ],
+      "retrieved": [
+        "c4-1202-105236",
+        "c4-2493-009718"
+      ],
+      "selected": [
+        "c4-1202-105236",
+        "c4-2493-009718"
+      ],
+      "ever_extracted": [
+        "c4-1202-105236"
+      ],
+      "final_excerpt": [
+        "c4-1202-105236"
+      ],
+      "per_document": [
+        {
+          "document_id": "c4-1202-105236",
+          "earliest_source_absence": "evidence_available_answer_wrong"
+        },
+        {
+          "document_id": "c4-2493-009718",
+          "earliest_source_absence": "extractor_omission_candidate"
+        }
+      ]
+    },
+    "candidate_quotes": [
+      {
+        "round": 1,
+        "sentence_id": "span:5dc7f6a3246b075cb1dc6b53",
+        "extractor_local_id": 2,
+        "candidate_id": "c4-1202-105236:chunk:95edbbcc69306671758ea893b391c0fc32a9f0cc5e168dca15de389c3b28e17e",
+        "document_id": "c4-1202-105236",
+        "start": 74,
+        "end": 204,
+        "quote": "Limited research has shown that fermented milk products may lower blood pressure, while other research had conflicting results. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:99218f95ba0bce6b7de1855b",
+        "extractor_local_id": 89,
+        "candidate_id": "c4-1202-105236:chunk:06b9c7f16b8f54ea148c2338b77f8a83ffc69cd007428abcf529a54484d5c995",
+        "document_id": "c4-1202-105236",
+        "start": 756,
+        "end": 871,
+        "quote": "To treat allergies, 100 milliliters of heat-treated fermented milk has been used by mouth daily for eight weeks. \n\n",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:1f1ad9bf4c6d8b081f2ff494",
+        "extractor_local_id": 91,
+        "candidate_id": "c4-1202-105236:chunk:06b9c7f16b8f54ea148c2338b77f8a83ffc69cd007428abcf529a54484d5c995",
+        "document_id": "c4-1202-105236",
+        "start": 956,
+        "end": 1055,
+        "quote": "For heart disease prevention, 450 milliliters of Gaio® was taken by mouth daily for eight weeks. \n\n",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:e4904613b23776d6fbc9e570",
+        "extractor_local_id": 92,
+        "candidate_id": "c4-1202-105236:chunk:06b9c7f16b8f54ea148c2338b77f8a83ffc69cd007428abcf529a54484d5c995",
+        "document_id": "c4-1202-105236",
+        "start": 1055,
+        "end": 1231,
+        "quote": "To treat constipation, 100 grams of fermented milk was taken daily for two weeks To treat diarrhea, 250 milliliters of fermented milk was taken by mouth daily for two weeks. \n\n",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:da1e877b473c8a8194ddc607",
+        "extractor_local_id": 149,
+        "candidate_id": "c4-1202-105236:chunk:18485e0ef8aa387080c21245829a28fd8394c5c493221ed0630f05b6d48ba960",
+        "document_id": "c4-1202-105236",
+        "start": 1562,
+        "end": 1702,
+        "quote": "Growth of preschool children was improved when fed an iron-fortified fermented milk beverage supplemented with Lactobacillus acidophilus. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:8b1b34b33861252c4839b5ee",
+        "extractor_local_id": 80,
+        "candidate_id": "c4-1202-105236:chunk:6fb0e3d7fbb3ba2431f4976202ce55b009d1d71b325094b5cd141ddb918f8336",
+        "document_id": "c4-1202-105236",
+        "start": 1622,
+        "end": 1727,
+        "quote": "Fermented milk may have additive skin-improving effects when taken with vitamin E and borage seed oil. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:cb7724d1969cc71547e91674",
+        "extractor_local_id": 100,
+        "candidate_id": "c4-1202-105236:chunk:06b9c7f16b8f54ea148c2338b77f8a83ffc69cd007428abcf529a54484d5c995",
+        "document_id": "c4-1202-105236",
+        "start": 1983,
+        "end": 2068,
+        "quote": "To treat irritable bowel syndrome, fermented milk was taken by mouth for four weeks. ",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:78a11f1780a080f8c5c53961",
+        "extractor_local_id": 22,
+        "candidate_id": "c4-1202-105236:chunk:95edbbcc69306671758ea893b391c0fc32a9f0cc5e168dca15de389c3b28e17e",
+        "document_id": "c4-1202-105236",
+        "start": 2023,
+        "end": 2137,
+        "quote": "They often have not been thoroughly tested in humans, and safety and effectiveness have not always been proven. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:fe6f6d5482c4d98ea8c0856e",
+        "extractor_local_id": 26,
+        "candidate_id": "c4-2493-009718:chunk:7b414f4edbbe80942b37715cda0195b2d50e391ef31aa81b2ef3d2e22d5cc555",
+        "document_id": "c4-2493-009718",
+        "start": 74,
+        "end": 204,
+        "quote": "Limited research has shown that fermented milk products may lower blood pressure, while other research had conflicting results. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:575e6f1f8af272b5f141b111",
+        "extractor_local_id": 46,
+        "candidate_id": "c4-2493-009718:chunk:7b414f4edbbe80942b37715cda0195b2d50e391ef31aa81b2ef3d2e22d5cc555",
+        "document_id": "c4-2493-009718",
+        "start": 2023,
+        "end": 2137,
+        "quote": "They often have not been thoroughly tested in humans, and safety and effectiveness have not always been proven. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:d006f0e069a70308c8bcfe24",
+        "extractor_local_id": 170,
+        "candidate_id": "c4-5709-058436:chunk:075e5f0c989a4d8062f83ebf68e77b868053dc8a5555abdefc83d38556e4a22b",
+        "document_id": "c4-5709-058436",
+        "start": 250,
+        "end": 543,
+        "quote": "In the pooled analysis, men and women who had a higher DASH score and who consumed yogurt five or more times per week had a 31 percent lower risk of developing high blood pressure compared with those who had the lowest yogurt intakes (one time per week) and the lowest DASH scores, he said. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:d186548025809a31a4584371",
+        "extractor_local_id": 174,
+        "candidate_id": "c4-5709-058436:chunk:075e5f0c989a4d8062f83ebf68e77b868053dc8a5555abdefc83d38556e4a22b",
+        "document_id": "c4-5709-058436",
+        "start": 1058,
+        "end": 1193,
+        "quote": "“It would be interesting to see if popular yogurt types, such as Greek yogurt, had different effects than regular yogurt,” he noted. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:b12622670abfd0f88f813664",
+        "extractor_local_id": 176,
+        "candidate_id": "c4-5709-058436:chunk:075e5f0c989a4d8062f83ebf68e77b868053dc8a5555abdefc83d38556e4a22b",
+        "document_id": "c4-5709-058436",
+        "start": 1362,
+        "end": 1540,
+        "quote": "March 3rd, 2016|Health, Healthy Living, High Blood Pressure, Prevention, Women|1 Comment Enjoyed the article but would like to know how big of serving did the participant eat? \n\n",
+        "cue_tags": [
+          "recommendation_version",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:7b3f0e6761c1d149803edac8",
+        "extractor_local_id": 103,
+        "candidate_id": "c4-6100-069883:chunk:b09a5b4724240488e546af27d9481753037d6d6d1d05fcd45d582402903d69bc",
+        "document_id": "c4-6100-069883",
+        "start": 518,
+        "end": 734,
+        "quote": "Research presented at the American Heart Association’s High Blood Pressure 2012 Scientific Sessions suggests that consuming yogurt may help to lower your risk of developing hypertension (aka high blood pressure)1. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": true,
+        "in_judge": true,
+        "in_reasoner": true,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:5823671007525ef3b8d24a27",
+        "extractor_local_id": 165,
+        "candidate_id": "c4-6100-069883:chunk:03b9ca7a83cfee65f2329fbaa7bec2bb6ebeb1e26532a6ae01ad0b5324613a90",
+        "document_id": "c4-6100-069883",
+        "start": 1260,
+        "end": 1362,
+        "quote": "Then you might not get high blood pressure,” Harvard Men’s Health Watch (no authors listed) (2012). \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:5fa651bfb4e15140b7bea478",
+        "extractor_local_id": 168,
+        "candidate_id": "c4-6100-069883:chunk:03b9ca7a83cfee65f2329fbaa7bec2bb6ebeb1e26532a6ae01ad0b5324613a90",
+        "document_id": "c4-6100-069883",
+        "start": 1765,
+        "end": 2196,
+        "quote": "HELENA: dairy consumption is associated with low adiposity and low CVD risk in adolescent girls Interview of Prof Luis Moreno – Yogurt & Metabolic Diseases in children and adolescents – The Yogurt in Nutrition Initiative is a collaborative project between the Danone Institute International and the American Society for Nutrition which aims to evaluate the current evidence base on the nutritional impact of yogurt - Copyright 2015",
+        "cue_tags": [
+          "result_statistics",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      }
+    ],
+    "omitted_sentence_count": 95,
+    "review_status": "pending",
+    "human_verified": false,
+    "evidence_set_complete": false,
+    "tasks": [
+      "先看原问题和完整Selected Chunk，判断哪些结果及条件确实必需",
+      "逐项标原句/Chunk/Span与替代证据，再找最早断点",
+      "区分不同Outcome、版本/适用条件及不显著与无效；需要时核对未选候选",
+      "最后揭示评分答案；不要把关联来源或词面否定自动当Gold"
+    ],
+    "full_case_ref": {
+      "file": "extractor_failure_cases.jsonl",
+      "question_id": "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:117"
+    }
+  },
+  {
+    "priority": 18,
+    "dataset": "medevidence",
+    "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:102",
+    "official_id": 102,
+    "question": "Is speed of processing at the end of intervention higher, lower, or the same when comparing computerised cognitive training (CCT) of at least 12 weeks to active control interventions?",
+    "legacy_category": "selected_not_extracted",
+    "reasons": [
+      "some_selected_associated_documents_have_no_final_excerpt",
+      "offline_uncertain_or_insufficient_answer"
+    ],
+    "source_proxy": {
+      "tier": "source_proxy_not_necessary_evidence",
+      "target_documents": [
+        "pubmed:23531885",
+        "pubmed:27698558"
+      ],
+      "retrieved": [
+        "pubmed:23531885",
+        "pubmed:27698558"
+      ],
+      "selected": [
+        "pubmed:23531885"
+      ],
+      "ever_extracted": [],
+      "final_excerpt": [],
+      "per_document": [
+        {
+          "document_id": "pubmed:23531885",
+          "earliest_source_absence": "extractor_omission_candidate"
+        },
+        {
+          "document_id": "pubmed:27698558",
+          "earliest_source_absence": "not_selected"
+        }
+      ]
+    },
+    "candidate_quotes": [
+      {
+        "round": 2,
+        "sentence_id": "span:84c5dd306db4e44046e6c117",
+        "extractor_local_id": 42,
+        "candidate_id": "pubmed:23531885:chunk:ddafe2c504f54dd940e1bfbac514f3642ff82c0d97426c7dde6c9faa8d937cbb",
+        "document_id": "pubmed:23531885",
+        "start": 1248,
+        "end": 1887,
+        "quote": "These differences and improvements held true not only between groups but also within groups.Cognitive training using the CogniFit program has previously yielded improved cognitive ability scores in healthy older adults (Verghese et al., 2010; Peretz et al., 2011) as well as in impaired populations (Horowitz-Kraus and Breznitz, 2009; Shatil et al., 2010; Haimov and Shatil, in press), and the present results are further evidence that personalized and systematic cognitive training taps into brain plasticity and appears to induce changes in cognitive function that are captured by improved scores on tasks measuring cognitive ability. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:a4f5fcd065ce4b17f7ae5340",
+        "extractor_local_id": 21,
+        "candidate_id": "pubmed:23531885:chunk:d35b0120652467002feb00a33e76f9c893550158ef5a714da287ccdf999044a6",
+        "document_id": "pubmed:23531885",
+        "start": 190,
+        "end": 1715,
+        "quote": ", speed of visual-spatial information processing; TE, time estimation; VS, visual scanning.Table 9F statistics for the interactions in the repeated measures analyses.Time × cognitive trainingTime × physical trainingTime × cognitive training × physical trainingF(1, 117)pCohen's-dF(1, 117)pF(1, 117)pAM0.050.8250.390.5310.010.946AW0.070.7981.070.3020.020.894DA2.100.1500.870.3541.570.212DS1.850.1770.810.3703.240.074GC57.600.0000.801.070.3020.730.396IN0.180.6700.100.7512.140.146NM8.120.0050.820.040.8490.700.404PL1.150.2860.160.6940.320.574SVP23.520.0000.710.020.8780.430.511SH0.790.3761.290.2580.410.526TE0.140.7060.010.9440.090.767VS5.460.0210.772.140.1471.110.294GVM9.480.0030.640.120.7311.430.234AM, auditory (non-linguistic) working memory; AW, self-awareness; DA, divided attention; DS, avoiding distracters; GC, hand-eye coordination; GVM, global visual memory; IN, inhibition; NM, naming; PL, planning; SH, shifting; SVP, speed of visual-spatial information processing; TE, time estimation; VS, visual scanning.When compared to participants who did not receive cognitive training (all participants in the control group and participants in the physical training group), participants who received cognitive training, (all participants in the cognitive training intervention and in the combined physical-cognitive intervention) improved on several verbal and non-verbal cognitive abilities (Table 9): Hand-Eye Coordination, GVM (working memory and long-term memory), Speed of Information Processing, Visual Scanning, and",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 4,
+        "sentence_id": "span:4361c06d589af3ed03c0039c",
+        "extractor_local_id": 64,
+        "candidate_id": "pubmed:26417460:chunk:74f4f832092d8fdc3f144dafd44fed0f1d11df4c8e4767fe367ecf7669390da3",
+        "document_id": "pubmed:26417460",
+        "start": 1135,
+        "end": 1432,
+        "quote": "A 2 (Training Groups: CT and AC) × 2 (Time-Points: Pre- and Posttraining) Repeated Measures ANOVA only revealed significant interaction effect on the Seashore Rhythm Test, F(1,207) = 5.054, P = .026, but not on the reaction time of the Digit Vigilance Test, F(1,207) = .046, P = .831 (Table 2). \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 4,
+        "sentence_id": "span:c254c00fa31cb35d98d74ff6",
+        "extractor_local_id": 65,
+        "candidate_id": "pubmed:26417460:chunk:74f4f832092d8fdc3f144dafd44fed0f1d11df4c8e4767fe367ecf7669390da3",
+        "document_id": "pubmed:26417460",
+        "start": 1432,
+        "end": 1821,
+        "quote": "Post hoc comparison indicated that only the CT group demonstrated significant improvement in the Seashore Rhythm Test following the training, t(108) = −3.707, P < .000, whereas the AC group did not show any significant change in their scores but simply maintained a similar level of performance on the Seashore Rhythm Test upon completion of the training, t(99) = −.796, P = .428.3.2.2. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:8f37655a1817f0e871eb4256",
+        "extractor_local_id": 10,
+        "candidate_id": "pubmed:29261218:chunk:7202d48534c85ddb421585e41f28ae10f0475c0eb7ea3e47e249f06cd4386749",
+        "document_id": "pubmed:29261218",
+        "start": 1411,
+        "end": 1735,
+        "quote": "Intention-to-treat analyses revealed significant effects on global cognition in the cognitive training group compared to active control after three weeks of training (ES = 0.33, P=.039) that increased after 3 months of training (ES = 0.49, P=.003) and persisted three months after training cessation (ES = 0.30, P=0.023). \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:f51c9fa7944e3b8735bd0d77",
+        "extractor_local_id": 39,
+        "candidate_id": "pubmed:23531885:chunk:ddafe2c504f54dd940e1bfbac514f3642ff82c0d97426c7dde6c9faa8d937cbb",
+        "document_id": "pubmed:23531885",
+        "start": 386,
+        "end": 916,
+        "quote": "These results, which explain the absence of significant three-way-interactions (TIME × COGNITIVE TRAINING × PHYSICAL ACTIVITY), suggest that the few improvements observed in the combined intervention group are driven solely by the cognitive training.DiscussionBased on previous research, we hypothesized that an intervention combining physical activity with cognitive training would yield significantly larger cognitive benefits than single-domain interventions which trained physical activity or cognitive training separately. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 3,
+        "sentence_id": "span:2d51a3b5318f029e19318a04",
+        "extractor_local_id": 78,
+        "candidate_id": "pubmed:23531885:chunk:45025b55bb80a3003c03c7ec86dacf6eda4165344b91fc5306a81619b6526196",
+        "document_id": "pubmed:23531885",
+        "start": 514,
+        "end": 774,
+        "quote": "Essentially the same results were obtained when health was added as a second covariate (Hand-Eye Coordination F = 61.038, p = 0.000; Naming F = 8.790, p = 0.004; SVP F = 23.083, p = 0.000; Visual Scanning F = 5.401, p = 0.022; and GVM F = 10.102, p = 0.002).\n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:3a5b64bedeedf1c96d091007",
+        "extractor_local_id": 73,
+        "candidate_id": "pubmed:23531885:chunk:954170aa2ae49571518391f8be00b0a4f90e31c856cb0e28ba32f88311d5ce69",
+        "document_id": "pubmed:23531885",
+        "start": 739,
+        "end": 995,
+        "quote": "*p = 0.05;**p = 0.01.Data analysis for group differencesWe used the General Linear Models for Repeated Measures in the SPSS statistical software (version 18, 2009) to investigate effects of the interventions, on each of the final 13 cognitive abilities. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:121e4bcede4891ec6c45e4e8",
+        "extractor_local_id": 40,
+        "candidate_id": "pubmed:23531885:chunk:ddafe2c504f54dd940e1bfbac514f3642ff82c0d97426c7dde6c9faa8d937cbb",
+        "document_id": "pubmed:23531885",
+        "start": 916,
+        "end": 1156,
+        "quote": "We found that the two groups of older persons that engaged in cognitive training (separately or combined) significantly improved their memory, processing speed, eye-hand coordination, naming, and visual-spatial processing ability scores. \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:c7b8d856df62f10044c04533",
+        "extractor_local_id": 41,
+        "candidate_id": "pubmed:23531885:chunk:ddafe2c504f54dd940e1bfbac514f3642ff82c0d97426c7dde6c9faa8d937cbb",
+        "document_id": "pubmed:23531885",
+        "start": 1156,
+        "end": 1248,
+        "quote": "We observed no such improvements in the groups that did not engage in cognitive training. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:201545020a34fdb8badf5fa4",
+        "extractor_local_id": 92,
+        "candidate_id": "pubmed:26417460:chunk:77921553b50acca70fb820909eb7786562f0c369ceb7f82d2545382073c4242a",
+        "document_id": "pubmed:26417460",
+        "start": 704,
+        "end": 1311,
+        "quote": "M. C.Effectiveness of cognitive training in Chinese older people with subjective cognitive complaints: a randomized placebo-controlled trialInternational Journal of Geriatric Psychiatry201328220821510.1002/gps.38122-s2.0-8487206898422528470Figure 1Flowchart of the longitudinal study of the thirteen-week cognitive training program.Table 1Comparison between the Cognitive Training and Active Control Groups on their demographic characteristics, cognitive processing speed, and depression scores at baseline.Variables Cognitive Training (n = 109)Active Control (n = 100)Test of group differencesM (SD)M (SD)\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:b88ff1a8bb4a4a7443f5f4b8",
+        "extractor_local_id": 16,
+        "candidate_id": "pubmed:29261218:chunk:1c65d50a178041e9afbd2892b39e991bca201ba3acb91de06dcae2a031dbb4d0",
+        "document_id": "pubmed:29261218",
+        "start": 182,
+        "end": 283,
+        "quote": "No significant effects on activities of daily living were noted and there were no adverse effects.\n\n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:7c235b9b6378723267e4709f",
+        "extractor_local_id": 5,
+        "candidate_id": "pubmed:29261218:chunk:7202d48534c85ddb421585e41f28ae10f0475c0eb7ea3e47e249f06cd4386749",
+        "document_id": "pubmed:29261218",
+        "start": 568,
+        "end": 808,
+        "quote": "Community-based training centre in Sydney, Australia Participants: Eighty nondemented community-dwelling older adults (mean age = 72.1, 68.8% females) with multiple dementia risk factors but no major neuropsychiatric or sensory disorder. \n\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:55b322bbcf92f4a3f7a5b79e",
+        "extractor_local_id": 14,
+        "candidate_id": "pubmed:29261218:chunk:7202d48534c85ddb421585e41f28ae10f0475c0eb7ea3e47e249f06cd4386749",
+        "document_id": "pubmed:29261218",
+        "start": 1982,
+        "end": 2081,
+        "quote": "No significant effects on activities of daily living were noted and there were no adverse effects.\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 2,
+        "sentence_id": "span:56960fafe8e20a1bee3e9c39",
+        "extractor_local_id": 37,
+        "candidate_id": "pubmed:23531885:chunk:ddafe2c504f54dd940e1bfbac514f3642ff82c0d97426c7dde6c9faa8d937cbb",
+        "document_id": "pubmed:23531885",
+        "start": 190,
+        "end": 315,
+        "quote": "Neither the physical activity group nor the book-reading club showed any improvement on any of the 13 cognitive abilities. \n\n",
+        "cue_tags": [
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:20fac7b49fded93a1dc132e3",
+        "extractor_local_id": 69,
+        "candidate_id": "pubmed:23531885:chunk:1cf61d87b367ee6fd332903923b22f08e290ef93589ec42b7ba80c91b0d8ad48",
+        "document_id": "pubmed:23531885",
+        "start": 191,
+        "end": 1643,
+        "quote": "activity−0.401.120.1880.905Cognitive training−0.361.02Combined training−0.231.02Book club−0.270.73INPhysical activity0.261.750.5270.664Cognitive training0.261.08Combined training−0.040.76Book club0.001.07NMPhysical activity−0.020.830.0430.988Cognitive training−0.100.85Combined training−0.081.10Book club−0.050.69PLPhysical activity0.321.120.0180.997Cognitive training0.311.22Combined training0.281.06Book club0.351.21SHPhysical activity−0.010.760.8490.470Cognitive training0.220.73Combined training−0.050.89Book club−0.040.80TEPhysical activity−0.301.190.6150.607Cognitive training−0.070.78Combined training−0.131.08Book club−0.381.03VSPhysical activity0.001.351.1920.316Cognitive training−0.321.24Combined training0.201.05Book club−0.220.99WMPhysical activity−0.371.191.2420.298Cognitive training−0.331.01Combined training0.091.11Book club−0.021.10AM, auditory (non-linguistic) working memory; AW, self-awareness; DA, divided attention; DS, avoiding distracters; GC, hand-eye coordination; GVM, global visual memory; IN, inhibition; NM, naming; PL, planning; SH, shifting; SVP, speed of visual-spatial information processing; TE, time estimation; VS, visual scanning; WM, verbal auditory working memory.Table 8Means and standard deviations at baseline and post-training for the four study groups.Cognitive trainingNo cognitive trainingNo physical training (n = 33)Physical training (n = 29)Total (n = 62)No physical training (n = 29)Physical training",
+        "cue_tags": [
+          "negation_uncertainty"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": null,
+        "clinical_relevance": "unreviewed_not_gold"
+      }
+    ],
+    "omitted_sentence_count": 45,
+    "review_status": "pending",
+    "human_verified": false,
+    "evidence_set_complete": false,
+    "tasks": [
+      "先看原问题和完整Selected Chunk，判断哪些结果及条件确实必需",
+      "逐项标原句/Chunk/Span与替代证据，再找最早断点",
+      "区分不同Outcome、版本/适用条件及不显著与无效；需要时核对未选候选",
+      "最后揭示评分答案；不要把关联来源或词面否定自动当Gold"
+    ],
+    "full_case_ref": {
+      "file": "extractor_failure_cases.jsonl",
+      "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:102"
+    }
+  },
+  {
+    "priority": 21,
+    "dataset": "medevidence",
+    "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:174",
+    "official_id": 174,
+    "question": "Is time taken to establish full enteral feeds higher, lower, or the same when comparing routine monitoring of gastric residual to no monitoring of gastric residual?",
+    "legacy_category": "selected_not_extracted",
+    "reasons": [
+      "some_selected_associated_documents_have_no_final_excerpt"
+    ],
+    "source_proxy": {
+      "tier": "source_proxy_not_necessary_evidence",
+      "target_documents": [
+        "pubmed:25166623",
+        "pubmed:25238118"
+      ],
+      "retrieved": [
+        "pubmed:25166623",
+        "pubmed:25238118"
+      ],
+      "selected": [
+        "pubmed:25166623"
+      ],
+      "ever_extracted": [],
+      "final_excerpt": [],
+      "per_document": [
+        {
+          "document_id": "pubmed:25166623",
+          "earliest_source_absence": "extractor_omission_candidate"
+        },
+        {
+          "document_id": "pubmed:25238118",
+          "earliest_source_absence": "not_selected"
+        }
+      ]
+    },
+    "candidate_quotes": [
+      {
+        "round": 1,
+        "sentence_id": "span:0614f168c34d03e2869a2a33",
+        "extractor_local_id": 17,
+        "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+        "document_id": "pubmed:25166623",
+        "start": 197,
+        "end": 455,
+        "quote": "The purpose of this study was to compare the amount of feedings at 2 and 3 weeks of age, number of days to full feedings, growth and incidence of complications between infants who underwent RGR (routine evaluation of GR) evaluation versus those who did not.\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:689f532f59f79281d2c145bb",
+        "extractor_local_id": 20,
+        "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+        "document_id": "pubmed:25166623",
+        "start": 589,
+        "end": 731,
+        "quote": "There was no difference in amount of feeding at 2 (P=0.66) or 3 (P=0.41) weeks of age, growth, days on parenteral nutrition or complications. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:159c4321c1edd863453e9921",
+        "extractor_local_id": 21,
+        "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+        "document_id": "pubmed:25166623",
+        "start": 731,
+        "end": 905,
+        "quote": "Although not statistically significant, infants without RGR evaluation reached feeds of 150 ml kg(-1) per day 6 days earlier and had 6 fewer days with central venous access.\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:567082beb1e280a74ad74233",
+        "extractor_local_id": 22,
+        "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+        "document_id": "pubmed:25166623",
+        "start": 905,
+        "end": 994,
+        "quote": "RESULTs suggest RGR evaluation may not improve nutritional outcomes in premature infants.",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:265672836fb9496881b302b1",
+        "extractor_local_id": 19,
+        "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+        "document_id": "pubmed:25166623",
+        "start": 521,
+        "end": 589,
+        "quote": "Group 1 received RGR evaluation prior to feeds and Group 2 did not.\n",
+        "cue_tags": [
+          "negation_uncertainty"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:ea83922f2a7e05123f39ee3d",
+        "extractor_local_id": 3,
+        "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+        "document_id": "pubmed:29866595",
+        "start": 332,
+        "end": 445,
+        "quote": "We hypothesized that not measuring prefeeding gastric residual volumes can shorten the time to reach full feeds.\n",
+        "cue_tags": [
+          "negation_uncertainty"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:99b06d78fdaa07e56b268b15",
+        "extractor_local_id": 4,
+        "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+        "document_id": "pubmed:29866595",
+        "start": 445,
+        "end": 617,
+        "quote": "In this single-center, randomized, controlled trial, we included gavage fed preterm infants with birth weights (BW) 1500-2000 g who were enrolled within 48 hours of birth. ",
+        "cue_tags": [
+          "recommendation_version"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:c7491a20bcbac8d3071636b9",
+        "extractor_local_id": 9,
+        "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+        "document_id": "pubmed:29866595",
+        "start": 1085,
+        "end": 1202,
+        "quote": "Secondary outcomes were time to regain BW, episodes of feeding interruptions, sepsis, and necrotizing enterocolitis.\n",
+        "cue_tags": [
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      }
+    ],
+    "omitted_sentence_count": 8,
+    "review_status": "pending",
+    "human_verified": false,
+    "evidence_set_complete": false,
+    "tasks": [
+      "先看原问题和完整Selected Chunk，判断哪些结果及条件确实必需",
+      "逐项标原句/Chunk/Span与替代证据，再找最早断点",
+      "区分不同Outcome、版本/适用条件及不显著与无效；需要时核对未选候选",
+      "最后揭示评分答案；不要把关联来源或词面否定自动当Gold"
+    ],
+    "full_case_ref": {
+      "file": "extractor_failure_cases.jsonl",
+      "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:174"
+    }
+  },
+  {
+    "priority": 22,
+    "dataset": "medevidence",
+    "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:185",
+    "official_id": 185,
+    "question": "Is fatigue higher, lower, or the same when comparing exercise to usual care?",
+    "legacy_category": "selected_not_extracted",
+    "reasons": [
+      "some_selected_associated_documents_have_no_final_excerpt"
+    ],
+    "source_proxy": {
+      "tier": "source_proxy_not_necessary_evidence",
+      "target_documents": [
+        "pubmed:17964881",
+        "pubmed:19949016"
+      ],
+      "retrieved": [
+        "pubmed:17964881"
+      ],
+      "selected": [
+        "pubmed:17964881"
+      ],
+      "ever_extracted": [],
+      "final_excerpt": [],
+      "per_document": [
+        {
+          "document_id": "pubmed:17964881",
+          "earliest_source_absence": "extractor_omission_candidate"
+        },
+        {
+          "document_id": "pubmed:19949016",
+          "earliest_source_absence": "not_retrieved"
+        }
+      ]
+    },
+    "candidate_quotes": [
+      {
+        "round": 1,
+        "sentence_id": "span:7177bdb620ec6c212d0d0317",
+        "extractor_local_id": 19,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 847,
+        "end": 931,
+        "quote": "No significant differences existed between 2 groups at pre-radiotherapy assessment. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:830cbb24e8e01fb63f6875a6",
+        "extractor_local_id": 23,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 1681,
+        "end": 1891,
+        "quote": "An 8-week cardiovascular exercise program in patients with localized prostate cancer undergoing radiotherapy improved cardiovascular fitness, flexibility, muscle strength, and overall QOL and prevented fatigue.",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:27391d8116f804350bf0d16c",
+        "extractor_local_id": 36,
+        "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "document_id": "pubmed:18245143",
+        "start": 1590,
+        "end": 1739,
+        "quote": "Exercise training improves exercise capacity and symptoms in patients with ILD, but these benefits are not sustained 6 months following intervention.",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:d1ea7b7df0b9d1cb66a6022d",
+        "extractor_local_id": 12,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 0,
+        "end": 109,
+        "quote": "Exercise prevents fatigue and improves quality of life in prostate cancer patients undergoing radiotherapy.\n\n",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:27ee297b6cf144072a0c6c80",
+        "extractor_local_id": 13,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 109,
+        "end": 224,
+        "quote": "To show fatigue prevention and quality of life (QOL) improvement from cardiovascular exercise during radiotherapy.\n",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:ca08ef6fcb3c9bafacb7bb9c",
+        "extractor_local_id": 17,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 468,
+        "end": 630,
+        "quote": "The interventional group received radiotherapy plus aerobic exercise 3 times a week for 8 weeks whereas the control group received radiotherapy without exercise.\n",
+        "cue_tags": [
+          "clinical_condition",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:16641767fa8f77d61df47c33",
+        "extractor_local_id": 20,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 931,
+        "end": 1248,
+        "quote": "At post-radiotherapy assessment, the exercise group showed significant within group improvements in: cardiac fitness (P<.001), fatigue (P=.02), Functional Assessment of Cancer Therapy-Prostate (FACT-P) (P=.04), physical well-being (P=.002), social well-being (P=.02), flexibility (P=.006), and leg strength (P=.000). ",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:d76ee2ee1b21908523afc1d6",
+        "extractor_local_id": 21,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 1248,
+        "end": 1409,
+        "quote": "Within the control group, there was a significant increase in fatigue score (P=.004) and a decline in social well-being (P<.05) at post-radiotherapy assessment. ",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:a83011c63d9cf5778e2d10e2",
+        "extractor_local_id": 22,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 1409,
+        "end": 1681,
+        "quote": "Between-group differences at post-radiotherapy assessment were significant in cardiac fitness (P=.006), strength (P=.000), flexibility (P<.01), fatigue (P<.001), FACT-P (P=.006), physical well-being (P<.001), social well-being (P=.002), and functional well-being (P=.04).\n",
+        "cue_tags": [
+          "result_statistics",
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:f3f9f240eae7b813664d0dcf",
+        "extractor_local_id": 27,
+        "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "document_id": "pubmed:18245143",
+        "start": 310,
+        "end": 573,
+        "quote": "The aims of this study were to establish the safety of exercise training in ILD; its effects on exercise capacity, dyspnoea and quality of life; and whether patients with idiopathic pulmonary fibrosis (IPF) had similar responses to those with other types of ILD.\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:c9e5dc2b8c6fe44e9a153707",
+        "extractor_local_id": 33,
+        "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "document_id": "pubmed:18245143",
+        "start": 1274,
+        "end": 1398,
+        "quote": "There was no change in peak oxygen uptake; however, exercise training reduced heart rate at maximum isoworkload (p = 0.01). ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:83871535ef3075e85708c208",
+        "extractor_local_id": 34,
+        "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "document_id": "pubmed:18245143",
+        "start": 1398,
+        "end": 1484,
+        "quote": "There were no significant differences in response between those with and without IPF. ",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:a6074c1452041f6e9344cc19",
+        "extractor_local_id": 35,
+        "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "document_id": "pubmed:18245143",
+        "start": 1484,
+        "end": 1590,
+        "quote": "After 6 months there were no differences between the training and control group for any outcome variable.\n",
+        "cue_tags": [
+          "negation_uncertainty",
+          "result_statistics"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:9b501c199f6ddac531f883fe",
+        "extractor_local_id": 44,
+        "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+        "document_id": "pubmed:25407957",
+        "start": 1121,
+        "end": 1248,
+        "quote": "*p <0.05.At eight weeks, peak work rate and endurance cycle time were significantly greater in the EG than the CG (Table 2). \n\n",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:e03099dabf93860ae5e92a80",
+        "extractor_local_id": 45,
+        "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+        "document_id": "pubmed:25407957",
+        "start": 1248,
+        "end": 1463,
+        "quote": "In addition, at eight weeks, heart rate at isowork rate on the ICT was significantly lower in the EG than the CG and Borg dyspnoea score at isotime on the ECT was significantly lower in the EG than the CG (Table 2).",
+        "cue_tags": [
+          "result_statistics",
+          "clinical_condition"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      },
+      {
+        "round": 1,
+        "sentence_id": "span:505081c90ba8384da422a9f7",
+        "extractor_local_id": 14,
+        "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "document_id": "pubmed:17964881",
+        "start": 224,
+        "end": 383,
+        "quote": "Prospective enrollment (n=21), randomized to exercise (n=11) and control groups (n=10), with pre- and post-radiotherapy between- and within-group comparisons.\n",
+        "cue_tags": [
+          "prevention_treatment"
+        ],
+        "retained_this_round": false,
+        "ever_retained_before": false,
+        "in_judge": false,
+        "in_reasoner": false,
+        "clinical_relevance": "unreviewed_not_gold"
+      }
+    ],
+    "omitted_sentence_count": 26,
+    "review_status": "pending",
+    "human_verified": false,
+    "evidence_set_complete": false,
+    "tasks": [
+      "先看原问题和完整Selected Chunk，判断哪些结果及条件确实必需",
+      "逐项标原句/Chunk/Span与替代证据，再找最早断点",
+      "区分不同Outcome、版本/适用条件及不显著与无效；需要时核对未选候选",
+      "最后揭示评分答案；不要把关联来源或词面否定自动当Gold"
+    ],
+    "full_case_ref": {
+      "file": "extractor_failure_cases.jsonl",
+      "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:185"
+    }
+  }
+]

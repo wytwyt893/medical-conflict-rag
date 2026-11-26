@@ -1,0 +1,35 @@
+schema_version = 1
+status = "cpu_interface_preparation_not_gpu_approval"
+purpose = "partner_setr_original_qwen_judge_llama_extractor_reasoner"
+historical_reference_group = "G2"
+current_group_alias = "G1"
+datasets = ["tempomed", "healthcontradict", "medevidence"]
+retriever = "partner"
+judge_variant = "base"
+judge_profile = "pipeline_json"
+setr_model_key = "setr_round3_epoch1"
+judge_model_key = "qwen3_4b_instruct_2507"
+llama_directory = "artifacts/models/llama3_8b_instruct/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2"
+changed_roles = ["extractor", "reasoner"]
+max_turns = 4
+top_k = 20
+no_automatic_truncation = true
+token_budget_confirmed = false
+
+[generation.extractor]
+input_limit = 7168
+context_limit = 8192
+max_new_tokens = 1024
+
+[generation.reasoner]
+input_limit = 7168
+context_limit = 8192
+max_new_tokens = 1024
+
+# SetR/Judge retain each dataset's original role budgets and prompts.
+[runtime]
+gpu_execution_approved = false
+api_execution_approved = false
+training = false
+automatic_retry = false
+full_benchmark = false

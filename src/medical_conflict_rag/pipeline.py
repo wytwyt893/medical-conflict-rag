@@ -301,9 +301,22 @@ def _run_loop(question_id, question, config, ports, *, conflict_updates, trace_s
                 sentences = make_sentences(selected, ports)
                 trace["sentence_map"] = [asdict(item) for item in sentences]
                 if sentences:
-                    raw = ports.extract(question, sentences)
-                    trace["extractor_raw"] = asdict(raw)
-                    picked = parse_extraction(raw, sentences)
+                    extractor_mode = getattr(ports, "extractor_mode", "joint")
+                    if extractor_mode == "joint":
+                        raw = ports.extract(question, sentences)
+                        trace["extractor_raw"] = asdict(raw)
+                        picked = parse_extraction(raw, sentences)
+                    elif extractor_mode == "document_wise":
+                        from .extractor_docwise import extract_document_wise
+                        trace["extractor_mode"] = "document_wise"
+                        trace["extractor_raw"] = None
+                        trace["extractor_document_wise_calls"] = []
+                        picked = extract_document_wise(
+                            question, sentences, selected, ports,
+                            trace["extractor_document_wise_calls"],
+                        )
+                    else:
+                        raise ValueError("Unknown extractor_mode: " + repr(extractor_mode))
                     extracted = tuple(Evidence.from_sentence(item, state.history.get(item.candidate_id))
                                       for item in picked)
                 else:

@@ -1,0 +1,35 @@
+# 冻结Baseline全量：先Health，再Med；每卡逐题推理，不复用Smoke答案。
+purpose = "benchmark_baseline"
+dataset = "healthcontradict"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 0
+question_count = 81
+question_selection = "all_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+extractor_ab_protocol = "independent_full_ab_v1"
+extractor_mode = "joint"
+length_profile = "health_48k_32k"
+reference_run = "artifacts/runs/03_benchmark/healthcontradict/v2_performance_smoke_20261108_01"
+single_gpu_reference = "artifacts/runs/03_benchmark/healthcontradict/v2_length48k_smoke_20261108_01"
+
+[runtime]
+gpu_execution_approved = true
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/healthcontradict/full_joint_parallel_20261126_02"
+approved_run = "artifacts/runs/03_benchmark/healthcontradict/full_joint_parallel_20261126_02"
+approved_config = "experiments/03_benchmark/healthcontradict/full_joint_parallel_20261126_02.toml"
+user_instruction = "待本次明确批准：HealthContradict完整81题；物理GPU0，Extractor=joint；固定原始模型/索引/Loop，不训练不自动重试。"
+training = false
+automatic_retry = false
+
+[generation_overrides.extractor]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.judge]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.reasoner]
+input_limit = 32768
+context_limit = 36864

@@ -1,0 +1,28 @@
+schema = "bge_base_judge_llama31_medical_smoke_v1"
+datasets = ["tempomed", "healthcontradict", "medevidence"]
+questions_per_dataset = 5
+selection = "first5_model_input_order_no_label_filter"
+physical_gpu = 1
+qa_batch_size = 1
+dtype = "bfloat16"
+attention = "sdpa"
+decoding = "greedy"
+model_variant = "llama31_8b_instruct"
+model_revision = "0e9e39f249a16976918f6564b8830bc894c89659"
+model_validation = "artifacts/runs/02_research/19_llama_downstream_ablation/llama31_validation_20261125_01/model_validation.json"
+judge_variant = "base"
+judge_profile = "pipeline_json"
+retriever = "bge"
+top_k = 20
+max_turns = 4
+maximum_retrieval_calls = 60
+maximum_generation_calls = 195
+hard_limit_seconds = 10800
+per_operation_seconds = 600
+automatic_retry = false
+automatic_next_stage = false
+training = false
+api_calls = 0
+new_corpus_embeddings = 0
+# Retain the original dataset-specific role budgets, now within Llama3.1 native128K.
+# No prompt guards/repetition penalties from Tree repair, no silent truncation.

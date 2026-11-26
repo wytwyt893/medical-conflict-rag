@@ -1,0 +1,41 @@
+schema = "tree_route_a_failed32_full_qa_repair_v1"
+source_run = "artifacts/runs/02_research/07_treerag_reproduction/tree_a_qa_dual_20261124_01"
+question_count = 32
+physical_gpus = [0] # User reserves GPU1 for the independent Llama experiment.
+gpu_count = 1
+qa_batch_size = 1
+setr_repetition_penalty = 1.05
+repetition_scope = "generated_tokens_only"
+format_profile = "strict_output_v1"
+hard_limit_seconds = 21600
+per_operation_seconds = 600
+wait_hours = 12
+estimated_hours = [1.5, 3.0]
+maximum_retrieval_calls = 128
+maximum_generation_calls = 416
+maximum_rerank_pairs = 16384
+automatic_retry = false
+automatic_next_stage = false
+training = false
+api_calls = 0
+new_corpus_embeddings = 0
+
+[budgets.setr]
+input_limit = 32768
+context_limit = 40960
+max_new_tokens = 8192
+
+[budgets.extractor]
+input_limit = 65536
+context_limit = 69632
+max_new_tokens = 2048
+
+[budgets.judge]
+input_limit = 65536
+context_limit = 69632
+max_new_tokens = 2048
+
+[budgets.reasoner]
+input_limit = 32768
+context_limit = 36864
+max_new_tokens = 2048

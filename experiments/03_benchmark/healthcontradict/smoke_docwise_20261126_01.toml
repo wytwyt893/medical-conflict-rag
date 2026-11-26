@@ -1,0 +1,20 @@
+# 与MedEvidence并行准备；Health81原问题，不把920配对误作独立问题。
+purpose = "performance_smoke"
+dataset = "healthcontradict"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 1
+question_count = 10
+question_selection = "evenly_spaced_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+
+[runtime]
+gpu_execution_approved = true
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/healthcontradict/docwise_smoke_20261126_01"
+approved_run = "artifacts/runs/03_benchmark/healthcontradict/docwise_smoke_20261126_01"
+approved_config = "experiments/03_benchmark/healthcontradict/smoke_docwise_20261126_01.toml"
+user_instruction = "2026-11-08用户批准本批双卡各10题性能Smoke；GPU1本数据集10题及12905块编码，另一独立任务在GPU0；冻结v2、BF16/SDPA/greedy/batch1、4轮20候选、提取/Judge32K。预计并行30–90分钟，不训练，不自动重试或启动全量。"
+training = false
+automatic_retry = false

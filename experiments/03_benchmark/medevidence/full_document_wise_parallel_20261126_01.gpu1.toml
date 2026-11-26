@@ -1,0 +1,34 @@
+# Single GPU despite historical run-name suffix 'parallel'. Same Health-B budgets.
+purpose = "benchmark_baseline"
+dataset = "medevidence"
+pipeline_config = "experiments/03_benchmark/tempomed/frozen_shuffle.toml"
+physical_gpu = 1
+question_count = 284
+question_selection = "all_input_order"
+generation_batch_size = 1
+index_output = "artifacts/indexes/medevidence/retrieved_v1_bge_m3_bf16"
+reuse_index = true
+extractor_ab_protocol = "document_wise_single_full_v1"
+extractor_mode = "document_wise"
+length_profile = "document_wise_reference_48k_32k"
+reference_run = "artifacts/runs/03_benchmark/healthcontradict/full_document_wise_parallel_20261126_02"
+
+[runtime]
+gpu_execution_approved = true
+authorization_scope = "per_run_explicit_approval_required"
+planned_run = "artifacts/runs/03_benchmark/medevidence/full_document_wise_parallel_20261126_01"
+approved_run = "artifacts/runs/03_benchmark/medevidence/full_document_wise_parallel_20261126_01"
+approved_config = "experiments/03_benchmark/medevidence/full_document_wise_parallel_20261126_01.gpu1.toml"
+user_instruction = "2026-11-26用户明确授权本次MedEvidence-B全284题，单卡空卡直接跑；复用Health-B实现和预算，先少量完整QA预检后继续，不覆盖历史或自动重试。"
+training = false
+automatic_retry = false
+
+[generation_overrides.extractor]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.judge]
+input_limit = 49152
+context_limit = 53248
+[generation_overrides.reasoner]
+input_limit = 32768
+context_limit = 36864

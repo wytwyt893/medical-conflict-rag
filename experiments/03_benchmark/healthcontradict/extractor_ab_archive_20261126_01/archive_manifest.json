@@ -1,0 +1,115 @@
+{
+  "experiment": "HealthContradict Extractor A/B v1",
+  "protocol": "full_81_questions",
+  "runs": {
+    "A": {
+      "run_directory": "artifacts/runs/03_benchmark/healthcontradict/full_joint_parallel_20261126_02",
+      "mode": "joint",
+      "completed": true,
+      "questions": 81,
+      "valid": 72,
+      "elapsed_seconds": 6374.067797156051
+    },
+    "B": {
+      "run_directory": "artifacts/runs/03_benchmark/healthcontradict/full_document_wise_parallel_20261126_02",
+      "mode": "document_wise",
+      "completed": true,
+      "questions": 81,
+      "valid": 76,
+      "elapsed_seconds": 8294.339336309116
+    }
+  },
+  "files": [
+    {
+      "original": "/data/wyt/medical_conflict_rag/src/medical_conflict_rag/extractor_docwise.py",
+      "archive": "code/src/medical_conflict_rag/extractor_docwise.py",
+      "sha256": "3ca6c662a587661e563e04e3e4ee0e3d0b8a7c292151ccdeed9cc74829413480"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/src/medical_conflict_rag/pipeline.py",
+      "archive": "code/src/medical_conflict_rag/pipeline.py",
+      "sha256": "0883fe2577ff25c6090a485a3ce23b06415d4b23a1d465ce01b248859f87483b"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/run_gap_selection.py",
+      "archive": "code/experiments/03_benchmark/tempomed/run_gap_selection.py",
+      "sha256": "6194c3643f4a77559ef14874943c49c20c6625d705951c438943ed85cda228cf"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/common/run_classification.py",
+      "archive": "code/experiments/03_benchmark/common/run_classification.py",
+      "sha256": "b8d7a0058136aa5aea17805b42366c6e608dc8db1fc6b721c90c2dcb1a7079f9"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/healthcontradict/full.toml",
+      "archive": "configs/full.toml.snapshot",
+      "sha256": "3dea2a3c58b1dc4adc65289a4a711bae52b2e2bb48b0a6c95480f66bea8b8332"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/healthcontradict/smoke_joint_20261126_01.toml",
+      "archive": "configs/smoke_joint_20261126_01.toml.snapshot",
+      "sha256": "43aad6736497da70f1baab42ece2425ff154a142931b9f1b098ccd1623e36cdf"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/healthcontradict/smoke_docwise_20261126_01.toml",
+      "archive": "configs/smoke_docwise_20261126_01.toml.snapshot",
+      "sha256": "9f1428d80deb18f18e029d44f8a6d027b7ab8a0cbc8de59ddfb7ff7a1056eb9a"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/healthcontradict/full_joint_parallel_20261126_02.toml",
+      "archive": "configs/full_joint_parallel_20261126_02.toml.snapshot",
+      "sha256": "c32b0cc94a04e652cf744973681d8fa760bb70358e39f29c3e6a8402572e6049"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/healthcontradict/full_document_wise_parallel_20261126_02.toml",
+      "archive": "configs/full_document_wise_parallel_20261126_02.toml.snapshot",
+      "sha256": "c50db7418914c110d301a7752e5ac864c056a7f0b1214a86bc50ff13e7d43279"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/src/medical_conflict_rag/pipeline.py.pre_docwise_v1.bak",
+      "archive": "backups/pipeline.py.pre_docwise_v1.bak",
+      "sha256": "f40da0a290233745dcc7b30128b6fdab9ebcdc565735fb5ac96eb922eec0d20d"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/common/run_classification.py.pre_docwise_v1.bak",
+      "archive": "backups/run_classification.py.pre_docwise_v1.bak",
+      "sha256": "b11872d2bd370c6921c85afb6cfa5b68a2945bede94bb60aecbc2834a2db5f2c"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/common/run_classification.py.pre_parallel_ab.bak",
+      "archive": "backups/run_classification.py.pre_parallel_ab.bak",
+      "sha256": "2c9e577341a32e3d5661283e4d06fa07c9b39cef427816d197edb46713a856bb"
+    },
+    {
+      "original": "/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/run_gap_selection.py.pre_docwise_multicall_v1.bak",
+      "archive": "backups/run_gap_selection.py.pre_docwise_multicall_v1.bak",
+      "sha256": "388316317103803993a39be198943889b77628e1976fe9518e4f618a0a0c1cd0"
+    },
+    {
+      "original": "/tmp/prepare_hc_parallel_ab.py",
+      "archive": "scripts/prepare_hc_parallel_ab.py",
+      "sha256": "459e36c02a82dc1fc07ee89bf7f768a86185189c61940813ec1c50a43f95c1c7"
+    },
+    {
+      "original": "/tmp/launch_hc_parallel_ab.sh",
+      "archive": "scripts/launch_hc_parallel_ab.sh",
+      "sha256": "f8bb1e8bc18d23da36fa5292b703eeba309312f65a78cbb1be8b4f5264b0701e"
+    },
+    {
+      "original": "/tmp/patch_extractor_gap_multicall_v1.py",
+      "archive": "scripts/patch_extractor_gap_multicall_v1.py",
+      "sha256": "f3f5d4c96619a91d532629b60327471d9b7159ee872e3066d3e2432e092e3b21"
+    },
+    {
+      "original": "/tmp/hc_full_joint_parallel.log",
+      "archive": "logs/hc_full_joint_parallel.log",
+      "sha256": "bd5bcd6eef1aa66e3c5bd1d9419101ed1183e510baf65bcbb425a7fb1cf36aba"
+    },
+    {
+      "original": "/tmp/hc_full_docwise_parallel.log",
+      "archive": "logs/hc_full_docwise_parallel.log",
+      "sha256": "7c7999966c4c09581160c29001fb0c65b41d705d4d818517963ecc6ef75f223b"
+    }
+  ],
+  "optional_files_not_found": []
+}

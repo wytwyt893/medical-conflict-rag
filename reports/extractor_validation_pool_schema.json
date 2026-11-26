@@ -1,0 +1,1427 @@
+{
+  "source": "/data/wyt/medical_conflict_rag/artifacts/runs/02_research/18_extractor_failure_attribution/audit_20261120_01/extractor_failure_cases.jsonl",
+  "record_count": 302,
+  "top_keys": {
+    "dataset": 302,
+    "group": 302,
+    "question_id": 302,
+    "official_id": 302,
+    "question": 302,
+    "outcome": 302,
+    "answer": 302,
+    "gold_offline": 302,
+    "legacy_category": 302,
+    "source_proxy": 302,
+    "review_flags": 302,
+    "evidence_level_attribution": 302,
+    "human_confirmed_evidence_units": 302,
+    "true_extractor_omission_rate": 302,
+    "rounds": 302,
+    "executed_rounds": 302,
+    "unexecuted_rounds_are_failures": 302,
+    "final_accumulated_evidence": 302,
+    "invalid_reason": 302,
+    "merge_provenance": 302,
+    "prediction_ref": 302,
+    "answer_override": 302,
+    "actual_calls": 302,
+    "mapping_errors": 302
+  },
+  "relevant_paths": {
+    "dataset": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'tempomed'"
+      ]
+    },
+    "question_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:5:view:shuffle_1'",
+        "'tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:6:view:shuffle_1'"
+      ]
+    },
+    "answer": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'C'",
+        "'A'"
+      ]
+    },
+    "source_proxy": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=7)"
+      ]
+    },
+    "source_proxy.tier": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'source_proxy_not_necessary_evidence'"
+      ]
+    },
+    "source_proxy.target_documents": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)"
+      ]
+    },
+    "source_proxy.retrieved": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)",
+        "list(len=0)"
+      ]
+    },
+    "source_proxy.selected": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)",
+        "list(len=0)"
+      ]
+    },
+    "source_proxy.ever_extracted": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)",
+        "list(len=0)"
+      ]
+    },
+    "source_proxy.final_excerpt": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)",
+        "list(len=0)"
+      ]
+    },
+    "source_proxy.per_document": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)"
+      ]
+    },
+    "source_proxy.per_document[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "source_proxy.per_document[].earliest_source_absence": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'evidence_available_answer_wrong'",
+        "'extractor_omission_candidate'"
+      ]
+    },
+    "true_extractor_omission_rate": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=1)"
+      ]
+    },
+    "rounds[].round": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1"
+      ]
+    },
+    "rounds[].actual_query": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'A 64-year-old man with locally advanced, unresectable pancreatic head adenocarcinoma presents with 3 weeks of early satiety, post",
+        "'A 28-year-old man collapses 1 hour into a summer road race with confusion and hot, dry skin. In the emergency department, he is i"
+      ]
+    },
+    "rounds[].query_gap_items": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=0)"
+      ]
+    },
+    "rounds[].trace_ref": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].trace_ref.path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/traces.jsonl'",
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/traces.jsonl'"
+      ]
+    },
+    "rounds[].trace_ref.line": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "5",
+        "7"
+      ]
+    },
+    "rounds[].trace_ref.row_sha256": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'5f63c68bc270e51bb79f2fa73250c8af3a12616736546019611c7293cfb60a4f'",
+        "'c1981dad7dbbd153e24ee003c0571ca6e591f06c36e412edb41d38920356fe05'"
+      ]
+    },
+    "rounds[].retrieval_hits": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=20)"
+      ]
+    },
+    "rounds[].retrieval_hits[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:32132516:context:ea7853f70904f13fe9b52303268625580bbfa85d816ab348b60bbf009440ef5f'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].retrieval_hits[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:32132516'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].retrieval_hits[].rank": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1"
+      ]
+    },
+    "rounds[].retrieval_hits[].score": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "0.7438395619392395",
+        "0.7717925310134888"
+      ]
+    },
+    "rounds[].retrieval_hits[].corpus_ref": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].retrieval_hits[].corpus_ref.path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'artifacts/data/derived/tempomed/context_v2/inputs/corpus.jsonl'"
+      ]
+    },
+    "rounds[].retrieval_hits[].corpus_ref.line": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "16674",
+        "27927"
+      ]
+    },
+    "rounds[].retrieval_hits[].corpus_ref.row_sha256": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'ae417393d4f0fe7181f080a35bd1eb7612f38176c6183ea233f2fe99daa1f390'",
+        "'d10c483d2b2a18e2206f769adb993544ef1f7ab7e5b0b09831aa4ca62360c4e7'"
+      ]
+    },
+    "rounds[].setr_selected_ids": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=5)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].selected_chunks": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=5)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].selected_chunks[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].selected_chunks[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].selected_chunks[].text": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis\\nSupportive and palliative me",
+        "'Heat stroke management during the COVID‐19 pandemic: Recommendations from the experts in Japan (2nd edition)\\nCLINICAL QUESTION L"
+      ]
+    },
+    "rounds[].selected_chunks[].source": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=5)"
+      ]
+    },
+    "rounds[].selected_chunks[].source.document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].selected_chunks[].source.version": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].selected_chunks[].source.date": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].selected_chunks[].source.dataset": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'tempomed_guideline_bioc'"
+      ]
+    },
+    "rounds[].selected_chunks[].source.section_path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].selected_chunks[].corpus_ref": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].selected_chunks[].corpus_ref.path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'artifacts/data/derived/tempomed/context_v2/inputs/corpus.jsonl'"
+      ]
+    },
+    "rounds[].selected_chunks[].corpus_ref.line": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "27684",
+        "27927"
+      ]
+    },
+    "rounds[].selected_chunks[].corpus_ref.row_sha256": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'b45e65bae3c481efa7a0275ed4ed3912eaa67348cea52f865ed05dfaa3f26d9f'",
+        "'d10c483d2b2a18e2206f769adb993544ef1f7ab7e5b0b09831aa4ca62360c4e7'"
+      ]
+    },
+    "rounds[].sentence_registry": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=72)",
+        "list(len=41)"
+      ]
+    },
+    "rounds[].sentence_registry[].sentence_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'span:bf9e0c94a9f54480fe45fc9a'",
+        "'span:42ed8b5bfbeec8c572281b26'"
+      ]
+    },
+    "rounds[].sentence_registry[].extractor_local_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1"
+      ]
+    },
+    "rounds[].sentence_registry[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].sentence_registry[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].sentence_registry[].start": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "0"
+      ]
+    },
+    "rounds[].sentence_registry[].end": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "100",
+        "109"
+      ]
+    },
+    "rounds[].sentence_registry[].quote": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis\\n'",
+        "'Heat stroke management during the COVID‐19 pandemic: Recommendations from the experts in Japan (2nd edition)\\n'"
+      ]
+    },
+    "rounds[].sentence_registry[].cue_tags": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=1)",
+        "list(len=2)"
+      ]
+    },
+    "rounds[].sentence_registry[].retained_this_round": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False",
+        "True"
+      ]
+    },
+    "rounds[].sentence_registry[].ever_retained_before": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False"
+      ]
+    },
+    "rounds[].sentence_registry[].in_judge": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False",
+        "True"
+      ]
+    },
+    "rounds[].sentence_registry[].in_reasoner": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "False"
+      ]
+    },
+    "rounds[].sentence_registry[].clinical_relevance": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'unreviewed_not_gold'"
+      ]
+    },
+    "rounds[].input_coverage": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=5)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].input_coverage[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].input_coverage[].registry_available": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "True"
+      ]
+    },
+    "rounds[].input_coverage[].uncovered_non_whitespace_characters": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "0"
+      ]
+    },
+    "rounds[].extracted_evidence": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=1)"
+      ]
+    },
+    "rounds[].extracted_evidence[].evidence_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'ev:6afd8247e10efe1df30830405d6113d501ce73a65d55fccf0de07b73b77a6d0c'",
+        "'ev:28db456f1c005e368e34c03d957fb25866df17fc5f5dfbe1413a05039e48a72d'"
+      ]
+    },
+    "rounds[].extracted_evidence[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].extracted_evidence[].start": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "155",
+        "251"
+      ]
+    },
+    "rounds[].extracted_evidence[].end": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "293",
+        "378"
+      ]
+    },
+    "rounds[].extracted_evidence[].text": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'Endoscopic gastrointestinal stent insertion is recommended for unresectable pancreatic cancer patients with gastrointestinal obst",
+        "'A‐7: Active cooling using evaporative plus convective cooling may be conducted after taking normal infection control measures. '"
+      ]
+    },
+    "rounds[].extracted_evidence[].source": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=5)"
+      ]
+    },
+    "rounds[].extracted_evidence[].source.document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].extracted_evidence[].source.version": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].extracted_evidence[].source.date": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].extracted_evidence[].source.dataset": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'tempomed_guideline_bioc'"
+      ]
+    },
+    "rounds[].extracted_evidence[].source.section_path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].judge_evidence_view": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=1)"
+      ]
+    },
+    "rounds[].judge_evidence_view[].evidence_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'ev:6afd8247e10efe1df30830405d6113d501ce73a65d55fccf0de07b73b77a6d0c'",
+        "'ev:28db456f1c005e368e34c03d957fb25866df17fc5f5dfbe1413a05039e48a72d'"
+      ]
+    },
+    "rounds[].judge_evidence_view[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].judge_evidence_view[].start": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "155",
+        "251"
+      ]
+    },
+    "rounds[].judge_evidence_view[].end": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "293",
+        "378"
+      ]
+    },
+    "rounds[].judge_evidence_view[].text": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'Endoscopic gastrointestinal stent insertion is recommended for unresectable pancreatic cancer patients with gastrointestinal obst",
+        "'A‐7: Active cooling using evaporative plus convective cooling may be conducted after taking normal infection control measures. '"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=5)"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source.document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source.version": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source.date": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source.dataset": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'tempomed_guideline_bioc'"
+      ]
+    },
+    "rounds[].judge_evidence_view[].source.section_path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].reasoner_evidence_view": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "list(len=3)"
+      ]
+    },
+    "rounds[].judge_sufficient": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False",
+        "True"
+      ]
+    },
+    "rounds[].judge_gap_items": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=3)"
+      ]
+    },
+    "rounds[].judge_gap_items[].category": {
+      "occurrences_in_first_50": 34,
+      "examples": [
+        "'relation'",
+        "'bridge_entity'"
+      ]
+    },
+    "rounds[].judge_gap_items[].target": {
+      "occurrences_in_first_50": 34,
+      "examples": [
+        "'patient life expectancy'",
+        "'evaporative plus convective cooling'"
+      ]
+    },
+    "rounds[].judge_gap_items[].slot": {
+      "occurrences_in_first_50": 34,
+      "examples": [
+        "'prolonged life expectancy'",
+        "'aerosolization risk'"
+      ]
+    },
+    "rounds[].judge_gap_items[].description": {
+      "occurrences_in_first_50": 34,
+      "examples": [
+        "\"The guideline mentions surgical gastrojejunostomy is recommended for patients with prolonged life expectancy, but the context doe",
+        "'The context mentions that active cooling using evaporative plus convective cooling can be conducted after normal infection contro"
+      ]
+    },
+    "rounds[].stop_reason": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "'sufficient'"
+      ]
+    },
+    "rounds[].decision_stop_reason": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "'sufficient'"
+      ]
+    },
+    "rounds[].format_error": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].evidence_view_policy": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'accumulate'"
+      ]
+    },
+    "rounds[].memory_loss_candidates": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=0)"
+      ]
+    },
+    "rounds[].judge_to_reasoner_loss_candidates": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=0)"
+      ]
+    },
+    "rounds[].field_availability": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=14)"
+      ]
+    },
+    "rounds[].field_availability.retrieval_query": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.query_gap_items": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.retrieval_hits": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.setr_selected_ids": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.setr_raw": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.extracted_evidence": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.sentence_map": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.judge_evidence_view": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.judge_raw": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.sufficiency": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.gap_items": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.reasoner_evidence_view": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'absent'",
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.reasoner_raw": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'absent'",
+        "'present'"
+      ]
+    },
+    "rounds[].field_availability.judge_messages": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'absent'",
+        "'present'"
+      ]
+    },
+    "rounds[].checks": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=1)"
+      ]
+    },
+    "rounds[].checks.sentence_spans": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "72",
+        "41"
+      ]
+    },
+    "rounds[].judge_actual_call": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=14)"
+      ]
+    },
+    "rounds[].judge_actual_call.call_ref": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].judge_actual_call.call_ref.path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/model_calls.jsonl'",
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/model_calls.jsonl'"
+      ]
+    },
+    "rounds[].judge_actual_call.call_ref.line": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "17",
+        "24"
+      ]
+    },
+    "rounds[].judge_actual_call.call_ref.row_sha256": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'44faa7cb03d83bc175efaf568d556a42e251b8a1472989081691fd98c71663d5'",
+        "'ae541b2bc546d1bea80b79729eb86b83a56613fb0792e10c64f208e04a633332'"
+      ]
+    },
+    "rounds[].judge_actual_call.role": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'judge'"
+      ]
+    },
+    "rounds[].judge_actual_call.round": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1"
+      ]
+    },
+    "rounds[].judge_actual_call.generated": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "True"
+      ]
+    },
+    "rounds[].judge_actual_call.input_tokens": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "2129",
+        "971"
+      ]
+    },
+    "rounds[].judge_actual_call.output_tokens": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "418",
+        "396"
+      ]
+    },
+    "rounds[].judge_actual_call.elapsed_seconds": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "11.697203468997031",
+        "10.954834173026029"
+      ]
+    },
+    "rounds[].judge_actual_call.config": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].judge_actual_call.config.input_limit": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "32768",
+        "65536"
+      ]
+    },
+    "rounds[].judge_actual_call.config.context_limit": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "36864",
+        "69632"
+      ]
+    },
+    "rounds[].judge_actual_call.config.max_new_tokens": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1024",
+        "2048"
+      ]
+    },
+    "rounds[].judge_actual_call.messages_sha256": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'47e419827f92d0ddd770101b785e83549d0e6014c5cd5b8f17308b285b9b7316'",
+        "'92ae75113b92de140a0f0ace5af4ff56e4c8d4ac413f79cfea6a872ab9182676'"
+      ]
+    },
+    "rounds[].judge_actual_call.evidence_count": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "4",
+        "1"
+      ]
+    },
+    "rounds[].judge_actual_call.evidence_mapping": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'exact_id_text_order'"
+      ]
+    },
+    "rounds[].judge_actual_call.trace_view_fallback_for_answer_replay": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=1)"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].evidence_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'ev:6afd8247e10efe1df30830405d6113d501ce73a65d55fccf0de07b73b77a6d0c'",
+        "'ev:28db456f1c005e368e34c03d957fb25866df17fc5f5dfbe1413a05039e48a72d'"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].text": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'Endoscopic gastrointestinal stent insertion is recommended for unresectable pancreatic cancer patients with gastrointestinal obst",
+        "'A‐7: Active cooling using evaporative plus convective cooling may be conducted after taking normal infection control measures. '"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].version": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].date": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].judge_actual_call.actual_input_evidence[].section_path": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].judge_actual_call.original_span_refs": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=4)",
+        "list(len=1)"
+      ]
+    },
+    "rounds[].judge_actual_call.original_span_refs[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "rounds[].judge_actual_call.original_span_refs[].start": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "155",
+        "251"
+      ]
+    },
+    "rounds[].judge_actual_call.original_span_refs[].end": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "293",
+        "378"
+      ]
+    },
+    "rounds[].judge_actual_call.original_span_refs[].stable_evidence_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'ev:6afd8247e10efe1df30830405d6113d501ce73a65d55fccf0de07b73b77a6d0c'",
+        "'ev:28db456f1c005e368e34c03d957fb25866df17fc5f5dfbe1413a05039e48a72d'"
+      ]
+    },
+    "executed_rounds": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "4",
+        "1"
+      ]
+    },
+    "unexecuted_rounds_are_failures": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False"
+      ]
+    },
+    "final_accumulated_evidence[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "final_accumulated_evidence[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "invalid_reason": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "'Input exceeds explicit token budget; no truncation'"
+      ]
+    },
+    "answer_override": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "None",
+        "dict(len=3)"
+      ]
+    },
+    "actual_calls[].round": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "1"
+      ]
+    },
+    "actual_calls[].trace_view_fallback_for_answer_replay": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "False"
+      ]
+    },
+    "actual_calls[].actual_input_evidence[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "actual_calls[].actual_input_evidence[].document_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680'",
+        "'pubmed:37056485'"
+      ]
+    },
+    "actual_calls[].original_span_refs[].candidate_id": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "'pubmed:36920680:context:546aea21a4903acb1ab9ba36ca7bd05b6a004a224be90c66b380141aaa553d4e'",
+        "'pubmed:37056485:context:8333af2de6e7db8a52399dc51e9e6c03691b65bb6156c49fae63d09e98f7f6b1'"
+      ]
+    },
+    "mapping_errors": {
+      "occurrences_in_first_50": 50,
+      "examples": [
+        "list(len=0)"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].evidence_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'ev:ae6479dafd1a9e39b29c884ba718ff84df3f0d6e1976103408563952c58d1251'",
+        "'ev:7960abac9450a3b9dac6f93aaff23c1496a4770d6347d7ab7083a4ddd79472cf'"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].candidate_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'pubmed:35218978:context:3021ed009cc8d265b10397130a7c77b99a2dc09d4f0d9277cc432262f622fbe1'",
+        "'pubmed:37468901:context:6c6d44201068befd4581de1892e1496befa4cc81d1ccb8228ff1fa530096d147'"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].start": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "833",
+        "1194"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].end": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "1040",
+        "1356"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].text": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'| C3: In patients with signs and symptoms compatible with COVID-19 at risk for severe illness, we recommend the use of laboratory",
+        "'In patients with established atherosclerotic cardiovascular disease (ASCVD), the 2023 UPDATE recommends SGLT2 inhibitors (SGLT2i)"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "dict(len=5)"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source.document_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'pubmed:35218978'",
+        "'pubmed:37468901'"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source.version": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source.date": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source.dataset": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'tempomed_guideline_bioc'"
+      ]
+    },
+    "rounds[].reasoner_evidence_view[].source.section_path": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].reasoner_actual_call": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "dict(len=14)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.call_ref": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.call_ref.path": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/model_calls.jsonl'",
+        "'artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/model_calls.jsonl'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.call_ref.line": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "51",
+        "119"
+      ]
+    },
+    "rounds[].reasoner_actual_call.call_ref.row_sha256": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'57582cf332f753199f97e94909a5ee55f1211b280f63c6e733cba0ac9f590584'",
+        "'9b531dd2e26d67b1be9e04dfb4a1d6a992670eb30db7291ca0f741e3bf326608'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.role": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'reasoner'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.round": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "1"
+      ]
+    },
+    "rounds[].reasoner_actual_call.generated": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "True"
+      ]
+    },
+    "rounds[].reasoner_actual_call.input_tokens": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "2831",
+        "3063"
+      ]
+    },
+    "rounds[].reasoner_actual_call.output_tokens": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "23",
+        "27"
+      ]
+    },
+    "rounds[].reasoner_actual_call.elapsed_seconds": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "0.8739574030041695",
+        "0.8829642700147815"
+      ]
+    },
+    "rounds[].reasoner_actual_call.config": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.config.input_limit": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "16384"
+      ]
+    },
+    "rounds[].reasoner_actual_call.config.context_limit": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "20480"
+      ]
+    },
+    "rounds[].reasoner_actual_call.config.max_new_tokens": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "1024"
+      ]
+    },
+    "rounds[].reasoner_actual_call.messages_sha256": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'8c2b91369a387930237114975b4e6a8940ea7165ee09519372b4fee53be64702'",
+        "'5f046b811c9f9a94fde3cb168d1e37a26b7f08cf7dcde32e42e2cbe0228e5fb6'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.evidence_count": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "3",
+        "6"
+      ]
+    },
+    "rounds[].reasoner_actual_call.evidence_mapping": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'exact_id_text_order'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.trace_view_fallback_for_answer_replay": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "False"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "list(len=3)",
+        "list(len=6)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].evidence_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'E1'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].text": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'| C3: In patients with signs and symptoms compatible with COVID-19 at risk for severe illness, we recommend the use of laboratory",
+        "'In patients with established atherosclerotic cardiovascular disease (ASCVD), the 2023 UPDATE recommends SGLT2 inhibitors (SGLT2i)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].candidate_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'pubmed:35218978:context:3021ed009cc8d265b10397130a7c77b99a2dc09d4f0d9277cc432262f622fbe1'",
+        "'pubmed:37468901:context:6c6d44201068befd4581de1892e1496befa4cc81d1ccb8228ff1fa530096d147'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].document_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'pubmed:35218978'",
+        "'pubmed:37468901'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].version": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].date": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "None"
+      ]
+    },
+    "rounds[].reasoner_actual_call.actual_input_evidence[].section_path": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "list(len=3)",
+        "list(len=4)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.original_span_refs": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "list(len=3)",
+        "list(len=6)"
+      ]
+    },
+    "rounds[].reasoner_actual_call.original_span_refs[].candidate_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'pubmed:35218978:context:3021ed009cc8d265b10397130a7c77b99a2dc09d4f0d9277cc432262f622fbe1'",
+        "'pubmed:37468901:context:6c6d44201068befd4581de1892e1496befa4cc81d1ccb8228ff1fa530096d147'"
+      ]
+    },
+    "rounds[].reasoner_actual_call.original_span_refs[].start": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "833",
+        "1194"
+      ]
+    },
+    "rounds[].reasoner_actual_call.original_span_refs[].end": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "1040",
+        "1356"
+      ]
+    },
+    "rounds[].reasoner_actual_call.original_span_refs[].stable_evidence_id": {
+      "occurrences_in_first_50": 16,
+      "examples": [
+        "'ev:ae6479dafd1a9e39b29c884ba718ff84df3f0d6e1976103408563952c58d1251'",
+        "'ev:7960abac9450a3b9dac6f93aaff23c1496a4770d6347d7ab7083a4ddd79472cf'"
+      ]
+    },
+    "merge_provenance.answer_override": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "dict(len=3)"
+      ]
+    },
+    "merge_provenance.answer_override.path": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "'artifacts/runs/03_benchmark/tempomed/partner_repair_calls_20261116_01/model_calls.jsonl'"
+      ]
+    },
+    "merge_provenance.answer_override.line": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "5"
+      ]
+    },
+    "merge_provenance.answer_override.row_sha256": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "'9290b10deafc2c1272d0760b6a5efe16d5389ef72e667852c8da79ea3d0f348e'"
+      ]
+    },
+    "answer_override.path": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "'artifacts/runs/03_benchmark/tempomed/partner_repair_calls_20261116_01/model_calls.jsonl'"
+      ]
+    },
+    "answer_override.line": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "5"
+      ]
+    },
+    "answer_override.row_sha256": {
+      "occurrences_in_first_50": 1,
+      "examples": [
+        "'9290b10deafc2c1272d0760b6a5efe16d5389ef72e667852c8da79ea3d0f348e'"
+      ]
+    }
+  }
+}

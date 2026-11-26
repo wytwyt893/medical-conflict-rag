@@ -1,0 +1,136 @@
+{
+  "timestamp": "20261126_144723",
+  "backup": "artifacts/cache/scripts_cleanup/scripts_before_reorg_20261126_144723.tar.gz",
+  "moved": [
+    {
+      "from": "scripts/analyze_extractor_validation_abc.py",
+      "to": "scripts/extractor/analyze_extractor_validation_abc.py"
+    },
+    {
+      "from": "scripts/audit_extractor_fragment_noise.py",
+      "to": "scripts/extractor/audit_extractor_fragment_noise.py"
+    },
+    {
+      "from": "scripts/eval_extractor_source_pr_v1.py",
+      "to": "scripts/extractor/eval_extractor_source_pr_v1.py"
+    },
+    {
+      "from": "scripts/extractor_docwise_full_ab.py",
+      "to": "scripts/extractor/extractor_docwise_full_ab.py"
+    },
+    {
+      "from": "scripts/inspect_extractor_validation_pool.py",
+      "to": "scripts/extractor/inspect_extractor_validation_pool.py"
+    },
+    {
+      "from": "scripts/preflight_extractor_validation_v3.py",
+      "to": "scripts/extractor/preflight_extractor_validation_v3.py"
+    },
+    {
+      "from": "scripts/preflight_scifact_extractor_gold_v1.py",
+      "to": "scripts/extractor/preflight_scifact_extractor_gold_v1.py"
+    },
+    {
+      "from": "scripts/review_extractor_abc_cases.py",
+      "to": "scripts/extractor/review_extractor_abc_cases.py"
+    },
+    {
+      "from": "scripts/run_extractor_validation_abc.py",
+      "to": "scripts/extractor/run_extractor_validation_abc.py"
+    },
+    {
+      "from": "scripts/run_scifact_extractor_ab_v2.py",
+      "to": "scripts/extractor/run_scifact_extractor_ab_v2.py"
+    },
+    {
+      "from": "scripts/select_extractor_validation_pool.py",
+      "to": "scripts/extractor/select_extractor_validation_pool.py"
+    },
+    {
+      "from": "scripts/audit_judge_replay_provenance.py",
+      "to": "scripts/judge/audit_judge_replay_provenance.py"
+    },
+    {
+      "from": "scripts/audit_judge_state_transition_v1.py",
+      "to": "scripts/judge/audit_judge_state_transition_v1.py"
+    },
+    {
+      "from": "scripts/preflight_judge_evidence_identity.py",
+      "to": "scripts/judge/preflight_judge_evidence_identity.py"
+    },
+    {
+      "from": "scripts/review_judge_smoke_ab_gaps.py",
+      "to": "scripts/judge/review_judge_smoke_ab_gaps.py"
+    },
+    {
+      "from": "scripts/run_judge_replay_ab_full40_v1.py",
+      "to": "scripts/judge/run_judge_replay_ab_full40_v1.py"
+    },
+    {
+      "from": "scripts/run_judge_replay_ab_smoke_v2.py",
+      "to": "scripts/judge/run_judge_replay_ab_smoke_v2.py"
+    },
+    {
+      "from": "scripts/extractor_docwise_probe.py",
+      "to": "scripts/archive/extractor_debug/extractor_docwise_probe.py"
+    },
+    {
+      "from": "scripts/extractor_factorial_qid174.py",
+      "to": "scripts/archive/extractor_debug/extractor_factorial_qid174.py"
+    },
+    {
+      "from": "scripts/extractor_idguard_qid185.py",
+      "to": "scripts/archive/extractor_debug/extractor_idguard_qid185.py"
+    },
+    {
+      "from": "scripts/extractor_order_probe_qid174.py",
+      "to": "scripts/archive/extractor_debug/extractor_order_probe_qid174.py"
+    },
+    {
+      "from": "scripts/qid102_ab_replay.py",
+      "to": "scripts/archive/extractor_debug/qid102_ab_replay.py"
+    },
+    {
+      "from": "scripts/qid174_ab_replay.py",
+      "to": "scripts/archive/extractor_debug/qid174_ab_replay.py"
+    },
+    {
+      "from": "scripts/qid185_ab_replay.py",
+      "to": "scripts/archive/extractor_debug/qid185_ab_replay.py"
+    },
+    {
+      "from": "scripts/qid3_ab_replay.py",
+      "to": "scripts/archive/extractor_debug/qid3_ab_replay.py"
+    },
+    {
+      "from": "scripts/qid3_order_check.py",
+      "to": "scripts/archive/extractor_debug/qid3_order_check.py"
+    },
+    {
+      "from": "scripts/preflight_extractor_validation.py",
+      "to": "scripts/archive/legacy_versions/preflight_extractor_validation.py"
+    },
+    {
+      "from": "scripts/preflight_extractor_validation_v2.py",
+      "to": "scripts/archive/legacy_versions/preflight_extractor_validation_v2.py"
+    },
+    {
+      "from": "scripts/preflight_judge_replay_ab.py",
+      "to": "scripts/archive/legacy_versions/preflight_judge_replay_ab.py"
+    },
+    {
+      "from": "scripts/run_judge_replay_ab_smoke_v1.py",
+      "to": "scripts/archive/legacy_versions/run_judge_replay_ab_smoke_v1.py"
+    },
+    {
+      "from": "scripts/extractor_docwise_probe.py.bak",
+      "to": "scripts/archive/backups/extractor_docwise_probe.py.bak"
+    },
+    {
+      "from": "scripts/run_extractor_validation_abc.py.before_linefix.bak",
+      "to": "scripts/archive/backups/run_extractor_validation_abc.py.before_linefix.bak"
+    }
+  ],
+  "status": "moved_and_syntax_checked",
+  "runtime_compatibility": "not_yet_verified"
+}

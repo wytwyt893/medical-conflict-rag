@@ -1,0 +1,172 @@
+[stage] preflight
+[stage] model_file_checks
+[stage] bge_load_and_index
+[stage] setr_and_qwen_load
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 120.23it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 48.91it/s]
+[stage] question_1
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[question] 1/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:6 131.5s turns=3 stop=invalid_extractor_output
+[stage] question_2
+[question] 2/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:8 20.6s turns=1 stop=sufficient
+[stage] question_3
+[question] 3/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:11 36.1s turns=1 stop=sufficient
+[stage] question_4
+[question] 4/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:12 191.6s turns=4 stop=max_turns
+[stage] question_5
+[question] 5/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:13 14.5s turns=1 stop=sufficient
+[stage] question_6
+[question] 6/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:16 118.2s turns=4 stop=max_turns
+[stage] question_7
+[question] 7/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:20 21.2s turns=1 stop=sufficient
+[stage] question_8
+[question] 8/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:28 22.0s turns=1 stop=sufficient
+[stage] question_9
+[question] 9/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:29 59.5s turns=2 stop=sufficient
+[stage] question_10
+[question] 10/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:38 179.2s turns=4 stop=max_turns
+[stage] question_11
+[question] 11/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:40 151.5s turns=4 stop=max_turns
+[stage] question_12
+[question] 12/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:41 23.0s turns=1 stop=sufficient
+[stage] question_13
+[question] 13/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:42 18.8s turns=1 stop=sufficient
+[stage] question_14
+[question] 14/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:44 128.3s turns=4 stop=max_turns
+[stage] question_15
+[question] 15/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:47 25.7s turns=1 stop=sufficient
+[stage] question_16
+[question] 16/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:49 22.7s turns=1 stop=sufficient
+[stage] question_17
+[question] 17/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:50 52.4s turns=2 stop=sufficient
+[stage] question_18
+[question] 18/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:102 179.1s turns=4 stop=max_turns
+[stage] question_19
+[question] 19/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:103 214.3s turns=4 stop=max_turns
+[stage] question_20
+[question] 20/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:104 157.5s turns=4 stop=max_turns
+[stage] question_21
+[question] 21/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:105 44.5s turns=1 stop=sufficient
+[stage] question_22
+[question] 22/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:107 196.1s turns=4 stop=max_turns
+[stage] question_23
+[question] 23/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:108 150.7s turns=4 stop=max_turns
+[stage] question_24
+[question] 24/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:109 200.1s turns=4 stop=max_turns
+[stage] question_25
+[question] 25/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:110 133.5s turns=4 stop=max_turns
+[stage] question_26
+[question] 26/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:111 168.4s turns=4 stop=max_turns
+[stage] question_27
+[question] 27/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:114 156.1s turns=4 stop=max_turns
+[stage] question_28
+[question] 28/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:117 68.5s turns=2 stop=sufficient
+[stage] question_29
+[question] 29/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:118 31.1s turns=1 stop=sufficient
+[stage] question_30
+[question] 30/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:120 23.8s turns=1 stop=sufficient
+[stage] question_31
+[question] 31/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:122 30.2s turns=1 stop=sufficient
+[stage] question_32
+[question] 32/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:128 175.9s turns=4 stop=max_turns
+[stage] question_33
+[question] 33/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:129 42.5s turns=1 stop=sufficient
+[stage] question_34
+[question] 34/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:131 29.8s turns=1 stop=sufficient
+[stage] question_35
+[question] 35/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:132 35.2s turns=1 stop=sufficient
+[stage] question_36
+[question] 36/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:134 175.5s turns=4 stop=max_turns
+[stage] question_37
+[question] 37/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:136 155.1s turns=4 stop=max_turns
+[stage] question_38
+[question] 38/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:137 142.2s turns=4 stop=max_turns
+[stage] question_39
+[question] 39/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:139 124.4s turns=3 stop=sufficient
+[stage] question_40
+[question] 40/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:140 20.2s turns=1 stop=sufficient
+[stage] question_41
+[question] 41/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:143 183.0s turns=4 stop=max_turns
+[stage] question_42
+[question] 42/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:144 28.6s turns=1 stop=sufficient
+[stage] question_43
+[question] 43/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:146 148.5s turns=4 stop=max_turns
+[stage] question_44
+[question] 44/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:149 158.3s turns=4 stop=max_turns
+[stage] question_45
+[question] 45/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:151 36.1s turns=1 stop=sufficient
+[stage] question_46
+[question] 46/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:152 174.4s turns=4 stop=max_turns
+[stage] question_47
+[question] 47/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:153 117.3s turns=4 stop=max_turns
+[stage] question_48
+[question] 48/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:154 196.3s turns=4 stop=max_turns
+[stage] question_49
+[question] 49/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:155 38.6s turns=1 stop=sufficient
+[stage] question_50
+[question] 50/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:156 36.8s turns=1 stop=sufficient
+[stage] question_51
+[question] 51/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:157 34.1s turns=1 stop=sufficient
+[stage] question_52
+[question] 52/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:158 50.7s turns=1 stop=sufficient
+[stage] question_53
+[question] 53/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:159 172.9s turns=3 stop=invalid_judge_output
+[stage] question_54
+[question] 54/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:160 184.8s turns=4 stop=max_turns
+[stage] question_55
+[question] 55/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:161 137.3s turns=4 stop=max_turns
+[stage] question_56
+[question] 56/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:162 116.3s turns=4 stop=max_turns
+[stage] question_57
+[question] 57/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:163 45.5s turns=1 stop=sufficient
+[stage] question_58
+[question] 58/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:164 146.8s turns=3 stop=sufficient
+[stage] question_59
+[question] 59/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:167 193.3s turns=4 stop=max_turns
+[stage] question_60
+[question] 60/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:168 189.4s turns=4 stop=sufficient
+[stage] question_61
+[question] 61/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:170 25.0s turns=1 stop=invalid_extractor_output
+[stage] question_62
+[question] 62/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:173 148.2s turns=4 stop=max_turns
+[stage] question_63
+[question] 63/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:175 46.7s turns=1 stop=sufficient
+[stage] question_64
+[question] 64/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:177 149.5s turns=4 stop=max_turns
+[stage] question_65
+[question] 65/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:178 51.9s turns=1 stop=sufficient
+[stage] question_66
+[question] 66/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:179 204.0s turns=4 stop=max_turns
+[stage] question_67
+[question] 67/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:181 42.6s turns=1 stop=sufficient
+[stage] question_68
+[question] 68/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:183 13.9s turns=1 stop=sufficient
+[stage] question_69
+[question] 69/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:184 210.0s turns=4 stop=max_turns
+[stage] question_70
+[question] 70/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:185 22.2s turns=1 stop=sufficient
+[stage] question_71
+[question] 71/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:186 190.8s turns=4 stop=max_turns
+[stage] question_72
+[question] 72/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:187 28.4s turns=1 stop=invalid_extractor_output
+[stage] question_73
+[question] 73/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:188 47.6s turns=1 stop=sufficient
+[stage] question_74
+[question] 74/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:189 99.2s turns=3 stop=invalid_extractor_output
+[stage] question_75
+[question] 75/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:190 28.5s turns=1 stop=sufficient
+[stage] question_76
+[question] 76/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:192 201.7s turns=4 stop=max_turns
+[stage] question_77
+[question] 77/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:193 194.0s turns=4 stop=max_turns
+[stage] question_78
+[question] 78/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:194 39.3s turns=1 stop=sufficient
+[stage] question_79
+[question] 79/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:195 38.8s turns=1 stop=sufficient
+[stage] question_80
+[question] 80/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:197 45.6s turns=1 stop=sufficient
+[stage] question_81
+[question] 81/81 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:topic:199 149.5s turns=4 stop=max_turns
+[score] {"total": 81, "correct": 65, "valid": 76, "invalid_or_missing": 5, "missing": 0, "accuracy_all": 0.8024691358024691, "valid_coverage": 0.9382716049382716, "macro_f1_all": 0.8294194390084801, "official_valid_subset": {"total": 76, "accuracy": 0.8552631578947368, "macro_f1": 0.8550372810820184, "scope": "\u5b98\u65b9\u6709\u6548\u7c7b\u522b\u5b50\u96c6\u7684\u6570\u5b66\u53e3\u5f84\uff1b\u975e\u5b98\u65b9\u63d0\u793a\u8bcd/\u89e3\u6790\u5668\u5b8c\u6574\u590d\u73b0"}}
+[timing] mean=101.7s median=116.3s max=214.3s; index=13.0s; 全量分卡结果，最终成绩由父进程合并全部题目。
+[timing_valid] n=76/81 mean_seconds=102.37877099283996; turns=[3, 1, 1, 4, 1, 4, 1, 1, 2, 4, 4, 1, 1, 4, 1, 1, 2, 4, 4, 4, 1, 4, 4, 4, 4, 4, 4, 2, 1, 1, 1, 4, 1, 1, 1, 4, 4, 4, 3, 1, 4, 1, 4, 4, 1, 4, 4, 4, 1, 1, 1, 1, 3, 4, 4, 4, 1, 3, 4, 4, 1, 4, 1, 4, 1, 4, 1, 1, 4, 1, 4, 1, 1, 3, 1, 4, 4, 1, 1, 1, 4]; peak_allocated_GiB=29.94

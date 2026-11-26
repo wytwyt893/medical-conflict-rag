@@ -1,0 +1,10 @@
+schema_version = 1
+id = "03_benchmark/hotpotqa"
+stage = "M1.3"
+title = "S2G HotpotQA数据准备"
+purpose = "固定官方distractor QA与BEIR发布的fullwiki语料；问题/标签隔离，尚无检索索引或GPU实验。"
+results = "artifacts/runs/03_benchmark/hotpotqa"
+entrypoints = []
+configs = ["experiments/03_benchmark/hotpotqa/ablation_plan.toml"]
+depends_on = ["03_benchmark/common"]
+cleanup_notes = "原始数据按HF revision保存；派生s2g_v1_20261123不覆盖旧医学结果。使用common/prepare_s2g_data.py --dataset hotpotqa。"

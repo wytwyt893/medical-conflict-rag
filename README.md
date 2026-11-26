@@ -1,5 +1,11 @@
 # Medical Conflict RAG
 
+2026-11-25最新：**GPU0正在Tree32道无效题完整补跑；GPU1仅准备BGE＋原SetR/原Qwen Judge＋Llama3.1提取/回答的三医学Smoke**。Llama3.1原生128K、本地12推理/许可文件和BF16张量已与Meta固定版本核对，复用现有权重，无需下载。旧Llama3 8K及公开多跳计划保留；新Smoke各5题、原预算/索引/4轮Top20，1062项CPU检查及三库身份复核通过，GPU1批准仍false，见[模型与Smoke说明](experiments/02_research/19_llama_downstream_ablation/README.md#11月25日bge原judgellama31医学smoke准备)。
+
+2026-11-24当前执行：原版Llama3-8B的13文件/16.07GB及完整CPU核验已完成，**合作方Retriever＋原SetR＋原Qwen Judge＋Llama Extractor/Reasoner**接口已完成CPU对齐。三库分片、上传/任务查询、5题文字问答与EM/F1已准备，983项CPU检查通过；Hotpot真实20段/5题接口Smoke也已通过，30候选与原文/来源/分数/顺序及SetR输入一致。尚未上传Full或运行GPU问答；另两库接口未实测，下一需确认全库容量/英文设置等。[数据与脚本使用说明](experiments/02_research/19_llama_downstream_ablation/README.md)。原版Llama总长8K；超限保留无效记录，不静默删句，不直接套旧长输入配置。
+
+2026-11-23当前主线：**Multi-hop RAG性能与效率 → S2G HotpotQA基线 → 固定条件的SetR插入对照**，随后2Wiki/TriviaQA，MuSiQue后置。[Phase 0资产与协议检查](reports/multihop_s2g_phase0_audit_2026-11-23.md)保留当时状态；现已有三套公开QA/语料和Llama3-8B，检索索引及官方Llama-3.2-3B Judge资产仍缺，当前固定Qwen Judge路线另列受控适配。医学三套结果/Trace冻结，医疗扩量、复杂Claim和树图集成挂起；Tree离线资产保留，未来qwen3.8-27b只登记计划。[当前任务队列](docs/plan.md#2-后续科研与开发的唯一队列)覆盖下方历史状态。
+
 2026-11-21：[Tree04最终T2-Direct对照](reports/t2_direct_comparison.md)完成CPU验证。复用缓存，无模型/GPU新增调用；原文交付效率改善，但人工Gold仍0，最终INCONCLUSIVE。927项CPU检查通过；停止扩大Tree实验，保留T2/Direct资产。[最终决策](reports/t2_final_decision.md)。
 
 2026-11-21：[Tree04双路线真实Smoke已验收](reports/tree04_parallel_smoke_results.md)。A完成129段BGE编码与96份检索对照，4K下未见总体优势，宽预算有待人工核查的来源提示收益；B单行4/4格式通过但0/4来源门控通过，仍有错引用/无据条件。907项CPU检查、100历史Hash通过，GPU已释放；本批结束，不自动扩106行或QA。
@@ -82,7 +88,7 @@ Smoke错题检查已完成：[第13.10节](docs/benchmark_audit.md#1310-smoke错
 | HF 数据仓库 | https://huggingface.co/datasets/wyt1177/medical-conflict-rag-data （用户已创建，暂不上传） |
 | 按主题查实验、配置和结果 | [experiments/README.md](experiments/README.md) |
 | 工程计划 | [docs/plan.md](docs/plan.md) |
-| 唯一任务队列 | [第2节：P0合作方检索→P1独立Judge准备→P2冲突研究](docs/plan.md#2-后续科研与开发的唯一队列)；第1节为已完成工程、第3节为实验规则、第4节仅参考 |
+| 唯一任务队列 | [第2节：官方S2G HotpotQA→SetR配对对照→2Wiki/TriviaQA](docs/plan.md#2-后续科研与开发的唯一队列)；医学/树图任务挂起，下方旧记录仅供回溯 |
 | 模型下载、源码与复现清单 | [docs/plan.md：4.1](docs/plan.md#41-模型下载与复现清单) |
 | 模型安排与后续步骤结构图 | [docs/plan.md：4.1.1](docs/plan.md#411-模型安排结构图) |
 | 工作目录与存放约定 | [docs/plan.md：4.2](docs/plan.md#42-工作目录规划) |

@@ -1,0 +1,1635 @@
+{
+  "dataset": "medevidence",
+  "group": "G2",
+  "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:174",
+  "official_id": 174,
+  "question": "Is time taken to establish full enteral feeds higher, lower, or the same when comparing routine monitoring of gastric residual to no monitoring of gastric residual?",
+  "outcome": "incorrect",
+  "answer": "no difference",
+  "gold_offline": "higher",
+  "legacy_category": "selected_not_extracted",
+  "source_proxy": {
+    "tier": "source_proxy_not_necessary_evidence",
+    "target_documents": [
+      "pubmed:25166623",
+      "pubmed:25238118"
+    ],
+    "retrieved": [
+      "pubmed:25166623",
+      "pubmed:25238118"
+    ],
+    "selected": [
+      "pubmed:25166623"
+    ],
+    "ever_extracted": [],
+    "final_excerpt": [],
+    "per_document": [
+      {
+        "document_id": "pubmed:25166623",
+        "earliest_source_absence": "extractor_omission_candidate"
+      },
+      {
+        "document_id": "pubmed:25238118",
+        "earliest_source_absence": "not_selected"
+      }
+    ]
+  },
+  "review_flags": [
+    "some_selected_associated_documents_have_no_final_excerpt"
+  ],
+  "evidence_level_attribution": "unknown_or_insufficient_evidence",
+  "human_confirmed_evidence_units": [],
+  "true_extractor_omission_rate": null,
+  "rounds": [
+    {
+      "round": 1,
+      "actual_query": "Is time taken to establish full enteral feeds higher, lower, or the same when comparing routine monitoring of gastric residual to no monitoring of gastric residual?",
+      "query_gap_items": [],
+      "trace_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu0/traces.jsonl",
+        "line": 218,
+        "row_sha256": "cbd732f0ffd1a506a247747d3ba029029d1791a35af5d8c4b22fd6eeb89b72a9"
+      },
+      "retrieval_hits": [
+        {
+          "candidate_id": "pubmed:25552280:chunk:2873e7a62c42dcd40665c513a4cb5bf6d6a62a50223b2c63bb665dcca20b498b",
+          "document_id": "pubmed:25552280",
+          "rank": 1,
+          "score": 0.6739388108253479,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2709,
+            "row_sha256": "d68dd5ae32ea00c3faa7835a924b7a15a11d235d578859324c77261aeffff1f6"
+          }
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "rank": 2,
+          "score": 0.6704661250114441,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2168,
+            "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "rank": 3,
+          "score": 0.6624395251274109,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2170,
+            "row_sha256": "dcfc8d1506a648c528372346c762a8d6ed642a76bd0f613e760e049f17029a6a"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25238118:chunk:7e2815a8f95b2eaea8026d85ba95ed59719cf8fdc78a177583a7ed5e8f253a6b",
+          "document_id": "pubmed:25238118",
+          "rank": 4,
+          "score": 0.6346127390861511,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2169,
+            "row_sha256": "8e41507ded8d3a7d406f2dcb5a9bcc64ae58f9a935ebd88e62c0d1a9977c08c4"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:f40792767f099ebb820864522d2d23e2608c67951fa061addde4ab46c46e64ac",
+          "document_id": "pubmed:23070341",
+          "rank": 5,
+          "score": 0.5265898108482361,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1018,
+            "row_sha256": "f3af79d9f72bb0b5b27853f5f032ed75e64e49b1cbb1c94d041cabea68ae2431"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25538834:chunk:b4eb89749ca13564c62137901beb3393fba014f249ddf3340b6953dac6d914f0",
+          "document_id": "pubmed:25538834",
+          "rank": 6,
+          "score": 0.5180836319923401,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1637,
+            "row_sha256": "6e525c77a38af00520b9e9a806b8289abed1e2a39965b5420ea39bc025d70b81"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:e582242825483924c99bccf47ecc2ed8cd0f651c1601cffeb4ddd459ce2945ea",
+          "document_id": "pubmed:23070341",
+          "rank": 7,
+          "score": 0.514602541923523,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1017,
+            "row_sha256": "abda422047bc4d2ea751b8922e5a62cf8cc2e33f97944420359e2118f6f19f38"
+          }
+        },
+        {
+          "candidate_id": "pubmed:19092337:chunk:9a9f44bc2384542146108b75a75b07e4814ed7f5d06d662e20a7bd16fa026193",
+          "document_id": "pubmed:19092337",
+          "rank": 8,
+          "score": 0.5140796899795532,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 22,
+            "row_sha256": "98c42d2c54ba0f043926ec3908972a7e109d6fad574c7c6393dc7c7b4ca1914c"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:4947725258ff06a745d0a9d849387736da0ded00c3a86616b47cd54dd21f86a7",
+          "document_id": "pubmed:23070341",
+          "rank": 9,
+          "score": 0.5139531493186951,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1016,
+            "row_sha256": "7ee51d416e814aef6c270786dd46aa83dbe9f54683a545d1da06ec855de524e6"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:76baa880dde352de07b2435051137f1da39499d6c190fd36a6baaeba0d83b416",
+          "document_id": "pubmed:23070341",
+          "rank": 10,
+          "score": 0.5071729421615601,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1025,
+            "row_sha256": "052064ab1448a87b3c6c6d379d22284ebd594913507ef9f55d6f999602fc7e49"
+          }
+        },
+        {
+          "candidate_id": "pubmed:19446324:chunk:f26e13332bee1abf5df967da4d7a455beb07dd1a32d485ec57919cb55377e0e6",
+          "document_id": "pubmed:19446324",
+          "rank": 11,
+          "score": 0.5026306509971619,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1844,
+            "row_sha256": "6c2944302e01beaa8fc0a4538fc640c4fd717891852a251c49b4047c7c38f8ed"
+          }
+        },
+        {
+          "candidate_id": "pubmed:26135690:chunk:71b5060c7df8ec9fd414bfd697312c301bf8dc472e100dbaa1c19b04f8038cc2",
+          "document_id": "pubmed:26135690",
+          "rank": 12,
+          "score": 0.49706751108169556,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 48,
+            "row_sha256": "6d73c565275eab9113e1a3155df6e21a660e6356d697b912996a87fbbc525fa7"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:3bd7e0f86130c87e4839ce0095715f637299fbd533a312fca830896ca34e6ca8",
+          "document_id": "pubmed:23070341",
+          "rank": 13,
+          "score": 0.4955209493637085,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1038,
+            "row_sha256": "e1d410d7491d48ac42811d3e90168c2781468a44dd8c6e51d0f52c7f522ea888"
+          }
+        },
+        {
+          "candidate_id": "pubmed:26135690:chunk:decd56884f242f2a641f1b98cfc7cd1550151dae2c44e98e5e9e8367a6490582",
+          "document_id": "pubmed:26135690",
+          "rank": 14,
+          "score": 0.493499219417572,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 56,
+            "row_sha256": "91115b89a62b7d729dd9c6b2e9a5eab7837b27db59120ee25709a19bc9be59e1"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25342408:chunk:7520b6d5db18d5164b6f5065357fbe0b8b5591f56809ab8e119e7b500d1301b5",
+          "document_id": "pubmed:25342408",
+          "rank": 15,
+          "score": 0.4923931956291199,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1013,
+            "row_sha256": "e1862f0022caae01a6cfbc66647d1658258637be5597d05871adcd7f3d7d6d66"
+          }
+        },
+        {
+          "candidate_id": "pubmed:15910726:chunk:5081eabfe6c7629e092af40101a7d8804453e2f85ef8bb47ffc15331cd487328",
+          "document_id": "pubmed:15910726",
+          "rank": 16,
+          "score": 0.4884868264198303,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 27,
+            "row_sha256": "15a9e4a6f340fbd3b6a59c9a4de496f841d79c7ee5c868dd32e53b938e412a2d"
+          }
+        },
+        {
+          "candidate_id": "pubmed:15910726:chunk:f21e62a7a3d4e164fa4b356b042e440940d929255ad3e799cccd21bc224f1288",
+          "document_id": "pubmed:15910726",
+          "rank": 17,
+          "score": 0.4866143763065338,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 26,
+            "row_sha256": "915e743c94c39dff71b100b46315bceaca1a46c07a5931394bd2ce86925fe46e"
+          }
+        },
+        {
+          "candidate_id": "pubmed:26135690:chunk:c9fb6d1a2f3b5f1f0b0bb153475ebfdf47a69a3a923c71b7f297f77b13077d1d",
+          "document_id": "pubmed:26135690",
+          "rank": 18,
+          "score": 0.48632800579071045,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 45,
+            "row_sha256": "afac70439a7eb233687ef4ba2ae5756eb15c5357d20796344101d80845526e00"
+          }
+        },
+        {
+          "candidate_id": "pubmed:26135690:chunk:3d6edd79adc02e598da042445e8d6321ecd1ce7d7d9903a9fa235cb83d20a419",
+          "document_id": "pubmed:26135690",
+          "rank": 19,
+          "score": 0.48217326402664185,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 63,
+            "row_sha256": "1975c3dce21f98f0b8c30a3088326c8357eea115fe910fab0342aadd49ae8017"
+          }
+        },
+        {
+          "candidate_id": "pubmed:23070341:chunk:395d5a6d8e66fa77d1199ae2df9ab3f956d475e95c343b8de97444455c9d103c",
+          "document_id": "pubmed:23070341",
+          "rank": 20,
+          "score": 0.48133933544158936,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 1033,
+            "row_sha256": "d0470bae93fd8a947b1d5c917b47ef2edf5235dbf64e052a05b01006d06f7d78"
+          }
+        }
+      ],
+      "setr_selected_ids": [
+        "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+        "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d"
+      ],
+      "selected_chunks": [
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "text": "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial.\n\nTo evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. We hypothesized that not measuring prefeeding gastric residual volumes can shorten the time to reach full feeds.\nIn this single-center, randomized, controlled trial, we included gavage fed preterm infants with birth weights (BW) 1500-2000 g who were enrolled within 48 hours of birth. Exclusion criteria were major congenital malformations, asphyxia, and BW below the third percentile. In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. Secondary outcomes were time to regain BW, episodes of feeding interruptions, sepsis, and necrotizing enterocolitis.\nEighty-seven infants were enrolled. There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. Two infants in the control group developed necrotizing enterocolitis.\nAvoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\nClinicaltrials.gov: NCT01337622.",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2168,
+            "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "text": "The value of routine evaluation of gastric residuals in very low birth weight infants.\n\nLittle information exists regarding gastric residual (GR) evaluation prior to feedings in premature infants. The purpose of this study was to compare the amount of feedings at 2 and 3 weeks of age, number of days to full feedings, growth and incidence of complications between infants who underwent RGR (routine evaluation of GR) evaluation versus those who did not.\nSixty-one premature infants were randomized to one of two groups. Group 1 received RGR evaluation prior to feeds and Group 2 did not.\nThere was no difference in amount of feeding at 2 (P=0.66) or 3 (P=0.41) weeks of age, growth, days on parenteral nutrition or complications. Although not statistically significant, infants without RGR evaluation reached feeds of 150 ml kg(-1) per day 6 days earlier and had 6 fewer days with central venous access.\nRESULTs suggest RGR evaluation may not improve nutritional outcomes in premature infants.",
+          "source": {
+            "document_id": "pubmed:25166623",
+            "version": null,
+            "date": "2014-08-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "The value of routine evaluation of gastric residuals in very low birth weight infants."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2170,
+            "row_sha256": "dcfc8d1506a648c528372346c762a8d6ed642a76bd0f613e760e049f17029a6a"
+          }
+        }
+      ],
+      "sentence_registry": [
+        {
+          "sentence_id": "span:c399c1fccf9ce459c6d8f01a",
+          "extractor_local_id": 1,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 0,
+          "end": 101,
+          "quote": "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial.\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:454857a0ab5bb0689ecf6164",
+          "extractor_local_id": 2,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 101,
+          "end": 332,
+          "quote": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:ea83922f2a7e05123f39ee3d",
+          "extractor_local_id": 3,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 332,
+          "end": 445,
+          "quote": "We hypothesized that not measuring prefeeding gastric residual volumes can shorten the time to reach full feeds.\n",
+          "cue_tags": [
+            "negation_uncertainty"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:99b06d78fdaa07e56b268b15",
+          "extractor_local_id": 4,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 445,
+          "end": 617,
+          "quote": "In this single-center, randomized, controlled trial, we included gavage fed preterm infants with birth weights (BW) 1500-2000 g who were enrolled within 48 hours of birth. ",
+          "cue_tags": [
+            "recommendation_version"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:979780992bc189c1fb91a0bb",
+          "extractor_local_id": 5,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 617,
+          "end": 718,
+          "quote": "Exclusion criteria were major congenital malformations, asphyxia, and BW below the third percentile. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:04f2e56a194ce960dfb9a31c",
+          "extractor_local_id": 6,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 718,
+          "end": 869,
+          "quote": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "cue_tags": [
+            "clinical_condition"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:caafa3cba313bcce669d9c4c",
+          "extractor_local_id": 7,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 869,
+          "end": 1005,
+          "quote": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "cue_tags": [],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:2c05e51e014f63c01064f48b",
+          "extractor_local_id": 8,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1005,
+          "end": 1085,
+          "quote": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "cue_tags": [
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:c7491a20bcbac8d3071636b9",
+          "extractor_local_id": 9,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1085,
+          "end": 1202,
+          "quote": "Secondary outcomes were time to regain BW, episodes of feeding interruptions, sepsis, and necrotizing enterocolitis.\n",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:d21bafbee15d1630506eeea9",
+          "extractor_local_id": 10,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1202,
+          "end": 1238,
+          "quote": "Eighty-seven infants were enrolled. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:397b66d3a1f5739c13728f01",
+          "extractor_local_id": 11,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1238,
+          "end": 1472,
+          "quote": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:d4768ba4ecb8027050e7f7a0",
+          "extractor_local_id": 12,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1472,
+          "end": 1542,
+          "quote": "Two infants in the control group developed necrotizing enterocolitis.\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:eb2e70ca461b9afc8c4980a6",
+          "extractor_local_id": 13,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1542,
+          "end": 1721,
+          "quote": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "recommendation_version"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:fa3d1d815d8efbc6d4ee8e46",
+          "extractor_local_id": 14,
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "start": 1721,
+          "end": 1753,
+          "quote": "Clinicaltrials.gov: NCT01337622.",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:bdd931d80926f1c45fd85b83",
+          "extractor_local_id": 15,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 0,
+          "end": 88,
+          "quote": "The value of routine evaluation of gastric residuals in very low birth weight infants.\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:f54aab7fab5386634de5e8a7",
+          "extractor_local_id": 16,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 88,
+          "end": 197,
+          "quote": "Little information exists regarding gastric residual (GR) evaluation prior to feedings in premature infants. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:0614f168c34d03e2869a2a33",
+          "extractor_local_id": 17,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 197,
+          "end": 455,
+          "quote": "The purpose of this study was to compare the amount of feedings at 2 and 3 weeks of age, number of days to full feedings, growth and incidence of complications between infants who underwent RGR (routine evaluation of GR) evaluation versus those who did not.\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "clinical_condition",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:f8a5c05768e016b0496d6768",
+          "extractor_local_id": 18,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 455,
+          "end": 521,
+          "quote": "Sixty-one premature infants were randomized to one of two groups. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:265672836fb9496881b302b1",
+          "extractor_local_id": 19,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 521,
+          "end": 589,
+          "quote": "Group 1 received RGR evaluation prior to feeds and Group 2 did not.\n",
+          "cue_tags": [
+            "negation_uncertainty"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:689f532f59f79281d2c145bb",
+          "extractor_local_id": 20,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 589,
+          "end": 731,
+          "quote": "There was no difference in amount of feeding at 2 (P=0.66) or 3 (P=0.41) weeks of age, growth, days on parenteral nutrition or complications. ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:159c4321c1edd863453e9921",
+          "extractor_local_id": 21,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 731,
+          "end": 905,
+          "quote": "Although not statistically significant, infants without RGR evaluation reached feeds of 150 ml kg(-1) per day 6 days earlier and had 6 fewer days with central venous access.\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:567082beb1e280a74ad74233",
+          "extractor_local_id": 22,
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "document_id": "pubmed:25166623",
+          "start": 905,
+          "end": 994,
+          "quote": "RESULTs suggest RGR evaluation may not improve nutritional outcomes in premature infants.",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        }
+      ],
+      "input_coverage": [
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        },
+        {
+          "candidate_id": "pubmed:25166623:chunk:8488be479bc919e993c7d37fbb77f9196e21832d6ed2c2f35957e52936f96a0d",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        }
+      ],
+      "extracted_evidence": [
+        {
+          "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 101,
+          "end": 332,
+          "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 718,
+          "end": 869,
+          "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 869,
+          "end": 1005,
+          "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1005,
+          "end": 1085,
+          "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1238,
+          "end": 1472,
+          "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1542,
+          "end": 1721,
+          "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        }
+      ],
+      "judge_evidence_view": [
+        {
+          "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 101,
+          "end": 332,
+          "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 718,
+          "end": 869,
+          "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 869,
+          "end": 1005,
+          "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1005,
+          "end": 1085,
+          "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1238,
+          "end": 1472,
+          "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1542,
+          "end": 1721,
+          "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        }
+      ],
+      "reasoner_evidence_view": [
+        {
+          "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 101,
+          "end": 332,
+          "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 718,
+          "end": 869,
+          "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 869,
+          "end": 1005,
+          "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1005,
+          "end": 1085,
+          "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1238,
+          "end": 1472,
+          "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1542,
+          "end": 1721,
+          "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "source": {
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        }
+      ],
+      "judge_sufficient": true,
+      "judge_gap_items": [],
+      "stop_reason": "sufficient",
+      "decision_stop_reason": "sufficient",
+      "format_error": null,
+      "evidence_view_policy": "accumulate",
+      "memory_loss_candidates": [],
+      "judge_to_reasoner_loss_candidates": [],
+      "field_availability": {
+        "retrieval_query": "present",
+        "query_gap_items": "present",
+        "retrieval_hits": "present",
+        "setr_selected_ids": "present",
+        "setr_raw": "present",
+        "extracted_evidence": "present",
+        "sentence_map": "present",
+        "judge_evidence_view": "present",
+        "judge_raw": "present",
+        "sufficiency": "present",
+        "gap_items": "present",
+        "reasoner_evidence_view": "present",
+        "reasoner_raw": "present",
+        "judge_messages": "absent"
+      },
+      "checks": {
+        "sentence_spans": 22
+      },
+      "judge_actual_call": {
+        "call_ref": {
+          "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu0/model_calls.jsonl",
+          "line": 749,
+          "row_sha256": "d8e4868816ab03da1235346831749a546ec1e13ec48756c98a068df0ca429494"
+        },
+        "role": "judge",
+        "round": 1,
+        "generated": true,
+        "input_tokens": 1926,
+        "output_tokens": 16,
+        "elapsed_seconds": 0.6149480199674144,
+        "config": {
+          "input_limit": 32768,
+          "context_limit": 36864,
+          "max_new_tokens": 1024
+        },
+        "messages_sha256": "ae80dbb26703cd1a2f2437f39bc4058090bc4a67c882f37731e8ef8f55938a11",
+        "evidence_count": 6,
+        "evidence_mapping": "exact_id_text_order",
+        "trace_view_fallback_for_answer_replay": false,
+        "actual_input_evidence": [
+          {
+            "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+            "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+            "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+            "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+            "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+            "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+            "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        ],
+        "original_span_refs": [
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 101,
+            "end": 332,
+            "stable_evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 718,
+            "end": 869,
+            "stable_evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 869,
+            "end": 1005,
+            "stable_evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1005,
+            "end": 1085,
+            "stable_evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1238,
+            "end": 1472,
+            "stable_evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1542,
+            "end": 1721,
+            "stable_evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809"
+          }
+        ]
+      },
+      "reasoner_actual_call": {
+        "call_ref": {
+          "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu0/model_calls.jsonl",
+          "line": 750,
+          "row_sha256": "5ede916a242dae7cc44eeada70d0f94bd47777b859dda17d1f2b6d72062657fa"
+        },
+        "role": "reasoner",
+        "round": 1,
+        "generated": true,
+        "input_tokens": 1831,
+        "output_tokens": 98,
+        "elapsed_seconds": 2.8606277619837783,
+        "config": {
+          "input_limit": 16384,
+          "context_limit": 20480,
+          "max_new_tokens": 1024
+        },
+        "messages_sha256": "76e8f341d30839b99d25b7b68cc5bd0fbcc1136750576f6a4d1539dd842a0b64",
+        "evidence_count": 6,
+        "evidence_mapping": "exact_id_text_order",
+        "trace_view_fallback_for_answer_replay": false,
+        "actual_input_evidence": [
+          {
+            "evidence_id": "E1",
+            "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "E2",
+            "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "E3",
+            "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "E4",
+            "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "E5",
+            "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          },
+          {
+            "evidence_id": "E6",
+            "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "document_id": "pubmed:29866595",
+            "version": null,
+            "date": "2018-06-06",
+            "section_path": [
+              "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+            ]
+          }
+        ],
+        "original_span_refs": [
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 101,
+            "end": 332,
+            "stable_evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 718,
+            "end": 869,
+            "stable_evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 869,
+            "end": 1005,
+            "stable_evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1005,
+            "end": 1085,
+            "stable_evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1238,
+            "end": 1472,
+            "stable_evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108"
+          },
+          {
+            "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+            "start": 1542,
+            "end": 1721,
+            "stable_evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809"
+          }
+        ]
+      }
+    }
+  ],
+  "executed_rounds": 1,
+  "unexecuted_rounds_are_failures": false,
+  "final_accumulated_evidence": [
+    {
+      "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 101,
+      "end": 332,
+      "text_sha256": "b30c9e5669a11e3362999219274633999ac31ca09597d7f995be58b351726a58",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    },
+    {
+      "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 718,
+      "end": 869,
+      "text_sha256": "81eb71b73aef7a9c4ccf1b067a4e78f3f7657e63ac674796fdd2eda9fc2e43ea",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    },
+    {
+      "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 869,
+      "end": 1005,
+      "text_sha256": "ace450045050d462af2e8bbc20b924794cb2ab6c485f1edc7569fcf629a78f08",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    },
+    {
+      "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 1005,
+      "end": 1085,
+      "text_sha256": "f43201b055fd08a4976ab711a8dac0d13320a26a5ae63345be3011af21b4a528",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    },
+    {
+      "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 1238,
+      "end": 1472,
+      "text_sha256": "2a5f0c26624fc504a4e2b0813ce93fde9226d643b8069f45f4582c1aeb9f6180",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    },
+    {
+      "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+      "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+      "document_id": "pubmed:29866595",
+      "start": 1542,
+      "end": 1721,
+      "text_sha256": "4fead02e24aad4b7960a5f50122e1f5f58637cb3b8e952d3d0f71323c4599056",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 2168,
+        "row_sha256": "cb9a2459a4e209973eca48e20a30da0aa4d45530320b0facbc8642ae0687bc15"
+      }
+    }
+  ],
+  "invalid_reason": null,
+  "merge_provenance": {
+    "rule": "original_full",
+    "original_prediction": {
+      "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/predictions.jsonl",
+      "line": 199,
+      "row_sha256": "2fcd50a73a2890b925bf677a7024571c0093eadaddd2b370326430af304522c0"
+    }
+  },
+  "prediction_ref": {
+    "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/predictions.jsonl",
+    "line": 199,
+    "row_sha256": "2fcd50a73a2890b925bf677a7024571c0093eadaddd2b370326430af304522c0"
+  },
+  "answer_override": null,
+  "actual_calls": [
+    {
+      "call_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu0/model_calls.jsonl",
+        "line": 749,
+        "row_sha256": "d8e4868816ab03da1235346831749a546ec1e13ec48756c98a068df0ca429494"
+      },
+      "role": "judge",
+      "round": 1,
+      "generated": true,
+      "input_tokens": 1926,
+      "output_tokens": 16,
+      "elapsed_seconds": 0.6149480199674144,
+      "config": {
+        "input_limit": 32768,
+        "context_limit": 36864,
+        "max_new_tokens": 1024
+      },
+      "messages_sha256": "ae80dbb26703cd1a2f2437f39bc4058090bc4a67c882f37731e8ef8f55938a11",
+      "evidence_count": 6,
+      "evidence_mapping": "exact_id_text_order",
+      "trace_view_fallback_for_answer_replay": false,
+      "actual_input_evidence": [
+        {
+          "evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec",
+          "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9",
+          "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d",
+          "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce",
+          "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108",
+          "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809",
+          "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        }
+      ],
+      "original_span_refs": [
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 101,
+          "end": 332,
+          "stable_evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 718,
+          "end": 869,
+          "stable_evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 869,
+          "end": 1005,
+          "stable_evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1005,
+          "end": 1085,
+          "stable_evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1238,
+          "end": 1472,
+          "stable_evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1542,
+          "end": 1721,
+          "stable_evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809"
+        }
+      ]
+    },
+    {
+      "call_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu0/model_calls.jsonl",
+        "line": 750,
+        "row_sha256": "5ede916a242dae7cc44eeada70d0f94bd47777b859dda17d1f2b6d72062657fa"
+      },
+      "role": "reasoner",
+      "round": 1,
+      "generated": true,
+      "input_tokens": 1831,
+      "output_tokens": 98,
+      "elapsed_seconds": 2.8606277619837783,
+      "config": {
+        "input_limit": 16384,
+        "context_limit": 20480,
+        "max_new_tokens": 1024
+      },
+      "messages_sha256": "76e8f341d30839b99d25b7b68cc5bd0fbcc1136750576f6a4d1539dd842a0b64",
+      "evidence_count": 6,
+      "evidence_mapping": "exact_id_text_order",
+      "trace_view_fallback_for_answer_replay": false,
+      "actual_input_evidence": [
+        {
+          "evidence_id": "E1",
+          "text": "To evaluate the effect of not relying on prefeeding gastric residual volumes to guide feeding advancement on the time to reach full feeding volumes in preterm infants, compared with routine measurement of gastric residual volumes. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "E2",
+          "text": "In the study group, the gastric residual volume was measured only in the presence of bloody aspirates, vomiting, or an abnormal abdominal examination. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "E3",
+          "text": "In the control group, gastric residual volume was assessed routinely, and feeding advancement was based on the gastric residual volume. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "E4",
+          "text": "The primary outcome was the time to reach feeding volumes of 120 mL/kg per day. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "E5",
+          "text": "There were no differences between the study and control groups with respect to time to reach full feeds (6 days [95% CI, 5.5-6.5] vs 5 days [95% CI, 4.5-5.5]; P = .82), time to regain BW, episodes of feeding interruptions, or sepsis. ",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        },
+        {
+          "evidence_id": "E6",
+          "text": "Avoiding routine assessment of gastric residual volume before feeding advancement did not shorten the time to reach full feeds in preterm infants with BW between 1500 and 2000 g.\n",
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "document_id": "pubmed:29866595",
+          "version": null,
+          "date": "2018-06-06",
+          "section_path": [
+            "Gastric Residual Volume in Feeding Advancement in Preterm Infants (GRIP Study): A Randomized Trial."
+          ]
+        }
+      ],
+      "original_span_refs": [
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 101,
+          "end": 332,
+          "stable_evidence_id": "ev:dc26783f1466233d1cbb1088d4a590b63d854402b644bdb7f131e580682b8dec"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 718,
+          "end": 869,
+          "stable_evidence_id": "ev:8832d79655073b60d330d67cecbcc4fd739583ce22fc7e7b4a9f93df2186bea9"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 869,
+          "end": 1005,
+          "stable_evidence_id": "ev:73af7e33afebafa7ade1442dc59d17f1b7d6c59183e9d421c69ebc6f87724e2d"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1005,
+          "end": 1085,
+          "stable_evidence_id": "ev:a6a83d0f4e44f928d330f223116f53c2f5b697db221d5dc1443521ca44ebafce"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1238,
+          "end": 1472,
+          "stable_evidence_id": "ev:bd9169983d19eda5d40d476fb87d6f2ea462322e9507b1c3e916d6281464d108"
+        },
+        {
+          "candidate_id": "pubmed:29866595:chunk:ca4de52b5bad110b257c0db23fdc5fdb1385b7a5184dea0defe1c70782960f41",
+          "start": 1542,
+          "end": 1721,
+          "stable_evidence_id": "ev:d984fdc345c6d931f5ac179c5a4cc98adefb3e393133ac8071ade264fbd40809"
+        }
+      ]
+    }
+  ],
+  "mapping_errors": []
+}

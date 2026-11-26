@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "s2g_commit": "a891e5652a8521e4ddbea1fa76771ff6819819e7",
+  "datasets": [
+    {
+      "dataset": "hotpotqa",
+      "repo": "hotpotqa/hotpot_qa",
+      "revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+      "subset": "distractor",
+      "source_url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa",
+      "files": [
+        {
+          "path": "distractor/validation-00000-of-00001.parquet",
+          "bytes": 27452575,
+          "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+          "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/validation-00000-of-00001.parquet"
+        },
+        {
+          "path": "distractor/train-00000-of-00002.parquet",
+          "bytes": 165624177,
+          "sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+          "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/train-00000-of-00002.parquet"
+        },
+        {
+          "path": "distractor/train-00001-of-00002.parquet",
+          "bytes": 166162479,
+          "sha256": "713661628434fbb19fff7392e2e321e4ed107e3c7c7784d0690946e5f722763f",
+          "url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/1908d6afbbead072334abe2965f91bd2709910ab/distractor/train-00001-of-00002.parquet"
+        }
+      ],
+      "license_note": "CC BY-SA 4.0; retain attribution",
+      "expected_rows": {
+        "train": 90447,
+        "validation": 7405
+      },
+      "corpus_source": {
+        "repo": "BeIR/hotpotqa",
+        "revision": "a7e8bab212f5a89f9be1bc9b654aa6dfa317f32b",
+        "source_url": "https://huggingface.co/datasets/BeIR/hotpotqa",
+        "reason": "S2G BEIR zip host unavailable; use BEIR publisher mirror; do not claim byte identity to unavailable zip",
+        "files": [
+          {
+            "path": "corpus/corpus-00000-of-00001.parquet",
+            "bytes": 975977704,
+            "sha256": "23975eb1ce371778a38b49a4cc0ca23998b4e1979ee31d02b3032a3e0cd5d62e",
+            "url": "https://huggingface.co/datasets/BeIR/hotpotqa/resolve/a7e8bab212f5a89f9be1bc9b654aa6dfa317f32b/corpus/corpus-00000-of-00001.parquet"
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "revision": "official_april7_2021_archive_observed_hash_after_fetch",
+      "source_url": "https://github.com/Alab-NII/2wikimultihop",
+      "license_note": "Author repository Apache-2.0; corpus/third-party source terms remain separately applicable; no upload authorized",
+      "files": [
+        {
+          "path": "data_ids_april7.zip",
+          "bytes": 258968175,
+          "sha256": null,
+          "url": "https://www.dropbox.com/scl/fi/32t7pv1dyf3o2pp0dl25u/data_ids_april7.zip?rlkey=u868q6h0jojw4djjg7ea65j46&dl=1",
+          "hash_note": "Author archive has no published cryptographic checksum; preserve observed SHA256, URL and archive."
+        }
+      ]
+    },
+    {
+      "dataset": "triviaqa",
+      "repo": "mandarjoshi/trivia_qa",
+      "revision": "0f7faf33a3908546c6fd5b73a660e0f8ff173c2f",
+      "subset": "rc.wikipedia",
+      "source_url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa",
+      "files": [
+        {
+          "path": "rc.wikipedia/validation-00000-of-00001.parquet",
+          "bytes": 234778394,
+          "sha256": "59dcbdde6c1b67b4ef0b7e2591ce682200d32b523cd311e83721716489c104c8",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/validation-00000-of-00001.parquet"
+        },
+        {
+          "path": "rc.wikipedia/test-00000-of-00001.parquet",
+          "bytes": 221488939,
+          "sha256": "735df844a0011af55546089a1aaf2e98e47a9989c175f4c56da78d68a021d44f",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/test-00000-of-00001.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00000-of-00007.parquet",
+          "bytes": 240036659,
+          "sha256": "d4f952bc93e9b8ff8306d712a6dbc11a60ac90ad17807c34320164b1dc060cb2",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00000-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00001-of-00007.parquet",
+          "bytes": 260772194,
+          "sha256": "55cd82902467361c86f350f95c408e741bef13d23ad3ecbc07cb6eca2d9def59",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00001-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00002-of-00007.parquet",
+          "bytes": 318599085,
+          "sha256": "ebb999da6a4fb3da87cb747b6ad50f277daf75d26fb11017822cfc6ea9dfabe3",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00002-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00003-of-00007.parquet",
+          "bytes": 265912308,
+          "sha256": "d97825bc6a92c6b050995a678df25085639536200c45d0323270f5ef02c0d91d",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00003-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00004-of-00007.parquet",
+          "bytes": 240380758,
+          "sha256": "54fc211994cef077a0d07d985ecdc35d34defdad80d8a3a00ae06fe4c45ba542",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00004-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00005-of-00007.parquet",
+          "bytes": 258630104,
+          "sha256": "6d47faf88d279a5378eea2e3392a59fc29c90d99f25bcf9d2b0877413d590f52",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00005-of-00007.parquet"
+        },
+        {
+          "path": "rc.wikipedia/train-00006-of-00007.parquet",
+          "bytes": 252775640,
+          "sha256": "da55db2ce980a69563af2a61cb63d831ba56c49b8d0673f586b233bcb042cfc0",
+          "url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/resolve/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/rc.wikipedia/train-00006-of-00007.parquet"
+        }
+      ],
+      "license_note": "Dataset publisher disclaims ownership of questions/documents; no third-party upload authorized",
+      "expected_rows": {
+        "train": 61888,
+        "validation": 7993,
+        "test": 7701
+      }
+    }
+  ],
+  "partner_upload_authorized": false,
+  "gpu_execution_authorized": false
+}

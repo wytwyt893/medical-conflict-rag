@@ -1,0 +1,36 @@
+schema_version = 1
+status = "cpu_preparation_gpu_not_approved"
+repo = "Qwen/Qwen3.8-27B"
+revision = "37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+license = "apache-2.0"
+model_type = "qwen3_5"
+model_class = "Qwen3_5ForConditionalGeneration"
+precision = "bfloat16"
+quantization = "none"
+lora = false
+path = "artifacts/models/qwen3_8_27b/37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+reused_weight_source = "/data/setr_repro/models/Qwen3.8-27B"
+environment = "artifacts/envs/treerag_qwen38"
+transformers = "5.8.0"
+torch = "2.8.0"
+task = "Tree T3-Lite topic and clinical-condition extraction only"
+input_modality = "text"
+deployment = "offline batch; release GPU after the approved batch"
+
+[initial_smoke_proposal]
+calls = 4
+units_per_call = 1
+batch_size = 1
+thinking = false
+thinking_status = "proposal_for_first_paired_comparison_not_executed"
+input_limit = 8192
+context_limit = 10240
+max_new_tokens = 512
+max_output_tokens_total = 2048
+per_call_seconds = 180
+whole_batch_seconds = 1200
+gpu = "one strictly idle A100 80GB, GPU0 or GPU1"
+gpu_approved = false
+api_calls = 0
+training = false
+automatically_expand_to_106_units = false

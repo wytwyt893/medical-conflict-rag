@@ -1,0 +1,10 @@
+schema_version = 1
+id = "03_benchmark/triviaqa"
+stage = "M1.3"
+title = "S2G TriviaQA数据准备"
+purpose = "沿用rc.wikipedia及官方S2G的800字符分句切块；答案别名只离线保存，保留单答案官方CSV用于口径对照。"
+results = "artifacts/runs/03_benchmark/triviaqa"
+entrypoints = []
+configs = ["experiments/03_benchmark/triviaqa/ablation_plan.toml"]
+depends_on = ["03_benchmark/common"]
+cleanup_notes = "数据发布方不拥有所有原文版权，不推断可第三方上传；原始Parquet按revision只读保存。使用common/prepare_s2g_data.py --dataset triviaqa。"

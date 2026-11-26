@@ -1,0 +1,13 @@
+schema_version = 1
+id = "02_research/19_llama_downstream_ablation"
+stage = "M1"
+title = "固定Judge的Qwen4B与Llama3-8B下游模型对照准备"
+purpose = "优先合作方Retriever＋现有SetR＋原Qwen Judge，只换Llama Extractor和Reasoner；下载已获批准，CPU接口和数据准备可执行，GPU/API另批。"
+results = "artifacts/runs/02_research/19_llama_downstream_ablation"
+entrypoints = ["experiments/02_research/19_llama_downstream_ablation/prepare.py", "experiments/02_research/19_llama_downstream_ablation/download_model.py", "experiments/02_research/19_llama_downstream_ablation/download_parallel.py", "experiments/02_research/19_llama_downstream_ablation/finalize_download.py", "experiments/02_research/19_llama_downstream_ablation/validate_model.py", "experiments/02_research/19_llama_downstream_ablation/prepare_interface.py", "experiments/02_research/19_llama_downstream_ablation/check_public_budget.py", "experiments/02_research/19_llama_downstream_ablation/run_public_qa.py", "experiments/02_research/19_llama_downstream_ablation/audit_context.py", "experiments/02_research/19_llama_downstream_ablation/verify_llama31.py", "experiments/02_research/19_llama_downstream_ablation/run_medical_smoke.py"]
+configs = ["experiments/02_research/19_llama_downstream_ablation/study.toml", "experiments/02_research/19_llama_downstream_ablation/partner_llama.toml", "experiments/02_research/19_llama_downstream_ablation/bge_medical_smoke.toml"]
+depends_on = ["02_research/09_s2g_judge", "03_benchmark/evidence_audit_v1", "03_benchmark/common"]
+cleanup_notes = "旧G1/G2/G3、权重、原始数据和Tree04只读；新G0/G1/G2仅显式别名。独立脚本下载Llama；接口GPU加载有明确批次守卫，当前未批准、无GPU/API/上传执行任务。"
+
+[entrypoint_environments]
+default = "artifacts/envs/inference"

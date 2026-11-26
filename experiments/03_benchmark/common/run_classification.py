@@ -32,6 +32,7 @@ from medical_conflict_rag.pipeline import make_sentences, run_simulation
 from medical_conflict_rag.retrieval import BgeM3Encoder, DenseIndex, DenseRetriever
 
 FULL_COUNTS = {'medevidence': 284, 'healthcontradict': 81}
+DOCUMENT_WISE_FULL = 'document_wise_single_full_v1'
 SOURCE_PATCH = {
     'name': 'pysbd_repeated_punctuation_offsets_v1',
     'path': 'src/medical_conflict_rag/model_ports.py',
@@ -87,8 +88,30 @@ def load_config(config):
         raise ValueError('双卡固定GPU0/1、复用索引和单卡参考')
     if cfg['purpose'] == 'benchmark_baseline':
         profile = 'health_48k_32k' if dataset == 'healthcontradict' else 'frozen_v2'
-        if cfg.get('physical_gpus') != [0, 1] or cfg.get('length_profile', 'frozen_v2') != profile:
-            raise ValueError('全量沿用已测双卡、各Benchmark原长度配置')
+        independent_ab = (
+            cfg.get('extractor_ab_protocol') == 'independent_full_ab_v1'
+            and cfg.get('physical_gpus') is None
+            and cfg['dataset'] == 'healthcontradict'
+            and cfg['question_count'] == 81
+            and cfg['reuse_index'] is True
+            and cfg.get('extractor_mode') in {'joint', 'document_wise'}
+            and cfg['physical_gpu'] == (
+                0 if cfg.get('extractor_mode') == 'joint' else 1
+            )
+        )
+        document_wise_full = (
+            cfg.get('extractor_ab_protocol') == DOCUMENT_WISE_FULL
+            and dataset == 'medevidence' and cfg.get('physical_gpus') is None
+            and cfg.get('extractor_mode') == 'document_wise' and cfg['reuse_index'] is True
+            and cfg.get('retrieval_backend', 'bge') == 'bge'
+            and not cfg.get('resume_from')
+            and cfg.get('length_profile') == 'document_wise_reference_48k_32k'
+        )
+        if document_wise_full:
+            profile = 'document_wise_reference_48k_32k'
+        if ((cfg.get('physical_gpus') != [0, 1] and not independent_ab and not document_wise_full)
+                or cfg.get('length_profile', 'frozen_v2') != profile):
+            raise ValueError('全量双卡配置或显式独立A/B协议不匹配')
     if cfg.get('source_patch') is not None:
         if (cfg['source_patch'] != SOURCE_PATCH['name']
                 or fingerprint(local(SOURCE_PATCH['path']))['sha256'] != SOURCE_PATCH['after']):
@@ -117,10 +140,15 @@ def role_budgets(cfg, frozen):
     overrides = cfg.get('generation_overrides', {})
     if profile == 'frozen_v2':
         if overrides: raise ValueError('原v2不能附加未命名长度修改')
-    elif profile == 'health_48k_32k':
+    elif profile in {'health_48k_32k', 'document_wise_reference_48k_32k'}:
         expected = {r: {'input_limit': 49152, 'context_limit': 53248} for r in ['extractor', 'judge']}
         expected['reasoner'] = {'input_limit': 32768, 'context_limit': 36864}
-        if cfg['dataset'] != 'healthcontradict' or overrides != expected or cfg.get('reuse_index') is not True:
+        reference_profile = (profile == 'document_wise_reference_48k_32k'
+            and cfg['dataset'] == 'medevidence'
+            and cfg.get('extractor_ab_protocol') == DOCUMENT_WISE_FULL
+            and cfg.get('extractor_mode') == 'document_wise')
+        if ((cfg['dataset'] != 'healthcontradict' and not reference_profile)
+                or overrides != expected or cfg.get('reuse_index') is not True):
             raise ValueError('本长度对照仅Health：提取/Judge48K、回答32K，复用固定索引')
         for role, limits in overrides.items():
             budgets[role] = GenerationConfig(**limits, max_new_tokens=budgets[role].max_new_tokens)
@@ -132,9 +160,22 @@ def role_budgets(cfg, frozen):
 def check_reference(cfg, questions, budgets):
     """同题重测只读原题单/输入/索引身份，不按正确答案选题。"""
     if cfg.get('length_profile', 'frozen_v2') == 'frozen_v2': return None
-    reference = local(cfg['reference_run'], ROOT / 'artifacts/runs/03_benchmark' / cfg['dataset'])
+    reference_dataset = ('healthcontradict' if cfg.get('extractor_ab_protocol') == DOCUMENT_WISE_FULL
+                         else cfg['dataset'])
+    reference = local(cfg['reference_run'], ROOT / 'artifacts/runs/03_benchmark' / reference_dataset)
     manifest = json.loads((reference / 'manifest.json').read_text())
     status = json.loads((reference / 'status.json').read_text())
+    if cfg.get('extractor_ab_protocol') == DOCUMENT_WISE_FULL:
+        if (status['state'] != 'completed' or status['questions_completed'] != 81
+                or manifest['config']['dataset'] != 'healthcontradict'
+                or manifest.get('extractor_mode') != 'document_wise'
+                or manifest['effective_generation'] != {r: asdict(b) for r, b in budgets.items()}):
+            raise IdentityError('MedEvidence B须严格复用已完成Health B的逐角色预算')
+        files = {str((reference / n).relative_to(ROOT)): fingerprint(reference / n)
+                 for n in ['manifest.json', 'status.json', 'source_snapshot.tar.gz']}
+        return {'run': cfg['reference_run'], 'reference_files': files,
+                'changed_budgets': {}, 'reference_is_read_only': True,
+                'note': 'Health B budgets retained; Med historical frozen budgets differ.'}
     if (status['state'] != 'completed' or not reference_questions_match(cfg, questions, manifest['question_ids'])
             or manifest['config']['dataset'] != cfg['dataset']
             or manifest['config']['index_output'] != cfg['index_output']):
@@ -429,6 +470,7 @@ def cpu_check(config):
 
     base = Ports(); base.roles = roles
     ports, pipeline = baseline.assemble_pipeline(frozen, base, corpus, TextCatalog(corpus))
+    ports.extractor_mode = cfg.get('extractor_mode', 'joint')
     for q in questions:
         with patch.object(ADAPTER, 'run_pipeline', run_simulation):
             state = pipeline(q.question_id, q.question, LoopConfig(**frozen['loop']), ports)
@@ -480,8 +522,12 @@ def cpu_check_sentences(config):
           '未加载模型/编码/使用GPU', flush=True)
 
 
-def run(config, run_dir, shard=None):
+def run(config, run_dir, shard=None, *, extractor_mode="joint"):
     cfg, evaluation, frozen = load_config(config)
+    if cfg.get('extractor_ab_protocol') in {'independent_full_ab_v1', DOCUMENT_WISE_FULL}:
+        if (shard is not None
+                or extractor_mode != cfg.get('extractor_mode')):
+            raise ValueError('独立A/B配置与Extractor模式或分片不匹配')
     baseline.shared.require_gpu_approval(cfg['runtime'], run_dir, config)
     if run_dir != cfg['runtime']['planned_run']:
         raise IdentityError('与本批预定目录不一致')
@@ -619,6 +665,15 @@ def run(config, run_dir, shard=None):
             ports, pipeline = baseline.assemble_pipeline(frozen,
                 real_ports(retriever, SetRSelector(setr, budgets['setr']), roles,
                            cfg.get('retrieval_backend', 'bge')), corpus, TextCatalog(corpus))
+
+            if extractor_mode not in {"joint", "document_wise"}:
+                raise ValueError("Invalid extractor_mode")
+
+            ports.extractor_mode = extractor_mode
+            if getattr(ports, "extractor_mode", None) != extractor_mode:
+                raise RuntimeError("Extractor mode was not installed")
+
+            manifest["extractor_mode"] = extractor_mode
             import torch
             import transformers
             manifest['environment'] = {'python': sys.version, 'torch': torch.__version__,
@@ -698,8 +753,9 @@ if __name__ == '__main__':
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--check-sentences', action='store_true')
     parser.add_argument('--shard', type=int)
+    parser.add_argument('--extractor-mode', choices=['joint', 'document_wise'], default='joint')
     args = parser.parse_args()
     if args.check_sentences: cpu_check_sentences(args.config)
     elif args.check: cpu_check(args.config)
-    elif args.run_dir: run(args.config, args.run_dir, args.shard)
+    elif args.run_dir: run(args.config, args.run_dir, args.shard, extractor_mode=args.extractor_mode)
     else: parser.error('真实运行需要--run-dir及本批批准；CPU准备使用--check')

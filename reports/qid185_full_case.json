@@ -1,0 +1,1684 @@
+{
+  "dataset": "medevidence",
+  "group": "G2",
+  "question_id": "medevidence:8eb2af0d9c26f70c9cdf123bf071c2341c09f60c:qid:185",
+  "official_id": 185,
+  "question": "Is fatigue higher, lower, or the same when comparing exercise to usual care?",
+  "outcome": "incorrect",
+  "answer": "no difference",
+  "gold_offline": "lower",
+  "legacy_category": "selected_not_extracted",
+  "source_proxy": {
+    "tier": "source_proxy_not_necessary_evidence",
+    "target_documents": [
+      "pubmed:17964881",
+      "pubmed:19949016"
+    ],
+    "retrieved": [
+      "pubmed:17964881"
+    ],
+    "selected": [
+      "pubmed:17964881"
+    ],
+    "ever_extracted": [],
+    "final_excerpt": [],
+    "per_document": [
+      {
+        "document_id": "pubmed:17964881",
+        "earliest_source_absence": "extractor_omission_candidate"
+      },
+      {
+        "document_id": "pubmed:19949016",
+        "earliest_source_absence": "not_retrieved"
+      }
+    ]
+  },
+  "review_flags": [
+    "some_selected_associated_documents_have_no_final_excerpt"
+  ],
+  "evidence_level_attribution": "unknown_or_insufficient_evidence",
+  "human_confirmed_evidence_units": [],
+  "true_extractor_omission_rate": null,
+  "rounds": [
+    {
+      "round": 1,
+      "actual_query": "Is fatigue higher, lower, or the same when comparing exercise to usual care?",
+      "query_gap_items": [],
+      "trace_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu1/traces.jsonl",
+        "line": 244,
+        "row_sha256": "049f0443072299df8796252a554fbf7421797c24eac1e85144644e0772124c2d"
+      },
+      "retrieval_hits": [
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "rank": 1,
+          "score": 0.6526814103126526,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 396,
+            "row_sha256": "0e95190b189681e18f24e7c4b49196a98e18da2fafef41b389801124fd715fb0"
+          }
+        },
+        {
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "rank": 2,
+          "score": 0.5857523083686829,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2176,
+            "row_sha256": "e51f3d8b6f6d14ef45944918477ac931b63cb2a9229b8696af743f0c9b4789f9"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:d33cb24913b01777aee3be569e740d845920a07ea612908282ec543802a673c9",
+          "document_id": "pubmed:25407957",
+          "rank": 3,
+          "score": 0.5687395334243774,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2584,
+            "row_sha256": "836995e007ee8bc8f2e6e0ba47392bcf9b73488c795799d4387280a0b140abfb"
+          }
+        },
+        {
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "rank": 4,
+          "score": 0.5625730752944946,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2604,
+            "row_sha256": "eab5911583d00bb43852ffe3413a879597908142c66b528465340b50520812c2"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:ef0cc9df5ffe1ed80bbeafbe2bd81177795656d4d6dc24e80397c3ee345b3ff6",
+          "document_id": "pubmed:25407957",
+          "rank": 5,
+          "score": 0.5618363618850708,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2590,
+            "row_sha256": "3fd1cb0274d29aed9b60d195ee10966fc5be62e70a18516d6699e6f9d7887cab"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:efcb02f00563cbc8f410a7ceae847ceee911c8ac47eaf19c5a00e6f5d1e6fcaf",
+          "document_id": "pubmed:25407957",
+          "rank": 6,
+          "score": 0.5544041395187378,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2593,
+            "row_sha256": "ba893bbeece44f96f950f3609257fe7f17a7953eb5613e8d7e7401027411ff20"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:a1bc45a341d44257c386c430e24fd6b7db2a2d5d0535a566037eb83b0c27962e",
+          "document_id": "pubmed:25407957",
+          "rank": 7,
+          "score": 0.5444841384887695,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2575,
+            "row_sha256": "5442c0f8c2590a0817f9b156043508be99deda5ab1dd4560c06aaed609d0af59"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:4c3abfc9140c7aadd59a0098a90be3c38144942f8e7f9966af6d5a938151ae34",
+          "document_id": "pubmed:25407957",
+          "rank": 8,
+          "score": 0.5431032776832581,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2601,
+            "row_sha256": "b72567f5039472111aa726f2da65724fbd3deb54da71e85e71f9acf78549ff50"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:30b033d2c7350911746c523b9942212979485aa76bb61c40993376ed932b0f7c",
+          "document_id": "pubmed:25407957",
+          "rank": 9,
+          "score": 0.540899932384491,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2603,
+            "row_sha256": "7724e48a8bae198eca9f880e9be0b63cb82d048d8706e0fd451932ba9556c78d"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:c442ae1470eb95d6b10d10c649c005b2eca78b7c2bba675f4caf2d4b4337cdfa",
+          "document_id": "pubmed:25407957",
+          "rank": 10,
+          "score": 0.5390772223472595,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2586,
+            "row_sha256": "9c399b49b9c264a6858b70acf3d8fe139843a669c128939522f145aa5e7d3183"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:8f3855bc9f5a18378caa84d88fa23d32fb02d933b326d63c7a5b57ad2e359f31",
+          "document_id": "pubmed:25407957",
+          "rank": 11,
+          "score": 0.5388668775558472,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2580,
+            "row_sha256": "c211142cde3c622a532233db03e90a809318bf9a97f144f2d8db05f204b5b32c"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:de5952a659cddeada0a53080c54677f078c2591fa3cc4665f414867e751e2007",
+          "document_id": "pubmed:25407957",
+          "rank": 12,
+          "score": 0.535679817199707,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2591,
+            "row_sha256": "590c8475b09d3f610d021d06810aeada80085accd45bf9994f0211b4db16d241"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:8cc66228760128bec884413271dd523e2a6d5b7c5977c37123e0bdc1b6b7a09c",
+          "document_id": "pubmed:25407957",
+          "rank": 13,
+          "score": 0.5320100784301758,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2588,
+            "row_sha256": "e3c1734681dcbdef2226d6c6098b17bd76f6a8d5ae01c88cd6246bfa4e6919ce"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:8728b5291c89aa330109d978e270ffc3031e01c3028468fd569fe005d13a16e4",
+          "document_id": "pubmed:25407957",
+          "rank": 14,
+          "score": 0.5307623147964478,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2577,
+            "row_sha256": "0668494d6a2090a9ce27970a2f602559f9d4d6954097647563367fb8a0ae6cef"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:2a81d95478572430fe2f05e2c80c8e06beca24b1a357631a0a5099fbb748749c",
+          "document_id": "pubmed:25407957",
+          "rank": 15,
+          "score": 0.5296765565872192,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2582,
+            "row_sha256": "d8dfb0db93f89addf74320c3d830645877e59366e454046380275d3f4c93ddfe"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:821d283c74627be6d6c2384a888e35ec6221f3919260cf31d2cf6b8152a4e6db",
+          "document_id": "pubmed:25407957",
+          "rank": 16,
+          "score": 0.5278497338294983,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2592,
+            "row_sha256": "60d0eb42e1bfc6bb5da9a2f8f87e18db1f91b2fa2b18db0b740ace185039b779"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:67a10c11e011e7622e2873db265a3c2315c13fd9b5dc3ec113c41c40af9b51ba",
+          "document_id": "pubmed:25407957",
+          "rank": 17,
+          "score": 0.5233482718467712,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2581,
+            "row_sha256": "c56234badfd85bb323b7cf3b25451d89248a738f2f5fe5264c55ba0874b53f1d"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:e3a233cfbfcfb0137424b29c31c7ed817e4c90aba16d1268be74696f36251761",
+          "document_id": "pubmed:25407957",
+          "rank": 18,
+          "score": 0.5208414196968079,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2600,
+            "row_sha256": "407cfa1a4540c0877297b9d7b2f7b8d4cb6c10ee5298a9e39de6d06113aac2e9"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "rank": 19,
+          "score": 0.5206273198127747,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2589,
+            "row_sha256": "47c1f0186c7e9c77b3d016c7e48678474568438bbe48a6f6406dd9ef9122be24"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:5db36577e1f2a04532bec52cea7ce634418d35a5eb49d79d6843af1ec2b102c3",
+          "document_id": "pubmed:25407957",
+          "rank": 20,
+          "score": 0.5140830874443054,
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2585,
+            "row_sha256": "1b93e9c19d7c59fee2442ff7a0f296e5a9b079d5ec37c93133ccdbf0907b71ed"
+          }
+        }
+      ],
+      "setr_selected_ids": [
+        "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+        "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+        "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+        "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5"
+      ],
+      "selected_chunks": [
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\nFatigue is one of the most disabling non-motor symptoms for people with Parkinson's disease. Exercise may modify fatigue. This study examines prescribed exercise effects on physical activity levels, well-being, and fatigue in Parkinson's disease.\nIn this single-blinded trial, participants were randomly assigned to either a 12 week community exercise program or control group. Primary outcome measures were fatigue (Fatigue Severity Scale) and physical activity.\nThirty-nine people with Parkinson's disease were included: 20 in exercise and 19 in control. Sixty-five percent of the study group were fatigued (n = 24, mean 4.02, SD 1.48). Increased fatigue was associated with lower mobility and activity (P < .05). Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\nParticipation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 396,
+            "row_sha256": "0e95190b189681e18f24e7c4b49196a98e18da2fafef41b389801124fd715fb0"
+          }
+        },
+        {
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "text": "Exercise prevents fatigue and improves quality of life in prostate cancer patients undergoing radiotherapy.\n\nTo show fatigue prevention and quality of life (QOL) improvement from cardiovascular exercise during radiotherapy.\nProspective enrollment (n=21), randomized to exercise (n=11) and control groups (n=10), with pre- and post-radiotherapy between- and within-group comparisons.\nAcademic medical center.\nLocalized prostate cancer patients undergoing radiotherapy.\nThe interventional group received radiotherapy plus aerobic exercise 3 times a week for 8 weeks whereas the control group received radiotherapy without exercise.\nPre- and post-radiotherapy differences in cardiac fitness, fatigue, depression, functional status, physical, social, and functional well-being, leg strength, and flexibility were examined within and between 2 groups.\nNo significant differences existed between 2 groups at pre-radiotherapy assessment. At post-radiotherapy assessment, the exercise group showed significant within group improvements in: cardiac fitness (P<.001), fatigue (P=.02), Functional Assessment of Cancer Therapy-Prostate (FACT-P) (P=.04), physical well-being (P=.002), social well-being (P=.02), flexibility (P=.006), and leg strength (P=.000). Within the control group, there was a significant increase in fatigue score (P=.004) and a decline in social well-being (P<.05) at post-radiotherapy assessment. Between-group differences at post-radiotherapy assessment were significant in cardiac fitness (P=.006), strength (P=.000), flexibility (P<.01), fatigue (P<.001), FACT-P (P=.006), physical well-being (P<.001), social well-being (P=.002), and functional well-being (P=.04).\nAn 8-week cardiovascular exercise program in patients with localized prostate cancer undergoing radiotherapy improved cardiovascular fitness, flexibility, muscle strength, and overall QOL and prevented fatigue.",
+          "source": {
+            "document_id": "pubmed:17964881",
+            "version": null,
+            "date": "2007-10-30",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Exercise prevents fatigue and improves quality of life in prostate cancer patients undergoing radiotherapy."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2176,
+            "row_sha256": "e51f3d8b6f6d14ef45944918477ac931b63cb2a9229b8696af743f0c9b4789f9"
+          }
+        },
+        {
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "text": "Short term improvement in exercise capacity and symptoms following exercise training in interstitial lung disease.\n\nInterstitial lung disease (ILD) is characterised by exertional dyspnoea, exercise limitation and reduced quality of life. The role of exercise training in this diverse patient group is unclear. The aims of this study were to establish the safety of exercise training in ILD; its effects on exercise capacity, dyspnoea and quality of life; and whether patients with idiopathic pulmonary fibrosis (IPF) had similar responses to those with other types of ILD.\n57 subjects with ILD (34 IPF) were randomised to receive 8 weeks of supervised exercise training or weekly telephone support. The 6 min walk distance (6MWD), incremental exercise test, modified Medical Research Council (MRC) dyspnoea score and Chronic Respiratory Disease Questionnaire (CRDQ) were performed at baseline, following intervention and at 6 months.\n80% of subjects completed the exercise programme and no adverse events were recorded. The 6MWD increased following training (mean difference to control 35 m, 95% CI 6 to 64 m). A significant reduction in MRC score was observed (0.7 points, 95% CI 0.1 to 1.3) along with improvements in dyspnoea (p = 0.04) and fatigue (p<0.01) on the CRDQ. There was no change in peak oxygen uptake; however, exercise training reduced heart rate at maximum isoworkload (p = 0.01). There were no significant differences in response between those with and without IPF. After 6 months there were no differences between the training and control group for any outcome variable.\nExercise training improves exercise capacity and symptoms in patients with ILD, but these benefits are not sustained 6 months following intervention.",
+          "source": {
+            "document_id": "pubmed:18245143",
+            "version": null,
+            "date": "2008-02-05",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Short term improvement in exercise capacity and symptoms following exercise training in interstitial lung disease."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2604,
+            "row_sha256": "eab5911583d00bb43852ffe3413a879597908142c66b528465340b50520812c2"
+          }
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "text": "Exercise training for asbestos-related and other dust-related respiratory diseases: a randomised controlled trial.\n\nn = 33\n\n\nSGRQ Total-7 (-13, -1)0.033*-4 (-12, 4)0.293SGRQ Symptoms-15 (-27, -2)0.021*-4 (-18, 9)0.530SGRQ Activity-5 (-13, 3)0.209-4 (-15, 8)0.505SGRQ Impacts-5 (-12, 2)0.183-4 (-12, 5)0.383CRQ Total6.4 (2.1, 10.7)0.005*13.1 (5.2 to 20.9)0.002*CRQ Dyspnoea2.2 (0.6, 3.7)0.007*3.4 (1.5, 5.4)0.001*CRQ Fatigue1.3 (-0.02, 2.6)0.0532.9 (0.6, 5.2)0.015*CRQ Emotional Function2.4 (0.7, 4.2)0.008*5.5 (2.0, 8.9)0.003*CRQ Mastery1.4 (0.1, 2.7)0.036*2.7 (1.0, 4.3)0.002*\n\n\nPhysical activity\n\n\n\nn = 31\n\n\n\nn = 30\n\n\nAverage daily steps1514 (15, 3012)0.048*1206 (-156, 2568)0.08Average daily EE, cal86 (-57, 230)0.227158 (-8, 323)0.062Average daily METs0.08 (0.01, 0.15)0.038*0.11 (0.03, 0.20)0.012*CI = confidence interval; ANCOVA = analysis of covariance; n = number; 6MWD = six-minute walk distance; m = metre; HRQoL = health-related quality of life; SGRQ = St George’s Respiratory Questionnaire; CRQ = Chronic Respiratory Disease Questionnaire; EE = energy expenditure; cal = calorie; MET = metabolic equivalent.\n\n*p <0.05.At eight weeks, peak work rate and endurance cycle time were significantly greater in the EG than the CG (Table 2). \n\nIn addition, at eight weeks, heart rate at isowork rate on the ICT was significantly lower in the EG than the CG and Borg dyspnoea score at isotime on the ECT was significantly lower in the EG than the CG (Table 2).",
+          "source": {
+            "document_id": "pubmed:25407957",
+            "version": null,
+            "date": "2014-11-20",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Exercise training for asbestos-related and other dust-related respiratory diseases: a randomised controlled trial."
+            ]
+          },
+          "corpus_ref": {
+            "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+            "line": 2589,
+            "row_sha256": "47c1f0186c7e9c77b3d016c7e48678474568438bbe48a6f6406dd9ef9122be24"
+          }
+        }
+      ],
+      "sentence_registry": [
+        {
+          "sentence_id": "span:dfe8dcfe6e3ab1220c5343b5",
+          "extractor_local_id": 1,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 0,
+          "end": 73,
+          "quote": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:adcfc215ee8751c6513067da",
+          "extractor_local_id": 2,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 73,
+          "end": 166,
+          "quote": "Fatigue is one of the most disabling non-motor symptoms for people with Parkinson's disease. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:c88833998cd675dc3aa54b2d",
+          "extractor_local_id": 3,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 166,
+          "end": 195,
+          "quote": "Exercise may modify fatigue. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:e1c9206dd6bd13054940dab1",
+          "extractor_local_id": 4,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 195,
+          "end": 320,
+          "quote": "This study examines prescribed exercise effects on physical activity levels, well-being, and fatigue in Parkinson's disease.\n",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:ee663d481f93171f8de18548",
+          "extractor_local_id": 5,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 320,
+          "end": 451,
+          "quote": "In this single-blinded trial, participants were randomly assigned to either a 12 week community exercise program or control group. ",
+          "cue_tags": [
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:053720c652610a11855fb4f7",
+          "extractor_local_id": 6,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 451,
+          "end": 537,
+          "quote": "Primary outcome measures were fatigue (Fatigue Severity Scale) and physical activity.\n",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:899c02632cda3ac0230509e5",
+          "extractor_local_id": 7,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 537,
+          "end": 630,
+          "quote": "Thirty-nine people with Parkinson's disease were included: 20 in exercise and 19 in control. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:ece642d213d805bf52350b2d",
+          "extractor_local_id": 8,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 630,
+          "end": 712,
+          "quote": "Sixty-five percent of the study group were fatigued (n = 24, mean 4.02, SD 1.48). ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:c7ef12e85f4a4bc78ec587e3",
+          "extractor_local_id": 9,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 712,
+          "end": 789,
+          "quote": "Increased fatigue was associated with lower mobility and activity (P < .05). ",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:7c809b39a8bfd60fc5fe198e",
+          "extractor_local_id": 10,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 789,
+          "end": 964,
+          "quote": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:dbc7c201914afd26c315d6f1",
+          "extractor_local_id": 11,
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "start": 964,
+          "end": 1056,
+          "quote": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": true,
+          "ever_retained_before": false,
+          "in_judge": true,
+          "in_reasoner": true,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:d1ea7b7df0b9d1cb66a6022d",
+          "extractor_local_id": 12,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 0,
+          "end": 109,
+          "quote": "Exercise prevents fatigue and improves quality of life in prostate cancer patients undergoing radiotherapy.\n\n",
+          "cue_tags": [
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:27ee297b6cf144072a0c6c80",
+          "extractor_local_id": 13,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 109,
+          "end": 224,
+          "quote": "To show fatigue prevention and quality of life (QOL) improvement from cardiovascular exercise during radiotherapy.\n",
+          "cue_tags": [
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:505081c90ba8384da422a9f7",
+          "extractor_local_id": 14,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 224,
+          "end": 383,
+          "quote": "Prospective enrollment (n=21), randomized to exercise (n=11) and control groups (n=10), with pre- and post-radiotherapy between- and within-group comparisons.\n",
+          "cue_tags": [
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:588cc93d3653ce2ed1136019",
+          "extractor_local_id": 15,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 383,
+          "end": 408,
+          "quote": "Academic medical center.\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:a93f492e54c8f3a41d30f9f0",
+          "extractor_local_id": 16,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 408,
+          "end": 468,
+          "quote": "Localized prostate cancer patients undergoing radiotherapy.\n",
+          "cue_tags": [
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:ca08ef6fcb3c9bafacb7bb9c",
+          "extractor_local_id": 17,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 468,
+          "end": 630,
+          "quote": "The interventional group received radiotherapy plus aerobic exercise 3 times a week for 8 weeks whereas the control group received radiotherapy without exercise.\n",
+          "cue_tags": [
+            "clinical_condition",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:3c6005cd802999026c6a6171",
+          "extractor_local_id": 18,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 630,
+          "end": 847,
+          "quote": "Pre- and post-radiotherapy differences in cardiac fitness, fatigue, depression, functional status, physical, social, and functional well-being, leg strength, and flexibility were examined within and between 2 groups.\n",
+          "cue_tags": [
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:7177bdb620ec6c212d0d0317",
+          "extractor_local_id": 19,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 847,
+          "end": 931,
+          "quote": "No significant differences existed between 2 groups at pre-radiotherapy assessment. ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:16641767fa8f77d61df47c33",
+          "extractor_local_id": 20,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 931,
+          "end": 1248,
+          "quote": "At post-radiotherapy assessment, the exercise group showed significant within group improvements in: cardiac fitness (P<.001), fatigue (P=.02), Functional Assessment of Cancer Therapy-Prostate (FACT-P) (P=.04), physical well-being (P=.002), social well-being (P=.02), flexibility (P=.006), and leg strength (P=.000). ",
+          "cue_tags": [
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:d76ee2ee1b21908523afc1d6",
+          "extractor_local_id": 21,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 1248,
+          "end": 1409,
+          "quote": "Within the control group, there was a significant increase in fatigue score (P=.004) and a decline in social well-being (P<.05) at post-radiotherapy assessment. ",
+          "cue_tags": [
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:a83011c63d9cf5778e2d10e2",
+          "extractor_local_id": 22,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 1409,
+          "end": 1681,
+          "quote": "Between-group differences at post-radiotherapy assessment were significant in cardiac fitness (P=.006), strength (P=.000), flexibility (P<.01), fatigue (P<.001), FACT-P (P=.006), physical well-being (P<.001), social well-being (P=.002), and functional well-being (P=.04).\n",
+          "cue_tags": [
+            "result_statistics",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:830cbb24e8e01fb63f6875a6",
+          "extractor_local_id": 23,
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "document_id": "pubmed:17964881",
+          "start": 1681,
+          "end": 1891,
+          "quote": "An 8-week cardiovascular exercise program in patients with localized prostate cancer undergoing radiotherapy improved cardiovascular fitness, flexibility, muscle strength, and overall QOL and prevented fatigue.",
+          "cue_tags": [
+            "result_statistics",
+            "clinical_condition",
+            "prevention_treatment"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:580868d7de0691c0dc7719ae",
+          "extractor_local_id": 24,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 0,
+          "end": 116,
+          "quote": "Short term improvement in exercise capacity and symptoms following exercise training in interstitial lung disease.\n\n",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:5a9246f93cc6610a9c035ef5",
+          "extractor_local_id": 25,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 116,
+          "end": 238,
+          "quote": "Interstitial lung disease (ILD) is characterised by exertional dyspnoea, exercise limitation and reduced quality of life. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:1f3e09aef8397b1c9d1148ba",
+          "extractor_local_id": 26,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 238,
+          "end": 310,
+          "quote": "The role of exercise training in this diverse patient group is unclear. ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:f3f9f240eae7b813664d0dcf",
+          "extractor_local_id": 27,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 310,
+          "end": 573,
+          "quote": "The aims of this study were to establish the safety of exercise training in ILD; its effects on exercise capacity, dyspnoea and quality of life; and whether patients with idiopathic pulmonary fibrosis (IPF) had similar responses to those with other types of ILD.\n",
+          "cue_tags": [
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:2d039499ff4a31b853a3fa4f",
+          "extractor_local_id": 28,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 573,
+          "end": 699,
+          "quote": "57 subjects with ILD (34 IPF) were randomised to receive 8 weeks of supervised exercise training or weekly telephone support. ",
+          "cue_tags": [
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:56083cc6333523afd45ae915",
+          "extractor_local_id": 29,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 699,
+          "end": 934,
+          "quote": "The 6 min walk distance (6MWD), incremental exercise test, modified Medical Research Council (MRC) dyspnoea score and Chronic Respiratory Disease Questionnaire (CRDQ) were performed at baseline, following intervention and at 6 months.\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:947427f007c3ffc6a4a27ee6",
+          "extractor_local_id": 30,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 934,
+          "end": 1020,
+          "quote": "80% of subjects completed the exercise programme and no adverse events were recorded. ",
+          "cue_tags": [
+            "negation_uncertainty"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:2dbd2ba1aa4fab069a38b14b",
+          "extractor_local_id": 31,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1020,
+          "end": 1111,
+          "quote": "The 6MWD increased following training (mean difference to control 35 m, 95% CI 6 to 64 m). ",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:9ffe7f7e7db8867acd7c3473",
+          "extractor_local_id": 32,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1111,
+          "end": 1274,
+          "quote": "A significant reduction in MRC score was observed (0.7 points, 95% CI 0.1 to 1.3) along with improvements in dyspnoea (p = 0.04) and fatigue (p<0.01) on the CRDQ. ",
+          "cue_tags": [
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:c9e5dc2b8c6fe44e9a153707",
+          "extractor_local_id": 33,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1274,
+          "end": 1398,
+          "quote": "There was no change in peak oxygen uptake; however, exercise training reduced heart rate at maximum isoworkload (p = 0.01). ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:83871535ef3075e85708c208",
+          "extractor_local_id": 34,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1398,
+          "end": 1484,
+          "quote": "There were no significant differences in response between those with and without IPF. ",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:a6074c1452041f6e9344cc19",
+          "extractor_local_id": 35,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1484,
+          "end": 1590,
+          "quote": "After 6 months there were no differences between the training and control group for any outcome variable.\n",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:27391d8116f804350bf0d16c",
+          "extractor_local_id": 36,
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "document_id": "pubmed:18245143",
+          "start": 1590,
+          "end": 1739,
+          "quote": "Exercise training improves exercise capacity and symptoms in patients with ILD, but these benefits are not sustained 6 months following intervention.",
+          "cue_tags": [
+            "negation_uncertainty",
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:777fab931798cbfe2dd64f73",
+          "extractor_local_id": 37,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 0,
+          "end": 116,
+          "quote": "Exercise training for asbestos-related and other dust-related respiratory diseases: a randomised controlled trial.\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:9110961e199ed53f5f63025a",
+          "extractor_local_id": 38,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 116,
+          "end": 125,
+          "quote": "n = 33\n\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:5c1f5799a6d8b39cc0eb2aa5",
+          "extractor_local_id": 39,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 125,
+          "end": 580,
+          "quote": "SGRQ Total-7 (-13, -1)0.033*-4 (-12, 4)0.293SGRQ Symptoms-15 (-27, -2)0.021*-4 (-18, 9)0.530SGRQ Activity-5 (-13, 3)0.209-4 (-15, 8)0.505SGRQ Impacts-5 (-12, 2)0.183-4 (-12, 5)0.383CRQ Total6.4 (2.1, 10.7)0.005*13.1 (5.2 to 20.9)0.002*CRQ Dyspnoea2.2 (0.6, 3.7)0.007*3.4 (1.5, 5.4)0.001*CRQ Fatigue1.3 (-0.02, 2.6)0.0532.9 (0.6, 5.2)0.015*CRQ Emotional Function2.4 (0.7, 4.2)0.008*5.5 (2.0, 8.9)0.003*CRQ Mastery1.4 (0.1, 2.7)0.036*2.7 (1.0, 4.3)0.002*\n\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:9da5b2d4c6ef5e30a4fb00b9",
+          "extractor_local_id": 40,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 580,
+          "end": 601,
+          "quote": "Physical activity\n\n\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:e9f8c83cfccf2f942a9569d8",
+          "extractor_local_id": 41,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 601,
+          "end": 611,
+          "quote": "n = 31\n\n\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:120e76a18bf0c48bffe9e2dc",
+          "extractor_local_id": 42,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 611,
+          "end": 620,
+          "quote": "n = 30\n\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:9e64e76aaf12802f8d2dcdff",
+          "extractor_local_id": 43,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 620,
+          "end": 1121,
+          "quote": "Average daily steps1514 (15, 3012)0.048*1206 (-156, 2568)0.08Average daily EE, cal86 (-57, 230)0.227158 (-8, 323)0.062Average daily METs0.08 (0.01, 0.15)0.038*0.11 (0.03, 0.20)0.012*CI = confidence interval; ANCOVA = analysis of covariance; n = number; 6MWD = six-minute walk distance; m = metre; HRQoL = health-related quality of life; SGRQ = St George’s Respiratory Questionnaire; CRQ = Chronic Respiratory Disease Questionnaire; EE = energy expenditure; cal = calorie; MET = metabolic equivalent.\n\n",
+          "cue_tags": [],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:9b501c199f6ddac531f883fe",
+          "extractor_local_id": 44,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 1121,
+          "end": 1248,
+          "quote": "*p <0.05.At eight weeks, peak work rate and endurance cycle time were significantly greater in the EG than the CG (Table 2). \n\n",
+          "cue_tags": [
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        },
+        {
+          "sentence_id": "span:e03099dabf93860ae5e92a80",
+          "extractor_local_id": 45,
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "document_id": "pubmed:25407957",
+          "start": 1248,
+          "end": 1463,
+          "quote": "In addition, at eight weeks, heart rate at isowork rate on the ICT was significantly lower in the EG than the CG and Borg dyspnoea score at isotime on the ECT was significantly lower in the EG than the CG (Table 2).",
+          "cue_tags": [
+            "result_statistics",
+            "clinical_condition"
+          ],
+          "retained_this_round": false,
+          "ever_retained_before": false,
+          "in_judge": false,
+          "in_reasoner": false,
+          "clinical_relevance": "unreviewed_not_gold"
+        }
+      ],
+      "input_coverage": [
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        },
+        {
+          "candidate_id": "pubmed:17964881:chunk:0a9320e92e7dcc2a095175057e5043e3a45459658c0adb1020e9dee5305bbc88",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        },
+        {
+          "candidate_id": "pubmed:18245143:chunk:66ba026515f3f2b6bebb0c4aa40fc1031d080cb3183a955a11d1d5af946fab76",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        },
+        {
+          "candidate_id": "pubmed:25407957:chunk:304d5438f74a0297ca356014e41c363c516750b43d3094cd9d98a51ab872b7a5",
+          "registry_available": true,
+          "uncovered_non_whitespace_characters": 0
+        }
+      ],
+      "extracted_evidence": [
+        {
+          "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 0,
+          "end": 73,
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 789,
+          "end": 964,
+          "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 964,
+          "end": 1056,
+          "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        }
+      ],
+      "judge_evidence_view": [
+        {
+          "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 0,
+          "end": 73,
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 789,
+          "end": 964,
+          "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 964,
+          "end": 1056,
+          "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        }
+      ],
+      "reasoner_evidence_view": [
+        {
+          "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 0,
+          "end": 73,
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 789,
+          "end": 964,
+          "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        },
+        {
+          "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 964,
+          "end": 1056,
+          "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "source": {
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "dataset": "medevidence:fulltext",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        }
+      ],
+      "judge_sufficient": true,
+      "judge_gap_items": [],
+      "stop_reason": "sufficient",
+      "decision_stop_reason": "sufficient",
+      "format_error": null,
+      "evidence_view_policy": "accumulate",
+      "memory_loss_candidates": [],
+      "judge_to_reasoner_loss_candidates": [],
+      "field_availability": {
+        "retrieval_query": "present",
+        "query_gap_items": "present",
+        "retrieval_hits": "present",
+        "setr_selected_ids": "present",
+        "setr_raw": "present",
+        "extracted_evidence": "present",
+        "sentence_map": "present",
+        "judge_evidence_view": "present",
+        "judge_raw": "present",
+        "sufficiency": "present",
+        "gap_items": "present",
+        "reasoner_evidence_view": "present",
+        "reasoner_raw": "present",
+        "judge_messages": "absent"
+      },
+      "checks": {
+        "sentence_spans": 45
+      },
+      "judge_actual_call": {
+        "call_ref": {
+          "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu1/model_calls.jsonl",
+          "line": 834,
+          "row_sha256": "018b14de9d46273383e2ab89211a61eeda7976587f30cd4bdc4a49609a2d8e65"
+        },
+        "role": "judge",
+        "round": 1,
+        "generated": true,
+        "input_tokens": 1080,
+        "output_tokens": 16,
+        "elapsed_seconds": 0.5555042059859261,
+        "config": {
+          "input_limit": 32768,
+          "context_limit": 36864,
+          "max_new_tokens": 1024
+        },
+        "messages_sha256": "4f1217b296ab15c84195fa7f5f97015eda7e1d70a02eec7677aae48c45a1fc5c",
+        "evidence_count": 3,
+        "evidence_mapping": "exact_id_text_order",
+        "trace_view_fallback_for_answer_replay": false,
+        "actual_input_evidence": [
+          {
+            "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+            "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          },
+          {
+            "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+            "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          },
+          {
+            "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+            "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        ],
+        "original_span_refs": [
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 0,
+            "end": 73,
+            "stable_evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930"
+          },
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 789,
+            "end": 964,
+            "stable_evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44"
+          },
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 964,
+            "end": 1056,
+            "stable_evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d"
+          }
+        ]
+      },
+      "reasoner_actual_call": {
+        "call_ref": {
+          "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu1/model_calls.jsonl",
+          "line": 835,
+          "row_sha256": "adc620cdd313e2cc27ccf0800f7e75c4236ef03b26e9a2c8647ce6c0b63b6b34"
+        },
+        "role": "reasoner",
+        "round": 1,
+        "generated": true,
+        "input_tokens": 1307,
+        "output_tokens": 77,
+        "elapsed_seconds": 2.2444598819711246,
+        "config": {
+          "input_limit": 16384,
+          "context_limit": 20480,
+          "max_new_tokens": 1024
+        },
+        "messages_sha256": "e78662c2eb40d38a5d6100d21d1b526a765186d87977f159194a651744b69aa8",
+        "evidence_count": 3,
+        "evidence_mapping": "exact_id_text_order",
+        "trace_view_fallback_for_answer_replay": false,
+        "actual_input_evidence": [
+          {
+            "evidence_id": "E1",
+            "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          },
+          {
+            "evidence_id": "E2",
+            "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          },
+          {
+            "evidence_id": "E3",
+            "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "document_id": "pubmed:21953509",
+            "version": null,
+            "date": "2011-09-29",
+            "section_path": [
+              "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+            ]
+          }
+        ],
+        "original_span_refs": [
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 0,
+            "end": 73,
+            "stable_evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930"
+          },
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 789,
+            "end": 964,
+            "stable_evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44"
+          },
+          {
+            "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+            "start": 964,
+            "end": 1056,
+            "stable_evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d"
+          }
+        ]
+      }
+    }
+  ],
+  "executed_rounds": 1,
+  "unexecuted_rounds_are_failures": false,
+  "final_accumulated_evidence": [
+    {
+      "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+      "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+      "document_id": "pubmed:21953509",
+      "start": 0,
+      "end": 73,
+      "text_sha256": "7d94fe55f3b22596617635c1f4ee797ef701de17afbcde93304899b7142303ba",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 396,
+        "row_sha256": "0e95190b189681e18f24e7c4b49196a98e18da2fafef41b389801124fd715fb0"
+      }
+    },
+    {
+      "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+      "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+      "document_id": "pubmed:21953509",
+      "start": 789,
+      "end": 964,
+      "text_sha256": "f1a9c93576b2eedfdfb2c84ac72bde4223c709ba21ca6798095bbc535d63348d",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 396,
+        "row_sha256": "0e95190b189681e18f24e7c4b49196a98e18da2fafef41b389801124fd715fb0"
+      }
+    },
+    {
+      "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+      "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+      "document_id": "pubmed:21953509",
+      "start": 964,
+      "end": 1056,
+      "text_sha256": "39588833c8e432e851c8e13078197b2ce583dc294f3126884182d749081b40ab",
+      "corpus_ref": {
+        "path": "artifacts/data/derived/medevidence/preparation_v1/fulltext/inputs/corpus.jsonl",
+        "line": 396,
+        "row_sha256": "0e95190b189681e18f24e7c4b49196a98e18da2fafef41b389801124fd715fb0"
+      }
+    }
+  ],
+  "invalid_reason": null,
+  "merge_provenance": {
+    "rule": "original_full",
+    "original_prediction": {
+      "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/predictions.jsonl",
+      "line": 210,
+      "row_sha256": "eea3a5172f4685803473f722ca6fcdc247b6ffaaba85bf5630a4ad6597f6ed47"
+    }
+  },
+  "prediction_ref": {
+    "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/predictions.jsonl",
+    "line": 210,
+    "row_sha256": "eea3a5172f4685803473f722ca6fcdc247b6ffaaba85bf5630a4ad6597f6ed47"
+  },
+  "answer_override": null,
+  "actual_calls": [
+    {
+      "call_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu1/model_calls.jsonl",
+        "line": 834,
+        "row_sha256": "018b14de9d46273383e2ab89211a61eeda7976587f30cd4bdc4a49609a2d8e65"
+      },
+      "role": "judge",
+      "round": 1,
+      "generated": true,
+      "input_tokens": 1080,
+      "output_tokens": 16,
+      "elapsed_seconds": 0.5555042059859261,
+      "config": {
+        "input_limit": 32768,
+        "context_limit": 36864,
+        "max_new_tokens": 1024
+      },
+      "messages_sha256": "4f1217b296ab15c84195fa7f5f97015eda7e1d70a02eec7677aae48c45a1fc5c",
+      "evidence_count": 3,
+      "evidence_mapping": "exact_id_text_order",
+      "trace_view_fallback_for_answer_replay": false,
+      "actual_input_evidence": [
+        {
+          "evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930",
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        },
+        {
+          "evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44",
+          "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        },
+        {
+          "evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d",
+          "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        }
+      ],
+      "original_span_refs": [
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 0,
+          "end": 73,
+          "stable_evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930"
+        },
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 789,
+          "end": 964,
+          "stable_evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44"
+        },
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 964,
+          "end": 1056,
+          "stable_evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d"
+        }
+      ]
+    },
+    {
+      "call_ref": {
+        "path": "artifacts/runs/03_benchmark/medevidence/partner_full_A_20261115_01/gpu1/model_calls.jsonl",
+        "line": 835,
+        "row_sha256": "adc620cdd313e2cc27ccf0800f7e75c4236ef03b26e9a2c8647ce6c0b63b6b34"
+      },
+      "role": "reasoner",
+      "round": 1,
+      "generated": true,
+      "input_tokens": 1307,
+      "output_tokens": 77,
+      "elapsed_seconds": 2.2444598819711246,
+      "config": {
+        "input_limit": 16384,
+        "context_limit": 20480,
+        "max_new_tokens": 1024
+      },
+      "messages_sha256": "e78662c2eb40d38a5d6100d21d1b526a765186d87977f159194a651744b69aa8",
+      "evidence_count": 3,
+      "evidence_mapping": "exact_id_text_order",
+      "trace_view_fallback_for_answer_replay": false,
+      "actual_input_evidence": [
+        {
+          "evidence_id": "E1",
+          "text": "Weekly exercise does not improve fatigue levels in Parkinson's disease.\n\n",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        },
+        {
+          "evidence_id": "E2",
+          "text": "Individuals participated in a mean of 15 (SD 10) exercise sessions with no significant change in fatigue, mobility, well-being, or physical activity after exercise (P ≥ .05).\n",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        },
+        {
+          "evidence_id": "E3",
+          "text": "Participation in weekly exercise did not improve fatigue in people with Parkinson's Disease.",
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "document_id": "pubmed:21953509",
+          "version": null,
+          "date": "2011-09-29",
+          "section_path": [
+            "Weekly exercise does not improve fatigue levels in Parkinson's disease."
+          ]
+        }
+      ],
+      "original_span_refs": [
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 0,
+          "end": 73,
+          "stable_evidence_id": "ev:56dc6e9bc648172aa5c04819df0ce6e21563c714819ea2bd7511b010cb127930"
+        },
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 789,
+          "end": 964,
+          "stable_evidence_id": "ev:da696f1aee16f6fa59154c78075a19fc87bf8db01f40f52a17b3101a2b195e44"
+        },
+        {
+          "candidate_id": "pubmed:21953509:chunk:521d498e69cfa43b43d9d2c4b3f0f957dac23bc417e379da43f577d2934d696f",
+          "start": 964,
+          "end": 1056,
+          "stable_evidence_id": "ev:e9222f724e8bfbb35abe569b3be3002f74a838bf9a6bc5d700ccbb8f58d80f7d"
+        }
+      ]
+    }
+  ],
+  "mapping_errors": []
+}

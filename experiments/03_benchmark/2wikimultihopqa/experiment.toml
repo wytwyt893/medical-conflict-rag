@@ -1,0 +1,10 @@
+schema_version = 1
+id = "03_benchmark/2wikimultihopqa"
+stage = "M1.3"
+title = "S2G 2WikiMultiHopQA数据准备"
+purpose = "官方April7分句修正版；语料按全部split上下文并集整理，不按每题Gold限制检索。"
+results = "artifacts/runs/03_benchmark/2wikimultihopqa"
+entrypoints = []
+configs = ["experiments/03_benchmark/2wikimultihopqa/ablation_plan.toml"]
+depends_on = ["03_benchmark/common"]
+cleanup_notes = "保留官方zip、原JSON、id_aliases及观测Hash；作者未发布校验码，不冒称发布方Hash。使用common/prepare_s2g_data.py --dataset 2wikimultihopqa。"

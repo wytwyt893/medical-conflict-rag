@@ -1,0 +1,20 @@
+schema = "tree_route_a_dual_full_v1"
+reference_smoke = "artifacts/runs/02_research/07_treerag_reproduction/tree_a_qa_smoke_20261124_04"
+full_template = "artifacts/runs/02_research/07_treerag_reproduction/tree_a_qa_full_20261124_04"
+physical_gpus = [0, 1]
+question_count = 721
+qa_batch_size = 1
+max_turns = 4
+seed_top_k = 20
+max_pool = 128
+final_top_k = 20
+hard_limit_seconds = 129600
+per_operation_seconds = 300
+wait_hours = 12
+estimated_hours = [8, 16]
+automatic_retry = false
+automatic_next_stage = false
+reuse_smoke_predictions = false
+
+# All models, revisions, prompts and role budgets are inherited verbatim from
+# the accepted Smoke and frozen single-GPU full template, not restated here.

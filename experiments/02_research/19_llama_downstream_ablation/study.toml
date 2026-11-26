@@ -1,0 +1,88 @@
+schema_version = 1
+status = "cpu_assets_and_interfaces_ready_gpu_and_protocol_pending"
+protocol = "controlled_extension_not_official_s2g_reproduction"
+frozen_reference = "artifacts/runs/03_benchmark/evidence_audit_v1/freeze_20261118_02"
+medical_datasets = ["tempomed", "healthcontradict", "medevidence"]
+multihop_datasets = ["hotpotqa", "2wikimultihopqa", "triviaqa"]
+multihop_order = "hotpotqa_first_others_after_acceptance"
+model_access_receipt = "artifacts/runs/02_research/19_llama_downstream_ablation/model_download_20261123_04/model_validation.json"
+hf_access_receipt = "artifacts/runs/02_research/19_llama_downstream_ablation/preparation_20261123_01/model_access.json"
+changed_roles = ["extractor", "reasoner"]
+preserved_roles = ["setr", "judge"]
+current_priority_group = "G1"
+current_priority = "先完成S2G三套公开数据的本地分片/建库输入与来源映射；随后合作方Retriever＋现有SetR＋原Qwen Judge＋Llama Extractor/Reasoner受控消融，GPU/API另批。"
+
+[models.control]
+repo = "Qwen/Qwen3-4B-Instruct-2507"
+path_key = "qwen3_4b_instruct_2507"
+revision = "cdbee75f17c01a7cc42f958dc650907174af0554"
+
+[models.treatment]
+repo = "meta-llama/Meta-Llama-3-8B-Instruct"
+revision = "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2"
+native_context_limit = 8192
+path = "artifacts/models/llama3_8b_instruct/8afb486c1db24fe5011ec46dfbe5b5dccdb575c2"
+model_access_confirmed = true
+access_channel = "modelscope_public_distribution_local_content_verified"
+hf_access_approved = false
+user_action = "已按用户授权从魔搭公开分发下载，13文件全Hash/291张量及Tokenizer CPU核验通过；HF申请被拒记录仍保留，未获HF账号访问，不自动替换Llama-3.1。"
+distribution_candidate = "LLM-Research/Meta-Llama-3-8B-Instruct"
+distribution_metadata_receipt = "artifacts/runs/02_research/19_llama_downstream_ablation/modelscope_preflight_20261123_01/modelscope_preflight.json"
+
+[[groups]]
+name = "G0"
+historical_name = "G1"
+retriever = "bge"
+setr_model_key = "setr_round3_epoch1"
+judge_model_key = "qwen3_4b_instruct_2507"
+judge_variant = "base"
+judge_profile = "pipeline_json"
+
+[[groups]]
+name = "G1"
+historical_name = "G2"
+retriever = "partner"
+setr_model_key = "setr_round3_epoch1"
+judge_model_key = "qwen3_4b_instruct_2507"
+judge_variant = "base"
+judge_profile = "pipeline_json"
+
+[[groups]]
+name = "G2"
+historical_name = "G3"
+retriever = "partner"
+setr_model_key = "setr_round3_epoch1"
+judge_model_key = "s2g_qwen_judge_adapter_epoch3"
+judge_variant = "lora"
+judge_profile = "official_text_sources_v1"
+
+[budget_proposal]
+confirmed = false
+reason = "旧医学32K/48K超过Llama3原生8K。先测原输入是否放得下；效果比较须同8K预算的Qwen控制，不与旧ACC直接作模型因果比较。"
+extractor_reasoner_input_limit = 7168
+extractor_reasoner_context_limit = 8192
+extractor_reasoner_max_new_tokens = 1024
+automatic_truncation = false
+max_turns = 4
+medical_top_k = 20
+multihop_top_k_proposal = 6
+multihop_protocol_confirmed = false
+
+[partner_multihop]
+capacity_confirmed = false
+english_index_config_confirmed = false
+corpus_upload_authorized = false
+retention_and_deletion_confirmed = false
+request_rate_confirmed = false
+corpus_identity_verified = false
+allow_query_gold_or_document_whitelist = false
+hotpot_corpus_size_reference = "本地Manifest已核对5233329段；2Wiki398354、Trivia1207801，三库共6839484段。当前只做本地分片和ID查找索引，未构建Milvus/向量索引。"
+
+[runtime]
+gpu_execution_approved = false
+api_execution_approved = false
+model_download_approved_for_this_script = false
+upload_approved = false
+training = false
+automatic_retry = false
+full_benchmark = false
