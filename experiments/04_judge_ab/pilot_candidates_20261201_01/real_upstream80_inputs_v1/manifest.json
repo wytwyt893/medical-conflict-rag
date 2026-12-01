@@ -1,0 +1,16 @@
+{
+  "purpose": "real_upstream_80_force_four_turn_collection",
+  "status": "input_prepared_not_executed",
+  "questions": 80,
+  "max_turns": 4,
+  "oracle_evidence_used": false,
+  "gold_in_model_inputs": false,
+  "reference_gap_policy": "to_be_pinned_from_existing_pipeline",
+  "source_sha256": {
+    "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/pilot_candidates_20261201_01/candidate_questions.jsonl": "7a0d6e1b74167bb3ff4287fce239767effdecd3b867729d62289491a1b02b3ce",
+    "/data/wyt/medical_conflict_rag/artifacts/data/derived/healthcontradict/preparation_v1/inputs/questions.jsonl": "b1d7b946acdbbf16bbc3579efd87da552600c364403ec0e00aa4f41fafafbc9c",
+    "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/pilot_candidates_20261201_01/tempomed_options_shuffled_v1/questions.jsonl": "73cdda9750459542d0d8dc898f2e0098a53ee27f77d3d3333a519ae6978444d3",
+    "/data/wyt/medical_conflict_rag/artifacts/data/derived/hotpotqa/s2g_v1_20261123/queries/validation.jsonl": "1560c954bc064340a45cd1fccdb753428ada86ac951af8f324945b56adf3c081",
+    "/data/wyt/medical_conflict_rag/artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/queries/validation.jsonl": "a3863457d6668ba65dc4163f38d534aa89fba310c01939cc5f2527c97f56d0a3"
+  }
+}

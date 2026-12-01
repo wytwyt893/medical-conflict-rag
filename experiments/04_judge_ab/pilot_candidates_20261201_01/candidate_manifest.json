@@ -1,0 +1,66 @@
+{
+  "status": "candidate_only_not_frozen",
+  "seed": 20261201,
+  "per_benchmark": 20,
+  "datasets": {
+    "HealthContradict": {
+      "domain": "medical",
+      "questions_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/healthcontradict/preparation_v1/inputs/questions.jsonl",
+      "labels_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/healthcontradict/preparation_v1/evaluation/labels.jsonl",
+      "questions_sha256": "b1d7b946acdbbf16bbc3579efd87da552600c364403ec0e00aa4f41fafafbc9c",
+      "labels_sha256": "62bd2f68f76897dd5c8f27a095ec1d26018a41126b31454e09d424b19b542d72",
+      "question_rows": 920,
+      "label_rows": 920,
+      "joined_rows": 920,
+      "usable_rows": 920,
+      "selected_count": 20,
+      "selected_gold_passage_spans": 0,
+      "selected_supporting_facts": 0
+    },
+    "TempoMed": {
+      "domain": "medical",
+      "questions_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/tempomed/context_v2/inputs/questions.jsonl",
+      "labels_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/tempomed/context_v2/evaluation/labels.jsonl",
+      "questions_sha256": "3ef04387d6174df30474173a2325ec0e710fcdfefc6958115b4e23cb2ce6ad90",
+      "labels_sha256": "eb32545706399c35097ec5aa679204525a34b364f3305807dc4f8b067d3370c6",
+      "question_rows": 721,
+      "label_rows": 721,
+      "joined_rows": 721,
+      "usable_rows": 721,
+      "selected_count": 20,
+      "selected_gold_passage_spans": 0,
+      "selected_supporting_facts": 0
+    },
+    "HotpotQA": {
+      "domain": "multihop",
+      "questions_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/hotpotqa/s2g_v1_20261123/queries/validation.jsonl",
+      "labels_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/hotpotqa/s2g_v1_20261123/offline/validation_labels.jsonl",
+      "questions_sha256": "1560c954bc064340a45cd1fccdb753428ada86ac951af8f324945b56adf3c081",
+      "labels_sha256": "d524f5a5787fe11b2672425bf72bd42637ade6b678fba2e1be09afce164b93bf",
+      "question_rows": 7405,
+      "label_rows": 7405,
+      "joined_rows": 7405,
+      "usable_rows": 7405,
+      "selected_count": 20,
+      "selected_gold_passage_spans": 0,
+      "selected_supporting_facts": 20
+    },
+    "2WikiMultiHopQA": {
+      "domain": "multihop",
+      "questions_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/queries/validation.jsonl",
+      "labels_path": "/data/wyt/medical_conflict_rag/artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/offline/validation_labels.jsonl",
+      "questions_sha256": "a3863457d6668ba65dc4163f38d534aa89fba310c01939cc5f2527c97f56d0a3",
+      "labels_sha256": "5cef2a2d4999272e3889cba3cdd78c1f1cc0c8f738428aac29237164d2753401",
+      "question_rows": 12576,
+      "label_rows": 12576,
+      "joined_rows": 12576,
+      "usable_rows": 12576,
+      "selected_count": 20,
+      "selected_gold_passage_spans": 0,
+      "selected_supporting_facts": 20
+    }
+  },
+  "test_used": false,
+  "training_overlap_verified": false,
+  "judge_gold_verified": false
+}

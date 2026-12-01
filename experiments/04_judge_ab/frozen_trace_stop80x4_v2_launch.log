@@ -1,0 +1,29 @@
+Historical trace files: 125
+
+========== ORIGINAL MULTI-TURN COVERAGE ==========
+Candidate questions: 80 matched_real_traces: 18 turn_counts: {1: 12, 4: 6}
+HealthContradict matched= 0 /20 full_4_turns= 0 question_text_verified= 0
+TempoMed matched= 18 /20 full_4_turns= 6 question_text_verified= 0
+HotpotQA matched= 0 /20 full_4_turns= 0 question_text_verified= 0
+2WikiMultiHopQA matched= 0 /20 full_4_turns= 0 question_text_verified= 0
+Cannot complete 4-turn counterfactual: 74
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:300', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:735', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:445', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:488', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:309', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:501', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:249', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:863', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:620', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:827', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:416', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:17', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:769', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:192', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:656', 'no_exact_question_historical_real_trace')
+   ('HealthContradict', 'healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:728', 'no_exact_question_historical_real_trace')
+
+STOP BEFORE GPU: actual historical four-turn evidence is not available for all 80.
+Inventory: /data/wyt/medical_conflict_rag/experiments/04_judge_ab/pilot_candidates_20261201_01/historical_trace_inventory_80_20261201_01.json
+Do not replace missing turns with the single-turn Oracle-context states.

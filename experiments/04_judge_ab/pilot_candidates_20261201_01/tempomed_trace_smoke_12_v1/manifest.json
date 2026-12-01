@@ -1,0 +1,29 @@
+{
+  "status": "engineering_smoke_only",
+  "source_experiment": "partner_full_20261118_01",
+  "source_trace_sha256": {
+    "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl": "2781797f5ba97df543487045bb93030777136eec624d46a060b1e07771a59d10",
+    "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu1/traces.jsonl": "f87cb7f11f8d76095464b7ce0f357089701cada3293cf55bbfce70af52f6f360"
+  },
+  "loop_config_sha256": "fe0fe332b15c7efc7adadafd8d74982845b82432b83ba41b3ede0ac36117c512",
+  "loop_config": {
+    "strategy": "A",
+    "candidate_limit": 20,
+    "old_max": 0,
+    "new_min": 4,
+    "pool_order": "old_first",
+    "novelty": "retrieval_batch",
+    "max_turns": 4,
+    "query_mode": "full_gap_v1"
+  },
+  "selected_question_count": 20,
+  "smoke_state_count": 12,
+  "missing_count": 8,
+  "question_variant": "tempomed_options_shuffled_v1",
+  "historical_variant": "shuffle_1",
+  "gold_verified": false,
+  "backend_provenance_verified": false,
+  "question_evidence_compatibility_verified": false,
+  "final_metric_eligible": false,
+  "old_judge_predictions_included": false
+}

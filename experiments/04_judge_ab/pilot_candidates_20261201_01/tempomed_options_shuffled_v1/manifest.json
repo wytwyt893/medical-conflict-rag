@@ -1,0 +1,33 @@
+{
+  "status": "candidate_only_not_frozen",
+  "benchmark": "TempoMed",
+  "variant": "options_shuffled_v1",
+  "seed": 20261201,
+  "selected_count": 20,
+  "choices_shuffled": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "abstention_option_fixed": "E",
+  "gold_distribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "source_sha256": {
+    "candidate_questions": "7a0d6e1b74167bb3ff4287fce239767effdecd3b867729d62289491a1b02b3ce",
+    "original_questions": "3ef04387d6174df30474173a2325ec0e710fcdfefc6958115b4e23cb2ce6ad90",
+    "original_labels": "eb32545706399c35097ec5aa679204525a34b364f3305807dc4f8b067d3370c6"
+  },
+  "output_sha256": {
+    "questions.jsonl": "73cdda9750459542d0d8dc898f2e0098a53ee27f77d3d3333a519ae6978444d3",
+    "answers.jsonl": "eaa65f8e44f3315cc42dfa769ffe00da2f67e1f2a04b352ac2cb9f1ef3d6753c",
+    "option_mapping.jsonl": "553b6ab17dcfe6a317061294aaf12b6fb27a98032784355c44041533eedb4036"
+  },
+  "training_overlap_verified": false,
+  "judge_gold_verified": false,
+  "original_data_modified": false
+}

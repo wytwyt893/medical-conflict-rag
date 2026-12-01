@@ -1,0 +1,15 @@
+Historical trace files: 125
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/frozen_trace_judge_stop80.py", line 333, in <module>
+    if __name__=='__main__':sys.exit(main())
+                                     ^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/frozen_trace_judge_stop80.py", line 314, in main
+    files,chosen,diagnostics=collect_traces(rows)
+                             ^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/frozen_trace_judge_stop80.py", line 110, in collect_traces
+    if any(t.get('stop_reason','').startswith(('invalid_','critical_')) for t in ts):continue
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/frozen_trace_judge_stop80.py", line 110, in <genexpr>
+    if any(t.get('stop_reason','').startswith(('invalid_','critical_')) for t in ts):continue
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'startswith'

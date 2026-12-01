@@ -1,0 +1,31 @@
+{
+  "purpose": "engineering_smoke_only",
+  "selected_state_ids": [
+    "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400:historical_turn1_smoke",
+    "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721:historical_turn1_smoke"
+  ],
+  "seed": 20261201,
+  "model_base": "/data/wyt/medical_conflict_rag/artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01",
+  "adapters": {
+    "V1": "/data/wyt/S2G-finetune/checkpoint/qwen_full_gpu1_20261116/adapter",
+    "Stage1": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage1_drugcon_20261130_01/adapter",
+    "V2-A": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage2_A_20261130_01/adapter",
+    "V2-B": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage2_B_20261130_01/adapter"
+  },
+  "prompt_renderer": "/data/wyt/S2G-finetune/scripts/medical_data.py",
+  "prompt_sha256": "0d1e2f75c80b09a5fbc37057a48ada922b8a114ceed2baaf9ac6f0893e407eb0",
+  "input_tokens": {
+    "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400:historical_turn1_smoke": 969,
+    "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721:historical_turn1_smoke": 2161
+  },
+  "max_input_tokens": 16384,
+  "max_new_tokens": 512,
+  "precision": "bfloat16",
+  "attention": "sdpa",
+  "do_sample": false,
+  "num_beams": 1,
+  "physical_gpu": 1,
+  "visible_gpu": 0,
+  "gold_verified": false,
+  "final_metric_eligible": false
+}

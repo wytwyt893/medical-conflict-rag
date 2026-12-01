@@ -1,0 +1,488 @@
+{
+  "total_questions": 80,
+  "trace_files_scanned": 125,
+  "matched_questions": 18,
+  "full_4turn_questions": 6,
+  "not_full": [
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:300",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:735",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:445",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:488",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:309",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:501",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:249",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:863",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:620",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:827",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:416",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:17",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:769",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:192",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:656",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:728",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:42",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:362",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:164",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HealthContradict",
+      "healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:896",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:569",
+      "ambiguous_different_historical_traces"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:505",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:345",
+      "ambiguous_different_historical_traces"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:421",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:644",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:34",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:709",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:226",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:13",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:43",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "TempoMed",
+      "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:718",
+      "historical_trace_has_fewer_than_4_turns"
+    ],
+    [
+      "HotpotQA",
+      "5a7da8065542995f4f4022a7",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a7f0c4b5542993067513600",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ade157e55429939a52fe802",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ae17e4255429901ffe4aeae",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a77452155429972597f14e1",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ae56a3f5542992663a4f1f4",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a867089554299211dda2b30",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a8708ba55429960ec39b701",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5add5ac95542992200553ace",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a8ed7b455429917b4a5bdd1",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5abcf1ce554299700f9d7930",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a85f5115542991dd0999ed9",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ae1a8c05542997f29b3c0ec",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ade17d255429939a52fe80e",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a8db2105542994ba4e3dd04",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ab5ab5d5542992aa134a37d",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5a81a2705542990a1d231e30",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ac156d05542994ab5c67ce9",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ac538025542996feb3fea41",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "HotpotQA",
+      "5ab1e36d554299449642c7f9",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "aa201d800bdb11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "ad66091e0bdb11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "6ce225120bdb11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "b0093fea0bdd11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "d74554220bdd11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "eadb2aa4088e11ebbd70ac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "501028360bda11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "922b20060bb011ebab90acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "b62550940bdd11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "9cb70ed60bdd11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "516cf81c08e211ebbda3ac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "f643bee20bae11ebab90acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "6d6022ac088211ebbd6dac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "d3835ee6086911ebbd5fac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "3e694d6408a211ebbd7aac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "8ed819c40bdb11eba7f7acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "5cb843900bb011ebab90acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "8172dc9008bd11ebbd8aac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "5937d2260bb011ebab90acde48001122",
+      "no_exact_question_historical_real_trace"
+    ],
+    [
+      "2WikiMultiHopQA",
+      "d922570808dc11ebbd9dac1f6bf848b6",
+      "no_exact_question_historical_real_trace"
+    ]
+  ],
+  "selected_sources": {
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:505:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:505:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "217c3e04422d17d1b53dc27c9b90afe6bdb7a8374c71890a32a4c95b57ec0e3e"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:421:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:421:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "d1cab754a406a1b3673e5027b8e5c9af5943b7a2bfb889ef8afd02c22cf5582e"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "5b64c0731f3835df0e33d6d9f837687862bd8e645efee88fe3e040746e887496"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:459:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:459:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "13ce58a208c7d0b1ff6a2201c6377b70c8026caee933aa68365fb3e8f94eddad"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:410:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:410:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "c9f9f52bdb8b0d4216006d68fe515a9774eb872caf9e743f9bf592009980dc49"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "6232f14373c0a0561ec592757bc04f82f6972afe3bf3064829841d98c2a44c5e"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:644:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:644:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "0210866ffd0aadc01aef9131d5e3d2d55c1084dcebc5629fbcbe4910acea3e28"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:34:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:34:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "93d6c594dd041a1576124f9f7eb8302429ebdf15455760d5255f14e5da7628f6"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:152:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:152:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "4395e8e39bb28214b29b06ec55561852865c5578570733e34233b7d6191e0c22"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:709:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:709:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "de0ac75c1a3df0339e48974aeec62667f046067cc84acde4abf55c3fdab99a5a"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:226:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_repair_20261118_03/qa/tempomed/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:226:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "94d1978227391303a1a5d0adfa1322dff984d41fc6237f7eaa88d2cc903aef4d"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:13:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:13:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "21c617178e244d7174649a8a6b75fa33a1fa3e9db22119285ee6fa55dcaf7f05"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:541:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:541:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "abaceb1699d0c259b883f14738910fec3b702670045a3cf8898fdbd24a874729"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "24193aa472613b0f23c923c8c7b0ce2b46695ea4730339c810b49fca4cc7e352"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:43:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:43:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "4e54291eecdf16f2922407f2671c579b7462a8d5eb86808bcd43b643f56626cd"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:718:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261118_01/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:718:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "96b32a284c45f30682a6cdcbf7d7654d4bcf0e3d442d4964b980d0c0b87b4347"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:144:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu0/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:144:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "d823617f1e18b5f13f74f1823dcf9b18e9f4cfcbd48d7488e75d5bd88e124f81"
+    },
+    "TempoMed:tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:115:controlled_v1": {
+      "path": "artifacts/runs/02_research/09_s2g_judge/partner_full_20261117_02/tempomed/partner/lora/full/gpu1/traces.jsonl",
+      "source_qid": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:115:view:shuffle_1",
+      "source_question_verified": false,
+      "fingerprint": "eb08b67104fab5a3a78b6b1a55a830c61a241942478b4f4a033045ae8e3c340c"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "purpose": "controlled_oracle_context_pilot",
+  "status": "unscored_not_gold_verified",
+  "questions": 80,
+  "seed": 20261201,
+  "max_chunks_per_medical_document": 3,
+  "chunk_policy": "first N whole chunks in corpus order",
+  "multihop_policy": "released SupportingTexts, no inferred title-text mapping",
+  "selection_uses_released_reference_labels": true,
+  "gold_answers_in_model_messages": false,
+  "gold_sufficiency_verified": false,
+  "final_metric_eligible": false,
+  "sources": {
+    "artifacts/data/derived/healthcontradict/preparation_v1/inputs/questions.jsonl": "b1d7b946acdbbf16bbc3579efd87da552600c364403ec0e00aa4f41fafafbc9c",
+    "artifacts/data/derived/healthcontradict/preparation_v1/evaluation/labels.jsonl": "62bd2f68f76897dd5c8f27a095ec1d26018a41126b31454e09d424b19b542d72",
+    "artifacts/data/derived/tempomed/context_v2/inputs/questions.jsonl": "3ef04387d6174df30474173a2325ec0e710fcdfefc6958115b4e23cb2ce6ad90",
+    "artifacts/data/derived/tempomed/context_v2/evaluation/labels.jsonl": "eb32545706399c35097ec5aa679204525a34b364f3305807dc4f8b067d3370c6",
+    "artifacts/data/derived/hotpotqa/s2g_v1_20261123/queries/validation.jsonl": "1560c954bc064340a45cd1fccdb753428ada86ac951af8f324945b56adf3c081",
+    "artifacts/data/derived/hotpotqa/s2g_v1_20261123/offline/validation_labels.jsonl": "d524f5a5787fe11b2672425bf72bd42637ade6b678fba2e1be09afce164b93bf",
+    "artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/queries/validation.jsonl": "a3863457d6668ba65dc4163f38d534aa89fba310c01939cc5f2527c97f56d0a3",
+    "artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/offline/validation_labels.jsonl": "5cef2a2d4999272e3889cba3cdd78c1f1cc0c8f738428aac29237164d2753401",
+    "experiments/04_judge_ab/pilot_candidates_20261201_01/tempomed_options_shuffled_v1/questions.jsonl": "73cdda9750459542d0d8dc898f2e0098a53ee27f77d3d3333a519ae6978444d3",
+    "artifacts/data/derived/healthcontradict/preparation_v1/inputs/corpus.jsonl": "8d393c4ee0260e3c621b727cc079d8363aa8744d8057a86f65bbcd0942ec9130",
+    "artifacts/data/derived/tempomed/context_v2/inputs/corpus.jsonl": "3b97317a76802093f4e56fcf943028c47c8134c3910a86e54b8d3822f071b518",
+    "artifacts/data/derived/hotpotqa/s2g_v1_20261123/offline/validation_official.csv": "a150e594b1cb6d052a1848b32fcd352b70d559e1940a0f7974b9eee62c572e4d",
+    "artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/offline/validation_official.csv": "1617ab31775b15dc79f7ed3169d16440c3570acbdde173a0c35326aff12579e5"
+  },
+  "counts": {
+    "HealthContradict": 20,
+    "TempoMed": 20,
+    "HotpotQA": 20,
+    "2WikiMultiHopQA": 20
+  }
+}
