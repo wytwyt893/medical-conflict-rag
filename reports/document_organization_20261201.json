@@ -1,0 +1,71 @@
+{
+  "policy": "docs:正式汇总; reports:过程报告; artifacts:只读运行归档",
+  "documents": [
+    {
+      "source": "artifacts/runs/03_benchmark/experiment_table_audit_20261128_01/g1_g5_status_matrix.md",
+      "source_sha256": "7e0347c1ea70a67ce66739dfe2ea4cd6d4317267af8b5a594ea62496ee28e782",
+      "reading_copy": "docs/g1_g5_status_matrix.md",
+      "note": "保留用户已有docs副本，仅加导航与修复相对引用。"
+    },
+    {
+      "source": "artifacts/runs/02_research/extractor_b_vs_g123_medevidence_20261127_01/comparison_report.md",
+      "source_sha256": "b4be055eb976867e486161cdb9ad92e69ee2f76e6b2a76596fa52de2b3c04689",
+      "reading_copy": "docs/MedEvidence_G1-G5对照分析-2026-11-27.md",
+      "note": "正式结果分析，G4本数据集没有完整QA，保留NA。"
+    },
+    {
+      "source": "artifacts/runs/03_benchmark/experiment_table_audit_20261128_01/qa_dataset_inventory.md",
+      "source_sha256": "a8f29b5b3862bde876d7c55a622ce9f268b8bc3d5ef0a34c1ba0dc9810c13b1d",
+      "reading_copy": "reports/experiment_table_audit_20261128_01/qa_dataset_inventory.md",
+      "note": "2026-11-28的数据准备快照，不代表当前实时建库或运行进度。"
+    },
+    {
+      "source": "artifacts/runs/03_benchmark/experiment_table_audit_20261128_01/missing_experiments.md",
+      "source_sha256": "c96d8a24dfb671bba32cc23cf5c1422265dbe66d5dc72ca471e1e8f028090007",
+      "reading_copy": "reports/experiment_table_audit_20261128_01/missing_experiments.md",
+      "note": "2026-11-28的缺项与复算说明，不据此自动启动任务。"
+    },
+    {
+      "source": "artifacts/runs/02_research/extractor_b_vs_g123_medevidence_20261127_01/evidence_analysis.md",
+      "source_sha256": "aefa30fcd57f6098389c4eb29c2d5082d4a8c6c6a8095ac2c44ca9bec6c0b0d2",
+      "reading_copy": "reports/extractor_b_vs_g123_medevidence_20261127_01/evidence_analysis.md",
+      "note": "MedEvidence逐题证据变化与诊断；来源代理不等于Gold。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/g5_config_audit.md",
+      "source_sha256": "3b8b2d59265ea5e2f49f0a638ceb3ff2abee91a2818c7add2284aa3b47b79cc3",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/g5_config_audit.md",
+      "note": "历史过程快照，保留原记录日期和结论；当前医学最终成绩以docs/G1–G5总表为准。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/evidence_analysis.md",
+      "source_sha256": "4d4123e32d794d104e79e7458e4f02d6576e7a5c78e70747106be4360769c4bc",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/evidence_analysis.md",
+      "note": "历史过程快照，保留原记录日期和结论；当前医学最终成绩以docs/G1–G5总表为准。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/execution_status.md",
+      "source_sha256": "53ccc5c0f12b423ec5f8a871c3dea7715d0e04fc5d45bcf4e681f97aee8f7954",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/execution_status.md",
+      "note": "历史过程快照，保留原记录日期和结论；当前医学最终成绩以docs/G1–G5总表为准。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/resource_allocation_update.md",
+      "source_sha256": "6b3a6704d8a895f1d39eeb985c0ff5f1bdeb7cf981460425dc7373b299a5a5ad",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/resource_allocation_update.md",
+      "note": "历史过程快照，保留原记录日期和结论；当前医学最终成绩以docs/G1–G5总表为准。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/three_benchmark_comparison.md",
+      "source_sha256": "769363570e193013a6857d7b3bab7642f32d7775ee4f0e9ec595975ede6e77c2",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/three_benchmark_comparison.md",
+      "note": "补跑前的旧汇总：TempoMed为542/721，不能作为补跑后的最终成绩；最终为561/721，见G1–G5总表。"
+    },
+    {
+      "source": "artifacts/runs/02_research/g5_extractor_b_three_benchmarks_20261127_01/tempomed_acceptance_20261128_01/acceptance_report.md",
+      "source_sha256": "a741e6f4769ff381c4b6f0e4b96959763bf41f456ad81c58b6b3caabef8451f9",
+      "reading_copy": "reports/g5_extractor_b_three_benchmarks_20261127_01/tempomed_acceptance_20261128_01/acceptance_report.md",
+      "note": "历史过程快照，保留原记录日期和结论；当前医学最终成绩以docs/G1–G5总表为准。"
+    }
+  ]
+}

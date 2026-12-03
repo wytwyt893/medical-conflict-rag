@@ -1,0 +1,108 @@
+[INPUT] HealthContradict schema=dense_index_v1 rows=12905
+[INPUT] TempoMed schema=dense_index_v1 rows=35906
+[INPUT] HotpotQA schema=sharded_dense_index_v1 rows=5233329
+[INPUT] 2WikiMultiHopQA schema=sharded_dense_index_v1 rows=5233329
+Preflight: PASS (CPU metadata checks)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 122.46it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 54.98it/s]
+[INDEX] HealthContradict /data/wyt/medical_conflict_rag/artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16
+[QUESTION] HealthContradict 1/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:300
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[QUESTION] HealthContradict 2/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:735
+[QUESTION] HealthContradict 3/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:445
+[QUESTION] HealthContradict 4/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:488
+[QUESTION] HealthContradict 5/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:309
+[QUESTION] HealthContradict 6/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:501
+[QUESTION] HealthContradict 7/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:249
+[QUESTION] HealthContradict 8/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:863
+[QUESTION] HealthContradict 9/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:620
+[QUESTION] HealthContradict 10/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:827
+[QUESTION] HealthContradict 11/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:416
+[QUESTION] HealthContradict 12/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:17
+[QUESTION] HealthContradict 13/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:769
+[QUESTION] HealthContradict 14/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:192
+[QUESTION] HealthContradict 15/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:656
+[QUESTION] HealthContradict 16/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:728
+[QUESTION] HealthContradict 17/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:42
+[QUESTION] HealthContradict 18/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:362
+[QUESTION] HealthContradict 19/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:164
+[QUESTION] HealthContradict 20/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:896
+[INDEX] TempoMed /data/wyt/medical_conflict_rag/artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01
+[QUESTION] TempoMed 1/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:569
+[QUESTION] TempoMed 2/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:505
+[QUESTION] TempoMed 3/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:345
+[QUESTION] TempoMed 4/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:421
+[QUESTION] TempoMed 5/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722
+[QUESTION] TempoMed 6/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:459
+[QUESTION] TempoMed 7/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:410
+[QUESTION] TempoMed 8/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:400
+[QUESTION] TempoMed 9/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:644
+[QUESTION] TempoMed 10/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:34
+[QUESTION] TempoMed 11/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:152
+[QUESTION] TempoMed 12/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:709
+[QUESTION] TempoMed 13/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:226
+[QUESTION] TempoMed 14/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:13
+[QUESTION] TempoMed 15/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:541
+[QUESTION] TempoMed 16/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:721
+[QUESTION] TempoMed 17/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:43
+[QUESTION] TempoMed 18/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:718
+[QUESTION] TempoMed 19/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:144
+[QUESTION] TempoMed 20/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:115
+[INDEX] HotpotQA /data/wyt/medical_conflict_rag/artifacts/indexes/hotpotqa/fullwiki_bge_m3_bf16_20261130_01
+[QUESTION] HotpotQA 1/20 5a7da8065542995f4f4022a7
+[FULLWIKI] Corpus SHA256 verified
+[FULLWIKI] Batched search: 40 queries, 639 shards
+[FULLWIKI] 50/639 shards
+[FULLWIKI] 100/639 shards
+[FULLWIKI] 150/639 shards
+[FULLWIKI] 200/639 shards
+[FULLWIKI] 250/639 shards
+[FULLWIKI] 300/639 shards
+[FULLWIKI] 350/639 shards
+[FULLWIKI] 400/639 shards
+[FULLWIKI] 450/639 shards
+[FULLWIKI] 500/639 shards
+[FULLWIKI] 550/639 shards
+[FULLWIKI] 600/639 shards
+[FULLWIKI] 639/639 shards
+[FULLWIKI] All 40 Top-80 trajectories ready
+[QUESTION] HotpotQA 2/20 5a7f0c4b5542993067513600
+[QUESTION] HotpotQA 3/20 5ade157e55429939a52fe802
+[QUESTION] HotpotQA 4/20 5ae17e4255429901ffe4aeae
+[QUESTION] HotpotQA 5/20 5a77452155429972597f14e1
+[QUESTION] HotpotQA 6/20 5ae56a3f5542992663a4f1f4
+[QUESTION] HotpotQA 7/20 5a867089554299211dda2b30
+[QUESTION] HotpotQA 8/20 5a8708ba55429960ec39b701
+[QUESTION] HotpotQA 9/20 5add5ac95542992200553ace
+[QUESTION] HotpotQA 10/20 5a8ed7b455429917b4a5bdd1
+[QUESTION] HotpotQA 11/20 5abcf1ce554299700f9d7930
+[QUESTION] HotpotQA 12/20 5a85f5115542991dd0999ed9
+[QUESTION] HotpotQA 13/20 5ae1a8c05542997f29b3c0ec
+[QUESTION] HotpotQA 14/20 5ade17d255429939a52fe80e
+[QUESTION] HotpotQA 15/20 5a8db2105542994ba4e3dd04
+[QUESTION] HotpotQA 16/20 5ab5ab5d5542992aa134a37d
+[QUESTION] HotpotQA 17/20 5a81a2705542990a1d231e30
+[QUESTION] HotpotQA 18/20 5ac156d05542994ab5c67ce9
+[QUESTION] HotpotQA 19/20 5ac538025542996feb3fea41
+[QUESTION] HotpotQA 20/20 5ab1e36d554299449642c7f9
+[QUESTION] 2WikiMultiHopQA 1/20 aa201d800bdb11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 2/20 ad66091e0bdb11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 3/20 6ce225120bdb11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 4/20 b0093fea0bdd11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 5/20 d74554220bdd11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 6/20 eadb2aa4088e11ebbd70ac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 7/20 501028360bda11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 8/20 922b20060bb011ebab90acde48001122
+[QUESTION] 2WikiMultiHopQA 9/20 b62550940bdd11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 10/20 9cb70ed60bdd11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 11/20 516cf81c08e211ebbda3ac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 12/20 f643bee20bae11ebab90acde48001122
+[QUESTION] 2WikiMultiHopQA 13/20 6d6022ac088211ebbd6dac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 14/20 d3835ee6086911ebbd5fac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 15/20 3e694d6408a211ebbd7aac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 16/20 8ed819c40bdb11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 17/20 5cb843900bb011ebab90acde48001122
+[QUESTION] 2WikiMultiHopQA 18/20 8172dc9008bd11ebbd8aac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 19/20 5937d2260bb011ebab90acde48001122
+[QUESTION] 2WikiMultiHopQA 20/20 d922570808dc11ebbd9dac1f6bf848b6
+[DONE] 62 /80 complete incomplete= 18

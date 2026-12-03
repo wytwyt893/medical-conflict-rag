@@ -1,0 +1,394 @@
+=== 1. FULL G1 EXTRACTOR INVENTORY ===
+gpu0 {'setr': 831, 'extractor': 829, 'judge': 828, 'reasoner': 354}
+gpu1 {'setr': 825, 'extractor': 820, 'judge': 820, 'reasoner': 351}
+TOTAL_ROLES: {'setr': 1656, 'extractor': 1649, 'judge': 1648, 'reasoner': 705}
+EXTRACTOR_CALLS: 1649
+UNIQUE_QUESTIONS: 717
+
+=== 2. OUTPUT AND TOKEN STATISTICS ===
+RAW_STATUS: {'json_dict': 1649}
+FINISH_REASONS: {'stop': 1649}
+INPUT_BUDGET_STATUS: {'within_limit': 1649}
+INPUT_TOKENS: {'min': 1148, 'median': 7247, 'mean': 7843.79, 'p95': 14173, 'max': 31812}
+OUTPUT_TOKENS: {'min': 9, 'median': 18, 'mean': 24.54, 'p95': 42, 'max': 787}
+ELAPSED_SECONDS: {'min': 0.4512456859811209, 'median': 1.145997415005695, 'mean': 1.34, 'p95': 2.2997938389889896, 'max': 23.782915629970375}
+
+=== 3. ACTUAL EXTRACTOR INTERFACE ===
+SOURCE: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/model_calls.jsonl
+QUESTION_ID: tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:0:view:shuffle_1
+CALL: 1
+
+MESSAGE_ROLE: system
+You are a sentence-level evidence selector for a RAG system.
+Read the ORIGINAL QUESTION and numbered SENTENCES from the selected documents.
+Select sentences that explicitly help answer the original question. Preserve enough nearby
+context for the selected evidence to remain understandable. Do not infer, rewrite or generate
+evidence. Only return supplied integer sentence IDs, without duplicates. If none is useful,
+return an empty array. Return exactly one JSON object and no other text:
+{"evidence_global_ids": [1, 5]}
+
+EMBEDDED_JSON_SCHEMA:
+{
+  "evidence_global_ids": {
+    "count": 2,
+    "first": 1
+  }
+}
+
+MESSAGE_ROLE: user
+{"ORIGINAL QUESTION": "A radiation oncology department is replacing paper-based preprocedure safety checklists used for external beam radiotherapy and high–dose-rate (HDR) brachytherapy. The team wants better multidisciplinary communication and faster audits of checklist use. They also plan to auto-populate treatment parameters from the oncology information system and trigger out-of-tolerance alerts for HDR source strength and independent MU checks. The physicist leading the project notes that adding automation will change failure modes and that checklist fatigue has been a problem with static lists. According to the American Association of Physicists in Medicine guideline issued in 2023, which of the following implementation strategies is most appropriate?\n\nOptions:\nA. Retain paper checklists supplemented by verbal time-outs; perform quarterly retrospective audits, and avoid interlocks or automation to preserve workflow flexibility during time-sensitive cases.\nB. Deploy a fully automated hard-stop system that auto-populates all items and removes human verification; omit formal risk analysis and ongoing updates because automation will minimize residual error risk.\nC. Implement an EMR-integrated electronic checklist with interlocks, formal documentation, and rapid audit capability; design from a sociotechnical/human–computer interaction perspective and deploy intelligent dynamic items with targeted automation (auto-populated fields, out-of-tolerance alerts) validated by formal risk analysis and maintained through routine updates.\nD. Implement a basic electronic checklist primarily to enable interlocks and quick audits; pilot test to identify pitfalls, avoid deep EMR integration to prevent tethering during time-critical procedures, and consider portable devices to improve usability.\nE. I do not know the answer", "SENTENCES": [{"id": 1, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "Medical physics practice guideline 4.b: Development, implementation, use and maintenance of safety checklists\n"}, {"id": 2, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "CHECKLIST GUIDELINES\n"}, {"id": 3, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "Checklist design recommendations\n"}, {"id": 4, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "Technological considerations: Electronic and intelligent dynamic checklists\n\n"}, {"id": 5, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "Electronic interlocks such that a process or procedure cannot proceed if the checklist is not complete.\n\n"}, {"id": 6, "candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "text": "In
+... OMITTED FOR DISPLAY ...
+a6474472be11e27c453", "text": "Checklist design recommendations\n"}, {"id": 25, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "Technological considerations: Electronic and intelligent dynamic checklists\n\n"}, {"id": 26, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "As with static checklists, it is critical that dynamic checklists are routinely updated to maintain relevance to clinical practice.\n\n"}, {"id": 27, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "Automation can be used to facilitate and support checklists, for example out‐of‐tolerance warnings and automatically populating values to be evaluated. "}, {"id": 28, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "When automation is incorporated in the clinical workflow, it can be an effective parallel safety tool that may reduce the number of checks that must be performed. "}, {"id": 29, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "The introduction of automation and automated checks changes the processes and associated failure modes; thus, automation may introduce new potential errors while mitigating others. "}, {"id": 30, "candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "text": "When automation is introduced into a clinical process, the corresponding quality assurance and associated safety checklists should be revised, updated, and validated using formal risk analysis principles. "}], "SOURCE_METADATA": {"documents": [{"document_id": "pubmed:36739483", "title": "Medical physics practice guideline 4.b: Development, implementation, use and maintenance of safety checklists", "publication_year_as_released": "2023", "year_mentions_in_title": [], "confirmed_guideline_version": null, "effective_date": null, "version_relationship": null}], "candidate_sources": [{"candidate_id": "pubmed:36739483:context:2e59fbf69ab608ca87991f5d5df99ea38b79e13ad3634a8063115570612543ad", "document_id": "pubmed:36739483", "section_path": ["Medical physics practice guideline 4.b: Development, implementation, use and maintenance of safety checklists", "INTRO", "CHECKLIST GUIDELINES", "Checklist design recommendations", "Technological considerations: Electronic and intelligent dynamic checklists"]}, {"candidate_id": "pubmed:36739483:context:b16698d6521c9a8f5974e0faeb75392c91fb61f5472f3a6474472be11e27c453", "document_id": "pubmed:36739483", "section_path": ["Medical physics practice guideline 4.b: Development, implementation, use and maintenance of safety checklists", "INTRO", "CHECKLIST GUIDELINES", "Checklist design recommendations", "Technological considerations: Electronic and intelligent dynamic checklists"]}]}}
+EMBEDDED_JSON_SCHEMA:
+{
+  "ORIGINAL QUESTION": "str(1816 chars)",
+  "SENTENCES": {
+    "count": 30,
+    "first": {
+      "id": 1,
+      "candidate_id": "str(88 chars)",
+      "text": "str(110 chars)"
+    }
+  },
+  "SOURCE_METADATA": {
+    "documents": {
+      "count": 1,
+      "first": {
+        "document_id": "str(15 chars)",
+        "title": "str(109 chars)",
+        "publication_year_as_released": "str(4 chars)",
+        "year_mentions_in_title": {
+          "count": 0,
+          "first": null
+        },
+        "confirmed_guideline_version": null,
+        "effective_date": null,
+        "version_relationship": null
+      }
+    },
+    "candidate_sources": {
+      "count": 2,
+      "first": {
+        "candidate_id": "str(88 chars)",
+        "document_id": "str(15 chars)",
+        "section_path": {
+          "count": 5,
+          "first": "str"
+        }
+      }
+    }
+  }
+}
+
+RAW_EXTRACTOR_OUTPUT:
+{"evidence_global_ids": [5, 6, 8, 16, 18, 19, 27, 28, 29, 30]}
+
+RAW_OUTPUT_SCHEMA:
+{
+  "evidence_global_ids": {
+    "count": 10,
+    "first": 5
+  }
+}
+
+=== 4. TRACE SCHEMA ===
+TRACE_FILE: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/traces.jsonl
+{
+  "schema_version": 1,
+  "mode": "str(15 chars)",
+  "question_id": "str(70 chars)",
+  "turn": 1,
+  "config": {
+    "strategy": "str(1 chars)",
+    "candidate_limit": 20,
+    "old_max": 0,
+    "new_min": 4,
+    "pool_order": "str(9 chars)",
+    "novelty": "str(15 chars)",
+    "max_turns": 4,
+    "query_mode": "str(11 chars)"
+  },
+  "retrieval_query": "str(1816 chars)",
+  "query_mode": "str(11 chars)",
+  "query_gap_items": {
+    "count": 0,
+    "first": null
+  },
+  "working_set_before": {
+    "turn": 0,
+    "candidate_ids": {
+      "count": 0,
+      "first": null
+    }
+  },
+  "working_set_proposed": {
+    "count": 2,
+    "first": "str(88 chars)"
+  },
+  "working_set_after": {
+    "turn": 1,
+    "candidate_ids": {
+      "count": 2,
+      "first": "str(88 chars)"
+    }
+  },
+  "working_set_update": {
+    "committed": true,
+    "added": {
+      "count": 2,
+      "first": "str(88 chars)"
+    },
+    "removed": {
+      "count": 0,
+      "first": null
+    },
+    "retained": {
+      "count": 0,
+      "first": null
+    }
+  },
+  "candidate_pool": {
+    "count": 20,
+    "first": {
+      "position": 1,
+      "candidate_id": "str(88 chars)",
+      "allocation": "str(3 chars)",
+      "was_previous_working": false,
+      "retrieved_this_turn": true,
+      "seen_before_turn": false,
+      "first_seen_turn": 1
+    }
+  },
+  "setr_selected_ids": {
+    "count": 2,
+    "first": "str(88 chars)"
+  },
+  "extracted_evidence": {
+    "count": 10,
+    "first": {
+      "evidence_id": "str(67 chars)",
+      "candidate_id": "str(88 chars)",
+      "start": 241,
+      "end": 346,
+      "text": "str(105 chars)",
+      "source": {
+        "document_id": "str(15 chars)",
+        "version": null,
+        "date": null,
+        "dataset": "str(23 chars)",
+        "section_path": {
+          "count": 5,
+          "first": "str"
+        }
+      }
+    }
+  },
+  "sufficiency": false,
+  "gap_items": {
+    "count": 4,
+    "first": {
+      "category": "str(8 chars)",
+      "target": "str(23 chars)",
+      "slot": "str(58 chars)",
+      "description": "str(536 chars)"
+    }
+  },
+  "judge_evidence_view": {
+    "count": 10,
+    "first": {
+      "evidence_id": "str(67 chars)",
+      "candidate_id": "str(88 chars)",
+      "start": 241,
+      "end": 346,
+      "text": "str(105 chars)",
+      "source": {
+        "document_id": "str(15 chars)",
+        "version": null,
+        "date": null,
+        "dataset": "str(23 chars)",
+        "section_path": {
+          "count": 5,
+          "first": "str"
+        }
+      }
+    }
+  },
+  "evidence_changes": {
+    "count": 20,
+    "first": {
+      "turn": 1,
+      "event": "str(9 chars)",
+      "evidence_id": "str(67 chars)",
+      "candidate_id": "str(88 chars)"
+    }
+  },
+  "stop_reason": null,
+  "model_weights_loaded": true,
+  "gpu_used": true,
+  "retrieval_hits": {
+    "count": 20,
+    "first": {
+      "candidate": {
+        "candidate_id": "str(88 chars)",
+        "text": "str(2590 chars)",
+        "source": {
+          "document_id": "str",
+          "version": "NoneType",
+          "date": "NoneType",
+          "dataset": "str",
+          "section_path": "list"
+        },
+        "structure_refs": {
+          "chunking_policy": "str",
+          "source_path": "str",
+          "source_sha256": "str",
+          "source_map": "list",
+          "primary_passage_ids": "list",
+          "context_passage_ids": "list",
+          "kind": "str",
+          "quality_flags": "list",
+          "omitted_heading_ids": "list",
+          "linked_caption_and_note_ids": "list",
+          "linked_lead_in_ids": "list",
+          "following_context_passage_ids": "list",
+          "omitted_table_context": "list",
+          "bge_token_count_with_special": "int",
+          "publication_year_as_released": "str",
+          "guideline_year_title_candidates": "list",
+          "coordinate_scope": "str"
+        }
+      },
+      "rank": 1,
+      "score": 0.7432413101196289
+    }
+  },
+  "candidate_budget": {
+    "limit": 20,
+    "old_max": 0,
+    "new_min": 4,
+    "old_used": 0,
+    "new_used": 20,
+    "new_min_shortfall": 0,
+    "unused_slots": 0
+  },
+  "setr_messages": {
+    "count": 2,
+    "first": {
+      "role": "str(6 chars)",
+      "content": "str(114 chars)"
+    }
+  },
+  "setr_raw": {
+    "text": "str(6284 chars)",
+    "finish_reason": "str(4 chars)"
+  },
+  "setr_parser_audit": {
+    "parser_policy": "str(27 chars)",
+    "selection_status": "str(15 chars)",
+    "selected_ids": {
+      "count": 2,
+      "first": 1
+    },
+    "final_selection_occurrences": {
+      "count": 1,
+      "first": {
+        "count": 2,
+        "first": 1
+      }
+    },
+    "ignored_quoted_or_fenced_headers": 0,
+    "warnings": {
+      "count": 0,
+      "first": null
+    },
+    "legacy_parseable": true,
+    "legacy_selected_ids": {
+      "count": 2,
+      "first": 1
+    },
+    "raw_selected_ids": {
+      "count": 2,
+      "first": 1
+    },
+    "strict_usable": true,
+    "valid_empty": false,
+    "errors": {
+      "count": 0,
+      "first": null
+    },
+    "legacy_strict_disagree": false,
+    "repeated_line_warning": false
+  },
+  "sentence_map": {
+    "count": 30,
+    "first": {
+      "local_id": 1,
+      "candidate_id": "str(88 chars)",
+      "start": 0,
+      "end": 110,
+      "text": "str(110 chars)"
+    }
+  },
+  "extractor_raw": {
+    "text": "str(62 chars)",
+    "finish_reason": "str(4 chars)"
+  },
+  "evidence_view_policy": "str(10 chars)",
+  "conflict_registry": {
+    "records": {
+      "count": 0,
+      "first": null
+    },
+    "changes": {
+      "count": 0,
+      "first": null
+    },
+    "policy": "str(48 chars)"
+  },
+  "judge_raw": {
+    "text": "str(2290 chars)",
+    "finish_reason": "str(4 chars)"
+  },
+  "extractor_messages": {
+    "count": 2,
+    "first": {
+      "role": "str(6 chars)",
+      "content": "str(522 chars)"
+    }
+  },
+  "extractor_gap_mode": "str(11 chars)",
+  "extractor_gap_context": null,
+  "setr_gap_mode": "str(11 chars)",
+  "setr_gap_context": null,
+  "evidence_source_fragments": {
+    "count": 10,
+    "first": {
+      "evidence_id": "str(67 chars)",
+      "source_fragments": {
+        "count": 1,
+        "first": {
+          "origin": "dict",
+          "text": "str",
+          "role": "str"
+        }
+      },
+      "formatting_fragments": {
+        "count": 1,
+        "first": {
+          "start": "int",
+          "end": "int",
+          "text": "str"
+        }
+      },
+      "multi_span": false,
+      "clinical_support_verified": false,
+      "source_mapping_status": "str(6 chars)"
+    }
+  }
+}
+
+=== 5. SAVE AUDIT ===
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/ablation_audits/extractor_g1_v1
+INVENTORY_STATUS=PASS
+GPU_CALLS=0
+RETRIEVAL_CALLS=0

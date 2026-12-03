@@ -1,0 +1,19 @@
+[RESCUE] Failed questions: {'TempoMed': 1}
+[INPUT] HealthContradict schema=dense_index_v1 rows=12905
+[INPUT] TempoMed schema=dense_index_v1 rows=35906
+[INPUT] HotpotQA schema=sharded_dense_index_v1 rows=5233329
+[INPUT] 2WikiMultiHopQA schema=sharded_dense_index_v1 rows=5233329
+Preflight: PASS (CPU metadata checks)
+[RESCUE] Selected 1/80; 62 original successes untouched
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 77.82it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 55.91it/s]
+[INDEX] HealthContradict /data/wyt/medical_conflict_rag/artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16
+[INDEX] TempoMed /data/wyt/medical_conflict_rag/artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01
+[QUESTION] TempoMed 1/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[V4 RETRY ERROR] missing_final_selection,not_naturally_stopped
+[V4 RETRY FINISH] length
+[V4 RETRY TAIL] 'ion D". But in the absence of a passage containing the specific journal\'s rules, the answer must be derived from the options. Option D is the only one that matches the specific constraints of a "Letter to the Editor" in a dermatology context (Dermatopathology section, specific image count, specific author count, specific word count).\n\nI will select **[D]** as the most relevant "passage" (actually, it\'s an option) that contains the correct information to answer the question, even though the text of the passages doesn\'t mention the journal. The question implies the user should know the journal\'s rules or the options are the source of truth.\n\nWait, looking at the provided text, it seems like a standard "select the correct passage" task where the correct passage *contains* the answer. But here'
+[INDEX] HotpotQA /data/wyt/medical_conflict_rag/artifacts/indexes/hotpotqa/fullwiki_bge_m3_bf16_20261130_01
+[DONE] 0 /80 complete incomplete= 1
+[RESCUE RESULT] 0 /1 four-turn complete

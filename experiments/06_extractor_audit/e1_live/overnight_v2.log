@@ -1,0 +1,35 @@
+===== STAGE 1: CPU UNIT TEST =====
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK
+===== STAGE 2: COMPLETE PREPARATION =====
+BACKUP: artifacts/runs/03_benchmark/tempomed/e1_live_first_round_fixed_20261203_01_incomplete_20261203_023336
+PREPARED /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/e1_live_first_round_fixed_20261203_01 smoke= ['tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:171:view:shuffle_1', 'tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:53:view:shuffle_1', 'tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:183:view:shuffle_1', 'tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:327:view:shuffle_1']
+{
+  "passed": true,
+  "historical_e1_exact_messages": 466,
+  "baseline_exact_replay_question": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:1:view:shuffle_1",
+  "baseline_exact_replay_calls": 13,
+  "first_round_identity_checked": 721,
+  "first_round_invalid": 4,
+  "models_verified_files": 35,
+  "gold_not_in_model_input": true
+}
+CPU_ACCEPTANCE=PASS
+===== STAGE 3: SMOKE -> FULL -> SCORE =====
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 462, in <module>
+    elif args.command=='queue':parent(args.resume_reviewed)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 396, in parent
+    wait_children(children);children=[]
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 422, in wait_children
+    for p,l in children:l.close();ck(p.returncode==0,'worker exit',p.pid,p.returncode)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 41, in ck
+    if not v:raise RuntimeError(str(why))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('worker exit', 2701342, 1)

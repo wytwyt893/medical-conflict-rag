@@ -1,0 +1,517 @@
+=== PILOT50 PLAN ===
+{
+  "seed": 20261202,
+  "questions": 50,
+  "sampling_pool": 705,
+  "historical_extractor_calls": 116,
+  "docwise_calls": 466,
+  "e0_selected_chunks": 223,
+  "e0_selected_sentences": 410,
+  "input_sentences": 6675,
+  "e0_correct": 40,
+  "e0_accuracy_pct": 80.0,
+  "extractor": "artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01",
+  "reasoner": "original_G1_4B",
+  "retrieval_calls": 0,
+  "judge_calls": 0
+}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 37.23it/s]
+PREFLIGHT=PASS
+[1/466] valid=True sentences=1 seconds=0.92
+[2/466] valid=True sentences=2 seconds=0.62
+[3/466] valid=True sentences=3 seconds=0.73
+[4/466] valid=True sentences=2 seconds=0.58
+[5/466] valid=True sentences=3 seconds=0.69
+[6/466] valid=True sentences=2 seconds=0.63
+[7/466] valid=True sentences=2 seconds=0.67
+[8/466] valid=True sentences=2 seconds=0.65
+[9/466] valid=True sentences=2 seconds=0.61
+[10/466] valid=True sentences=1 seconds=0.54
+[11/466] valid=True sentences=2 seconds=0.65
+[12/466] valid=True sentences=3 seconds=0.74
+[13/466] valid=True sentences=2 seconds=0.56
+[14/466] valid=True sentences=1 seconds=0.49
+[15/466] valid=True sentences=3 seconds=0.59
+[16/466] valid=True sentences=3 seconds=0.69
+[17/466] valid=True sentences=5 seconds=1.05
+[18/466] valid=True sentences=4 seconds=0.72
+[19/466] valid=True sentences=3 seconds=0.72
+[20/466] valid=True sentences=2 seconds=0.84
+[21/466] valid=True sentences=1 seconds=0.67
+[22/466] valid=True sentences=2 seconds=0.60
+[23/466] valid=True sentences=2 seconds=0.61
+[24/466] valid=True sentences=3 seconds=0.76
+[25/466] valid=True sentences=4 seconds=0.88
+[26/466] valid=True sentences=1 seconds=0.49
+[27/466] valid=True sentences=3 seconds=0.72
+[28/466] valid=True sentences=2 seconds=0.66
+[29/466] valid=True sentences=2 seconds=0.68
+[30/466] valid=True sentences=3 seconds=0.74
+[31/466] valid=True sentences=2 seconds=0.64
+[32/466] valid=True sentences=1 seconds=0.49
+[33/466] valid=True sentences=4 seconds=0.90
+[34/466] valid=True sentences=3 seconds=0.74
+[35/466] valid=True sentences=2 seconds=0.64
+[36/466] valid=True sentences=4 seconds=0.89
+[37/466] valid=True sentences=4 seconds=0.91
+[38/466] valid=True sentences=1 seconds=0.49
+[39/466] valid=True sentences=2 seconds=0.62
+[40/466] valid=True sentences=1 seconds=0.42
+[41/466] valid=True sentences=2 seconds=0.63
+[42/466] valid=True sentences=1 seconds=0.54
+[43/466] valid=False sentences=2 seconds=0.59
+[44/466] valid=True sentences=1 seconds=0.54
+[45/466] valid=True sentences=2 seconds=0.51
+[46/466] valid=True sentences=1 seconds=0.52
+[47/466] valid=True sentences=1 seconds=0.42
+[48/466] valid=True sentences=2 seconds=0.54
+[49/466] valid=True sentences=2 seconds=0.61
+[50/466] valid=True sentences=1 seconds=0.55
+[51/466] valid=True sentences=2 seconds=0.65
+[52/466] valid=True sentences=1 seconds=0.47
+[53/466] valid=True sentences=2 seconds=0.56
+[54/466] valid=True sentences=1 seconds=0.54
+[55/466] valid=True sentences=2 seconds=0.53
+[56/466] valid=True sentences=2 seconds=0.61
+[57/466] valid=True sentences=1 seconds=0.54
+[58/466] valid=True sentences=1 seconds=0.55
+[59/466] valid=True sentences=2 seconds=0.53
+[60/466] valid=True sentences=1 seconds=0.52
+[61/466] valid=True sentences=2 seconds=0.62
+[62/466] valid=True sentences=2 seconds=0.61
+[63/466] valid=True sentences=3 seconds=0.70
+[64/466] valid=True sentences=2 seconds=0.62
+[65/466] valid=True sentences=3 seconds=0.77
+[66/466] valid=True sentences=1 seconds=0.54
+[67/466] valid=True sentences=2 seconds=0.65
+[68/466] valid=True sentences=1 seconds=0.52
+[69/466] valid=True sentences=1 seconds=0.50
+[70/466] valid=True sentences=1 seconds=0.60
+[71/466] valid=True sentences=1 seconds=0.52
+[72/466] valid=True sentences=1 seconds=0.53
+[73/466] valid=True sentences=2 seconds=0.60
+[74/466] valid=True sentences=2 seconds=0.62
+[75/466] valid=True sentences=1 seconds=0.50
+[76/466] valid=True sentences=4 seconds=0.89
+[77/466] valid=True sentences=1 seconds=0.56
+[78/466] valid=True sentences=1 seconds=0.53
+[79/466] valid=True sentences=2 seconds=0.60
+[80/466] valid=True sentences=2 seconds=0.62
+[81/466] valid=True sentences=1 seconds=0.50
+[82/466] valid=True sentences=1 seconds=0.56
+[83/466] valid=True sentences=2 seconds=0.65
+[84/466] valid=True sentences=2 seconds=0.63
+[85/466] valid=True sentences=2 seconds=0.60
+[86/466] valid=True sentences=1 seconds=0.46
+[87/466] valid=True sentences=1 seconds=0.50
+[88/466] valid=True sentences=1 seconds=0.47
+[89/466] valid=True sentences=1 seconds=0.53
+[90/466] valid=True sentences=1 seconds=0.46
+[91/466] valid=True sentences=3 seconds=0.82
+[92/466] valid=True sentences=4 seconds=0.90
+[93/466] valid=True sentences=1 seconds=0.53
+[94/466] valid=True sentences=1 seconds=0.46
+[95/466] valid=True sentences=2 seconds=0.52
+[96/466] valid=True sentences=3 seconds=0.82
+[97/466] valid=True sentences=2 seconds=0.68
+[98/466] valid=True sentences=1 seconds=0.53
+[99/466] valid=True sentences=4 seconds=0.75
+[100/466] valid=True sentences=1 seconds=0.51
+[101/466] valid=True sentences=1 seconds=0.48
+[102/466] valid=True sentences=2 seconds=0.66
+[103/466] valid=True sentences=1 seconds=0.51
+[104/466] valid=True sentences=1 seconds=0.51
+[105/466] valid=True sentences=1 seconds=0.51
+[106/466] valid=True sentences=1 seconds=0.54
+[107/466] valid=True sentences=3 seconds=0.72
+[108/466] valid=True sentences=1 seconds=0.50
+[109/466] valid=True sentences=1 seconds=0.50
+[110/466] valid=True sentences=4 seconds=0.92
+[111/466] valid=True sentences=2 seconds=0.65
+[112/466] valid=True sentences=1 seconds=0.58
+[113/466] valid=True sentences=1 seconds=0.53
+[114/466] valid=True sentences=4 seconds=0.99
+[115/466] valid=True sentences=1 seconds=0.59
+[116/466] valid=True sentences=1 seconds=0.53
+[117/466] valid=True sentences=1 seconds=0.54
+[118/466] valid=True sentences=2 seconds=0.63
+[119/466] valid=True sentences=4 seconds=0.99
+[120/466] valid=True sentences=1 seconds=0.49
+[121/466] valid=True sentences=2 seconds=0.68
+[122/466] valid=True sentences=1 seconds=0.49
+[123/466] valid=True sentences=1 seconds=0.47
+[124/466] valid=True sentences=1 seconds=0.47
+[125/466] valid=True sentences=2 seconds=0.58
+[126/466] valid=True sentences=6 seconds=1.10
+[127/466] valid=True sentences=1 seconds=0.48
+[128/466] valid=True sentences=2 seconds=0.62
+[129/466] valid=True sentences=2 seconds=0.62
+[130/466] valid=True sentences=5 seconds=1.03
+[131/466] valid=True sentences=1 seconds=0.54
+[132/466] valid=True sentences=2 seconds=0.49
+[133/466] valid=True sentences=2 seconds=0.50
+[134/466] valid=True sentences=2 seconds=0.63
+[135/466] valid=True sentences=1 seconds=0.54
+[136/466] valid=True sentences=1 seconds=0.55
+[137/466] valid=True sentences=8 seconds=1.37
+[138/466] valid=True sentences=1 seconds=0.58
+[139/466] valid=True sentences=1 seconds=0.59
+[140/466] valid=True sentences=1 seconds=0.56
+[141/466] valid=True sentences=3 seconds=0.84
+[142/466] valid=True sentences=2 seconds=0.71
+[143/466] valid=True sentences=1 seconds=0.63
+[144/466] valid=True sentences=1 seconds=0.59
+[145/466] valid=True sentences=4 seconds=0.92
+[146/466] valid=True sentences=1 seconds=0.56
+[147/466] valid=True sentences=1 seconds=0.56
+[148/466] valid=True sentences=1 seconds=0.57
+[149/466] valid=True sentences=1 seconds=0.58
+[150/466] valid=True sentences=1 seconds=0.63
+[151/466] valid=True sentences=1 seconds=0.53
+[152/466] valid=True sentences=1 seconds=0.55
+[153/466] valid=True sentences=1 seconds=0.57
+[154/466] valid=True sentences=1 seconds=0.49
+[155/466] valid=True sentences=1 seconds=0.50
+[156/466] valid=True sentences=2 seconds=0.57
+[157/466] valid=True sentences=1 seconds=0.47
+[158/466] valid=True sentences=2 seconds=0.55
+[159/466] valid=True sentences=2 seconds=0.60
+[160/466] valid=True sentences=1 seconds=0.50
+[161/466] valid=True sentences=1 seconds=0.44
+[162/466] valid=True sentences=2 seconds=0.51
+[163/466] valid=True sentences=1 seconds=0.53
+[164/466] valid=True sentences=2 seconds=0.66
+[165/466] valid=True sentences=1 seconds=0.48
+[166/466] valid=True sentences=1 seconds=0.47
+[167/466] valid=True sentences=2 seconds=0.63
+[168/466] valid=True sentences=2 seconds=0.60
+[169/466] valid=True sentences=3 seconds=0.71
+[170/466] valid=True sentences=1 seconds=0.50
+[171/466] valid=True sentences=2 seconds=0.65
+[172/466] valid=True sentences=3 seconds=0.74
+[173/466] valid=True sentences=1 seconds=0.51
+[174/466] valid=True sentences=3 seconds=0.77
+[175/466] valid=True sentences=1 seconds=0.50
+[176/466] valid=True sentences=1 seconds=0.49
+[177/466] valid=True sentences=5 seconds=0.99
+[178/466] valid=True sentences=1 seconds=0.50
+[179/466] valid=True sentences=3 seconds=0.77
+[180/466] valid=True sentences=1 seconds=0.56
+[181/466] valid=True sentences=2 seconds=0.59
+[182/466] valid=True sentences=5 seconds=0.99
+[183/466] valid=True sentences=1 seconds=0.50
+[184/466] valid=True sentences=3 seconds=0.77
+[185/466] valid=True sentences=2 seconds=0.59
+[186/466] valid=True sentences=1 seconds=0.43
+[187/466] valid=True sentences=2 seconds=0.58
+[188/466] valid=True sentences=1 seconds=0.49
+[189/466] valid=True sentences=2 seconds=0.58
+[190/466] valid=True sentences=1 seconds=0.51
+[191/466] valid=True sentences=1 seconds=0.50
+[192/466] valid=True sentences=2 seconds=0.55
+[193/466] valid=True sentences=1 seconds=0.46
+[194/466] valid=True sentences=4 seconds=0.81
+[195/466] valid=True sentences=1 seconds=0.55
+[196/466] valid=True sentences=1 seconds=0.44
+[197/466] valid=True sentences=2 seconds=0.59
+[198/466] valid=True sentences=1 seconds=0.50
+[199/466] valid=True sentences=4 seconds=0.85
+[200/466] valid=True sentences=5 seconds=0.97
+[201/466] valid=True sentences=2 seconds=0.61
+[202/466] valid=True sentences=1 seconds=0.54
+[203/466] valid=True sentences=1 seconds=0.59
+[204/466] valid=True sentences=2 seconds=0.59
+[205/466] valid=True sentences=1 seconds=0.50
+[206/466] valid=True sentences=4 seconds=0.85
+[207/466] valid=True sentences=2 seconds=0.65
+[208/466] valid=True sentences=2 seconds=0.61
+[209/466] valid=True sentences=3 seconds=0.79
+[210/466] valid=True sentences=1 seconds=0.52
+[211/466] valid=True sentences=2 seconds=0.59
+[212/466] valid=True sentences=5 seconds=0.97
+[213/466] valid=True sentences=1 seconds=0.52
+[214/466] valid=False sentences=0 seconds=0.44
+[215/466] valid=True sentences=2 seconds=0.61
+[216/466] valid=True sentences=1 seconds=0.54
+[217/466] valid=True sentences=8 seconds=1.23
+[218/466] valid=True sentences=12 seconds=1.80
+[219/466] valid=True sentences=2 seconds=0.62
+[220/466] valid=True sentences=2 seconds=0.61
+[221/466] valid=True sentences=2 seconds=0.59
+[222/466] valid=True sentences=2 seconds=0.61
+[223/466] valid=True sentences=1 seconds=0.52
+[224/466] valid=True sentences=13 seconds=1.89
+[225/466] valid=True sentences=2 seconds=0.68
+[226/466] valid=True sentences=2 seconds=0.63
+[227/466] valid=True sentences=14 seconds=1.95
+[228/466] valid=True sentences=12 seconds=1.82
+[229/466] valid=True sentences=6 seconds=1.14
+[230/466] valid=True sentences=2 seconds=0.67
+[231/466] valid=True sentences=2 seconds=0.62
+[232/466] valid=True sentences=2 seconds=0.63
+[233/466] valid=True sentences=8 seconds=1.61
+[234/466] valid=True sentences=18 seconds=3.08
+[235/466] valid=True sentences=1 seconds=0.57
+[236/466] valid=True sentences=12 seconds=1.77
+[237/466] valid=True sentences=2 seconds=0.62
+[238/466] valid=True sentences=1 seconds=0.55
+[239/466] valid=True sentences=2 seconds=0.63
+[240/466] valid=True sentences=2 seconds=0.57
+[241/466] valid=True sentences=1 seconds=0.46
+[242/466] valid=True sentences=3 seconds=0.73
+[243/466] valid=True sentences=4 seconds=0.71
+[244/466] valid=True sentences=4 seconds=0.72
+[245/466] valid=True sentences=4 seconds=0.72
+[246/466] valid=True sentences=2 seconds=0.55
+[247/466] valid=True sentences=2 seconds=0.57
+[248/466] valid=True sentences=1 seconds=0.50
+[249/466] valid=True sentences=2 seconds=0.58
+[250/466] valid=True sentences=3 seconds=0.72
+[251/466] valid=True sentences=3 seconds=0.72
+[252/466] valid=True sentences=2 seconds=0.56
+[253/466] valid=True sentences=1 seconds=0.47
+[254/466] valid=True sentences=1 seconds=0.47
+[255/466] valid=True sentences=1 seconds=0.47
+[256/466] valid=True sentences=1 seconds=0.52
+[257/466] valid=True sentences=1 seconds=0.46
+[258/466] valid=True sentences=2 seconds=0.61
+[259/466] valid=True sentences=1 seconds=0.50
+[260/466] valid=True sentences=2 seconds=0.61
+[261/466] valid=True sentences=1 seconds=0.46
+[262/466] valid=True sentences=1 seconds=0.50
+[263/466] valid=True sentences=1 seconds=0.47
+[264/466] valid=True sentences=2 seconds=0.66
+[265/466] valid=True sentences=4 seconds=0.85
+[266/466] valid=True sentences=2 seconds=0.68
+[267/466] valid=True sentences=6 seconds=0.97
+[268/466] valid=True sentences=1 seconds=0.55
+[269/466] valid=True sentences=3 seconds=0.74
+[270/466] valid=True sentences=2 seconds=0.57
+[271/466] valid=True sentences=1 seconds=0.55
+[272/466] valid=True sentences=1 seconds=0.51
+[273/466] valid=True sentences=3 seconds=0.74
+[274/466] valid=True sentences=2 seconds=0.55
+[275/466] valid=True sentences=1 seconds=0.60
+[276/466] valid=True sentences=3 seconds=0.77
+[277/466] valid=True sentences=3 seconds=0.70
+[278/466] valid=True sentences=2 seconds=0.61
+[279/466] valid=True sentences=4 seconds=0.84
+[280/466] valid=True sentences=4 seconds=0.88
+[281/466] valid=True sentences=3 seconds=0.78
+[282/466] valid=True sentences=1 seconds=0.51
+[283/466] valid=True sentences=3 seconds=0.73
+[284/466] valid=True sentences=1 seconds=0.45
+[285/466] valid=True sentences=1 seconds=0.49
+[286/466] valid=True sentences=1 seconds=0.54
+[287/466] valid=True sentences=1 seconds=0.58
+[288/466] valid=True sentences=1 seconds=0.55
+[289/466] valid=True sentences=4 seconds=0.95
+[290/466] valid=True sentences=5 seconds=1.03
+[291/466] valid=True sentences=2 seconds=0.76
+[292/466] valid=True sentences=4 seconds=1.00
+[293/466] valid=True sentences=1 seconds=0.48
+[294/466] valid=True sentences=1 seconds=0.57
+[295/466] valid=True sentences=3 seconds=0.87
+[296/466] valid=True sentences=1 seconds=0.53
+[297/466] valid=True sentences=2 seconds=0.74
+[298/466] valid=True sentences=4 seconds=1.04
+[299/466] valid=True sentences=2 seconds=0.79
+[300/466] valid=True sentences=2 seconds=0.76
+[301/466] valid=True sentences=1 seconds=0.51
+[302/466] valid=True sentences=1 seconds=0.58
+[303/466] valid=True sentences=1 seconds=0.56
+[304/466] valid=True sentences=3 seconds=0.63
+[305/466] valid=True sentences=2 seconds=0.62
+[306/466] valid=True sentences=3 seconds=0.68
+[307/466] valid=True sentences=5 seconds=0.91
+[308/466] valid=True sentences=1 seconds=0.45
+[309/466] valid=True sentences=1 seconds=0.47
+[310/466] valid=True sentences=1 seconds=0.54
+[311/466] valid=True sentences=3 seconds=0.71
+[312/466] valid=True sentences=2 seconds=0.59
+[313/466] valid=True sentences=1 seconds=0.52
+[314/466] valid=True sentences=1 seconds=0.49
+[315/466] valid=True sentences=2 seconds=0.62
+[316/466] valid=True sentences=1 seconds=0.54
+[317/466] valid=True sentences=3 seconds=0.77
+[318/466] valid=True sentences=3 seconds=0.72
+[319/466] valid=True sentences=3 seconds=0.72
+[320/466] valid=True sentences=2 seconds=0.58
+[321/466] valid=True sentences=1 seconds=0.44
+[322/466] valid=True sentences=1 seconds=0.46
+[323/466] valid=True sentences=1 seconds=0.52
+[324/466] valid=True sentences=1 seconds=0.51
+[325/466] valid=True sentences=1 seconds=0.50
+[326/466] valid=True sentences=1 seconds=0.61
+[327/466] valid=True sentences=3 seconds=0.79
+[328/466] valid=True sentences=2 seconds=0.57
+[329/466] valid=True sentences=2 seconds=0.57
+[330/466] valid=True sentences=3 seconds=0.70
+[331/466] valid=True sentences=1 seconds=0.66
+[332/466] valid=True sentences=3 seconds=0.83
+[333/466] valid=True sentences=1 seconds=0.67
+[334/466] valid=True sentences=1 seconds=0.67
+[335/466] valid=True sentences=1 seconds=0.50
+[336/466] valid=True sentences=1 seconds=0.54
+[337/466] valid=True sentences=1 seconds=0.53
+[338/466] valid=True sentences=2 seconds=0.62
+[339/466] valid=True sentences=3 seconds=0.76
+[340/466] valid=True sentences=1 seconds=0.54
+[341/466] valid=True sentences=1 seconds=0.56
+[342/466] valid=True sentences=1 seconds=0.58
+[343/466] valid=True sentences=1 seconds=0.54
+[344/466] valid=True sentences=3 seconds=0.78
+[345/466] valid=True sentences=1 seconds=0.56
+[346/466] valid=True sentences=2 seconds=0.66
+[347/466] valid=True sentences=1 seconds=0.58
+[348/466] valid=True sentences=3 seconds=0.74
+[349/466] valid=True sentences=1 seconds=0.54
+[350/466] valid=True sentences=1 seconds=0.56
+[351/466] valid=True sentences=1 seconds=0.46
+[352/466] valid=True sentences=1 seconds=0.51
+[353/466] valid=True sentences=5 seconds=0.96
+[354/466] valid=True sentences=3 seconds=0.73
+[355/466] valid=True sentences=4 seconds=0.81
+[356/466] valid=True sentences=3 seconds=0.69
+[357/466] valid=True sentences=4 seconds=0.90
+[358/466] valid=True sentences=2 seconds=0.62
+[359/466] valid=True sentences=4 seconds=0.89
+[360/466] valid=True sentences=3 seconds=0.68
+[361/466] valid=True sentences=7 seconds=1.23
+[362/466] valid=True sentences=1 seconds=0.50
+[363/466] valid=True sentences=5 seconds=0.94
+[364/466] valid=True sentences=3 seconds=0.68
+[365/466] valid=True sentences=1 seconds=0.50
+[366/466] valid=True sentences=5 seconds=1.00
+[367/466] valid=True sentences=5 seconds=0.94
+[368/466] valid=True sentences=3 seconds=0.70
+[369/466] valid=True sentences=1 seconds=0.49
+[370/466] valid=True sentences=1 seconds=0.50
+[371/466] valid=True sentences=2 seconds=0.61
+[372/466] valid=True sentences=3 seconds=0.69
+[373/466] valid=True sentences=2 seconds=0.59
+[374/466] valid=True sentences=2 seconds=0.65
+[375/466] valid=True sentences=1 seconds=0.53
+[376/466] valid=True sentences=2 seconds=0.63
+[377/466] valid=True sentences=2 seconds=0.71
+[378/466] valid=True sentences=2 seconds=0.62
+[379/466] valid=True sentences=1 seconds=0.54
+[380/466] valid=True sentences=3 seconds=0.77
+[381/466] valid=True sentences=1 seconds=0.54
+[382/466] valid=True sentences=2 seconds=0.65
+[383/466] valid=True sentences=1 seconds=0.52
+[384/466] valid=True sentences=2 seconds=0.64
+[385/466] valid=True sentences=2 seconds=0.66
+[386/466] valid=True sentences=2 seconds=0.61
+[387/466] valid=True sentences=2 seconds=0.67
+[388/466] valid=True sentences=1 seconds=0.49
+[389/466] valid=True sentences=1 seconds=0.49
+[390/466] valid=True sentences=3 seconds=0.82
+[391/466] valid=True sentences=2 seconds=0.74
+[392/466] valid=True sentences=2 seconds=0.64
+[393/466] valid=True sentences=2 seconds=0.71
+[394/466] valid=True sentences=3 seconds=0.87
+[395/466] valid=True sentences=2 seconds=0.65
+[396/466] valid=True sentences=1 seconds=0.53
+[397/466] valid=True sentences=1 seconds=0.52
+[398/466] valid=True sentences=1 seconds=0.62
+[399/466] valid=True sentences=1 seconds=0.50
+[400/466] valid=True sentences=3 seconds=0.82
+[401/466] valid=True sentences=2 seconds=0.64
+[402/466] valid=True sentences=3 seconds=0.69
+[403/466] valid=True sentences=2 seconds=0.61
+[404/466] valid=True sentences=3 seconds=0.68
+[405/466] valid=True sentences=2 seconds=0.58
+[406/466] valid=True sentences=1 seconds=0.51
+[407/466] valid=True sentences=3 seconds=0.69
+[408/466] valid=True sentences=1 seconds=0.51
+[409/466] valid=True sentences=1 seconds=0.43
+[410/466] valid=True sentences=1 seconds=0.49
+[411/466] valid=True sentences=2 seconds=0.72
+[412/466] valid=True sentences=1 seconds=0.47
+[413/466] valid=True sentences=2 seconds=0.60
+[414/466] valid=True sentences=3 seconds=0.76
+[415/466] valid=True sentences=1 seconds=0.48
+[416/466] valid=True sentences=4 seconds=0.70
+[417/466] valid=True sentences=3 seconds=0.77
+[418/466] valid=True sentences=3 seconds=0.73
+[419/466] valid=True sentences=3 seconds=0.76
+[420/466] valid=True sentences=4 seconds=0.84
+[421/466] valid=True sentences=5 seconds=0.99
+[422/466] valid=True sentences=3 seconds=0.76
+[423/466] valid=True sentences=2 seconds=0.65
+[424/466] valid=True sentences=3 seconds=0.75
+[425/466] valid=True sentences=3 seconds=0.76
+[426/466] valid=True sentences=3 seconds=0.77
+[427/466] valid=True sentences=2 seconds=0.66
+[428/466] valid=True sentences=3 seconds=0.68
+[429/466] valid=True sentences=2 seconds=0.61
+[430/466] valid=True sentences=2 seconds=0.62
+[431/466] valid=True sentences=1 seconds=0.51
+[432/466] valid=True sentences=1 seconds=0.51
+[433/466] valid=True sentences=3 seconds=0.71
+[434/466] valid=True sentences=2 seconds=0.64
+[435/466] valid=True sentences=2 seconds=0.66
+[436/466] valid=True sentences=2 seconds=0.66
+[437/466] valid=True sentences=1 seconds=0.55
+[438/466] valid=True sentences=3 seconds=0.71
+[439/466] valid=True sentences=2 seconds=0.64
+[440/466] valid=True sentences=2 seconds=0.66
+[441/466] valid=True sentences=3 seconds=0.71
+[442/466] valid=True sentences=2 seconds=0.64
+[443/466] valid=True sentences=2 seconds=0.66
+[444/466] valid=True sentences=2 seconds=0.66
+[445/466] valid=True sentences=1 seconds=0.45
+[446/466] valid=True sentences=3 seconds=0.80
+[447/466] valid=True sentences=3 seconds=0.85
+[448/466] valid=True sentences=3 seconds=0.83
+[449/466] valid=True sentences=2 seconds=0.72
+[450/466] valid=True sentences=2 seconds=0.71
+[451/466] valid=True sentences=12 seconds=2.11
+[452/466] valid=True sentences=1 seconds=0.61
+[453/466] valid=True sentences=3 seconds=0.84
+[454/466] valid=True sentences=2 seconds=0.69
+[455/466] valid=True sentences=7 seconds=1.31
+[456/466] valid=True sentences=1 seconds=0.59
+[457/466] valid=True sentences=3 seconds=0.84
+[458/466] valid=True sentences=2 seconds=0.69
+[459/466] valid=True sentences=5 seconds=1.08
+[460/466] valid=True sentences=2 seconds=0.60
+[461/466] valid=True sentences=3 seconds=0.84
+[462/466] valid=True sentences=2 seconds=0.80
+[463/466] valid=True sentences=5 seconds=1.16
+[464/466] valid=True sentences=8 seconds=1.55
+[465/466] valid=True sentences=1 seconds=0.41
+[466/466] valid=True sentences=1 seconds=0.42
+
+=== PILOT50 EXTRACTION SUMMARY ===
+{
+  "questions": 50,
+  "historical_extractor_calls": 116,
+  "input_chunks": 466,
+  "docwise_calls": 466,
+  "valid_docwise_calls": 464,
+  "e0_selected_chunks": 223,
+  "e1_selected_chunks": 464,
+  "e0_coverage_pct": 47.85407725321888,
+  "e1_coverage_pct": 99.57081545064378,
+  "e0_selected_sentences": 410,
+  "e1_selected_sentences": 1045,
+  "e0_sentence_selection_pct": 6.142322097378277,
+  "e1_sentence_selection_pct": 15.655430711610487,
+  "missing_chunks": 2,
+  "e0_historical_correct": 40,
+  "e0_historical_accuracy_pct": 80.0,
+  "e1_accuracy_pct": null,
+  "e1_input_tokens": 1271778,
+  "e1_output_tokens": 7371,
+  "e1_generation_seconds": 309.7972220063675,
+  "mean_seconds_per_chunk": 0.6648009055930634,
+  "peak_allocated_gib": 8.764482021331787,
+  "peak_reserved_gib": 9.931640625,
+  "retrieval_calls": 0,
+  "judge_calls": 0,
+  "reasoner_calls": 0
+}
+PILOT50_EXTRACTION=REVIEW
+OUTPUT: artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01

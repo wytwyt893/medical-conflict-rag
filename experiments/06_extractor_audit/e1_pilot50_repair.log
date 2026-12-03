@@ -1,0 +1,31 @@
+
+=== FAILED CHUNK ===
+KEY: ('gpu0:379', 'pubmed:31659711:context:847030a9f042ff5b037188f5506027e27dcd987872a303a33356cd722b4267d4')
+ERRORS: ["AssertionError('invalid_sentence_id')"]
+RAW: {'text': '{"evidence_global_ids": [41, 51]}', 'finish_reason': 'stop'}
+ALLOWED_IDS: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 35.16it/s]
+METHOD: targeted_retry
+REPAIRED_IDS: [41, 51]
+VALID: False
+
+=== FAILED CHUNK ===
+KEY: ('gpu0:2366', 'pubmed:33568439:context:0c05ef6bfbde0a96a82c67c985af6edcfdbdd2bc98eb224a3fbb5b670ea8b2a1')
+ERRORS: ["AssertionError('empty_selection')"]
+RAW: {'text': '{"evidence_global_ids": []}', 'finish_reason': 'stop'}
+ALLOWED_IDS: [33, 34, 35, 36, 37, 38, 39]
+METHOD: targeted_retry
+REPAIRED_IDS: [35, 37]
+VALID: True
+
+=== FINAL EXTRACTION ===
+{
+  "questions": 50,
+  "input_chunks": 466,
+  "covered_chunks": 465,
+  "coverage_pct": 99.78540772532189,
+  "selected_sentences": 1047,
+  "original_valid_results_reused": 464,
+  "extra_gpu_calls": 2
+}
+REPAIR=REVIEW

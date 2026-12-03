@@ -1,5 +1,7 @@
 # Benchmark实验记录
 
+当前医学成绩总表：[G1–G5最终结果（含Tree G4、Document-wise G5及补跑）](../g1_g5_status_matrix.md)。详细对照：[MedEvidence G1–G5](../MedEvidence_G1-G5对照分析-2026-11-27.md)。完整阅读入口见[docs目录](../README.md)，过程报告见[reports目录](../../reports/README.md)。
+
 分层证据评估基础：[Evidence Retrieval & Coverage v1](../../reports/evidence_metrics_audit_v1.md)，含G1/G2/G3逻辑冻结、来源代理指标、NA边界及72题人工标注准备。
 
 最新三组横向汇报：[BGE＋原Judge / 合作方＋原Judge / 合作方＋S2G微调Judge](../三组Baseline总实验记录与后续方向-2026-11-18.md)，含修复终版成绩、公开参照模型、九组错因排序与后续讨论。

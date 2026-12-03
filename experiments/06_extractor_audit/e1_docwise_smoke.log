@@ -1,0 +1,59 @@
+REPAIR_CALLS: 25
+REUSED_DOCWISE_RESULTS: 58/83
+=== LOADING ORIGINAL 4B ===
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 59.35it/s]
+[01/25] valid=True sentences=1 seconds=1.0812868131324649
+[02/25] valid=True sentences=1 seconds=0.5134789508301765
+[03/25] valid=True sentences=1 seconds=0.5584363469388336
+[04/25] valid=True sentences=1 seconds=0.5049914221744984
+[05/25] valid=True sentences=1 seconds=0.4360630160663277
+[06/25] valid=True sentences=2 seconds=0.6947695349808782
+[07/25] valid=True sentences=1 seconds=0.8020037799142301
+[08/25] valid=True sentences=3 seconds=0.941538151120767
+[09/25] valid=True sentences=3 seconds=0.826681463047862
+[10/25] valid=True sentences=3 seconds=0.8097231180872768
+[11/25] valid=True sentences=2 seconds=0.8000486749224365
+[12/25] valid=True sentences=2 seconds=0.778860901016742
+[13/25] valid=True sentences=1 seconds=0.5507919830270112
+[14/25] valid=True sentences=2 seconds=0.7809631389100105
+[15/25] valid=True sentences=2 seconds=0.6250382461585104
+[16/25] valid=True sentences=8 seconds=1.3855033279396594
+[17/25] valid=True sentences=3 seconds=0.8929452940355986
+[18/25] valid=True sentences=1 seconds=0.5695279689971358
+[19/25] valid=True sentences=2 seconds=0.9503858389798552
+[20/25] valid=True sentences=1 seconds=0.6738427041564137
+[21/25] valid=True sentences=4 seconds=0.9191921530291438
+[22/25] valid=True sentences=2 seconds=0.5926466479431838
+[23/25] valid=True sentences=1 seconds=0.47247302788309753
+[24/25] valid=True sentences=5 seconds=0.8364963608328253
+[25/25] valid=True sentences=5 seconds=1.0462002598214895
+
+=== DOCWISE SUMMARY ===
+{
+  "historical_turn_calls": 12,
+  "reused_docwise_calls": 58,
+  "new_docwise_calls": 25,
+  "total_docwise_calls": 83,
+  "successful_new_calls": 25,
+  "input_chunks": 83,
+  "e0_selected_chunks": 16,
+  "e1_docwise_selected_chunks": 83,
+  "global_extraction_outputs_used": 0,
+  "final_coverage_pct": 100.0,
+  "missing_chunks": 0,
+  "fully_covered_calls": 12,
+  "final_selected_sentences": 166,
+  "extra_input_tokens": 75161,
+  "extra_output_tokens": 407,
+  "extra_generation_seconds": 19.04388912394643,
+  "peak_allocated_gib": 8.780441284179688,
+  "peak_reserved_gib": 9.23828125,
+  "errors": {},
+  "total_docwise_generation_seconds": 58.57362833013758,
+  "total_docwise_input_tokens": 228218,
+  "total_docwise_output_tokens": 1289,
+  "mean_docwise_generation_seconds": 0.7057063654233443,
+  "docwise_peak_reserved_gib": 9.23828125
+}
+DOCWISE_SMOKE=PASS
+OUTPUT: artifacts/ablation_audits/extractor_e1_smoke_20261202_01/gpu_docwise_v1

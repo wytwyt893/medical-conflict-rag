@@ -1,0 +1,85 @@
+REPAIR_CALLS: 58
+ORIGINAL_E1_COVERAGE: 25/83
+=== LOADING ORIGINAL 4B ===
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 59.24it/s]
+[01/58] valid=True sentences=1 seconds=1.087851201184094
+[02/58] valid=True sentences=1 seconds=0.5928233549930155
+[03/58] valid=True sentences=2 seconds=0.625001803971827
+[04/58] valid=True sentences=1 seconds=0.7397373458370566
+[05/58] valid=True sentences=3 seconds=0.8395271829795092
+[06/58] valid=True sentences=1 seconds=0.5082248589023948
+[07/58] valid=True sentences=1 seconds=0.5428244119975716
+[08/58] valid=True sentences=3 seconds=0.7867813089396805
+[09/58] valid=True sentences=1 seconds=0.4784607030451298
+[10/58] valid=True sentences=1 seconds=0.5096016610041261
+[11/58] valid=True sentences=1 seconds=0.5145313329994678
+[12/58] valid=True sentences=1 seconds=0.4652181649580598
+[13/58] valid=True sentences=1 seconds=0.6608588290400803
+[14/58] valid=True sentences=1 seconds=0.8391409090254456
+[15/58] valid=True sentences=1 seconds=0.5895964740775526
+[16/58] valid=True sentences=1 seconds=0.44989290996454656
+[17/58] valid=True sentences=2 seconds=0.5912533779628575
+[18/58] valid=True sentences=1 seconds=0.5273369050119072
+[19/58] valid=True sentences=4 seconds=0.8632721120957285
+[20/58] valid=True sentences=1 seconds=0.5267209140583873
+[21/58] valid=True sentences=1 seconds=0.5089676410425454
+[22/58] valid=True sentences=2 seconds=0.9238118908833712
+[23/58] valid=True sentences=1 seconds=0.8104490858968347
+[24/58] valid=True sentences=1 seconds=0.7036603090818971
+[25/58] valid=True sentences=1 seconds=0.5722362028900534
+[26/58] valid=True sentences=1 seconds=0.5648663069587201
+[27/58] valid=True sentences=4 seconds=1.0586794100236148
+[28/58] valid=True sentences=3 seconds=0.8563785890582949
+[29/58] valid=True sentences=1 seconds=0.5708139329217374
+[30/58] valid=True sentences=1 seconds=0.5757391510996968
+[31/58] valid=True sentences=4 seconds=0.9858395629562438
+[32/58] valid=True sentences=3 seconds=0.8600270608440042
+[33/58] valid=True sentences=2 seconds=0.7110842370893806
+[34/58] valid=True sentences=4 seconds=0.8990277808625251
+[35/58] valid=True sentences=2 seconds=0.7085270609240979
+[36/58] valid=True sentences=4 seconds=0.9994363519363105
+[37/58] valid=True sentences=1 seconds=0.5786876007914543
+[38/58] valid=True sentences=2 seconds=0.6716962940990925
+[39/58] valid=True sentences=1 seconds=0.542902854969725
+[40/58] valid=True sentences=2 seconds=0.6371704519260675
+[41/58] valid=True sentences=3 seconds=0.7876242080237716
+[42/58] valid=True sentences=2 seconds=0.6506771240383387
+[43/58] valid=True sentences=1 seconds=0.574594589881599
+[44/58] valid=True sentences=2 seconds=0.6354736459907144
+[45/58] valid=True sentences=1 seconds=0.5806694109924138
+[46/58] valid=True sentences=1 seconds=0.5211800839751959
+[47/58] valid=True sentences=5 seconds=1.1171090239658952
+[48/58] valid=True sentences=5 seconds=1.1352880101185292
+[49/58] valid=True sentences=1 seconds=0.5485536870546639
+[50/58] valid=True sentences=2 seconds=0.6718242489732802
+[51/58] valid=True sentences=3 seconds=0.7180631149094552
+[52/58] valid=True sentences=3 seconds=0.7323411270044744
+[53/58] valid=True sentences=2 seconds=0.5990220829844475
+[54/58] valid=True sentences=2 seconds=0.6582807321101427
+[55/58] valid=True sentences=1 seconds=0.47272389684803784
+[56/58] valid=True sentences=1 seconds=0.4969381440896541
+[57/58] valid=True sentences=1 seconds=0.5023930678144097
+[58/58] valid=True sentences=2 seconds=0.6483254691120237
+
+=== REPAIR SUMMARY ===
+{
+  "original_calls": 12,
+  "repair_calls": 58,
+  "successful_repairs": 58,
+  "input_chunks": 83,
+  "e0_selected_chunks": 16,
+  "e1_before_repair": 25,
+  "e1_after_repair": 83,
+  "final_coverage_pct": 100.0,
+  "missing_chunks": 0,
+  "fully_covered_calls": 12,
+  "final_selected_sentences": 269,
+  "extra_input_tokens": 153057,
+  "extra_output_tokens": 882,
+  "extra_generation_seconds": 39.52973920619115,
+  "peak_allocated_gib": 8.753994941711426,
+  "peak_reserved_gib": 9.09375,
+  "errors": {}
+}
+REPAIR_SMOKE=PASS
+OUTPUT: artifacts/ablation_audits/extractor_e1_smoke_20261202_01/gpu_repair_v1

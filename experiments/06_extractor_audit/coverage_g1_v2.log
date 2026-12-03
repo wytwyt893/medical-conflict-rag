@@ -1,0 +1,70 @@
+=== 1. BASELINE CHECK ===
+QUESTIONS: 721
+BASELINE_4B_CORRECT: 546
+
+=== 2. CALL-TRACE ALIGNMENT ===
+FINISHED: gpu0
+FINISHED: gpu1
+
+=== 3. OVERALL EXTRACTOR COVERAGE ===
+{
+  "calls": 1649,
+  "questions": 717,
+  "input_chunks": 6632,
+  "selected_chunks": 3288,
+  "zero_chunks": 3344,
+  "chunk_coverage": "49.58%",
+  "zero_chunk_rate": "50.42%",
+  "fully_covered_calls": 298,
+  "empty_input_calls": 0,
+  "empty_output_calls": 2,
+  "zero_selection_calls": 2,
+  "input_sentences": 91401,
+  "selected_sentences": 7583,
+  "sentence_selection_rate": "8.30%",
+  "invalid_sentence_ids": 1,
+  "duplicate_sentence_ids": 0,
+  "verified_trace_calls": 1648,
+  "verified_trace_input_chunks": 6630,
+  "committed_chunks": 3287,
+  "committed_coverage": "49.58%",
+  "judge_visible_current_chunks": 3579,
+  "judge_visible_current_coverage": "53.98%",
+  "setr_selected_chunks": 6630,
+  "setr_missing_from_input": 0,
+  "working_set_missing_from_input": 0
+}
+
+=== 4. COVERAGE BY TURN ===
+TURN=1 calls=717 input=2880 selected=1461 zero=1419 coverage=50.73%
+TURN=2 calls=357 input=1504 selected=711 zero=793 coverage=47.27%
+TURN=3 calls=298 input=1195 selected=578 zero=617 coverage=48.37%
+TURN=4 calls=277 input=1053 selected=538 zero=515 coverage=51.09%
+TURN=None calls=0 input=0 selected=0 zero=0 coverage=NA
+
+=== 5. QUESTION-LEVEL COVERAGE ===
+QUESTIONS: 717
+QUESTIONS_WITH_NEVER_SELECTED_CHUNKS: 623
+QUESTIONS_WITH_FULL_COVERAGE: 94
+
+=== 6. COVERAGE VS ANSWER CORRECTNESS ===
+4B_correct: questions=546 input=4648 zero=2348 coverage=49.48%
+both_correct: questions=521 input=4377 zero=2208 coverage=49.55%
+4B_wrong: questions=171 input=1984 zero=996 coverage=49.80%
+27B_recovered: questions=82 input=1033 zero=531 coverage=48.60%
+both_wrong: questions=77 input=807 zero=407 coverage=49.57%
+27B_regressed: questions=25 input=271 zero=140 coverage=48.34%
+
+=== 7. AUDIT COMPLETENESS ===
+ROLE_COUNTS: {'setr': 1656, 'extractor': 1649, 'judge': 1648, 'reasoner': 705}
+ACCOUNTED_EXTRACTOR_CALLS: 1649
+USABLE_CALLS: 1649
+TRACE_MATCH: {'unique': 1649}
+ISSUES: {'trace_null_or_invalid_fields': 1}
+TOTAL_TRACE_STATES: 1656
+TRACE_WITHOUT_EXTRACTOR: 7
+
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/ablation_audits/extractor_g1_coverage_v1
+COVERAGE_COMPUTED=YES
+GPU_CALLS=0
+RETRIEVAL_CALLS=0

@@ -1,0 +1,21 @@
+{
+  "schema": "judge79_stop_replay_v1",
+  "frozen_sha256": "70d82e039506791b246b9e9c9a73ef1c1fdc021642969329945cfb06f5fc87ca",
+  "retrieval_policy": "fixed_global_BGE_rank_pages_not_gap_adaptive",
+  "arms": {
+    "V1": "/data/wyt/S2G-finetune/checkpoint/qwen_full_gpu1_20261116/adapter",
+    "Stage1": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage1_drugcon_20261130_01/adapter",
+    "V2-A": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage2_A_20261130_01/adapter",
+    "V2-B": "/data/wyt/S2G-finetune/checkpoint/qwen_round2_stage2_B_20261130_01/adapter"
+  },
+  "base": "/data/wyt/medical_conflict_rag/artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01",
+  "judge_max_input": 32768,
+  "judge_max_new": 512,
+  "reasoner_config": {
+    "input_limit": 16384,
+    "context_limit": 20480,
+    "max_new_tokens": 1024
+  },
+  "no_gold_or_oracle": true,
+  "judge_gap_not_used_for_retrieval": true
+}

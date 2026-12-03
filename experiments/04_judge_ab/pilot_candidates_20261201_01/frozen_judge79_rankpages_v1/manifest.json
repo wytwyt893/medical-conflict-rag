@@ -1,0 +1,34 @@
+{
+  "schema_version": "frozen_judge79_rankpages_v1",
+  "total_question_count": 80,
+  "frozen_question_count": 79,
+  "frozen_turn_count": 316,
+  "source_counts": {
+    "original_v2": 62,
+    "rescue_v3": 17
+  },
+  "benchmark_counts": {
+    "HealthContradict": 20,
+    "TempoMed": 19,
+    "HotpotQA": 20,
+    "2WikiMultiHopQA": 20
+  },
+  "excluded_question_ids": [
+    "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722"
+  ],
+  "retrieval_policy": "fixed_bge_top80_rank_pages_20_per_turn",
+  "not_original_gap_adaptive": true,
+  "no_judge_or_reasoner_upstream": true,
+  "source_checksums": {
+    "original_v2": {
+      "question_results_sha256": "50a46417c1862c292e13ccfa0f752e29ad97eea04bbf837033ae45771c1d55dc",
+      "traces_sha256": "629fa5936f6803d2d555fdd54102fd6dd921f4b8c1c0cb893eb6bf48468cee3a"
+    },
+    "rescue_v3": {
+      "question_results_sha256": "d3cd91fcbe289ce2a6e4c4482dff50ae0614bed65cf592231cb3e1886749419f",
+      "traces_sha256": "0b605725137eb46fb54a4d1bd43c189befbd79c4b79bd545201038f55224493e"
+    }
+  },
+  "question_file_sha256": "dfe2b6c8ddcc48ee46420f53681aab6becdecb0139ea1f18c72effa6e8e76848",
+  "judge_inputs_sha256": "70d82e039506791b246b9e9c9a73ef1c1fdc021642969329945cfb06f5fc87ca"
+}

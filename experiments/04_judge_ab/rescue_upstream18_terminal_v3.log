@@ -1,0 +1,49 @@
+[RESCUE] Failed questions: {'HealthContradict': 4, 'TempoMed': 1, 'HotpotQA': 5, '2WikiMultiHopQA': 8}
+[INPUT] HealthContradict schema=dense_index_v1 rows=12905
+[INPUT] TempoMed schema=dense_index_v1 rows=35906
+[INPUT] HotpotQA schema=sharded_dense_index_v1 rows=5233329
+[INPUT] 2WikiMultiHopQA schema=sharded_dense_index_v1 rows=5233329
+Preflight: PASS (CPU metadata checks)
+[RESCUE] Selected 18/80; 62 original successes untouched
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 122.09it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 54.99it/s]
+[INDEX] HealthContradict /data/wyt/medical_conflict_rag/artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16
+[QUESTION] HealthContradict 1/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:309
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[QUESTION] HealthContradict 2/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:249
+[QUESTION] HealthContradict 3/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:863
+[QUESTION] HealthContradict 4/20 healthcontradict:97925bfb8680721be9d36e43397f988a6d499634:instance:728
+[INDEX] TempoMed /data/wyt/medical_conflict_rag/artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01
+[QUESTION] TempoMed 1/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722
+[INDEX] HotpotQA /data/wyt/medical_conflict_rag/artifacts/indexes/hotpotqa/fullwiki_bge_m3_bf16_20261130_01
+[QUESTION] HotpotQA 1/20 5a77452155429972597f14e1
+[FULLWIKI] Corpus SHA256 verified
+[FULLWIKI] Batched search: 40 queries, 639 shards
+[FULLWIKI] 50/639 shards
+[FULLWIKI] 100/639 shards
+[FULLWIKI] 150/639 shards
+[FULLWIKI] 200/639 shards
+[FULLWIKI] 250/639 shards
+[FULLWIKI] 300/639 shards
+[FULLWIKI] 350/639 shards
+[FULLWIKI] 400/639 shards
+[FULLWIKI] 450/639 shards
+[FULLWIKI] 500/639 shards
+[FULLWIKI] 550/639 shards
+[FULLWIKI] 600/639 shards
+[FULLWIKI] 639/639 shards
+[FULLWIKI] All 40 Top-80 trajectories ready
+[QUESTION] HotpotQA 2/20 5a85f5115542991dd0999ed9
+[QUESTION] HotpotQA 3/20 5a8db2105542994ba4e3dd04
+[QUESTION] HotpotQA 4/20 5ac538025542996feb3fea41
+[QUESTION] HotpotQA 5/20 5ab1e36d554299449642c7f9
+[QUESTION] 2WikiMultiHopQA 1/20 eadb2aa4088e11ebbd70ac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 2/20 501028360bda11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 3/20 b62550940bdd11eba7f7acde48001122
+[QUESTION] 2WikiMultiHopQA 4/20 6d6022ac088211ebbd6dac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 5/20 3e694d6408a211ebbd7aac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 6/20 8172dc9008bd11ebbd8aac1f6bf848b6
+[QUESTION] 2WikiMultiHopQA 7/20 5937d2260bb011ebab90acde48001122
+[QUESTION] 2WikiMultiHopQA 8/20 d922570808dc11ebbd9dac1f6bf848b6
+[DONE] 17 /80 complete incomplete= 1
+[RESCUE RESULT] 17 /18 four-turn complete

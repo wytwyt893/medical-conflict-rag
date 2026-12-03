@@ -1,0 +1,29 @@
+===== GPU IDENTITY CHECK =====
+GPU: 0
+PyTorch: '628327af-6e58-d49d-6c43-aef764bd3e3d'
+NVIDIA: 'GPU-628327af-6e58-d49d-6c43-aef764bd3e3d'
+UUID_IDENTITY=PASS
+GPU: 1
+PyTorch: '677cef2a-aeb8-267d-4a59-19e72f682efc'
+NVIDIA: 'GPU-677cef2a-aeb8-267d-4a59-19e72f682efc'
+UUID_IDENTITY=PASS
+===== PATCH RUNNER =====
+UUID_PATCH=PASS
+===== CPU REGRESSION =====
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK
+===== RESUME SMOKE -> FULL -> SCORE =====
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 462, in <module>
+    elif args.command=='queue':parent(args.resume_reviewed)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 396, in parent
+    wait_children(children);children=[]
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 420, in wait_children
+    if p.poll() not in (None,0):raise RuntimeError(f'worker {p.pid} exited {p.returncode}; see worker log')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: worker 2702564 exited 1; see worker log

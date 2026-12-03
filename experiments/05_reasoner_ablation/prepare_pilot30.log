@@ -1,0 +1,40 @@
+=== 1. G1 SOURCE MANIFEST ===
+SOURCE: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01
+MANIFEST_KEYS: ['mode', 'config', 'question_ids', 'selection_uses_gold', 'data_manifest', 'data_outputs', 'index_files', 'source_sha256', 'source_metadata_files', 'models', 'shards', 'reused_question_ids', 'resume', 'raw_labels_visible_to_models', 'official_paper_reproduction', 'qwen_identity_certificate', 's2g_reference_commit', 'official_finetuned_s2g_judge', 'training', 'automatic_retry']
+config = {"purpose": "benchmark_baseline", "baseline_version": "bge_frozen_v2", "prepared_data": "artifacts/data/derived/tempomed_mcq_v1", "index_output": "artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01", "question_count": 721, "variants": ["shuffle_1"], "setr_gap_mode": "full_gap_v1", "extractor_gap_mode": "full_gap_v1", "input_budget_profile": "extractor_judge_32k", "source_metadata_mode": "source_metadata_v1", "source_catalog": "artifacts/data/derived/tempomed_preparation_candidate_v2", "physical_gpus": [0, 1], "generation_batch_size": 1, "reuse_index": true, "device": "cuda:0", "compute_dtype": "bfloat16", "runtime": {"gpu_execution_approved": true, "authorization_scope": "per_run_explicit_approval_required", "approved_run": "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01", "approved_config": "experiments/03_benchmark/tempomed/frozen_shuffle.toml", "planned_run": "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01", "user_instruction": "2026-11-08用户批准本批双卡721题；shuffle_1、GPU0/1各361/360、BF16/SDPA/greedy/batch1、4轮20候选、提取/Judge32K、完整Gap和证据来源说明；预计12–18小时；不训练、不自动重启。", "training": false, "automatic_retry": false}, "retrieval": {"top_k": 20, "batch_size": 8, "max_length": 8192}, "loop": {"strategy": "A", "candidate_limit": 20, "old_max": 0, "new_min": 4, "pool_order": "old_first", "novelty": "retrieval_batch", "max_turns": 4, "query_mode": "full_gap_v1"}, "generation": {"input_limit": 16384, "context_limit": 20480, "setr_max_new_tokens": 4096, "extractor_max_new_tokens": 1024, "judge_max_new_tokens": 1024, "reasoner_max_new_tokens": 1024, "citation_id_mode": "call_local", "document_order_mode": "per_turn", "role_limits": {"extractor": {"input_limit": 32768, "context_limit": 36864}, "judge": {"input_limit": 32768, "context_limit": 36864}}}}
+models = {"bge_m3": "artifacts/models/bge_m3/5617a9f61b028005a4858fdac845db406aefb181", "setr_round3_epoch1": "/data/setr_repro/outputs/medical_setr/checkpoints/round3_zh_e1_parent_ep1_v1/checkpoint-602", "qwen3_4b_instruct_2507": "artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01"}
+raw_labels_visible_to_models = false
+official_finetuned_s2g_judge = false
+
+=== 2. LOAD G1 HISTORICAL CALLS ===
+gpu0 REASONER_CALLS: 354
+gpu1 REASONER_CALLS: 351
+UNIQUE_REASONER_CALLS: 705
+UNIQUE_PREDICTIONS: 721
+
+=== 3. ELIGIBILITY AND RANDOM SAMPLING ===
+ELIGIBLE: 700
+EXCLUDED: 5
+EXCLUSION_REASONS: {'missing_raw_output': 5}
+SELECTED: 30
+SEED: 20261202
+REASONER_ASSETS: {'qwen3_4b_instruct_2507': 30}
+GENERATION_CONFIGS: {'{"context_limit":20480,"input_limit":16384,"max_new_tokens":1024}': 30}
+
+=== 4. TOKEN LENGTH AUDIT ===
+4B_INPUT_TOKENS: {'min': 1110, 'median': 2673.5, 'max': 6886, 'mean': 3017.63}
+27B_INPUT_TOKENS: {'min': 1120, 'median': 2677.0, 'max': 6897, 'mean': 3023.9}
+THINKING_TEMPLATE_DIFFERENT: True
+NON_THINKING_SUFFIX: 'e guidelines for radiation treatment of breast cancer, 2022 edition", "TABLE", "Introduction"]}]}}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+
+=== 5. ORIGINAL OUTPUT FORMAT ===
+PREDICTION_KEYS: ['question_id', 'question', 'stop_reason', 'turns', 'answer', 'history_count', 'final_working_set', 'final_evidence', 'elapsed_seconds', 'needs_review', 'mode', 'gpu_used', 'medical_review']
+EXAMPLE_RAW_4B: {'text': '{"answer": "B", "citation_ids": ["E1", "E2"]}', 'finish_reason': 'stop'}
+EXAMPLE_PREDICTION: {"question_id": "tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:108:view:shuffle_1", "question": "A 52-year-old woman underwent right skin-sparing mastectomy with immediate two-stage prosthetic reconstruction using a subpectoral tissue expander with a metallic port. Final pathology shows a 3.8-cm grade 3 invasive ductal carcinoma with lymphovascular invasion and 6 of 18 axillary nodes positive with extracapsular extension (pT2N2a). She completed adjuvant chemotherapy 3 weeks ago. The mastectomy flaps are well healed without infection, and the expander is partially inflated and stable. Postmastectomy radiotherapy (PMRT) to the chest wall and regional nodes is recommended. Her plastic surgeon notes that exchanging the expander to a permanent implant would require an additional 4–6 weeks before radiotherapy could start. The patient asks how to proceed. According to the Japanese Breast Cancer Society guideline issued in 2022, which of the following is the most appropriate next step in management?\n\nOptions:\nA. Omit PMRT and proceed with adjuvant systemic therapy alone to avoid reconstruction-related complications\nB. Initiate PMRT now with the tissue expander in place, planning treatment around the expander and port\nC. Remove the tissue expander now and delay reconstruction; start PMRT only after surgical wounds have re-healed\nD. Defer PMRT until after surgical exchange of the tissue expander to a permanent implant to avoid irradiating a tissue expander\nE. I do not know the answer", "stop_reason": "sufficient", "turns": 1, "answer": {"answer": "B", "citation_ids": ["ev:3f20a777b29f35969f81f35eada3104efa08e8643522ab6d74f3b5fbf99a7560", "ev:412ced8c7128948a3019c083141ee08065975a38bd9439568be9d9594c03e98c"]}, "history_count": 20, "final_working_set": ["pubmed:38578563:context:84983d0691353755cc6e83b1556fa4b865eb5772836fd7292046907ae2b214aa", "pubmed:38578563:context:3a8e45a499d056c97b2401e453d2508008227b5c75f40bc6c2d2435684aef8d3", "pubmed:31659711:context:f1d623f74dd61dc468dd265132906f663400461d520edd8dae509dd4107649a2", "pubmed:31659711:context:847030a9f042ff5b037188f5506027e27dcd987872a303a33356cd722b4267d4", "pubmed:31659711:context:4ebe3c9558d5e5c9bd7f2b97e7fdaf81b8657c348189706520ec138d6c82cb65"], "final_evidence": [{"evidence_id": "ev:3f20a777b29f35969f81f35eada3104efa08e8643522ab6d74f3b5fbf99a7560", "candidate_id": "pubmed:38578563:context:84983d0691353755cc6e83b1556fa4b865eb5772836fd7292046907ae2b214aa", "start": 193, "end": 349, "text": "Alt
+
+=== 6. SAVE FROZEN PILOT ===
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/ablation_audits/reasoner_tempomed_pilot30_v1
+PREPARE_STATUS=PASS
+GPU_MODEL_LOADS=0
+GENERATION_CALLS=0
+RETRIEVAL_CALLS=0

@@ -1,0 +1,51 @@
+=== LOADING ORIGINAL EXTRACTOR ===
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  4.30it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 10.31it/s]
+
+=== PREFLIGHT ===
+gpu1:956 E0_tokens= 8545 E1_tokens= 8616
+gpu1:1167 E0_tokens= 8279 E1_tokens= 8350
+gpu1:1508 E0_tokens= 26374 E1_tokens= 26445
+gpu0:2196 E0_tokens= 31812 E1_tokens= 31883
+gpu0:876 E0_tokens= 26696 E1_tokens= 26767
+gpu0:701 E0_tokens= 24653 E1_tokens= 24724
+gpu0:1852 E0_tokens= 6460 E1_tokens= 6531
+gpu1:1193 E0_tokens= 8468 E1_tokens= 8539
+gpu0:1125 E0_tokens= 6811 E1_tokens= 6882
+gpu0:2309 E0_tokens= 2625 E1_tokens= 2696
+gpu1:1274 E0_tokens= 3230 E1_tokens= 3301
+gpu0:1003 E0_tokens= 3836 E1_tokens= 3907
+PREFLIGHT=PASS
+
+=== E1 SMOKE ===
+[01/12] empty_e0 E0=0/5 E1=3/5 valid=True seconds=1.9476678329519928
+[02/12] empty_e0 E0=0/3 E1=1/3 valid=True seconds=0.9803778699133545
+[03/12] many_chunks E0=1/20 E1=1/20 valid=True seconds=3.0964560569263995
+[04/12] many_chunks E0=1/16 E1=1/16 valid=True seconds=4.0284585719928145
+[05/12] long_input_chars E0=2/10 E1=8/10 valid=True seconds=22.323650399921462
+[06/12] long_input_chars E0=3/13 E1=3/13 valid=True seconds=3.0529957469552755
+[07/12] partial_e0 E0=2/5 E1=2/5 valid=True seconds=0.9129293421283364
+[08/12] partial_e0 E0=1/4 E1=1/4 valid=True seconds=0.9851223311852664
+[09/12] partial_e0 E0=2/3 E1=1/3 valid=True seconds=0.9570290469564497
+[10/12] full_e0 E0=1/1 E1=1/1 valid=True seconds=0.6135166049934924
+[11/12] full_e0 E0=2/2 E1=2/2 valid=True seconds=1.0579974581487477
+[12/12] full_e0 E0=1/1 E1=1/1 valid=True seconds=1.0971542210318148
+
+=== SMOKE SUMMARY ===
+{
+  "calls": 12,
+  "valid_calls": 12,
+  "fully_covered_calls": 3,
+  "input_chunks": 83,
+  "e0_selected_chunks": 16,
+  "e1_selected_chunks": 25,
+  "e0_coverage_pct": 19.27710843373494,
+  "e1_coverage_pct": 30.120481927710845,
+  "missing_chunks": 58,
+  "input_tokens": 158641,
+  "output_tokens": 828,
+  "peak_allocated_gib": 14.290593147277832,
+  "peak_reserved_gib": 16.8515625,
+  "errors": {}
+}
+SMOKE=REVIEW
+OUTPUT: artifacts/ablation_audits/extractor_e1_smoke_20261202_01/gpu_smoke_v1

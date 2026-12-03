@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "started_at": "2026-12-01T18:28:44.008240+00:00",
+  "input_sha256": "dfe2b6c8ddcc48ee46420f53681aab6becdecb0139ea1f18c72effa6e8e76848",
+  "query_policy": "original_question_bge_stable_global_rank_pages_20x4_v1",
+  "loop_config": {
+    "strategy": "A",
+    "candidate_limit": 20,
+    "old_max": 0,
+    "new_min": 4,
+    "pool_order": "old_first",
+    "novelty": "retrieval_batch",
+    "max_turns": 4,
+    "query_mode": "full_gap_v1"
+  },
+  "config_sha256": "bf6aaae8a3dfc3b487edbb814057054f4d0a91c6deac9156f024c12959f5ca53",
+  "preflight": {
+    "models": {
+      "bge_m3": "/data/wyt/medical_conflict_rag/artifacts/models/bge_m3/5617a9f61b028005a4858fdac845db406aefb181",
+      "setr_round3_epoch1": "/data/setr_repro/outputs/medical_setr/checkpoints/round3_zh_e1_parent_ep1_v1/checkpoint-602",
+      "qwen3_4b_instruct_2507": "/data/wyt/medical_conflict_rag/artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01"
+    }
+  },
+  "model_calls": {
+    "setr": 3,
+    "extractor": 1,
+    "judge": 0,
+    "reasoner": 0
+  },
+  "no_gold_visible": true,
+  "no_oracle_visible": true,
+  "not_original_gap_driven_online_RAG": true,
+  "gpu_physical_index": 1,
+  "source_code_sha256": {
+    "src/medical_conflict_rag/__init__.py": "e42ef7e994507a5501d29378f40ab1ec9fa58e3c97a9442e043e83fd6ad6baba",
+    "src/medical_conflict_rag/adapters.py": "821dee0a771039f64b146fc5839e5bbe9f39d3953f98abc88bd6bbd16adfb20e",
+    "src/medical_conflict_rag/contracts.py": "d806c07fc279a63844c52ead25adac7a04feaea3ebed1e85a1752fe65fc931bc",
+    "src/medical_conflict_rag/data.py": "1ff5062c3a08f5f990dafdb944b16d5034fa590296668c48272f330c5fa9a699",
+    "src/medical_conflict_rag/extractor_docwise.py": "3ca6c662a587661e563e04e3e4ee0e3d0b8a7c292151ccdeed9cc74829413480",
+    "src/medical_conflict_rag/generation.py": "fbcaca0b5b053287ba66753dbce367ae1b24df33a4e7b81dd2716d056db5c465",
+    "src/medical_conflict_rag/model_ports.py": "96c52feff2d4cfadeef4135bc665a2592f758fda96523f39c22da71f0a5570a5",
+    "src/medical_conflict_rag/paths.py": "4319bd93ee8596a71f908009c2c68d364f6433a8e14d4ac48679a2102b9f9ce6",
+    "src/medical_conflict_rag/pipeline.py": "0883fe2577ff25c6090a485a3ce23b06415d4b23a1d465ce01b248859f87483b",
+    "src/medical_conflict_rag/pipeline_oracle_bridge.py": "4b7c02009a078b0b6e0fe9ba8f298b461c06ba185c18931eb2bcf4a79b5aae20",
+    "src/medical_conflict_rag/remote_embedding.py": "d17b641dbddaf170649f612ecdfb49e071178f50089c7b51b4d3210a6c1ff42d",
+    "src/medical_conflict_rag/retrieval.py": "01bd4ad963d47164e686a8ff5d6be63c07358e582cdb377b19f0905e1525c791",
+    "src/medical_conflict_rag/s2g_judge.py": "92fdbab5a2ce03120661a469669ca21b44b7dd6aaee4c340a43adedffe363c36",
+    "src/medical_conflict_rag/simulation.py": "5c3e16f48241c6c35a49fd7ce46956930bc046807f08b663650236c1f1b50165"
+  },
+  "collected_four_turns": 0,
+  "incomplete_questions": 1,
+  "files": {
+    "traces.jsonl": {
+      "sha256": "2b660ae3e9328bd7591a969bb57e34fd1d27de7d5a06de6f728fee351262b813",
+      "bytes": 488821
+    },
+    "question_results.jsonl": {
+      "sha256": "49c41e457add849928bd4cdc1722a1eb01a56ef1c0ea4c8f3ff84775cab92365",
+      "bytes": 217
+    },
+    "model_calls.jsonl": {
+      "sha256": "b30e0a4a89391faa2b772ac1327b9dd03292d43f239a5d65436ca7449a139b90",
+      "bytes": 151005
+    }
+  },
+  "finished_at": "2026-12-01T18:31:17.339009+00:00"
+}

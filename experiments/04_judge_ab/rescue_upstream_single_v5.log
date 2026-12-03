@@ -1,0 +1,19 @@
+[RESCUE] Failed questions: {'TempoMed': 1}
+[INPUT] HealthContradict schema=dense_index_v1 rows=12905
+[INPUT] TempoMed schema=dense_index_v1 rows=35906
+[INPUT] HotpotQA schema=sharded_dense_index_v1 rows=5233329
+[INPUT] 2WikiMultiHopQA schema=sharded_dense_index_v1 rows=5233329
+Preflight: PASS (CPU metadata checks)
+[RESCUE] Selected 1/80; 62 original successes untouched
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 77.54it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 55.45it/s]
+[INDEX] HealthContradict /data/wyt/medical_conflict_rag/artifacts/indexes/healthcontradict/retrieved_v1_bge_m3_bf16
+[INDEX] TempoMed /data/wyt/medical_conflict_rag/artifacts/indexes/tempomed_mcq_v1/bge_m3_bf16_20261106_01
+[QUESTION] TempoMed 1/20 tempomed:74b6f2246dd44df0612e3e1b24d56f6837d6428c:idx:722
+You're using a XLMRobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[V4 RETRY ERROR] missing_final_selection,not_naturally_stopped
+[V4 RETRY FINISH] length
+[V4 RETRY TAIL] ' Head/neck cancer\n[6] Soft tissue sarcoma pathology\n[7] Myeloma\n[8] PET/CT clinical info\n[9] PRISMA\n[10] EASE Author Guidelines\n[11] PRISMA\n[12] Teledermatology\n[13] EASE Author Guidelines\n[14] PRISMA\n[15] ECP\n[16] PRISMA\n[17] PRISMA\n[18] WBC scintigraphy\n[19] Teledermatology\n[20] Teledermatology\n\nThere is no passage about Dermatology or Dermatopathology.\nThere is no passage about "Clinicopathologic Communication".\nThere is no passage about "Submission Format" for a specific journal.\n\nTherefore, the most relevant passages are the general author guidelines ([10], [13]) and the specific pathology/reporting guidelines that define the content of the communication ([6], [2], [8]). Among these, [10] and [13] are the most directly related to "formatting a submission" (Title, Abstract, Authors). ['
+[INDEX] HotpotQA /data/wyt/medical_conflict_rag/artifacts/indexes/hotpotqa/fullwiki_bge_m3_bf16_20261130_01
+[DONE] 0 /80 complete incomplete= 1
+[RESCUE RESULT] 0 /1 four-turn complete

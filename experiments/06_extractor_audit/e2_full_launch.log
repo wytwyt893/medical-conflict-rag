@@ -1,0 +1,103 @@
+nohup: ignoring input
+CPU E2 [100/705] chunks=1021 missing=1
+CPU E2 [200/705] chunks=1877 missing=1
+CPU E2 [300/705] chunks=2791 missing=2
+CPU E2 [400/705] chunks=3769 missing=5
+CPU E2 [500/705] chunks=4726 missing=8
+CPU E2 [600/705] chunks=5666 missing=13
+CPU E2 [700/705] chunks=6464 missing=13
+CPU E2 [705/705] chunks=6488 missing=13
+{
+  "strategy": "A",
+  "e0_exact_messages": 705,
+  "e0_evidence_preserved_all": true,
+  "gold_read": false,
+  "chunks": 6488,
+  "e0_covered": 3202,
+  "e2_covered": 6475,
+  "e0_sentences": 6688,
+  "e2_sentences": 14633,
+  "added_sentences": 7945,
+  "questions": 705,
+  "over_budget": 9,
+  "coverage_failed_questions": 10,
+  "e0_final_evidence_total": 4328,
+  "e2_final_evidence_total": 9634,
+  "unchanged_messages": 84,
+  "coverage_pct": 99.7996300863132,
+  "max_input_tokens": 32725,
+  "worker_plans": {
+    "0": {
+      "questions": 353,
+      "sha256": "7a0ce3fd6fb72de09256c7cf61a97f5fb332a82588fed6848c5d031c248863cd"
+    },
+    "1": {
+      "questions": 352,
+      "sha256": "b987f46adf986ba5cd12af80d2e614d1269e4839c3087c9060d6651b729b3a55"
+    }
+  }
+}
+PREPARE_E2=PASS
+{
+  "paired_n": 705,
+  "full_hybrid_n": 721,
+  "carry_original_failures": 16,
+  "e0_correct": 546,
+  "e1_correct": 534,
+  "e2_correct": 533,
+  "paired_acc_pct": {
+    "E0": 77.44680851063829,
+    "E1": 75.74468085106383,
+    "E2": 75.60283687943263
+  },
+  "full_acc_pct": {
+    "E0": 75.72815533980582,
+    "E1": 74.06380027739252,
+    "E2": 73.9251040221914
+  },
+  "delta_vs_e0_pp": -1.8030513176144245,
+  "delta_vs_e1_pp": -0.13869625520110956,
+  "e0_to_e2": {
+    "both_correct": 517,
+    "wrong_to_correct": 16,
+    "correct_to_wrong": 29,
+    "both_wrong": 143
+  },
+  "e1_to_e2": {
+    "both_correct": 517,
+    "wrong_to_correct": 16,
+    "correct_to_wrong": 17,
+    "both_wrong": 155
+  },
+  "e0_covered_chunks": 3202,
+  "e2_covered_chunks": 6475,
+  "eligible_chunks": 6488,
+  "e2_coverage_pct": 99.7996300863132,
+  "e0_final_evidence_total": 4328,
+  "e1_final_evidence_total": 9403,
+  "e2_final_evidence_total": 9634,
+  "e2_over_budget": 9,
+  "coverage_failed_questions": 10,
+  "e2_errors": {
+    "Input exceeds explicit token budget; no truncation": 9,
+    "Duplicate answer citations": 1,
+    "E2 unresolved chunk coverage": 10,
+    "Answer cites an unknown call-local identifier": 4
+  },
+  "e2_status_counts": {
+    "correct": 533,
+    "incorrect": 143,
+    "invalid": 40,
+    "unknown": 5
+  },
+  "worker_wall_seconds": [
+    397.95495305303484,
+    361.4941854958888
+  ],
+  "reasoner_calls": 686,
+  "extractor_calls": 0,
+  "retrieval_calls": 0,
+  "setr_calls": 0,
+  "judge_calls": 0
+}
+SCORE_E2=PASS

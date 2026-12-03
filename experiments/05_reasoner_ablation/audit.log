@@ -1,0 +1,777 @@
+=== 1. LOCAL MODEL INVENTORY ===
+
+MODEL: 4B
+PATH: /data/wyt/medical_conflict_rag/artifacts/models/qwen3_4b_instruct_2507/modelscope_20261030_01
+EXISTS: True
+model_type = qwen3
+architectures = ['Qwen3ForCausalLM']
+torch_dtype = bfloat16
+dtype = None
+quantization_config = None
+MAX_POSITION_EMBEDDINGS: 262144
+CONFIG_SHA256: 5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba
+WEIGHT_FILES: 3
+WEIGHT_GiB: 7.49
+
+MODEL: 27B
+PATH: /data/setr_repro/models/Qwen3.8-27B
+EXISTS: True
+model_type = qwen3_5
+architectures = ['Qwen3_5ForConditionalGeneration']
+torch_dtype = None
+dtype = None
+quantization_config = None
+MAX_POSITION_EMBEDDINGS: 262144
+CONFIG_SHA256: 191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab
+WEIGHT_FILES: 18
+WEIGHT_GiB: 51.75
+
+27B_ENV_PYTHON: /data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python
+EXISTS: True
+
+=== 2. EXISTING 27B BACKEND ===
+
+=== 3. TEMPOMED HISTORICAL RUNS ===
+MODEL_CALL_FILES: 36
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/cpu_loop_20261106_01
+ROLE_COUNTS: {'setr': 20, 'extractor': 20, 'judge': 20, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/cpu_loop_20261106_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/cpu_loop_20261106_01/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/document_wise_g5_repair_20261128_01/gpu_run_01
+ROLE_COUNTS: {'setr': 76, 'extractor': 144, 'judge': 74, 'reasoner': 28}
+REASONER_CALLS: 28
+REASONER_UNIQUE_QIDS: 28
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/document_wise_g5_repair_20261128_01/gpu_run_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/document_wise_g5_repair_20261128_01/gpu_run_01/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/document_wise_g5_repair_20261128_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/evidence_contrast_20261107_01
+ROLE_COUNTS: {'reasoner': 2}
+REASONER_CALLS: 2
+REASONER_UNIQUE_QIDS: 1
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/evidence_contrast_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0
+ROLE_COUNTS: {'setr': 831, 'extractor': 829, 'judge': 828, 'reasoner': 354}
+REASONER_CALLS: 354
+REASONER_UNIQUE_QIDS: 354
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1
+ROLE_COUNTS: {'setr': 825, 'extractor': 820, 'judge': 820, 'reasoner': 351}
+REASONER_CALLS: 351
+REASONER_UNIQUE_QIDS: 351
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_1795717738016500158
+ROLE_COUNTS: {'setr': 4, 'extractor': 7, 'judge': 4, 'reasoner': 1}
+REASONER_CALLS: 1
+REASONER_UNIQUE_QIDS: 1
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_1795717738016500158/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_1795717738016500158/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302
+ROLE_COUNTS: {'setr': 1678, 'extractor': 3369, 'judge': 1666, 'reasoner': 693}
+REASONER_CALLS: 693
+REASONER_UNIQUE_QIDS: 693
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu1_1795717738019409488
+ROLE_COUNTS: {'setr': 3, 'extractor': 7, 'judge': 3}
+REASONER_CALLS: 0
+REASONER_UNIQUE_QIDS: 0
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu1_1795717738019409488/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu1_1795717738019409488/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/smoke_gpu1_1795717246231566936
+ROLE_COUNTS: {'setr': 9, 'extractor': 12, 'judge': 9, 'reasoner': 5}
+REASONER_CALLS: 5
+REASONER_UNIQUE_QIDS: 5
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/smoke_gpu1_1795717246231566936/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/smoke_gpu1_1795717246231566936/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01/full_gap_v1
+ROLE_COUNTS: {'setr': 26, 'extractor': 26, 'judge': 26, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01/full_gap_v1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01/full_gap_v1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01/full_gap_v1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_extractor_32k_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_01/legacy_keywords
+ROLE_COUNTS: {'setr': 26, 'extractor': 26, 'judge': 26, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_01/legacy_keywords/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_01/legacy_keywords/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_01/legacy_keywords/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02/full_gap_v1
+ROLE_COUNTS: {'setr': 26, 'extractor': 26, 'judge': 26, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02/full_gap_v1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02/full_gap_v1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02/full_gap_v1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_query_20261107_02/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01/full_gap_v1
+ROLE_COUNTS: {'setr': 26, 'extractor': 26, 'judge': 25, 'reasoner': 9}
+REASONER_CALLS: 9
+REASONER_UNIQUE_QIDS: 9
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01/full_gap_v1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01/full_gap_v1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01/full_gap_v1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_32k_20261107_01/full_gap_v1
+ROLE_COUNTS: {'setr': 28, 'extractor': 28, 'judge': 28, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_32k_20261107_01/full_gap_v1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_32k_20261107_01/full_gap_v1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_32k_20261107_01/full_gap_v1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/gap_setr_32k_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/length_stress_20261107_01
+ROLE_COUNTS: {'judge': 5, 'extractor': 15, 'setr': 2, 'reasoner': 2}
+REASONER_CALLS: 2
+REASONER_UNIQUE_QIDS: 2
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/length_stress_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu0
+ROLE_COUNTS: {'setr': 80, 'extractor': 79, 'judge': 79, 'reasoner': 38}
+REASONER_CALLS: 38
+REASONER_UNIQUE_QIDS: 38
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu1
+ROLE_COUNTS: {'setr': 79, 'extractor': 77, 'judge': 76, 'reasoner': 28}
+REASONER_CALLS: 28
+REASONER_UNIQUE_QIDS: 28
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/gpu1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_01/manifest.json']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0
+ROLE_COUNTS: {'setr': 734, 'extractor': 729, 'judge': 724, 'reasoner': 312}
+REASONER_CALLS: 312
+REASONER_UNIQUE_QIDS: 312
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1
+ROLE_COUNTS: {'setr': 760, 'extractor': 757, 'judge': 749, 'reasoner': 311}
+REASONER_CALLS: 311
+REASONER_UNIQUE_QIDS: 311
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_02
+ROLE_COUNTS: {'setr': 5, 'extractor': 5, 'judge': 5, 'reasoner': 5}
+REASONER_CALLS: 5
+REASONER_UNIQUE_QIDS: 5
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_02/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_02/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_full_pipeline_smoke_20261112_02/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0
+ROLE_COUNTS: {'setr': 58, 'extractor': 58, 'judge': 58, 'reasoner': 24}
+REASONER_CALLS: 24
+REASONER_UNIQUE_QIDS: 24
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu0/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1
+ROLE_COUNTS: {'setr': 51, 'extractor': 50, 'judge': 50, 'reasoner': 19}
+REASONER_CALLS: 19
+REASONER_UNIQUE_QIDS: 19
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_01/full/gpu1/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu0
+ROLE_COUNTS: {'setr': 403, 'extractor': 400, 'judge': 400, 'reasoner': 175}
+REASONER_CALLS: 175
+REASONER_UNIQUE_QIDS: 175
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu0/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu0/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu1
+ROLE_COUNTS: {'setr': 399, 'extractor': 396, 'judge': 396, 'reasoner': 177}
+REASONER_CALLS: 177
+REASONER_UNIQUE_QIDS: 177
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261114_02/full/gpu1/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu0
+ROLE_COUNTS: {'setr': 351, 'extractor': 351, 'judge': 351, 'reasoner': 158}
+REASONER_CALLS: 158
+REASONER_UNIQUE_QIDS: 158
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu0/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu1
+ROLE_COUNTS: {'setr': 336, 'extractor': 334, 'judge': 334, 'reasoner': 150}
+REASONER_CALLS: 150
+REASONER_UNIQUE_QIDS: 150
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/gpu1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_full_20261115_01/full/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/single/gpu0
+ROLE_COUNTS: {'setr': 14, 'extractor': 14, 'judge': 14, 'reasoner': 8}
+REASONER_CALLS: 8
+REASONER_UNIQUE_QIDS: 8
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/single/gpu0/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/single/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/single/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261113_02/single/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu0
+ROLE_COUNTS: {'setr': 7, 'extractor': 7, 'judge': 7, 'reasoner': 4}
+REASONER_CALLS: 4
+REASONER_UNIQUE_QIDS: 4
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu0/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu0/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu0/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu1
+ROLE_COUNTS: {'setr': 6, 'extractor': 6, 'judge': 6, 'reasoner': 4}
+REASONER_CALLS: 4
+REASONER_UNIQUE_QIDS: 4
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu1/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu1/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/gpu1/traces.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_multiturn_smoke_20261114_03/dual/predictions.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01
+ROLE_COUNTS: {'setr': 11, 'extractor': 8, 'judge': 9, 'reasoner': 1}
+REASONER_CALLS: 1
+REASONER_UNIQUE_QIDS: 1
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_output_smoke_20261109_01/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01
+ROLE_COUNTS: {'setr': 8, 'extractor': 6, 'judge': 6, 'reasoner': 1}
+REASONER_CALLS: 1
+REASONER_UNIQUE_QIDS: 1
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_online_pipeline_smoke_20261109_01/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_repair_calls_20261116_01
+ROLE_COUNTS: {'setr': 9, 'judge': 9, 'reasoner': 4}
+REASONER_CALLS: 4
+REASONER_UNIQUE_QIDS: 4
+NEARBY_FILES: []
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_repair_qa_20261116_01
+ROLE_COUNTS: {'setr': 53, 'extractor': 52, 'judge': 52, 'reasoner': 16}
+REASONER_CALLS: 16
+REASONER_UNIQUE_QIDS: 16
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_repair_qa_20261116_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/partner_repair_qa_20261116_01/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01
+ROLE_COUNTS: {'setr': 7, 'extractor': 7, 'judge': 7, 'reasoner': 1}
+REASONER_CALLS: 1
+REASONER_UNIQUE_QIDS: 1
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_01/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02
+ROLE_COUNTS: {'setr': 31, 'extractor': 31, 'judge': 31, 'reasoner': 10}
+REASONER_CALLS: 10
+REASONER_UNIQUE_QIDS: 10
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/manifest.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/metrics.json', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/predictions.jsonl', '/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/smoke_A_20261106_02/traces.jsonl']
+
+RUN: /data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/source_context_20261107_01
+ROLE_COUNTS: {'extractor': 6, 'judge': 6, 'reasoner': 6}
+REASONER_CALLS: 6
+REASONER_UNIQUE_QIDS: 3
+NEARBY_FILES: ['/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/source_context_20261107_01/manifest.json']
+
+=== 4. REASONER REPLAY CANDIDATES ===
+{
+  "model_calls": "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302/model_calls.jsonl",
+  "role_counts": {
+    "setr": 1678,
+    "extractor": 3369,
+    "judge": 1666,
+    "reasoner": 693
+  },
+  "reasoner_calls": 693,
+  "reasoner_unique_qids": 693,
+  "nearby_files": [
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302/predictions.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/full_document_wise_g5_20261127_01/batches/full_gpu0_continuation_gpu0_1795718123141527302/traces.jsonl"
+  ],
+  "parse_error": null,
+  "first_record_schema": {
+    "question_id": "str(chars=70)",
+    "turn": 1,
+    "physical_gpu": 0,
+    "call": 1,
+    "asset_id": "str(chars=18)",
+    "role": "str(chars=4)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 4096
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=10215)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 6787,
+    "output_token_ids": {
+      "type": "list",
+      "count": 2305,
+      "first": 8468
+    },
+    "output_tokens": 2305,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 3,
+      "first": 128001
+    },
+    "peak_allocated_bytes": 27012771840,
+    "elapsed_seconds": 44.84762824093923,
+    "peak_reserved_bytes": 27535605760
+  },
+  "first_reasoner_schema": {
+    "question_id": "str(chars=70)",
+    "turn": 4,
+    "physical_gpu": 0,
+    "call": 15,
+    "asset_id": "str(chars=22)",
+    "role": "str(chars=8)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 32768,
+      "context_limit": 36864,
+      "max_new_tokens": 1024
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=60)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 6313,
+    "output_token_ids": {
+      "type": "list",
+      "count": 30,
+      "first": 4913
+    },
+    "output_tokens": 30,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 2,
+      "first": 151643
+    },
+    "peak_allocated_bytes": 27364500480,
+    "elapsed_seconds": 1.311933180084452,
+    "peak_reserved_bytes": 28926017536
+  }
+}
+{
+  "model_calls": "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/model_calls.jsonl",
+  "role_counts": {
+    "setr": 831,
+    "extractor": 829,
+    "judge": 828,
+    "reasoner": 354
+  },
+  "reasoner_calls": 354,
+  "reasoner_unique_qids": 354,
+  "nearby_files": [
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/predictions.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/traces.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl"
+  ],
+  "parse_error": null,
+  "first_record_schema": {
+    "question_id": "str(chars=70)",
+    "call": 1,
+    "asset_id": "str(chars=18)",
+    "role": "str(chars=4)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 4096
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=6284)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 7194,
+    "output_token_ids": {
+      "type": "list",
+      "count": 1392,
+      "first": 8468
+    },
+    "output_tokens": 1392,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 3,
+      "first": 128001
+    },
+    "peak_allocated_bytes": 27108338688,
+    "elapsed_seconds": 28.527918384992518
+  },
+  "first_reasoner_schema": {
+    "question_id": "str(chars=70)",
+    "call": 5,
+    "asset_id": "str(chars=22)",
+    "role": "str(chars=8)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 1024
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=108)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 4205,
+    "output_token_ids": {
+      "type": "list",
+      "count": 62,
+      "first": 4913
+    },
+    "output_tokens": 62,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 2,
+      "first": 151643
+    },
+    "peak_allocated_bytes": 27540238336,
+    "elapsed_seconds": 2.0951156719820574
+  }
+}
+{
+  "model_calls": "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/model_calls.jsonl",
+  "role_counts": {
+    "setr": 825,
+    "extractor": 820,
+    "judge": 820,
+    "reasoner": 351
+  },
+  "reasoner_calls": 351,
+  "reasoner_unique_qids": 351,
+  "nearby_files": [
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/predictions.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/traces.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl"
+  ],
+  "parse_error": null,
+  "first_record_schema": {
+    "question_id": "str(chars=70)",
+    "call": 1,
+    "asset_id": "str(chars=18)",
+    "role": "str(chars=4)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 4096
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=6621)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 6757,
+    "output_token_ids": {
+      "type": "list",
+      "count": 1414,
+      "first": 8468
+    },
+    "output_tokens": 1414,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 3,
+      "first": 128001
+    },
+    "peak_allocated_bytes": 27000460800,
+    "elapsed_seconds": 28.257171768986154
+  },
+  "first_reasoner_schema": {
+    "question_id": "str(chars=70)",
+    "call": 9,
+    "asset_id": "str(chars=22)",
+    "role": "str(chars=8)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 1024
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=57)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 4087,
+    "output_token_ids": {
+      "type": "list",
+      "count": 27,
+      "first": 4913
+    },
+    "output_tokens": 27,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 2,
+      "first": 151643
+    },
+    "peak_allocated_bytes": 28229927936,
+    "elapsed_seconds": 1.0811804719851352
+  }
+}
+{
+  "model_calls": "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0/model_calls.jsonl",
+  "role_counts": {
+    "setr": 734,
+    "extractor": 729,
+    "judge": 724,
+    "reasoner": 312
+  },
+  "reasoner_calls": 312,
+  "reasoner_unique_qids": 312,
+  "nearby_files": [
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0/predictions.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu0/traces.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/manifest.json",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/predictions.jsonl"
+  ],
+  "parse_error": null,
+  "first_record_schema": {
+    "question_id": "str(chars=70)",
+    "call": 1,
+    "asset_id": "str(chars=18)",
+    "role": "str(chars=4)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 4096
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=10702)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 6160,
+    "output_token_ids": {
+      "type": "list",
+      "count": 2642,
+      "first": 8468
+    },
+    "output_tokens": 2642,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 3,
+      "first": 128001
+    },
+    "peak_allocated_bytes": 26849815552,
+    "elapsed_seconds": 52.78890144196339
+  },
+  "first_reasoner_schema": {
+    "question_id": "str(chars=70)",
+    "call": 7,
+    "asset_id": "str(chars=22)",
+    "role": "str(chars=8)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 1024
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=45)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 2085,
+    "output_token_ids": {
+      "type": "list",
+      "count": 19,
+      "first": 4913
+    },
+    "output_tokens": 19,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 2,
+      "first": 151643
+    },
+    "peak_allocated_bytes": 26990672896,
+    "elapsed_seconds": 0.7307060440070927
+  }
+}
+{
+  "model_calls": "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1/model_calls.jsonl",
+  "role_counts": {
+    "setr": 760,
+    "extractor": 757,
+    "judge": 749,
+    "reasoner": 311
+  },
+  "reasoner_calls": 311,
+  "reasoner_unique_qids": 311,
+  "nearby_files": [
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1/predictions.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/gpu1/traces.jsonl",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/manifest.json",
+    "/data/wyt/medical_conflict_rag/artifacts/runs/03_benchmark/tempomed/original_A_20261107_02/predictions.jsonl"
+  ],
+  "parse_error": null,
+  "first_record_schema": {
+    "question_id": "str(chars=70)",
+    "call": 1,
+    "asset_id": "str(chars=18)",
+    "role": "str(chars=4)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 4096
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=5306)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 7133,
+    "output_token_ids": {
+      "type": "list",
+      "count": 1368,
+      "first": 8468
+    },
+    "output_tokens": 1368,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 3,
+      "first": 128001
+    },
+    "peak_allocated_bytes": 27102433280,
+    "elapsed_seconds": 27.69804699602537
+  },
+  "first_reasoner_schema": {
+    "question_id": "str(chars=70)",
+    "call": 3,
+    "asset_id": "str(chars=22)",
+    "role": "str(chars=8)",
+    "messages": {
+      "type": "list",
+      "count": 2,
+      "first": {
+        "role": "str",
+        "content": "str"
+      }
+    },
+    "config": {
+      "input_limit": 16384,
+      "context_limit": 20480,
+      "max_new_tokens": 1024
+    },
+    "device": "str(chars=6)",
+    "do_sample": false,
+    "decoding_scope": "str(chars=53)",
+    "raw": {
+      "text": "str(chars=75)",
+      "finish_reason": "str(chars=4)"
+    },
+    "prompt_sha256": "str(chars=64)",
+    "input_tokens": 2948,
+    "output_token_ids": {
+      "type": "list",
+      "count": 39,
+      "first": 4913
+    },
+    "output_tokens": 39,
+    "eos_token_ids": {
+      "type": "list",
+      "count": 2,
+      "first": 151643
+    },
+    "peak_allocated_bytes": 27102433280,
+    "elapsed_seconds": 1.346721186011564
+  }
+}
+
+=== 5. TEMPOMED SOURCE FILES ===
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/accept_g5_cpu.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/benchmark.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/diagnose_smoke.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/document_wise_g5.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/fetch_tempomed_documents.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/g5_gpu0_resume.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/prepare_tempomed.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/prepare_tempomed_context.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/repair_g5.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/run_gap_selection.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/run_smoke.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/source_context.py
+/data/wyt/medical_conflict_rag/experiments/03_benchmark/tempomed/throughput.py
+
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/ablation_audits/reasoner_tempomed_v1/inventory.json
+GPU_MODEL_LOADS=0
+GENERATION_CALLS=0
+RETRIEVAL_API_CALLS=0

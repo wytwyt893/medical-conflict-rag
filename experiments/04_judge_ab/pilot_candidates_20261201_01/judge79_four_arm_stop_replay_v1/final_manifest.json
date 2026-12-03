@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "records": 316,
+  "by_arm_status": {
+    "V1": {
+      "complete": 77,
+      "error": 2
+    },
+    "Stage1": {
+      "complete": 78,
+      "error": 1
+    },
+    "V2-A": {
+      "complete": 79
+    },
+    "V2-B": {
+      "complete": 79
+    }
+  },
+  "reasoner_valid": 307,
+  "results_sha256": "2edbbece24df5103d66a121356e6378d6711a0bf560c2d4dd2475da72e46d3b4",
+  "finished_at": "2026-12-01T19:19:01.473720+00:00",
+  "gold_accuracy_not_scored": true
+}

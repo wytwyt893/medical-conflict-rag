@@ -1,0 +1,96 @@
+=== G1 REASONER-ONLY ABLATION ===
+RUN_ID: g1_reasoner27b_pilot30_20261202_011451
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/runs/05_reasoner_ablation/g1_reasoner27b_pilot30_20261202_011451
+
+=== 1. FROZEN DATA VERIFICATION ===
+FROZEN_INPUTS=PASS
+QUESTIONS: 30
+
+=== 2. GPU AND MODEL CONFIG ===
+GPU: NVIDIA A100-SXM4-80GB
+FREE_GiB: 78.84
+TOTAL_GiB: 79.25
+TORCH: 2.8.0+cu128
+TRANSFORMERS: 5.8.0
+MODEL_TYPE: qwen3_5
+ARCHITECTURE: Qwen3_5ForConditionalGeneration
+WEIGHT_GiB: 51.75
+
+=== 3. LOAD 27B BF16 ===
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<07:13,  2.73it/s]Loading weights:   0%|          | 2/1184 [00:00<08:31,  2.31it/s]Loading weights:   1%|          | 9/1184 [00:01<01:49, 10.70it/s]Loading weights:   1%|          | 11/1184 [00:01<01:56, 10.10it/s]Loading weights:   1%|          | 13/1184 [00:02<03:14,  6.03it/s]Loading weights:   1%|          | 14/1184 [00:02<04:15,  4.58it/s]Loading weights:   2%|▏         | 27/1184 [00:02<01:12, 16.03it/s]Loading weights:   3%|▎         | 34/1184 [00:02<00:52, 21.84it/s]Loading weights:   4%|▎         | 42/1184 [00:02<00:40, 28.50it/s]Loading weights:   4%|▍         | 47/1184 [00:03<00:38, 29.31it/s]Loading weights:   5%|▍         | 54/1184 [00:03<00:31, 35.71it/s]Loading weights:   5%|▌         | 65/1184 [00:03<00:25, 44.07it/s]Loading weights:   7%|▋         | 77/1184 [00:03<00:18, 58.73it/s]Loading weights:   7%|▋         | 85/1184 [00:03<00:19, 55.41it/s]Loading weights:   8%|▊         | 94/1184 [00:03<00:17, 61.45it/s]Loading weights:   9%|▊         | 102/1184 [00:03<00:20, 51.58it/s]Loading weights:  10%|▉         | 118/1184 [00:04<00:14, 71.80it/s]Loading weights:  11%|█         | 127/1184 [00:04<00:15, 69.48it/s]Loading weights:  11%|█▏        | 135/1184 [00:04<00:18, 58.22it/s]Loading weights:  12%|█▏        | 147/1184 [00:04<00:14, 70.44it/s]Loading weights:  13%|█▎        | 156/1184 [00:04<00:17, 60.14it/s]Loading weights:  14%|█▍        | 169/1184 [00:04<00:15, 66.39it/s]Loading weights:  15%|█▌        | 182/1184 [00:05<00:13, 74.54it/s]Loading weights:  16%|█▌        | 191/1184 [00:05<00:14, 69.84it/s]Loading weights:  17%|█▋        | 200/1184 [00:05<00:13, 72.00it/s]Loading weights:  18%|█▊        | 208/1184 [00:05<00:17, 57.06it/s]Loading weights:  19%|█▉        | 222/1184 [00:05<00:13, 72.24it/s]Loading weights:  20%|█▉        | 231/1184 [00:05<00:14, 67.95it/s]Loading weights:  20%|██        | 239/1184 [00:05<00:13, 68.49it/s]Loading weights:  21%|██        | 248/1184 [00:05<00:13, 70.52it/s]Loading weights:  22%|██▏       | 256/1184 [00:06<00:14, 62.73it/s]Loading weights:  22%|██▏       | 263/1184 [00:06<00:15, 60.66it/s]Loading weights:  23%|██▎       | 277/1184 [00:06<00:11, 76.82it/s]Loading weights:  24%|██▍       | 286/1184 [00:06<00:12, 74.12it/s]Loading weights:  25%|██▍       | 294/1184 [00:06<00:14, 63.12it/s]Loading weights:  26%|██▌       | 306/1184 [00:06<00:11, 74.22it/s]Loading weights:  27%|██▋       | 314/1184 [00:07<00:14, 59.52it/s]Loading weights:  28%|██▊       | 328/1184 [00:07<00:11, 71.66it/s]Loading weights:  28%|██▊       | 336/1184 [00:07<00:11, 72.38it/s]Loading weights:  29%|██▉       | 345/1184 [00:07<00:11, 74.30it/s]Loading weights:  30%|██▉       | 355/1184 [00:07<00:10, 77.16it/s]Loading weights:  31%|███       | 364/1184 [00:07<00:12, 63.45it/s]Loading weights:  31%|███▏      | 372/1184 [00:07<00:12, 62.81it/s]Loading weights:  32%|███▏      | 384/1184 [00:07<00:10, 73.63it/s]Loading weights:  33%|███▎      | 394/1184 [00:08<00:10, 73.85it/s]Loading weights:  34%|███▍      | 402/1184 [00:08<00:12, 65.07it/s]Loading weights:  35%|███▍      | 411/1184 [00:08<00:11, 68.60it/s]Loading weights:  35%|███▌      | 419/1184 [00:08<00:13, 55.82it/s]Loading weights:  37%|███▋      | 433/1184 [00:08<00:10, 69.52it/s]Loading weights:  37%|███▋      | 441/1184 [00:08<00:11, 66.34it/s]Loading weights:  38%|███▊      | 451/1184 [00:08<00:09, 73.53it/s]Loading weights:  39%|███▉      | 459/1184 [00:09<00:09, 72.98it/s]Loading weights:  39%|███▉      | 467/1184 [00:09<00:11, 64.12it/s]Loading weights:  40%|████      | 474/1184 [00:09<00:11, 62.39it/s]Loading weights:  41%|████▏     | 489/1184 [00:09<00:08, 81.28it/s]Loading weights:  42%|████▏     | 498/1184 [00:09<00:08, 77.42it/s]Loading weights:  43%|████▎     | 507/1184 [00:09<00:10, 64.49it/s]Loading weights:  44%|████▍     | 518/1184 [00:09<00:09, 72.16it/s]Loading weights:  44%|████▍     | 526/1184 [00:10<00:11, 58.80it/s]Loading weights:  46%|████▌     | 539/1184 [00:10<00:08, 72.31it/s]Loading weights:  46%|████▋     | 548/1184 [00:10<00:09, 68.06it/s]Loading weights:  47%|████▋     | 557/1184 [00:10<00:08, 72.87it/s]Loading weights:  48%|████▊     | 566/1184 [00:10<00:08, 73.28it/s]Loading weights:  48%|████▊     | 574/1184 [00:10<00:09, 63.73it/s]Loading weights:  49%|████▉     | 581/1184 [00:10<00:09, 62.18it/s]Loading weights:  50%|█████     | 595/1184 [00:11<00:07, 78.08it/s]Loading weights:  51%|█████     | 604/1184 [00:11<00:07, 75.69it/s]Loading weights:  52%|█████▏    | 612/1184 [00:11<00:09, 61.11it/s]Loading weights:  53%|█████▎    | 625/1184 [00:11<00:08, 65.72it/s]Loading weights:  53%|█████▎    | 632/1184 [00:11<00:08, 63.45it/s]Loading weights:  55%|█████▍    | 646/1184 [00:11<00:06, 77.97it/s]Loading weights:  55%|█████▌    | 655/1184 [00:11<00:07, 69.72it/s]Loading weights:  56%|█████▌    | 663/1184 [00:12<00:07, 71.52it/s]Loading weights:  57%|█████▋    | 673/1184 [00:12<00:06, 74.66it/s]Loading weights:  58%|█████▊    | 681/1184 [00:12<00:07, 69.05it/s]Loading weights:  58%|█████▊    | 689/1184 [00:12<00:07, 65.97it/s]Loading weights:  59%|█████▉    | 698/1184 [00:12<00:06, 71.09it/s]Loading weights:  60%|█████▉    | 706/1184 [00:12<00:07, 66.89it/s]Loading weights:  61%|██████    | 717/1184 [00:12<00:06, 69.51it/s]Loading weights:  62%|██████▏   | 729/1184 [00:12<00:05, 80.05it/s]Loading weights:  62%|██████▏   | 738/1184 [00:13<00:07, 57.92it/s]Loading weights:  64%|██████▎   | 752/1184 [00:13<00:06, 71.17it/s]Loading weights:  64%|██████▍   | 761/1184 [00:13<00:06, 69.94it/s]Loading weights:  65%|██████▍   | 769/1184 [00:13<00:05, 71.88it/s]Loading weights:  66%|██████▌   | 778/1184 [00:13<00:05, 75.21it/s]Loading weights:  66%|██████▋   | 786/1184 [00:13<00:06, 65.06it/s]Loading weights:  67%|██████▋   | 794/1184 [00:13<00:06, 61.41it/s]Loading weights:  68%|██████▊   | 806/1184 [00:14<00:05, 74.40it/s]Loading weights:  69%|██████▉   | 815/1184 [00:14<00:05, 67.86it/s]Loading weights:  70%|██████▉   | 823/1184 [00:14<00:05, 65.63it/s]Loading weights:  70%|███████   | 834/1184 [00:14<00:04, 71.37it/s]Loading weights:  71%|███████   | 842/1184 [00:14<00:05, 58.33it/s]Loading weights:  76%|███████▋  | 903/1184 [00:14<00:01, 176.72it/s]Loading weights:  83%|████████▎ | 986/1184 [00:14<00:00, 329.95it/s]Loading weights:  90%|█████████ | 1067/1184 [00:15<00:00, 450.42it/s]Loading weights:  96%|█████████▋| 1141/1184 [00:15<00:00, 522.30it/s]Loading weights: 100%|██████████| 1184/1184 [00:15<00:00, 77.91it/s] 
+MODEL_LOAD=PASS
+LOAD_SECONDS: 17.65
+ALLOCATED_GiB: 50.96
+EOS_TOKEN_IDS: [248046, 248044]
+
+=== 4. SMOKE + FULL PILOT ===
+START [1/30] input_tokens=6897
+DONE [1/30] json_valid=True finish=stop output_tokens=16 elapsed=5.51s peak_GiB=56.57
+SMOKE_RAW: {'text': '{"answer": "C", "citation_ids": ["E19"]}', 'finish_reason': 'stop'}
+SMOKE_TEST=PASS
+START [2/30] input_tokens=6219
+DONE [2/30] json_valid=True finish=stop output_tokens=43 elapsed=6.35s peak_GiB=56.57
+START [3/30] input_tokens=6053
+DONE [3/30] json_valid=True finish=stop output_tokens=35 elapsed=5.67s peak_GiB=56.57
+START [4/30] input_tokens=5200
+DONE [4/30] json_valid=True finish=stop output_tokens=31 elapsed=4.96s peak_GiB=56.57
+START [5/30] input_tokens=4181
+DONE [5/30] json_valid=True finish=stop output_tokens=42 elapsed=5.14s peak_GiB=56.57
+START [6/30] input_tokens=4031
+DONE [6/30] json_valid=True finish=stop output_tokens=19 elapsed=3.47s peak_GiB=56.57
+START [7/30] input_tokens=3885
+DONE [7/30] json_valid=True finish=stop output_tokens=15 elapsed=3.17s peak_GiB=56.57
+START [8/30] input_tokens=3543
+DONE [8/30] json_valid=True finish=stop output_tokens=13 elapsed=2.84s peak_GiB=56.57
+START [9/30] input_tokens=3451
+DONE [9/30] json_valid=True finish=stop output_tokens=19 elapsed=3.14s peak_GiB=56.57
+START [10/30] input_tokens=3434
+DONE [10/30] json_valid=True finish=stop output_tokens=19 elapsed=3.15s peak_GiB=56.57
+START [11/30] input_tokens=3270
+DONE [11/30] json_valid=True finish=stop output_tokens=19 elapsed=3.08s peak_GiB=56.57
+START [12/30] input_tokens=3250
+DONE [12/30] json_valid=True finish=stop output_tokens=15 elapsed=2.80s peak_GiB=56.57
+START [13/30] input_tokens=2812
+DONE [13/30] json_valid=True finish=stop output_tokens=23 elapsed=3.07s peak_GiB=56.57
+START [14/30] input_tokens=2771
+DONE [14/30] json_valid=True finish=stop output_tokens=27 elapsed=3.35s peak_GiB=56.57
+START [15/30] input_tokens=2696
+DONE [15/30] json_valid=True finish=stop output_tokens=19 elapsed=2.78s peak_GiB=56.57
+START [16/30] input_tokens=2658
+DONE [16/30] json_valid=True finish=stop output_tokens=31 elapsed=3.52s peak_GiB=56.57
+START [17/30] input_tokens=2482
+DONE [17/30] json_valid=True finish=stop output_tokens=31 elapsed=3.43s peak_GiB=56.57
+START [18/30] input_tokens=2418
+DONE [18/30] json_valid=True finish=stop output_tokens=19 elapsed=2.59s peak_GiB=56.57
+START [19/30] input_tokens=2356
+DONE [19/30] json_valid=True finish=stop output_tokens=23 elapsed=2.85s peak_GiB=56.57
+START [20/30] input_tokens=2197
+DONE [20/30] json_valid=True finish=stop output_tokens=27 elapsed=3.04s peak_GiB=56.57
+START [21/30] input_tokens=1985
+DONE [21/30] json_valid=True finish=stop output_tokens=15 elapsed=2.11s peak_GiB=56.57
+START [22/30] input_tokens=1970
+DONE [22/30] json_valid=True finish=stop output_tokens=19 elapsed=2.36s peak_GiB=56.57
+START [23/30] input_tokens=1949
+DONE [23/30] json_valid=True finish=stop output_tokens=23 elapsed=2.61s peak_GiB=56.57
+START [24/30] input_tokens=1724
+DONE [24/30] json_valid=True finish=stop output_tokens=19 elapsed=2.22s peak_GiB=56.57
+START [25/30] input_tokens=1713
+DONE [25/30] json_valid=True finish=stop output_tokens=23 elapsed=2.48s peak_GiB=56.57
+START [26/30] input_tokens=1712
+DONE [26/30] json_valid=True finish=stop output_tokens=19 elapsed=2.21s peak_GiB=56.57
+START [27/30] input_tokens=1687
+DONE [27/30] json_valid=True finish=stop output_tokens=19 elapsed=2.22s peak_GiB=56.57
+START [28/30] input_tokens=1549
+DONE [28/30] json_valid=True finish=stop output_tokens=15 elapsed=1.90s peak_GiB=56.57
+START [29/30] input_tokens=1504
+DONE [29/30] json_valid=True finish=stop output_tokens=19 elapsed=2.11s peak_GiB=56.57
+START [30/30] input_tokens=1120
+DONE [30/30] json_valid=True finish=stop output_tokens=19 elapsed=1.90s peak_GiB=56.57
+
+=== COMPLETE ===
+COMPLETED: 30
+VALID_JSON: 30
+RETRIEVAL_CALLS=0
+GOLD_FILES_READ=0
+OUTPUT: /data/wyt/medical_conflict_rag/artifacts/runs/05_reasoner_ablation/g1_reasoner27b_pilot30_20261202_011451

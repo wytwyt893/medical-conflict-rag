@@ -1,0 +1,183 @@
+{
+  "by_arm": {
+    "V1": {
+      "HealthContradict": {
+        "n": 20,
+        "valid": 16,
+        "em_or_accuracy": 0.5,
+        "paired_n": 16,
+        "paired_em_or_accuracy": 0.625,
+        "stop1": 14,
+        "review_flags": 4
+      },
+      "TempoMed": {
+        "n": 19,
+        "valid": 19,
+        "em_or_accuracy": 0.9474,
+        "paired_n": 19,
+        "paired_em_or_accuracy": 0.9474,
+        "stop1": 12,
+        "review_flags": 0
+      },
+      "HotpotQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.25,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.25,
+        "stop1": 10,
+        "review_flags": 0,
+        "f1": 0.4165,
+        "paired_f1": 0.4165
+      },
+      "2WikiMultiHopQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.1,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.1,
+        "stop1": 2,
+        "review_flags": 0,
+        "f1": 0.198,
+        "paired_f1": 0.198
+      }
+    },
+    "Stage1": {
+      "HealthContradict": {
+        "n": 20,
+        "valid": 17,
+        "em_or_accuracy": 0.55,
+        "paired_n": 16,
+        "paired_em_or_accuracy": 0.6875,
+        "stop1": 15,
+        "review_flags": 3
+      },
+      "TempoMed": {
+        "n": 19,
+        "valid": 19,
+        "em_or_accuracy": 0.8947,
+        "paired_n": 19,
+        "paired_em_or_accuracy": 0.8947,
+        "stop1": 14,
+        "review_flags": 0
+      },
+      "HotpotQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.2,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.2,
+        "stop1": 10,
+        "review_flags": 0,
+        "f1": 0.4065,
+        "paired_f1": 0.4065
+      },
+      "2WikiMultiHopQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.1,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.1,
+        "stop1": 2,
+        "review_flags": 0,
+        "f1": 0.198,
+        "paired_f1": 0.198
+      }
+    },
+    "V2-A": {
+      "HealthContradict": {
+        "n": 20,
+        "valid": 19,
+        "em_or_accuracy": 0.6,
+        "paired_n": 16,
+        "paired_em_or_accuracy": 0.625,
+        "stop1": 20,
+        "review_flags": 4
+      },
+      "TempoMed": {
+        "n": 19,
+        "valid": 19,
+        "em_or_accuracy": 0.8947,
+        "paired_n": 19,
+        "paired_em_or_accuracy": 0.8947,
+        "stop1": 19,
+        "review_flags": 0
+      },
+      "HotpotQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.25,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.25,
+        "stop1": 12,
+        "review_flags": 0,
+        "f1": 0.418,
+        "paired_f1": 0.418
+      },
+      "2WikiMultiHopQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.1,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.1,
+        "stop1": 3,
+        "review_flags": 0,
+        "f1": 0.198,
+        "paired_f1": 0.198
+      }
+    },
+    "V2-B": {
+      "HealthContradict": {
+        "n": 20,
+        "valid": 19,
+        "em_or_accuracy": 0.6,
+        "paired_n": 16,
+        "paired_em_or_accuracy": 0.625,
+        "stop1": 20,
+        "review_flags": 4
+      },
+      "TempoMed": {
+        "n": 19,
+        "valid": 19,
+        "em_or_accuracy": 0.8947,
+        "paired_n": 19,
+        "paired_em_or_accuracy": 0.8947,
+        "stop1": 19,
+        "review_flags": 0
+      },
+      "HotpotQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.25,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.25,
+        "stop1": 13,
+        "review_flags": 0,
+        "f1": 0.4271,
+        "paired_f1": 0.4271
+      },
+      "2WikiMultiHopQA": {
+        "n": 20,
+        "valid": 20,
+        "em_or_accuracy": 0.1,
+        "paired_n": 20,
+        "paired_em_or_accuracy": 0.1,
+        "stop1": 5,
+        "review_flags": 0,
+        "f1": 0.1967,
+        "paired_f1": 0.1967
+      }
+    }
+  },
+  "paired_n": 75,
+  "all_n": 79,
+  "gold_paths": {
+    "HealthContradict": "/data/wyt/medical_conflict_rag/artifacts/data/derived/healthcontradict/preparation_v1/evaluation/labels.jsonl",
+    "TempoMed": "/data/wyt/medical_conflict_rag/experiments/04_judge_ab/pilot_candidates_20261201_01/tempomed_options_shuffled_v1/answers.jsonl",
+    "HotpotQA": "/data/wyt/medical_conflict_rag/artifacts/data/derived/hotpotqa/s2g_v1_20261123/offline/validation_labels.jsonl",
+    "2WikiMultiHopQA": "/data/wyt/medical_conflict_rag/artifacts/data/derived/2wikimultihopqa/s2g_v1_20261123/offline/validation_labels.jsonl"
+  },
+  "replay_sha256": "2edbbece24df5103d66a121356e6378d6711a0bf560c2d4dd2475da72e46d3b4",
+  "frozen_sha256": "70d82e039506791b246b9e9c9a73ef1c1fdc021642969329945cfb06f5fc87ca",
+  "manual_review_flags": 15
+}

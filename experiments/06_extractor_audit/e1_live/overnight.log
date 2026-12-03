@@ -1,0 +1,21 @@
+===== STAGE 1: CPU UNIT TEST =====
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK
+===== STAGE 2: COMPLETE PREPARATION =====
+BACKUP: artifacts/runs/03_benchmark/tempomed/e1_live_first_round_fixed_20261203_01_incomplete_20261203_023011
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 459, in <module>
+    if args.command=='prepare':prepare()
+                               ^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 152, in prepare
+    replay_q=multi[0];replay_baseline(base,gap,source,corpus,questions[replay_q],catalog,alltraces[replay_q],oldcalls[replay_q],cfg)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 268, in replay_baseline
+    ck(a.get(k)==b.get(k),'CPU trace replay',k)
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/e1_live/run.py", line 41, in ck
+    if not v:raise RuntimeError(str(why))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('CPU trace replay', 'extracted_evidence')

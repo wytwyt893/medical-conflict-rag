@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/oracle_bridge/run_judge_s_bridge24.py", line 519, in <module>
+    preflight()
+  File "/data/wyt/medical_conflict_rag/experiments/oracle_bridge/run_judge_s_bridge24.py", line 382, in preflight
+    result = run_case(plan)
+             ^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/oracle_bridge/run_judge_s_bridge24.py", line 347, in run_case
+    state = r.ADAPTER.run_gap_pipeline(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/02_research/07_gap_selection/preview_inputs.py", line 131, in run_gap_pipeline
+    state = run_pipeline(question_id, question, config, ports, trace_sink=sink)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/wyt/medical_conflict_rag/src/medical_conflict_rag/pipeline_oracle_bridge.py", line 240, in run_pipeline
+    raise ValueError("Live entry requires explicitly loaded real model ports")
+ValueError: Live entry requires explicitly loaded real model ports

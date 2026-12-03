@@ -1,0 +1,9 @@
+=== 1. BASELINE CHECK ===
+QUESTIONS: 721
+BASELINE_4B_CORRECT: 546
+
+=== 2. CALL-TRACE ALIGNMENT ===
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/06_extractor_audit/compute_g1_coverage.py", line 242, in <module>
+    committed = {
+TypeError: 'NoneType' object is not iterable

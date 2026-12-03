@@ -1,0 +1,63 @@
+PILOT_PROMPT_EXACT=466/466
+CPU E0 exact [50/655]; new chunks=436
+CPU E0 exact [100/655]; new chunks=1006
+CPU E0 exact [150/655]; new chunks=1436
+CPU E0 exact [200/655]; new chunks=1893
+CPU E0 exact [250/655]; new chunks=2373
+CPU E0 exact [300/655]; new chunks=2855
+CPU E0 exact [350/655]; new chunks=3332
+CPU E0 exact [400/655]; new chunks=3798
+CPU E0 exact [450/655]; new chunks=4269
+CPU E0 exact [500/655]; new chunks=4650
+CPU E0 exact [550/655]; new chunks=5220
+CPU E0 exact [600/655]; new chunks=5639
+CPU E0 exact [650/655]; new chunks=5987
+CPU E0 exact [655/655]; new chunks=6022
+{
+  "questions": 655,
+  "pilot_reused": 50,
+  "e0_exact_messages": 655,
+  "pilot_prompt_exact": 466,
+  "chunks": 6022,
+  "strategy": "A",
+  "gold_read": false,
+  "source_hashes": {
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/docwise_inputs.jsonl": "57c665a0b7b3a5eb2a42425df16a2697bb33b65987be32cd25595078ef260533",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/final_extraction_v1/docwise_results.jsonl": "4b2b6fb64932fbcf1984af9dc44b9c6a05ef4d84786467bff69df1db1ebc6f7b",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/reasoner4b_replay_v1/e1_inputs.jsonl": "7c20da651c90961b8eda24ef245af1fc83e3388e4fcfb36c7ce83e740b5729c2",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/reasoner4b_replay_v1/predictions.jsonl": "7be813debcce512a92e9064f8f3c4cc8f159bf6257f5d37df4d591cf9628bbb9",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/reasoner4b_replay_v1/prepare_summary.json": "08766e92db92244ad5c3d2a8fc1e173e1a5a920e542fa2250bcbf57094dbf066",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/reasoner4b_replay_v1/run_summary.json": "ee736dcf66a5c15a4c608e9b0eae6545434762a6687c57f967543a0b23eb00cf",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/reasoner4b_replay_v1/score_summary.json": "e792335131089244398d9b3db6dffca01e847079cb122685578cebd933fb7a3a",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/predictions.jsonl": "e132f7d748ee5d8fabc89a4376b1698d51c692148e163710c67adee7fab02a68"
+  },
+  "historical_source_hashes": {
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/manifest.json": "68b022cdf05e5bbaabd3fa266840a5f9d0d8b95c42b43f1d82f136f0d763e2e7",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/source_snapshot.tar.gz": "f5b901f9de44a320af44e47b2e2a21c2fda61e341262617820b11a51f2ed2b76",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/manifest.json": "b0ef0767643972cbde68c87977c6b32abcf0d78f241fa11c7ae1d9c2a3a44c1b",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/e0_reasoner_inputs.jsonl": "627dcb86baf8e404e32eddc0986a30a2cd3cb070ae8ee3aaf0db98eda6d3fcd4",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/final_extraction_v1/merged_results.jsonl": "f5f49bfa327e3f5fa44039c8f7ad6769de51f8b85fd94f296b7f7c65b2fc1b4a",
+    "artifacts/ablation_audits/extractor_e1_docwise_pilot50_20261202_01/final_extraction_v1/docwise_results.jsonl": "4b2b6fb64932fbcf1984af9dc44b9c6a05ef4d84786467bff69df1db1ebc6f7b",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/traces.jsonl": "6a83df98b1666930528deb98085ceafc57b04ee89eefd199d475fa60f1f8753b",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu0/model_calls.jsonl": "7ed05255e445250dc4b8bb367fc074dbfcd09c567b41b7eec06bf695d451ade1",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/traces.jsonl": "99f163534d62cd2c902325453103064d78d8d51d2a34ce12f2b99eed841ea067",
+    "artifacts/runs/03_benchmark/tempomed/frozen_shuffle_A_20261108_01/gpu1/model_calls.jsonl": "2286414318ec297f2d392c11790f644a4961032293c57686870c6c984b8f6c32"
+  },
+  "worker_plans": {
+    "0": {
+      "questions": 327,
+      "chunks": 3011,
+      "sha256": "aea2714d25da15c6afaa8006b33706087b99b6a98a5e6e12c0f62f5bd8404b05",
+      "estimated_work_seconds": 2516.0689406818883
+    },
+    "1": {
+      "questions": 328,
+      "chunks": 3011,
+      "sha256": "993f3da09a4b248a4b38ef2cf63e03624bbb6c276ef0cdec37184c25b3eae184",
+      "estimated_work_seconds": 2517.1185629581914
+    }
+  },
+  "max_extractor_input_tokens": 7159,
+  "repair_policy": "one identical-input retry; legal-ID filter after retry; unresolved question invalid, no arbitrary fallback"
+}
+PREPARE_FULL=PASS
