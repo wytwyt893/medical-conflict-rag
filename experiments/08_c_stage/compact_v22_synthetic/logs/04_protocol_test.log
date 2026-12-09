@@ -1,0 +1,11 @@
+PASS: perfect reference round-trip
+PASS: missing required field retained
+PASS: invalid enum independently masked
+PASS: unsupported source independently masked
+PASS: type-only claim rejected
+PASS: invalid type preserves content
+PASS: uncertainty preserved
+PASS: classification confusion recorded
+PASS: end-to-end conditional recall
+PASS: parse failure handled
+ALL 10 PROTOCOL TESTS PASSED

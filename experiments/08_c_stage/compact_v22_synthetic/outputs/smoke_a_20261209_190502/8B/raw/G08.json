@@ -1,0 +1,76 @@
+{
+  "evidence_id": "G08",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "patients with severe renal impairment"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "excluded"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol B"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "excludes"
+        },
+        "object": {
+          "state": "observed",
+          "value": "patients with severe renal impairment"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol B excludes patients with severe renal impairment."
+        ],
+        "subject": [
+          "Protocol B"
+        ],
+        "predicate": [
+          "excludes"
+        ],
+        "object": [
+          "patients with severe renal impairment"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2210,
+  "output_tokens": 348,
+  "seconds": 9.474368991795927,
+  "peak_GiB": 15.788412094116211,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"patients with severe renal impairment\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"excluded\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol B\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"excludes\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"patients with severe renal impairment\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol B excludes patients with severe renal impairment.\"\n        ],\n        \"subject\": [\n          \"Protocol B\"\n        ],\n        \"predicate\": [\n          \"excludes\"\n        ],\n        \"object\": [\n          \"patients with severe renal impairment\"\n        ]\n      }\n    }\n  ]\n}"
+}

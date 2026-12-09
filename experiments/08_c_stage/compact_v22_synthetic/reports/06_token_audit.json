@@ -1,0 +1,356 @@
+{
+  "8B": {
+    "input": {
+      "min": 2209,
+      "mean": 2221.8,
+      "max": 2242
+    },
+    "output": {
+      "min": 176,
+      "mean": 280.0,
+      "max": 560
+    },
+    "by_claim_count": {
+      "1": {
+        "min": 176,
+        "mean": 204,
+        "max": 242
+      },
+      "2": {
+        "min": 351,
+        "mean": 387.6,
+        "max": 460
+      },
+      "3": {
+        "min": 560,
+        "mean": 560,
+        "max": 560
+      }
+    },
+    "historical_output_budget": 2048,
+    "minimum_headroom": 1488,
+    "records": [
+      {
+        "evidence_id": "G01",
+        "claims": 1,
+        "input_tokens": 2232,
+        "reference_output_tokens": 242
+      },
+      {
+        "evidence_id": "G02",
+        "claims": 1,
+        "input_tokens": 2209,
+        "reference_output_tokens": 188
+      },
+      {
+        "evidence_id": "G03",
+        "claims": 1,
+        "input_tokens": 2220,
+        "reference_output_tokens": 203
+      },
+      {
+        "evidence_id": "G04",
+        "claims": 1,
+        "input_tokens": 2221,
+        "reference_output_tokens": 202
+      },
+      {
+        "evidence_id": "G05",
+        "claims": 1,
+        "input_tokens": 2213,
+        "reference_output_tokens": 182
+      },
+      {
+        "evidence_id": "G06",
+        "claims": 1,
+        "input_tokens": 2222,
+        "reference_output_tokens": 214
+      },
+      {
+        "evidence_id": "G07",
+        "claims": 1,
+        "input_tokens": 2214,
+        "reference_output_tokens": 215
+      },
+      {
+        "evidence_id": "G08",
+        "claims": 1,
+        "input_tokens": 2210,
+        "reference_output_tokens": 197
+      },
+      {
+        "evidence_id": "G09",
+        "claims": 1,
+        "input_tokens": 2211,
+        "reference_output_tokens": 176
+      },
+      {
+        "evidence_id": "G10",
+        "claims": 1,
+        "input_tokens": 2216,
+        "reference_output_tokens": 188
+      },
+      {
+        "evidence_id": "G11",
+        "claims": 1,
+        "input_tokens": 2214,
+        "reference_output_tokens": 200
+      },
+      {
+        "evidence_id": "G12",
+        "claims": 1,
+        "input_tokens": 2214,
+        "reference_output_tokens": 192
+      },
+      {
+        "evidence_id": "G13",
+        "claims": 2,
+        "input_tokens": 2225,
+        "reference_output_tokens": 386
+      },
+      {
+        "evidence_id": "G14",
+        "claims": 3,
+        "input_tokens": 2220,
+        "reference_output_tokens": 560
+      },
+      {
+        "evidence_id": "G15",
+        "claims": 2,
+        "input_tokens": 2227,
+        "reference_output_tokens": 379
+      },
+      {
+        "evidence_id": "G16",
+        "claims": 2,
+        "input_tokens": 2215,
+        "reference_output_tokens": 351
+      },
+      {
+        "evidence_id": "G17",
+        "claims": 2,
+        "input_tokens": 2242,
+        "reference_output_tokens": 460
+      },
+      {
+        "evidence_id": "G18",
+        "claims": 2,
+        "input_tokens": 2237,
+        "reference_output_tokens": 398
+      },
+      {
+        "evidence_id": "G19",
+        "claims": 1,
+        "input_tokens": 2239,
+        "reference_output_tokens": 234
+      },
+      {
+        "evidence_id": "G20",
+        "claims": 1,
+        "input_tokens": 2225,
+        "reference_output_tokens": 209
+      },
+      {
+        "evidence_id": "G21",
+        "claims": 1,
+        "input_tokens": 2228,
+        "reference_output_tokens": 218
+      },
+      {
+        "evidence_id": "G22",
+        "claims": 2,
+        "input_tokens": 2222,
+        "reference_output_tokens": 377
+      },
+      {
+        "evidence_id": "G23",
+        "claims": 2,
+        "input_tokens": 2215,
+        "reference_output_tokens": 376
+      },
+      {
+        "evidence_id": "G24",
+        "claims": 2,
+        "input_tokens": 2232,
+        "reference_output_tokens": 374
+      }
+    ]
+  },
+  "27B": {
+    "input": {
+      "min": 2505,
+      "mean": 2517.5,
+      "max": 2536
+    },
+    "output": {
+      "min": 176,
+      "mean": 279.5,
+      "max": 560
+    },
+    "by_claim_count": {
+      "1": {
+        "min": 176,
+        "mean": 203.7,
+        "max": 240
+      },
+      "2": {
+        "min": 351,
+        "mean": 386.6,
+        "max": 456
+      },
+      "3": {
+        "min": 560,
+        "mean": 560,
+        "max": 560
+      }
+    },
+    "historical_output_budget": 2048,
+    "minimum_headroom": 1488,
+    "records": [
+      {
+        "evidence_id": "G01",
+        "claims": 1,
+        "input_tokens": 2527,
+        "reference_output_tokens": 240
+      },
+      {
+        "evidence_id": "G02",
+        "claims": 1,
+        "input_tokens": 2505,
+        "reference_output_tokens": 188
+      },
+      {
+        "evidence_id": "G03",
+        "claims": 1,
+        "input_tokens": 2516,
+        "reference_output_tokens": 203
+      },
+      {
+        "evidence_id": "G04",
+        "claims": 1,
+        "input_tokens": 2517,
+        "reference_output_tokens": 202
+      },
+      {
+        "evidence_id": "G05",
+        "claims": 1,
+        "input_tokens": 2509,
+        "reference_output_tokens": 182
+      },
+      {
+        "evidence_id": "G06",
+        "claims": 1,
+        "input_tokens": 2518,
+        "reference_output_tokens": 214
+      },
+      {
+        "evidence_id": "G07",
+        "claims": 1,
+        "input_tokens": 2510,
+        "reference_output_tokens": 215
+      },
+      {
+        "evidence_id": "G08",
+        "claims": 1,
+        "input_tokens": 2506,
+        "reference_output_tokens": 197
+      },
+      {
+        "evidence_id": "G09",
+        "claims": 1,
+        "input_tokens": 2507,
+        "reference_output_tokens": 176
+      },
+      {
+        "evidence_id": "G10",
+        "claims": 1,
+        "input_tokens": 2512,
+        "reference_output_tokens": 188
+      },
+      {
+        "evidence_id": "G11",
+        "claims": 1,
+        "input_tokens": 2510,
+        "reference_output_tokens": 200
+      },
+      {
+        "evidence_id": "G12",
+        "claims": 1,
+        "input_tokens": 2509,
+        "reference_output_tokens": 190
+      },
+      {
+        "evidence_id": "G13",
+        "claims": 2,
+        "input_tokens": 2520,
+        "reference_output_tokens": 384
+      },
+      {
+        "evidence_id": "G14",
+        "claims": 3,
+        "input_tokens": 2516,
+        "reference_output_tokens": 560
+      },
+      {
+        "evidence_id": "G15",
+        "claims": 2,
+        "input_tokens": 2522,
+        "reference_output_tokens": 377
+      },
+      {
+        "evidence_id": "G16",
+        "claims": 2,
+        "input_tokens": 2511,
+        "reference_output_tokens": 351
+      },
+      {
+        "evidence_id": "G17",
+        "claims": 2,
+        "input_tokens": 2536,
+        "reference_output_tokens": 456
+      },
+      {
+        "evidence_id": "G18",
+        "claims": 2,
+        "input_tokens": 2533,
+        "reference_output_tokens": 398
+      },
+      {
+        "evidence_id": "G19",
+        "claims": 1,
+        "input_tokens": 2535,
+        "reference_output_tokens": 234
+      },
+      {
+        "evidence_id": "G20",
+        "claims": 1,
+        "input_tokens": 2521,
+        "reference_output_tokens": 209
+      },
+      {
+        "evidence_id": "G21",
+        "claims": 1,
+        "input_tokens": 2524,
+        "reference_output_tokens": 218
+      },
+      {
+        "evidence_id": "G22",
+        "claims": 2,
+        "input_tokens": 2518,
+        "reference_output_tokens": 377
+      },
+      {
+        "evidence_id": "G23",
+        "claims": 2,
+        "input_tokens": 2511,
+        "reference_output_tokens": 376
+      },
+      {
+        "evidence_id": "G24",
+        "claims": 2,
+        "input_tokens": 2528,
+        "reference_output_tokens": 374
+      }
+    ]
+  }
+}

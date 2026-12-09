@@ -1,0 +1,141 @@
+STAGE E0
+SMOKE_PASS E0
+STAGE E1
+SMOKE_PASS E1
+STAGE Tempo8
+SMOKE_PASS Tempo8
+STAGE E08
+SMOKE_PASS E08
+STAGE E18
+SMOKE_PASS E18
+{
+  "HotpotQA": {
+    "E0+4B": {
+      "EM": 29.0,
+      "F1": 47.44157443168708,
+      "n": 100,
+      "invalid": 4,
+      "mean_turns": 2.58,
+      "mean_seconds": 56.85425111213699,
+      "coverage_counts": {
+        "support_documents": 198,
+        "retrieved_support_documents": 172,
+        "support_facts": 252,
+        "resolvable_support_facts": 252,
+        "unresolved_support_facts": 0,
+        "retrieved_literal_facts": 220,
+        "extracted_literal_facts": 163
+      },
+      "committed_chunk_coverage": {
+        "selected": 592,
+        "covered": 425
+      },
+      "full_extracted_chain_literal_recall": 0.3939393939393939,
+      "final_memory_chain_literal_recall": 0.3939393939393939,
+      "chain_resolvable_n": 99,
+      "coverage_paired_n": 99,
+      "carry_original_failures": 1,
+      "stops": {
+        "sufficient": 51,
+        "max_turns": 45,
+        "invalid_reasoner_output": 3,
+        "invalid_setr_output": 1
+      }
+    },
+    "E0+8B": {
+      "EM": 29.0,
+      "F1": 50.717571692153726,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "OutputFormatError: Answer cites evidence outside its visible input": 2,
+        "missing_or_unresolved_reasoner_input": 1
+      },
+      "replayed": 99
+    },
+    "E1+4B": {
+      "EM": 33.0,
+      "F1": 48.75265243716858,
+      "n": 100,
+      "invalid": 4,
+      "mean_turns": 2.58,
+      "mean_seconds": 3.5450754956621675,
+      "coverage_counts": {
+        "support_documents": 198,
+        "retrieved_support_documents": 172,
+        "support_facts": 252,
+        "resolvable_support_facts": 252,
+        "unresolved_support_facts": 0,
+        "retrieved_literal_facts": 220,
+        "extracted_literal_facts": 183
+      },
+      "committed_chunk_coverage": {
+        "selected": 592,
+        "covered": 586
+      },
+      "full_extracted_chain_literal_recall": 0.5353535353535354,
+      "final_memory_chain_literal_recall": 0.5353535353535354,
+      "chain_resolvable_n": 99,
+      "coverage_paired_n": 99,
+      "carry_original_failures": 1,
+      "stops": {
+        "sufficient": 51,
+        "max_turns": 45,
+        "invalid_extractor_output": 1,
+        "invalid_reasoner_output": 2,
+        "invalid_setr_output": 1
+      }
+    },
+    "E1+8B": {
+      "EM": 28.0,
+      "F1": 50.06395898977834,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "missing_or_unresolved_reasoner_input": 2
+      },
+      "replayed": 98
+    }
+  },
+  "TempoMed": {
+    "E0+4B": {
+      "correct": 81,
+      "n": 100,
+      "acc_pct": 81
+    },
+    "E1+4B": {
+      "correct": 77,
+      "n": 100,
+      "acc_pct": 77
+    },
+    "E0+8B": {
+      "correct": 62,
+      "n": 100,
+      "acc_pct": 62,
+      "errors": {
+        "OutputFormatError: Answer cites evidence outside its visible input": 18,
+        "OutputFormatError: Duplicate answer citations": 1,
+        "no_historical_reasoner": 2
+      }
+    },
+    "E1+8B": {
+      "correct": 64,
+      "n": 100,
+      "acc_pct": 64,
+      "errors": {
+        "E1_unresolved_chunk_coverage": 1,
+        "original_failure_carry_forward": 2,
+        "OutputFormatError: Answer cites evidence outside its visible input": 15
+      },
+      "replayed": 97
+    }
+  },
+  "interaction": {
+    "TempoMed_ACC_pp": 6,
+    "HotpotQA_EM_pp": -5.0,
+    "HotpotQA_F1_pp": -1.9646907078568816
+  },
+  "protocol": "all-turn frozen E0 trajectory; E1 rebuilds evidence; 8B final input replay",
+  "limitations": "Literal supporting fact/chain delivery, not official supporting fact F1; 100 per dataset; 8B native context, 4B explicit historical context limits; missing/invalid count as zero; no E1 re-retrieval/SetR/Judge."
+}
+ALL_8=PASS

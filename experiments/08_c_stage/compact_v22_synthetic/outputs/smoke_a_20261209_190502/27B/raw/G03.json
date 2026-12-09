@@ -1,0 +1,82 @@
+{
+  "evidence_id": "G03",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "adults with condition X"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "2024 Guideline A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "strongly recommends"
+        },
+        "object": {
+          "state": "observed",
+          "value": "Drug C"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 10
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "The 2024 Guideline A strongly recommends Drug C for adults with condition X."
+        ],
+        "population": [
+          "adults with condition X"
+        ],
+        "subject": [
+          "2024 Guideline A"
+        ],
+        "predicate": [
+          "strongly recommends"
+        ],
+        "object": [
+          "Drug C"
+        ],
+        "polarity": [
+          "strongly recommends"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2516,
+  "output_tokens": 459,
+  "seconds": 32.081256289966404,
+  "peak_GiB": 51.959742069244385,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"adults with condition X\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"2024 Guideline A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"strongly recommends\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug C\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 10\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"The 2024 Guideline A strongly recommends Drug C for adults with condition X.\"\n        ],\n        \"population\": [\n          \"adults with condition X\"\n        ],\n        \"subject\": [\n          \"2024 Guideline A\"\n        ],\n        \"predicate\": [\n          \"strongly recommends\"\n        ],\n        \"object\": [\n          \"Drug C\"\n        ],\n        \"polarity\": [\n          \"strongly recommends\"\n        ]\n      }\n    }\n  ]\n}"
+}

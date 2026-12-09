@@ -1,0 +1,144 @@
+{
+  "evidence_id": "G13",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "systolic blood pressure"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "10 mmHg"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Drug A reduced systolic blood pressure by 10 mmHg"
+        ],
+        "subject": [
+          "Drug A"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "systolic blood pressure"
+        ],
+        "quantitative_result": [
+          "10 mmHg"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "heart rate"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "5 beats/min"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "reduced heart rate by 5 beats/min"
+        ],
+        "subject": [
+          "Drug A"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "heart rate"
+        ],
+        "quantitative_result": [
+          "5 beats/min"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2520,
+  "output_tokens": 835,
+  "seconds": 57.254347620066255,
+  "peak_GiB": 51.96057605743408,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"systolic blood pressure\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"10 mmHg\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Drug A reduced systolic blood pressure by 10 mmHg\"\n        ],\n        \"subject\": [\n          \"Drug A\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"systolic blood pressure\"\n        ],\n        \"quantitative_result\": [\n          \"10 mmHg\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"heart rate\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"5 beats/min\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"reduced heart rate by 5 beats/min\"\n        ],\n        \"subject\": [\n          \"Drug A\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"heart rate\"\n        ],\n        \"quantitative_result\": [\n          \"5 beats/min\"\n        ]\n      }\n    }\n  ]\n}"
+}

@@ -1,0 +1,91 @@
+{
+  "evidence_id": "G19",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "Adults with condition Z"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "for 12 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug H"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "symptom score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "by 8 points"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "significant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "8 points"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02)."
+        ],
+        "subject": [
+          "Drug H"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "symptom score"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "comparator": [
+          "by 8 points"
+        ],
+        "effect_direction": [
+          "reduced"
+        ],
+        "statistical_status": [
+          "statistically significant"
+        ],
+        "quantitative_result": [
+          "8 points"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2239,
+  "output_tokens": 451,
+  "seconds": 12.263764288276434,
+  "peak_GiB": 15.795071601867676,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"Adults with condition Z\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"for 12 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug H\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"symptom score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"by 8 points\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"8 points\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02).\"\n        ],\n        \"subject\": [\n          \"Drug H\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"symptom score\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"comparator\": [\n          \"by 8 points\"\n        ],\n        \"effect_direction\": [\n          \"reduced\"\n        ],\n        \"statistical_status\": [\n          \"statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"8 points\"\n        ]\n      }\n    }\n  ]\n}"
+}

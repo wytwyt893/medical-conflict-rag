@@ -1,0 +1,222 @@
+B26_CPU_PREPARE=PASS {"TempoMed_E0": 98, "TempoMed_E1": 97, "HotpotQA_E0": 99, "HotpotQA_E1": 98} jobs per stage= 392 total= 1960
+STAGE citation4
+SMOKE_PASS citation4
+STAGE_DONE citation4
+STAGE citation8
+SMOKE_PASS citation8
+STAGE_DONE citation8
+STAGE answer4
+SMOKE_PASS answer4
+STAGE_DONE answer4
+STAGE answer8
+SMOKE_PASS answer8
+STAGE_DONE answer8
+STAGE thinking8
+SMOKE_PASS thinking8
+STAGE_DONE thinking8
+{
+  "citation4": {
+    "TempoMed_E0": {
+      "ACC": 81,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    },
+    "TempoMed_E1": {
+      "ACC": 78,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "upstream_missing": 3
+      },
+      "replayed": 97
+    },
+    "HotpotQA_E0": {
+      "EM": 30.0,
+      "F1": 48.18618407736055,
+      "n": 100,
+      "invalid": 4,
+      "errors": {
+        "OutputFormatError: answer must be nonempty text": 3,
+        "upstream_missing": 1
+      },
+      "replayed": 99
+    },
+    "HotpotQA_E1": {
+      "EM": 34.0,
+      "F1": 50.00181210602263,
+      "n": 100,
+      "invalid": 4,
+      "errors": {
+        "upstream_missing": 2,
+        "OutputFormatError: answer must be nonempty text": 2
+      },
+      "replayed": 98
+    }
+  },
+  "citation8": {
+    "TempoMed_E0": {
+      "ACC": 79,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    },
+    "TempoMed_E1": {
+      "ACC": 77,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "upstream_missing": 3
+      },
+      "replayed": 97
+    },
+    "HotpotQA_E0": {
+      "EM": 27.0,
+      "F1": 48.983429776278065,
+      "n": 100,
+      "invalid": 1,
+      "errors": {
+        "upstream_missing": 1
+      },
+      "replayed": 99
+    },
+    "HotpotQA_E1": {
+      "EM": 27.0,
+      "F1": 48.55850366790367,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    }
+  },
+  "answer4": {
+    "TempoMed_E0": {
+      "ACC": 82,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    },
+    "TempoMed_E1": {
+      "ACC": 76,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "upstream_missing": 3
+      },
+      "replayed": 97
+    },
+    "HotpotQA_E0": {
+      "EM": 27.0,
+      "F1": 45.755724361455904,
+      "n": 100,
+      "invalid": 1,
+      "errors": {
+        "upstream_missing": 1
+      },
+      "replayed": 99
+    },
+    "HotpotQA_E1": {
+      "EM": 32.0,
+      "F1": 47.321270345632485,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    }
+  },
+  "answer8": {
+    "TempoMed_E0": {
+      "ACC": 80,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    },
+    "TempoMed_E1": {
+      "ACC": 78,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "upstream_missing": 3
+      },
+      "replayed": 97
+    },
+    "HotpotQA_E0": {
+      "EM": 24.0,
+      "F1": 45.84719178004006,
+      "n": 100,
+      "invalid": 1,
+      "errors": {
+        "upstream_missing": 1
+      },
+      "replayed": 99
+    },
+    "HotpotQA_E1": {
+      "EM": 23.0,
+      "F1": 43.56282910600486,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    }
+  },
+  "thinking8": {
+    "TempoMed_E0": {
+      "ACC": 86,
+      "n": 100,
+      "invalid": 2,
+      "errors": {
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    },
+    "TempoMed_E1": {
+      "ACC": 80,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "upstream_missing": 3
+      },
+      "replayed": 97
+    },
+    "HotpotQA_E0": {
+      "EM": 28.0,
+      "F1": 47.183422387421786,
+      "n": 100,
+      "invalid": 1,
+      "errors": {
+        "upstream_missing": 1
+      },
+      "replayed": 99
+    },
+    "HotpotQA_E1": {
+      "EM": 30.0,
+      "F1": 47.09291365861563,
+      "n": 100,
+      "invalid": 3,
+      "errors": {
+        "JSONDecodeError: Extra data: line 1 column 217 (char 216)": 1,
+        "upstream_missing": 2
+      },
+      "replayed": 98
+    }
+  }
+}
+B26_ALL=PASS

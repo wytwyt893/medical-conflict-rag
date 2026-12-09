@@ -1,0 +1,27 @@
+Audit the extracted claims against the supplied Evidence
+and constructed reference claims.
+
+Do not assume the reference is necessarily exhaustive
+or semantically flawless.
+
+Check:
+1. Atomicity and claim segmentation.
+2. Statement category and classification boundary.
+3. Subject, predicate and object identity.
+4. Population, restriction and comparator binding.
+5. Polarity direction and intensity.
+6. Quantitative values, units and statistical meaning.
+7. Source support and cross-sentence references.
+8. Missing, duplicated or invented propositions.
+
+Accept genuine semantic equivalence even when the
+surface wording differs.
+
+For each disputed field or proposition, assign:
+correct, incorrect, partial, uncertain, not_applicable.
+
+Provide exact evidence quotations supporting each decision.
+Distinguish reference defects from extraction defects.
+Do not treat model agreement as human-verified Gold.
+
+Return structured JSON only.

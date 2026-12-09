@@ -1,0 +1,23 @@
+Rewrite the supplied synthetic medical Evidence into
+natural English medical prose.
+
+Preserve every supplied reference proposition.
+Preserve all populations, restrictions, interventions,
+comparators, outcomes, numbers, units, statistical
+status, guideline identities and versions.
+
+Preserve polarity, intensity, negation and uncertainty.
+
+You may change sentence order, wording, syntax,
+coreference and discourse structure.
+
+Do not add independent propositions.
+Do not remove propositions.
+Do not change medical meaning.
+Do not add external medical knowledge.
+
+Return exactly:
+{"evidence": "rewritten evidence"}
+
+These are fictional controlled experimental examples,
+not clinical recommendations.

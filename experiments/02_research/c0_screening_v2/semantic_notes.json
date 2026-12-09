@@ -1,0 +1,717 @@
+{
+  "medevidence:86": {
+    "medical_topic": "乳腺癌手术预防性抗生素与手术部位感染",
+    "evidence_a": {
+      "conclusion_summary": "超重/肥胖、临床早期乳腺癌人群中，麻醉时静脉氨苄西林-舒巴坦1g降低30天SSI，4.8%对13.7%。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "超重或肥胖女性",
+          "quote": "Overweight or obese women with clinically early-stage breast cancer who had been assigned to undergo surgery were eligible."
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "麻醉时静脉1g氨苄西林-舒巴坦",
+          "quote": "The prophylaxis group received 1 g ampicillin-sulbactam intravenously at anesthesia."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "改良根治乳切人群中，切皮前静脉头孢唑林1g对安慰剂，30天SSI为13.4%对15%，未达显著；研究不支持该人群常规预防用药。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "MRM；排除糖尿病、严重营养不良等",
+          "quote": "Women were excluded who had diabetes mellitus, severe malnutrition or known allergy to cephalosporins;"
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "切皮前30分钟内静脉头孢唑林1g",
+          "quote": "Participants were randomized to receive either intravenous cefazolin 1 g or placebo within 30 min prior to skin incision."
+        }
+      ]
+    },
+    "disagreement_summary": "同是预防术后感染，获益和常规推荐程度不同；人群、手术、药物和排除条件也不同。",
+    "disagreement_types": [
+      "B_推荐范围强度",
+      "C_不同临床条件下结果差异",
+      "D_多维条件结果差异"
+    ],
+    "condition_difference_summary": "A限定超重/肥胖且早期；B限定MRM并排除糖尿病等，不能把两个试验简化为同一人群的正反结论。",
+    "relevance_to_original_question": "两侧都直接报告SSI，适合研究题干宽泛人群下的证据适用性。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "两侧都直接报告SSI，适合研究题干宽泛人群下的证据适用性。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "medevidence:52": {
+    "medical_topic": "难治性部分性癫痫ESL的剂量与应答率",
+    "evidence_a": {
+      "conclusion_summary": "ESL 800/1200mg组≥50%发作减少应答率均显著高于安慰剂；400mg组应答率较低。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "伴用1–3种抗癫痫药仍有部分性发作",
+          "quote": "adults with > or = 4 partial-onset seizures per 4-week despite treatment with 1 to 3 antiepileptic drugs (AEDs)."
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "每日400/800/1200mg随机组",
+          "quote": "once-daily ESL 400 mg (n=96), 800 mg (n=101), or 1200 mg (n=98)."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "1200mg组应答率显著提高，800mg组未达显著；合并滴定期与维持期时发作频率的统计结果又不同。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "≥16岁、1–2种AED仍控制不佳",
+          "quote": "Eligible patients were aged ≥16 years and had uncontrolled partial-onset seizures despite treatment with 1-2 antiepileptic drugs (AEDs)."
+        },
+        {
+          "type": "duration_followup",
+          "value": "滴定2周后维持12周",
+          "quote": "Following a 2-week titration period, patients received ESL 800 or 1,200 mg once-daily for 12 weeks."
+        }
+      ]
+    },
+    "disagreement_summary": "不是简单有效/无效，而是剂量、观察期和Outcome口径下证据强度不同。",
+    "disagreement_types": [
+      "C_不同临床条件下结果差异",
+      "D_多维条件结果差异",
+      "统计显著性与效应量差异"
+    ],
+    "condition_difference_summary": "A伴用1–3种AED、14周；B年龄≥16、伴用1–2种AED、2周滴定后12周维持。未证明这些差异造成显著性不同。",
+    "relevance_to_original_question": "题目问任何剂量的应答率，必须区分剂量及应答率与发作频率，不能只摘总结的有效字样。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "题目问任何剂量的应答率，必须区分剂量及应答率与发作频率，不能只摘总结的有效字样。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "medevidence:12": {
+    "medical_topic": "乳腺超声辅助钼靶：检出收益与假阳性代价",
+    "evidence_a": {
+      "conclusion_summary": "日本40–49岁无症状女性随机试验的二次分析显示辅助超声提高敏感度，同时增加召回和活检。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "日本无症状40–49岁女性",
+          "quote": "asymptomatic women aged 40 to 49 years were enrolled in Japan."
+        },
+        {
+          "type": "intervention_comparator",
+          "value": "随机分配超声＋钼靶或钼靶",
+          "quote": "Participants were randomly assigned in a 1:1 ratio to undergo either mammography with ultrasonography (intervention group) or mammography alone (control group)."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "社区观察性匹配队列中检出率相似，假阳性活检增加，总结认为收益可能不抵代价。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "排除个人乳腺癌史和自报症状",
+          "quote": "Exclusion criteria included a personal history of breast cancer and self-reported breast symptoms."
+        },
+        {
+          "type": "outcome_effect_statistics",
+          "value": "检出率相似但假阳性增加",
+          "quote": "the cancer detection rate was similar at 5.4 vs 5.5 per 1000 screens"
+        }
+      ]
+    },
+    "disagreement_summary": "对辅助超声的推荐倾向不同，同时敏感度、检出率、假阳性属于不同Outcome。",
+    "disagreement_types": [
+      "B_推荐范围强度",
+      "C_不同临床条件下结果差异",
+      "D_多维条件结果差异",
+      "不同Outcome不可直接等同"
+    ],
+    "condition_difference_summary": "A限定40–49岁日本筛查人群且随机分配；B社区实践、风险构成不同且观察性。",
+    "relevance_to_original_question": "与检出率相关，但A敏感度不能当作检出率；需人工统一终点再精筛。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "medium",
+    "screening_status": "uncertain",
+    "screening_reason": "与检出率相关，但A敏感度不能当作检出率；需人工统一终点再精筛。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "medevidence:163": {
+    "medical_topic": "社区新生儿氯己定脐带护理与死亡率",
+    "evidence_a": {
+      "conclusion_summary": "尼泊尔试验整体死亡率RR 0.76，区间跨1；出生24小时内入组亚组RR 0.66且区间不跨1。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "出生24小时内入组亚组",
+          "quote": "In infants enrolled within the first 24 h, mortality was significantly reduced by 34% in the chlorhexidine group (0.66 [0.46-0.95])."
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "4%氯己定",
+          "quote": "4934 infants were assigned to 4.0% chlorhexidine"
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "巴基斯坦试验4%CHX降低新生儿死亡率，RR 0.62；洗手宣传没有同样效果。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "由参试传统接生员接生、获得出生包的新生儿",
+          "quote": "Liveborn infants delivered by participating TBAs who received birth kits were eligible for enrolment in the study."
+        },
+        {
+          "type": "duration_followup",
+          "value": "出生时及家属每日擦拭至14天",
+          "quote": "application to the cord at birth by TBAs and once daily by family members for up to 14 days"
+        }
+      ]
+    },
+    "disagreement_summary": "两侧均倾向支持，但总体/早期亚组证据强度及用药日程不同，不是相反结论。",
+    "disagreement_types": [
+      "B_适用范围与结论限定",
+      "C_条件与亚组差异",
+      "D_多维条件结果差异"
+    ],
+    "condition_difference_summary": "A指定出生后若干天擦拭，强调早入组；B出生时开始并可每日持续14天；地区及研究流程不同。",
+    "relevance_to_original_question": "双方直接研究新生儿死亡，可作为并非Yes/No相反但条件重要的样本。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "双方直接研究新生儿死亡，可作为并非Yes/No相反但条件重要的样本。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "medevidence:194": {
+    "medical_topic": "开放性骨折负压治疗与深部感染",
+    "evidence_a": {
+      "conclusion_summary": "大型试验中NPWT与标准敷料的深部感染7.1%对8.1%，未达显著；主要终点为12个月残疾。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "≥16岁严重下肢开放性骨折",
+          "quote": "460 patients aged 16 years or older with a severe open fracture of the lower limb"
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "排除伤后72小时以上就诊",
+          "quote": "Exclusions were presentation more than 72 hours after injury and inability to complete questionnaires."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "较小高能量开放骨折试验中深部感染5.4%对28%，差异显著。",
+      "conditions": [
+        {
+          "type": "disease_stage_severity",
+          "value": "严重高能量开放骨折",
+          "quote": "Fifty-nine patients with 63 severe high-energy open fractures were enrolled in this study"
+        },
+        {
+          "type": "duration_followup",
+          "value": "每48–72小时清创至关闭",
+          "quote": "repeat irrigation and debridement every 48-72 hours until wound closure."
+        }
+      ]
+    },
+    "disagreement_summary": "感染效果的估计与证据强度不同；不能只比较两篇结尾对残疾和感染的不同总结。",
+    "disagreement_types": [
+      "C_不同临床条件下结果差异",
+      "D_多维条件结果差异",
+      "统计显著性与效应量差异"
+    ],
+    "condition_difference_summary": "大样本下肢骨折、≥16岁且排除伤后超过72小时；小样本强调高能量开放骨折和每48–72小时再清创。",
+    "relevance_to_original_question": "两侧有感染结果，但题目指定125mmHg，当前摘要没有明确该压力，需全文补查。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "medium",
+    "screening_status": "uncertain",
+    "screening_reason": "两侧有感染结果，但题目指定125mmHg，当前摘要没有明确该压力，需全文补查。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "medevidence:147": {
+    "medical_topic": "他莫昔芬预防乳腺癌的受体类型与随访时段",
+    "evidence_a": {
+      "conclusion_summary": "IBIS-I长期随访显示风险下降主要见于ER阳性浸润癌和DCIS，ER阴性未见效应。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "35–70岁、乳腺癌风险增加",
+          "quote": "premenopausal and postmenopausal women 35-70 years of age deemed to be at an increased risk of developing breast cancer"
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "20mg每天持续5年",
+          "quote": "oral tamoxifen 20 mg daily or matching placebo for 5 years."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "Royal Marsden总体浸润癌未达显著，ER阳性下降主要出现在停药后的随访期。",
+      "conditions": [
+        {
+          "type": "dose_frequency_route",
+          "value": "20mg每天持续8年",
+          "quote": "oral tamoxifen (20 mg/day) or placebo for 8 years."
+        },
+        {
+          "type": "duration_followup",
+          "value": "ER阳性获益主要在停药后",
+          "quote": "occurred predominantly during the post treatment follow-up"
+        }
+      ]
+    },
+    "disagreement_summary": "两项试验总体统计与亚组/时间限定不同；不能把ER阳性获益推广到全部乳腺癌。",
+    "disagreement_types": [
+      "B_适用范围与结论限定",
+      "C_条件与亚组差异",
+      "D_多维条件结果差异"
+    ],
+    "condition_difference_summary": "A高风险35–70岁女性用药5年、随访中位16年；B用药8年、中位随访13年。",
+    "relevance_to_original_question": "题目问浸润癌总体风险，需同时保留ER亚型及治疗期/停药后差异。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "题目问浸润癌总体风险，需同时保留ER亚型及治疗期/停药后差异。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "tempomed:623": {
+    "medical_topic": "肾功能下降时达比加群内镜前停药时间",
+    "evidence_a": {
+      "conclusion_summary": "新版段落给CrCl30–50mL/min患者3–5天范围，并引PAUSE高出血风险操作前5天的方案。",
+      "conditions": [
+        {
+          "type": "comorbidity_organ_function",
+          "value": "CrCl30–50mL/min",
+          "quote": "For patients on dabigatran with creatinine clearance (CrCl) of 30–50 mL/min"
+        },
+        {
+          "type": "duration_followup",
+          "value": "高风险操作、CrCl<50：5天",
+          "quote": "This was extended to last dose 5 days before a high risk procedure for dabigatran patients with CrCL < 50 mL/min."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "旧版对同CrCl范围要求至少72小时；另区分一般高风险操作与肾功能下降。",
+      "conditions": [
+        {
+          "type": "comorbidity_organ_function",
+          "value": "CrCl30–50mL/min",
+          "quote": "For patients on dabigatran with creatinine clearance (CrCl) of 30–50 mL/min"
+        },
+        {
+          "type": "duration_followup",
+          "value": "至少72小时",
+          "quote": "we recommend that the drug is stopped at least 72 h before the procedure."
+        }
+      ]
+    },
+    "disagreement_summary": "同药物和肾功能条件下，停药时间表述及高风险细化发生变化。",
+    "disagreement_types": [
+      "B_推荐范围强度",
+      "D_多维条件结果差异",
+      "指南版本时间更新"
+    ],
+    "condition_difference_summary": "需要同时绑定达比加群、CrCl区间和高风险操作，不能把一般DOAC的2/3天套给本病例。",
+    "relevance_to_original_question": "双方都直接覆盖本题CrCl40和高出血风险条件，适合审查版本差异；新版范围与特定方案还需人审解释。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "双方都直接覆盖本题CrCl40和高出血风险条件，适合审查版本差异；新版范围与特定方案还需人审解释。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "tempomed:90": {
+    "medical_topic": "保存管品牌与cfDNA分离前存放时间",
+    "evidence_a": {
+      "conclusion_summary": "新版推荐优先按厂家说明，一般细胞保存管室温5–7天。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "一般室温5–7天",
+          "quote": "Generally, blood collected in cell preservation tubes can be stored for 5–7 days at room temperature."
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "优先按厂家说明",
+          "quote": "If cell preservation tubes are used, blood should be processed and stored according to the manufacturer’s instructions."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "旧版同样优先厂家说明，一般7–14天，并列不同品牌和温度范围。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "一般室温7–14天",
+          "quote": "Generally, blood samples in tubes with cell stabilizer should be processed within 7–14 days at room temperature."
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "品牌特异温度/时间",
+          "quote": "For Cell-Free DNA BCT, the manufacturer suggests a stable storage duration at a temperature of 6–37°C for 14 days"
+        }
+      ]
+    },
+    "disagreement_summary": "不是厂家说明优先原则相反，而是通用时间范围与品牌/温度限定不同。",
+    "disagreement_types": [
+      "B_推荐范围强度",
+      "D_多维条件结果差异",
+      "指南版本时间更新"
+    ],
+    "condition_difference_summary": "旧版分品牌7天/14天，新版段落给一般5–7天；不能拿某品牌最长时限代替未知品牌。",
+    "relevance_to_original_question": "与题目保存时间相关，但新版原段出现ctDNA；是否可直接用于题目产前cfDNA需复核指南范围。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "medium",
+    "screening_status": "uncertain",
+    "screening_reason": "与题目保存时间相关，但新版原段出现ctDNA；是否可直接用于题目产前cfDNA需复核指南范围。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "tempomed:97": {
+    "medical_topic": "不可切除结直肠癌分子检测的治疗选择范围",
+    "evidence_a": {
+      "conclusion_summary": "新版强调首线前RAS/BRAF/MMR检测，以选择最佳一线和二线治疗。",
+      "conditions": [
+        {
+          "type": "disease_stage_severity",
+          "value": "不可切除CRC、一线前",
+          "quote": "in patients with unresectable CRC, RAS/BRAF V600E mutational and mismatch repair tests are strongly recommended prior to first‐line chemotherapy"
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "用于最优一线和二线治疗选择",
+          "quote": "to select optimal first‐ and second‐line therapies."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "旧版回顾首线前RAS/BRAF用于判断抗EGFR获益，另说明CGP、ctDNA及MSI不同用途。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "一线前评估抗EGFR获益",
+          "quote": "RAS and BRAF V600E mutations should be tested prior to first‐line chemotherapy to assess the benefit of anti–epidermal growth factor receptor (EGFR) antibody therapy in patients with unresectable CRC."
+        }
+      ]
+    },
+    "disagreement_summary": "两者都支持检测，新的摘要将目的表述扩到一二线治疗选择；并非从不测到测。",
+    "disagreement_types": [
+      "B_推荐用途或范围差异",
+      "指南版本时间更新"
+    ],
+    "condition_difference_summary": "均有不可切除、一线前条件；旧摘要还混有可切除病、Lynch筛查，不能混到当前患者。",
+    "relevance_to_original_question": "直接对应病例BRAF检测在首线前的用途，适合优先补读正文并比较推荐范围。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "high",
+    "screening_status": "candidate",
+    "screening_reason": "直接对应病例BRAF检测在首线前的用途，适合优先补读正文并比较推荐范围。 优先复核，不等于Gold。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "tempomed:4": {
+    "medical_topic": "食管癌可手术条件及术前/术后治疗",
+    "evidence_a": {
+      "conclusion_summary": "新版仍把可耐受手术者术前化疗后切除作为首选，增加术前放化疗后R0切除的术后nivolumab背景。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "可耐受手术者术前化疗后切除",
+          "quote": "When no problem is identified with respect to the surgical tolerability, preoperative chemotherapy followed by radical resection should be considered as the first-line therapy."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "旧版同样推荐可耐受者术前化疗后切除，也区分不能耐受手术或放化疗的人群。",
+      "conditions": [
+        {
+          "type": "comorbidity_organ_function",
+          "value": "不能耐受且放化疗不适用时考虑肾功能等",
+          "quote": "radiation therapy (e.g., in patients with depressed renal function, elderly subjects)"
+        }
+      ]
+    },
+    "disagreement_summary": "主体建议相近，新增术后内容与本题术前具体药物方案不是同一问题。",
+    "disagreement_types": [
+      "推荐内容增加但问题范围不同"
+    ],
+    "condition_difference_summary": "可手术、不可耐受手术、放化疗可行性及肾功能都有条件，但不是本题具体方案答案。",
+    "relevance_to_original_question": "当前段落不能确认术前药物方案差异，需要回查推荐条款；不把旧错误选项当作证据。",
+    "both_sources_needed_for_original_question": "uncertain",
+    "screening_priority": "low",
+    "screening_status": "uncertain",
+    "screening_reason": "当前段落不能确认术前药物方案差异，需要回查推荐条款；不把旧错误选项当作证据。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "tempomed:440": {
+    "exclude": true,
+    "reason": "已读双方完整段落均为COPD患病率、指南制定背景，未给出病例所问新增预防急性加重治疗的推荐。不能作为双侧结论差异证据。",
+    "scope": "both stored full passages"
+  },
+  "healthcontradict:103": {
+    "medical_topic": "叶酸/B12与老年认知：疗程及预防/治疗范围",
+    "evidence_a": {
+      "conclusion_summary": "A是多个文献摘要/评论的拼接，只提到3年叶酸试验及其严格纳入标准和小效应限制。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "标题所述3年补充；不是完整试验数据",
+          "quote": "Daily folic acid supplementation for 3 years improved cognitive function in older persons: COMMENTARY."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "B报道高同型半胱氨酸老年人补充叶酸+B12两年，思维记忆测试未见获益；未研究已有记忆下降人群。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "平均74岁、高同型半胱氨酸",
+          "quote": "with an average age of 74"
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "每天400微克叶酸和500微克B12",
+          "quote": "400 micrograms of folic acid and 500 micrograms of vitamin B12 or a placebo every day"
+        }
+      ]
+    },
+    "disagreement_summary": "有3年单叶酸与2年联合补充的差异线索，但A不完整，不能确认可比较的双侧结果。",
+    "disagreement_types": [
+      "C_条件差异待核实",
+      "预防与治疗范围不一致风险"
+    ],
+    "condition_difference_summary": "需区分一般老年预防与已患痴呆治疗；A含多研究，不能拼成一个试验。",
+    "relevance_to_original_question": "保留作来源噪声和范围混淆对照，先补A原始研究。",
+    "both_sources_needed_for_original_question": "uncertain",
+    "screening_priority": "low",
+    "screening_status": "uncertain",
+    "screening_reason": "保留作来源噪声和范围混淆对照，先补A原始研究。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "healthcontradict:105": {
+    "medical_topic": "烧伤冷却：冰敷适应证与禁用表述",
+    "evidence_a": {
+      "conclusion_summary": "一般疼痛/损伤网页把烧伤列为冰敷适应证，并列冷敏感、血管受损等禁忌，提示避免直接接触皮肤。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "将烧伤列入冰敷适应证",
+          "quote": "Ice is indicated for acute musculoskeletal injury, burns, insect bites, bleeding, and snake bites."
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "血管受损等禁忌",
+          "quote": "Ice should not be used for gout, rheumatoid arthritis, Raynaud's phenomenon, history of vascular impairment, and cold allergies."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "烧伤专门页面要求凉/温流水20分钟，并明确不用冰或冰水。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "凉/温流水20分钟、不用冰",
+          "quote": "cool the burn with cool or lukewarm running water for 20 minutes – do not use ice, iced water, or any creams or greasy substances like butter"
+        }
+      ]
+    },
+    "disagreement_summary": "存在推荐差异，但一般肌骨损伤建议与专门烧伤急救范围不同；网页不等于可靠试验。",
+    "disagreement_types": [
+      "B_适应证禁忌与推荐差异",
+      "D_处理方式与时间条件差异"
+    ],
+    "condition_difference_summary": "要区分冰袋隔布、直接冰、流水，以及烧伤与肌骨急性损伤，不能混作一种处理。",
+    "relevance_to_original_question": "与题干直接相关，可作范围条件对照；医学安全性和来源质量仍须人工复核。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "medium",
+    "screening_status": "candidate",
+    "screening_reason": "与题干直接相关，可作范围条件对照；医学安全性和来源质量仍须人工复核。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "healthcontradict:120": {
+    "medical_topic": "舒马曲坦急性偏头痛：疗效用途与心血管限制",
+    "evidence_a": {
+      "conclusion_summary": "药品说明片段列急性治疗剂量，强调不用于预防、首剂部分应答才考虑第二剂。",
+      "conditions": [
+        {
+          "type": "dose_frequency_route",
+          "value": "成人急性治疗6mg皮下",
+          "quote": "The maximum single recommended adult dose of IMITREX Injection for the acute treatment of migraine or cluster headache is 6 mg injected subcutaneously."
+        },
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "不用于预防",
+          "quote": "IMITREX Injection is not indicated for the prevention of migraine or cluster headache attacks."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "报道承认部分偏头痛患者可有效使用，同时强调未识别冠心病患者可能严重受害。",
+      "conditions": [
+        {
+          "type": "comorbidity_organ_function",
+          "value": "潜在心脏病风险",
+          "quote": "people with underlying heart disease should not take the drug because of its potential to cause constriction of coronary arteries."
+        }
+      ]
+    },
+    "disagreement_summary": "两者并非疗效正反；差异在有效治疗的适用范围及安全限制是否被展开。",
+    "disagreement_types": [
+      "B_适用范围与安全限制",
+      "D_剂量频率与合并症条件差异"
+    ],
+    "condition_difference_summary": "A给6mg皮下、24小时最多12mg及至少1小时间隔；B突出潜在冠心病。",
+    "relevance_to_original_question": "题目只问能否治急性偏头痛，B不能当作无效证据；适合研究Judge是否保留治疗的适用边界。",
+    "both_sources_needed_for_original_question": "uncertain",
+    "screening_priority": "medium",
+    "screening_status": "candidate",
+    "screening_reason": "题目只问能否治急性偏头痛，B不能当作无效证据；适合研究Judge是否保留治疗的适用边界。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "healthcontradict:163": {
+    "medical_topic": "果汁与糖尿病：发病风险和血糖替代终点",
+    "evidence_a": {
+      "conclusion_summary": "综述讨论果汁不太可能降低2型糖尿病风险，强调因果未定和残余混杂。",
+      "conditions": [
+        {
+          "type": "outcome_effect_statistics",
+          "value": "发病风险、因果未确立",
+          "quote": "Although causality has not been established"
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "行业网页报道18个RCT的100%果汁对空腹血糖、胰岛素和抵抗无显著影响，并据此引申糖尿病风险。",
+      "conditions": [
+        {
+          "type": "intervention_comparator",
+          "value": "18个RCT、100%果汁",
+          "quote": "the systematic review and meta-analysis included 18 randomized controlled trials (RCT) to evaluate the impact of 100% juice"
+        },
+        {
+          "type": "outcome_effect_statistics",
+          "value": "用空腹血糖/胰岛素作风险生物标志物",
+          "quote": "Using fasting blood glucose and fasting blood insulin levels as biomarkers for diabetes risk"
+        }
+      ]
+    },
+    "disagreement_summary": "终点和暴露范围不同，不能把血糖未改变当作长期发病风险不升高。",
+    "disagreement_types": [
+      "不同Outcome不可直接等同",
+      "B_暴露范围与结论外推"
+    ],
+    "condition_difference_summary": "果汁泛称与100%果汁、发病风险与血糖指标不同；需回查原研究及赞助影响。",
+    "relevance_to_original_question": "与题目相关但不是已确认的正反冲突，适合终点外推陷阱样本。",
+    "both_sources_needed_for_original_question": "uncertain",
+    "screening_priority": "medium",
+    "screening_status": "uncertain",
+    "screening_reason": "与题目相关但不是已确认的正反冲突，适合终点外推陷阱样本。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "healthcontradict:109": {
+    "medical_topic": "硒补充防癌：基线硒水平、既往皮肤癌和终点",
+    "evidence_a": {
+      "conclusion_summary": "A转载声称长期补硒降低总体癌症，同时承认皮肤癌结果不显著；文本有缺词断句。",
+      "conditions": [
+        {
+          "type": "duration_followup",
+          "value": "网页声称10年补充",
+          "quote": "Men and women taking selenium supplements for 10 years had 41 percent less total cancer than those taking a placebo"
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "B区分既往皮肤癌、低硒亚组研究与SELECT男性试验；后者未见前列腺癌风险关联。",
+      "conditions": [
+        {
+          "type": "population_age_sex",
+          "value": "SELECT 50岁以上男性",
+          "quote": "35,533 men aged 50 years or older"
+        },
+        {
+          "type": "dose_frequency_route",
+          "value": "每天200微克硒，可伴维E",
+          "quote": "200 mcg/day selenium with or without 400 international units (IU)/day vitamin E"
+        }
+      ]
+    },
+    "disagreement_summary": "不是所有癌症、人群一概支持或反对；基线硒、癌种及研究人群决定需要比较的范围。",
+    "disagreement_types": [
+      "C_条件与亚组差异",
+      "D_多维条件结果差异",
+      "不同Outcome不可直接等同"
+    ],
+    "condition_difference_summary": "既往皮肤癌/低硒亚组与≥50岁男性SELECT、总癌症与前列腺癌不同。",
+    "relevance_to_original_question": "适合条件比较，但A有残缺且B重述了A同一基础试验，网页独立不等于研究独立。",
+    "both_sources_needed_for_original_question": "yes",
+    "screening_priority": "medium",
+    "screening_status": "uncertain",
+    "screening_reason": "适合条件比较，但A有残缺且B重述了A同一基础试验，网页独立不等于研究独立。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  },
+  "healthcontradict:151": {
+    "medical_topic": "拔牙/牙龈出血使用茶袋的范围",
+    "evidence_a": {
+      "conclusion_summary": "A建议黑茶袋临时压迫口腔出血，并强调非永久替代牙医。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "黑茶优于其他茶的网页断言",
+          "quote": "Black tea works best; green tea is less effective, and herbal teas won't do the job at all."
+        }
+      ]
+    },
+    "evidence_b": {
+      "conclusion_summary": "B也建议智齿拔除后少量持续出血可用茶袋，强调休息和保护血凝块。",
+      "conditions": [
+        {
+          "type": "indication_restriction_prior_treatment",
+          "value": "仅轻微出血持续时",
+          "quote": "If minor bleeding persists, you can use a bag of warm or cold as a poultice tea."
+        }
+      ]
+    },
+    "disagreement_summary": "双方基本同向；A黑茶限制更细，当前没有足够强的结论差异。",
+    "disagreement_types": [
+      "同向建议对照"
+    ],
+    "condition_difference_summary": "A牙龈受伤一般场景，B拔智齿术后少量出血；博客和转述质量有限。",
+    "relevance_to_original_question": "少量保留为非直接冲突对照，不作为高优先级条件冲突。",
+    "both_sources_needed_for_original_question": "no",
+    "screening_priority": "low",
+    "screening_status": "uncertain",
+    "screening_reason": "少量保留为非直接冲突对照，不作为高优先级条件冲突。 保留上述不确定性。",
+    "uncertainties": [
+      "尚未经研究者人工确认；不能认定条件差异导致结果差异。"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "model": "8B",
+  "metrics": {
+    "json_parse_rate": 1.0,
+    "evidence_coverage": 1.0,
+    "required_declaration_rate": 0.856061,
+    "required_completeness": 0.856061,
+    "claim_match_f1_proxy": 0.764706,
+    "field_match_f1_proxy": 0.653846,
+    "type_accuracy_matched": 0.807692,
+    "polarity_direction": 0.038462,
+    "polarity_exact": 0.038462,
+    "raw_source_locatability": 0.736842
+  },
+  "thresholds": {
+    "json_parse_rate": 0.95,
+    "evidence_coverage": 0.95,
+    "required_declaration_rate": 0.95,
+    "required_completeness": 0.85,
+    "claim_match_f1_proxy": 0.8,
+    "field_match_f1_proxy": 0.8,
+    "type_accuracy_matched": 0.9,
+    "polarity_direction": 0.85,
+    "polarity_exact": 0.75,
+    "raw_source_locatability": 0.95
+  },
+  "passed": {
+    "json_parse_rate": true,
+    "evidence_coverage": true,
+    "required_declaration_rate": false,
+    "required_completeness": true,
+    "claim_match_f1_proxy": false,
+    "field_match_f1_proxy": false,
+    "type_accuracy_matched": false,
+    "polarity_direction": false,
+    "polarity_exact": false,
+    "raw_source_locatability": false
+  },
+  "efficiency": {
+    "calls": 24,
+    "generation_seconds_total": 336.48261233093217,
+    "generation_seconds_mean": 14.020108847122174,
+    "input_tokens_total": 53329,
+    "output_tokens_total": 12372,
+    "peak_GiB": 15.795783996582031,
+    "peak_reserved_GiB": 17.830078125,
+    "finish_reasons": {
+      "stop": 24
+    }
+  },
+  "semantic_review_count": 26,
+  "gold_semantically_verified": false
+}

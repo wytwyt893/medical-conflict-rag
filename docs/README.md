@@ -8,7 +8,7 @@
 
 | 文档 | 内容与适用范围 |
 |---|---|
-| [G1–G5最终总表](g1_g5_status_matrix.md) | 2026-11-28核验的三个医学Benchmark成绩，含G4/G5与补跑；优先查看这一份 |
+| [医学 RAG 架构与成绩总表](<12.09-医学 RAG 架构消融与成绩总表.md>) | 持续更新 G1–G6 及后续架构的三数据集成绩和完成状态；后续架构成绩统一登记于此 |
 | [MedEvidence G1–G5详细对照](MedEvidence_G1-G5对照分析-2026-11-27.md) | 配置差异、配对检验、停止行为与案例；G4无该数据集完整QA，保留NA |
 | [各Benchmark正式轮次](benchmark实验记录/README.md) | TempoMed、HealthContradict、MedEvidence的原始正式实验记录 |
 | [G1/G2/G3总实验记录](三组Baseline总实验记录与后续方向-2026-11-18.md) | 三组冻结实验的详细错因分析与研究讨论 |
@@ -23,6 +23,11 @@
 - [工作交接](handoff.md)
 - [Benchmark审计记录](benchmark_audit.md)
 - [相关工作与阅读优先级](Medical_Conflict_RAG_C_D_相关工作调研与阅读优先级_2026-11-11.md)
+
+## C 阶段语义结构化
+
+- [五模型同两题对照](C阶段五模型同两题对照-2026-12-09.md)
+- [固定 Compact 字段与交付口径](C阶段固定Compact字段与交付口径-2026-12-09.md)
 
 ## 后续文档写法
 

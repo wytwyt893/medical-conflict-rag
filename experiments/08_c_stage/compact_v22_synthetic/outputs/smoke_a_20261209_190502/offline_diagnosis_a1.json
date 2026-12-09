@@ -1,0 +1,248 @@
+{
+  "8B": {
+    "count_correct": 24,
+    "stats": {
+      "direction_available": 16,
+      "aligned_polarity_gold": 22,
+      "raw_exact": 11,
+      "raw_direction": 14,
+      "mapped_exact": 13,
+      "mapped_direction": 17,
+      "internal_consistent": 11
+    },
+    "inconsistencies": [
+      {
+        "eid": "G01",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "lower"
+      },
+      {
+        "eid": "G02",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 10,
+        "effect_direction": "lower"
+      },
+      {
+        "eid": "G17",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "lower"
+      },
+      {
+        "eid": "G17",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "higher"
+      },
+      {
+        "eid": "G19",
+        "predicate": "reduced",
+        "object": "symptom score",
+        "polarity": 8,
+        "effect_direction": "lower"
+      }
+    ],
+    "unmatched": [
+      {
+        "eid": "G09",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design",
+        "candidate_count": 0
+      },
+      {
+        "eid": "G10",
+        "subject": "Biomarker N",
+        "predicate": "was measured",
+        "object": "using enzyme-linked immunosorbent assay",
+        "candidate_count": 0
+      },
+      {
+        "eid": "G17",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G17",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G18",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G18",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "candidate_count": 2
+      }
+    ],
+    "field_states": {
+      "statement_type": {
+        "observed": 31,
+        "background": 1,
+        "result": 1,
+        "recommendation": 1
+      },
+      "population": {
+        "observed": 9,
+        "not_reported": 25
+      },
+      "restriction": {
+        "not_reported": 24,
+        "observed": 10
+      },
+      "subject": {
+        "observed": 34
+      },
+      "predicate": {
+        "observed": 34
+      },
+      "object": {
+        "observed": 34
+      },
+      "polarity": {
+        "observed": 21,
+        "not_applicable": 8,
+        "not_reported": 5
+      },
+      "comparator": {
+        "observed": 7,
+        "not_reported": 21,
+        "not_applicable": 6
+      },
+      "effect_direction": {
+        "observed": 16,
+        "not_reported": 12,
+        "not_applicable": 6
+      },
+      "statistical_status": {
+        "observed": 3,
+        "not_reported": 25,
+        "not_applicable": 6
+      },
+      "quantitative_result": {
+        "observed": 10,
+        "not_reported": 19,
+        "not_applicable": 5
+      }
+    }
+  },
+  "27B": {
+    "count_correct": 24,
+    "stats": {
+      "direction_available": 17,
+      "internal_consistent": 17,
+      "aligned_polarity_gold": 22,
+      "raw_exact": 19,
+      "raw_direction": 19,
+      "mapped_exact": 19,
+      "mapped_direction": 19
+    },
+    "inconsistencies": [],
+    "unmatched": [
+      {
+        "eid": "G09",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design",
+        "candidate_count": 0
+      },
+      {
+        "eid": "G16",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design",
+        "candidate_count": 0
+      },
+      {
+        "eid": "G17",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G17",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G18",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "candidate_count": 2
+      },
+      {
+        "eid": "G18",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "candidate_count": 2
+      }
+    ],
+    "field_states": {
+      "statement_type": {
+        "observed": 34
+      },
+      "population": {
+        "observed": 9,
+        "not_reported": 25
+      },
+      "restriction": {
+        "not_reported": 30,
+        "observed": 4
+      },
+      "subject": {
+        "observed": 34
+      },
+      "predicate": {
+        "observed": 34
+      },
+      "object": {
+        "observed": 34
+      },
+      "polarity": {
+        "observed": 23,
+        "not_applicable": 10,
+        "not_reported": 1
+      },
+      "comparator": {
+        "observed": 1,
+        "not_reported": 18,
+        "not_applicable": 15
+      },
+      "effect_direction": {
+        "observed": 18,
+        "not_applicable": 16
+      },
+      "statistical_status": {
+        "observed": 4,
+        "not_reported": 14,
+        "not_applicable": 16
+      },
+      "quantitative_result": {
+        "observed": 10,
+        "not_reported": 15,
+        "not_applicable": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "evidence_count": 24,
+  "counts": {
+    "claims": 34,
+    "observed": 210
+  },
+  "static_issues": [],
+  "semantic_review": [
+    {
+      "evidence_id": "G17",
+      "group": "population_binding",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G18",
+      "group": "dose_binding",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G19",
+      "group": "cross_sentence",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G20",
+      "group": "cross_sentence",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G21",
+      "group": "negation_uncertainty",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G22",
+      "group": "negation_uncertainty",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G23",
+      "group": "graded_polarity",
+      "reason": "semantic_boundary_review"
+    },
+    {
+      "evidence_id": "G24",
+      "group": "graded_polarity",
+      "reason": "semantic_boundary_review"
+    }
+  ],
+  "semantic_gold_verified": false
+}

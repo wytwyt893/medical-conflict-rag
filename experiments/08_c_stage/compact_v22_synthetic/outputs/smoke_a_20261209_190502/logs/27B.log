@@ -1,0 +1,47 @@
+MODEL: 27B
+PATH: /data/wyt/medical_conflict_rag/artifacts/models/qwen3_8_27b/37561816e66b5b9153b1b64c10968c18c1e6f4a0
+REVISION: 37561816e66b5b9153b1b64c10968c18c1e6f4a0
+TORCH: 2.8.0+cu128
+TRANSFORMERS: 5.8.0
+GPU: NVIDIA A100-SXM4-80GB
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<07:43,  2.55it/s]Loading weights:   0%|          | 2/1184 [00:00<08:36,  2.29it/s]Loading weights:   1%|          | 14/1184 [00:00<00:57, 20.25it/s]Loading weights:   2%|▏         | 24/1184 [00:01<00:34, 34.00it/s]Loading weights:   3%|▎         | 31/1184 [00:01<00:30, 38.21it/s]Loading weights:   3%|▎         | 41/1184 [00:01<00:23, 48.76it/s]Loading weights:   4%|▍         | 48/1184 [00:01<00:26, 43.43it/s]Loading weights:   5%|▌         | 65/1184 [00:01<00:16, 67.08it/s]Loading weights:   6%|▋         | 74/1184 [00:01<00:16, 65.99it/s]Loading weights:   7%|▋         | 82/1184 [00:02<00:19, 57.91it/s]Loading weights:   8%|▊         | 94/1184 [00:02<00:15, 69.01it/s]Loading weights:   9%|▊         | 102/1184 [00:02<00:19, 56.66it/s]Loading weights:  10%|▉         | 118/1184 [00:02<00:15, 69.96it/s]Loading weights:  11%|█         | 127/1184 [00:02<00:14, 71.67it/s]Loading weights:  11%|█▏        | 135/1184 [00:02<00:16, 62.85it/s]Loading weights:  12%|█▏        | 147/1184 [00:02<00:14, 73.53it/s]Loading weights:  13%|█▎        | 156/1184 [00:03<00:17, 59.99it/s]Loading weights:  14%|█▍        | 171/1184 [00:03<00:13, 76.83it/s]Loading weights:  15%|█▌        | 180/1184 [00:03<00:14, 70.92it/s]Loading weights:  16%|█▌        | 188/1184 [00:03<00:15, 64.46it/s]Loading weights:  17%|█▋        | 201/1184 [00:03<00:13, 73.91it/s]Loading weights:  18%|█▊        | 209/1184 [00:03<00:14, 65.92it/s]Loading weights:  19%|█▉        | 224/1184 [00:03<00:11, 83.78it/s]Loading weights:  20%|█▉        | 234/1184 [00:04<00:12, 78.09it/s]Loading weights:  21%|██        | 243/1184 [00:04<00:13, 68.35it/s]Loading weights:  21%|██▏       | 253/1184 [00:04<00:12, 74.01it/s]Loading weights:  22%|██▏       | 261/1184 [00:04<00:15, 58.92it/s]Loading weights:  23%|██▎       | 277/1184 [00:04<00:11, 77.61it/s]Loading weights:  24%|██▍       | 286/1184 [00:04<00:11, 77.29it/s]Loading weights:  25%|██▍       | 295/1184 [00:05<00:13, 68.08it/s]Loading weights:  26%|██▌       | 307/1184 [00:05<00:11, 75.40it/s]Loading weights:  27%|██▋       | 316/1184 [00:05<00:12, 69.22it/s]Loading weights:  28%|██▊       | 328/1184 [00:05<00:10, 79.23it/s]Loading weights:  28%|██▊       | 337/1184 [00:05<00:11, 74.54it/s]Loading weights:  29%|██▉       | 346/1184 [00:05<00:11, 73.21it/s]Loading weights:  30%|███       | 359/1184 [00:05<00:10, 81.40it/s]Loading weights:  31%|███       | 368/1184 [00:06<00:12, 66.18it/s]Loading weights:  32%|███▏      | 381/1184 [00:06<00:10, 79.08it/s]Loading weights:  33%|███▎      | 390/1184 [00:06<00:10, 72.33it/s]Loading weights:  34%|███▎      | 398/1184 [00:06<00:10, 72.04it/s]Loading weights:  34%|███▍      | 408/1184 [00:06<00:10, 76.92it/s]Loading weights:  35%|███▌      | 417/1184 [00:06<00:12, 63.11it/s]Loading weights:  36%|███▌      | 425/1184 [00:06<00:12, 62.34it/s]Loading weights:  37%|███▋      | 437/1184 [00:06<00:10, 70.72it/s]Loading weights:  38%|███▊      | 447/1184 [00:07<00:09, 74.10it/s]Loading weights:  38%|███▊      | 455/1184 [00:07<00:11, 64.54it/s]Loading weights:  39%|███▉      | 465/1184 [00:07<00:10, 70.85it/s]Loading weights:  40%|███▉      | 473/1184 [00:07<00:12, 57.31it/s]Loading weights:  41%|████▏     | 489/1184 [00:07<00:09, 76.55it/s]Loading weights:  42%|████▏     | 498/1184 [00:07<00:09, 72.76it/s]Loading weights:  43%|████▎     | 506/1184 [00:08<00:11, 58.86it/s]Loading weights:  44%|████▍     | 518/1184 [00:08<00:09, 70.97it/s]Loading weights:  45%|████▍     | 527/1184 [00:08<00:11, 59.13it/s]Loading weights:  46%|████▌     | 540/1184 [00:08<00:09, 70.72it/s]Loading weights:  46%|████▋     | 549/1184 [00:08<00:09, 67.57it/s]Loading weights:  47%|████▋     | 558/1184 [00:08<00:09, 66.21it/s]Loading weights:  48%|████▊     | 570/1184 [00:08<00:07, 77.55it/s]Loading weights:  49%|████▉     | 579/1184 [00:09<00:10, 58.65it/s]Loading weights:  50%|█████     | 593/1184 [00:09<00:08, 73.76it/s]Loading weights:  51%|█████     | 602/1184 [00:09<00:08, 69.64it/s]Loading weights:  52%|█████▏    | 610/1184 [00:09<00:08, 69.43it/s]Loading weights:  52%|█████▏    | 618/1184 [00:09<00:11, 49.26it/s]Loading weights:  53%|█████▎    | 625/1184 [00:09<00:11, 48.03it/s]Loading weights:  53%|█████▎    | 631/1184 [00:10<00:12, 43.61it/s]Loading weights:  54%|█████▍    | 645/1184 [00:10<00:08, 60.11it/s]Loading weights:  55%|█████▌    | 653/1184 [00:10<00:09, 57.95it/s]Loading weights:  56%|█████▌    | 662/1184 [00:10<00:08, 59.26it/s]Loading weights:  57%|█████▋    | 676/1184 [00:10<00:06, 74.56it/s]Loading weights:  58%|█████▊    | 685/1184 [00:10<00:09, 54.84it/s]Loading weights:  59%|█████▉    | 699/1184 [00:11<00:06, 70.67it/s]Loading weights:  60%|█████▉    | 708/1184 [00:11<00:07, 66.59it/s]Loading weights:  60%|██████    | 716/1184 [00:11<00:07, 66.59it/s]Loading weights:  61%|██████    | 724/1184 [00:11<00:06, 67.19it/s]Loading weights:  62%|██████▏   | 732/1184 [00:11<00:07, 59.63it/s]Loading weights:  62%|██████▏   | 739/1184 [00:11<00:07, 58.18it/s]Loading weights:  64%|██████▎   | 752/1184 [00:11<00:05, 74.33it/s]Loading weights:  64%|██████▍   | 761/1184 [00:12<00:06, 69.55it/s]Loading weights:  65%|██████▍   | 769/1184 [00:12<00:05, 69.64it/s]Loading weights:  66%|██████▌   | 779/1184 [00:12<00:05, 74.23it/s]Loading weights:  66%|██████▋   | 787/1184 [00:12<00:06, 64.06it/s]Loading weights:  67%|██████▋   | 794/1184 [00:12<00:06, 59.97it/s]Loading weights:  68%|██████▊   | 807/1184 [00:12<00:05, 75.25it/s]Loading weights:  69%|██████▉   | 816/1184 [00:12<00:05, 72.80it/s]Loading weights:  70%|██████▉   | 824/1184 [00:13<00:06, 59.69it/s]Loading weights:  71%|███████   | 836/1184 [00:13<00:04, 70.93it/s]Loading weights:  71%|███████▏  | 844/1184 [00:13<00:06, 56.37it/s]Loading weights:  77%|███████▋  | 907/1184 [00:13<00:01, 173.08it/s]Loading weights:  86%|████████▋ | 1022/1184 [00:13<00:00, 393.22it/s]Loading weights:  94%|█████████▍| 1113/1184 [00:13<00:00, 510.84it/s]Loading weights: 100%|██████████| 1184/1184 [00:13<00:00, 86.21it/s] 
+MODEL_LOADED seconds: 19.2
+[01/24] G01 JSON=True claims=1 tokens=539 seconds=38.01 peak_GiB=51.96 finish=stop
+FIRST_REAL_INFERENCE_COMPLETED
+[02/24] G02 JSON=True claims=1 tokens=414 seconds=29.17 peak_GiB=51.96 finish=stop
+[03/24] G03 JSON=True claims=1 tokens=459 seconds=32.08 peak_GiB=51.96 finish=stop
+[04/24] G04 JSON=True claims=1 tokens=442 seconds=30.9 peak_GiB=51.96 finish=stop
+[05/24] G05 JSON=True claims=1 tokens=408 seconds=28.66 peak_GiB=51.96 finish=stop
+[06/24] G06 JSON=True claims=1 tokens=432 seconds=30.22 peak_GiB=51.96 finish=stop
+[07/24] G07 JSON=True claims=1 tokens=469 seconds=32.81 peak_GiB=51.96 finish=stop
+[08/24] G08 JSON=True claims=1 tokens=424 seconds=29.79 peak_GiB=51.96 finish=stop
+[09/24] G09 JSON=True claims=1 tokens=400 seconds=28.09 peak_GiB=51.96 finish=stop
+[10/24] G10 JSON=True claims=1 tokens=417 seconds=29.24 peak_GiB=51.96 finish=stop
+[11/24] G11 JSON=True claims=1 tokens=414 seconds=29.06 peak_GiB=51.96 finish=stop
+[12/24] G12 JSON=True claims=1 tokens=408 seconds=28.72 peak_GiB=51.96 finish=stop
+[13/24] G13 JSON=True claims=2 tokens=835 seconds=57.25 peak_GiB=51.96 finish=stop
+[14/24] G14 JSON=True claims=3 tokens=1264 seconds=85.77 peak_GiB=51.96 finish=stop
+[15/24] G15 JSON=True claims=2 tokens=809 seconds=55.44 peak_GiB=51.96 finish=stop
+[16/24] G16 JSON=True claims=2 tokens=778 seconds=53.51 peak_GiB=51.96 finish=stop
+[17/24] G17 JSON=True claims=2 tokens=913 seconds=62.51 peak_GiB=51.96 finish=stop
+[18/24] G18 JSON=True claims=2 tokens=999 seconds=68.2 peak_GiB=51.96 finish=stop
+[19/24] G19 JSON=True claims=1 tokens=544 seconds=37.96 peak_GiB=51.96 finish=stop
+[20/24] G20 JSON=True claims=1 tokens=418 seconds=29.27 peak_GiB=51.96 finish=stop
+[21/24] G21 JSON=True claims=1 tokens=512 seconds=35.74 peak_GiB=51.97 finish=stop
+[22/24] G22 JSON=True claims=2 tokens=801 seconds=55.0 peak_GiB=51.96 finish=stop
+[23/24] G23 JSON=True claims=2 tokens=854 seconds=58.5 peak_GiB=51.96 finish=stop
+[24/24] G24 JSON=True claims=2 tokens=855 seconds=58.6 peak_GiB=51.96 finish=stop
+INFERENCE_COMPLETE 24
+SCORING_COMPLETE 27B
+json_parse_rate 100.0
+evidence_coverage 100.0
+required_declaration_rate 91.88
+required_completeness 91.25
+claim_match_f1_proxy 64.71
+field_match_f1_proxy 62.24
+type_accuracy_matched 100.0
+polarity_direction 34.62
+polarity_exact 34.62
+raw_source_locatability 88.78
+Semantic review items: 28

@@ -1,0 +1,22 @@
+
+========== 8B ==========
+Input tokens: {'min': 2209, 'mean': 2221.8, 'max': 2242}
+Output tokens: {'min': 176, 'mean': 280.0, 'max': 560}
+1 Claim: {'min': 176, 'mean': 204, 'max': 242}
+2 Claim: {'min': 351, 'mean': 387.6, 'max': 460}
+3 Claim: {'min': 560, 'mean': 560, 'max': 560}
+Historical budget: 2048
+Minimum headroom: 1488
+Longest output: {'evidence_id': 'G14', 'claims': 3, 'input_tokens': 2220, 'reference_output_tokens': 560}
+
+========== 27B ==========
+Input tokens: {'min': 2505, 'mean': 2517.5, 'max': 2536}
+Output tokens: {'min': 176, 'mean': 279.5, 'max': 560}
+1 Claim: {'min': 176, 'mean': 203.7, 'max': 240}
+2 Claim: {'min': 351, 'mean': 386.6, 'max': 456}
+3 Claim: {'min': 560, 'mean': 560, 'max': 560}
+Historical budget: 2048
+Minimum headroom: 1488
+Longest output: {'evidence_id': 'G14', 'claims': 3, 'input_tokens': 2516, 'reference_output_tokens': 560}
+
+Token audit: PASS

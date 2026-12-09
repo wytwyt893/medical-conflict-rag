@@ -1,0 +1,123 @@
+{
+  "schema_version": "compact_v2.2",
+  "semantic_fields": {
+    "statement_type": {
+      "type": "string",
+      "enum": [
+        "result",
+        "recommendation",
+        "definition",
+        "condition",
+        "method",
+        "background"
+      ],
+      "description": "Exactly one semantic category."
+    },
+    "population": {
+      "type": "string",
+      "description": "Complete population and identity attributes."
+    },
+    "restriction": {
+      "type": "string",
+      "description": "Preserve explicit restrictions, dose, duration and logical qualifiers."
+    },
+    "subject": {
+      "type": "string",
+      "description": "Complete subject including identity, organization, year and version."
+    },
+    "predicate": {
+      "type": "string",
+      "description": "One atomic relation. Limited normalization without semantic change."
+    },
+    "object": {
+      "type": "string",
+      "description": "Complete relation target including relevant identity attributes."
+    },
+    "polarity": {
+      "type": "integer",
+      "enum": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "description": "Ordinal semantic direction and explicitly expressed intensity."
+    },
+    "comparator": {
+      "type": "string",
+      "description": "Explicit comparison reference."
+    },
+    "effect_direction": {
+      "type": "string",
+      "enum": [
+        "higher",
+        "lower",
+        "unchanged",
+        "mixed",
+        "no_effect_reported"
+      ]
+    },
+    "statistical_status": {
+      "type": "string",
+      "enum": [
+        "significant",
+        "nonsignificant",
+        "mixed",
+        "descriptive"
+      ]
+    },
+    "quantitative_result": {
+      "type": "string",
+      "description": "Preserve values, units, intervals and statistical quantities."
+    }
+  },
+  "provenance_fields": {
+    "claim_id": "python",
+    "evidence_id": "python",
+    "chunk_id": "python",
+    "document_id": "python",
+    "source_span": "model_quote_python_offset"
+  },
+  "model_states": [
+    "observed",
+    "not_reported",
+    "not_applicable",
+    "uncertain"
+  ],
+  "audit_states": [
+    "undeclared",
+    "extraction_failed"
+  ],
+  "retention": {
+    "min_valid_content_fields": 1,
+    "excluded_content_fields": [
+      "statement_type"
+    ],
+    "reject_on_missing_field": false,
+    "mask_invalid_fields": true,
+    "preserve_original_evidence": true
+  },
+  "atomicity": {
+    "adaptive_claim_count": true,
+    "single_statement_type": true,
+    "one_atomic_semantic_relation": true
+  },
+  "polarity_levels": {
+    "0": "strong_negative",
+    "2": "negative",
+    "4": "weak_negative",
+    "5": "neutral",
+    "6": "weak_positive",
+    "8": "positive",
+    "10": "strong_positive"
+  },
+  "polarity_rules": [
+    "Use 2 or 8 for ordinary directional expressions.",
+    "Do not infer intensity from statistical significance.",
+    "Do not equate uncertainty with neutrality.",
+    "Preserve explicitly stated direction and intensity."
+  ]
+}

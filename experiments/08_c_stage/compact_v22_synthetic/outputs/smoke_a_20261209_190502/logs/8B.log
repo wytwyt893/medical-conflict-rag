@@ -1,0 +1,46 @@
+MODEL: 8B
+PATH: /data/setr_repro/models/Qwen3-8B
+REVISION: b968826d9c46dd6066d109eabc6255188de91218
+TORCH: 2.8.0+cu128
+TRANSFORMERS: 5.8.0
+GPU: NVIDIA A100-SXM4-80GB
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:11,  5.53it/s]Loading weights:   1%|          | 2/399 [00:00<01:26,  4.59it/s]Loading weights:   3%|▎         | 12/399 [00:00<00:12, 30.65it/s]Loading weights:   6%|▌         | 23/399 [00:00<00:07, 52.04it/s]Loading weights:   9%|▊         | 34/399 [00:00<00:05, 68.25it/s]Loading weights:  11%|█         | 43/399 [00:00<00:04, 74.19it/s]Loading weights:  13%|█▎        | 53/399 [00:00<00:04, 79.94it/s]Loading weights:  16%|█▋        | 65/399 [00:01<00:03, 88.37it/s]Loading weights:  19%|█▉        | 76/399 [00:01<00:03, 93.36it/s]Loading weights:  22%|██▏       | 89/399 [00:01<00:03, 101.06it/s]Loading weights:  25%|██▌       | 100/399 [00:01<00:02, 102.87it/s]Loading weights:  28%|██▊       | 111/399 [00:01<00:02, 100.55it/s]Loading weights:  31%|███       | 122/399 [00:01<00:02, 101.35it/s]Loading weights:  34%|███▍      | 136/399 [00:01<00:02, 103.16it/s]Loading weights:  37%|███▋      | 147/399 [00:01<00:02, 104.92it/s]Loading weights:  40%|███▉      | 159/399 [00:01<00:02, 104.06it/s]Loading weights:  43%|████▎     | 170/399 [00:02<00:02, 105.27it/s]Loading weights:  46%|████▌     | 182/399 [00:02<00:02, 102.48it/s]Loading weights:  48%|████▊     | 193/399 [00:02<00:02, 100.05it/s]Loading weights:  51%|█████     | 204/399 [00:02<00:01, 101.88it/s]Loading weights:  54%|█████▍    | 215/399 [00:02<00:01, 103.49it/s]Loading weights:  57%|█████▋    | 226/399 [00:02<00:01, 103.32it/s]Loading weights:  59%|█████▉    | 237/399 [00:02<00:01, 104.42it/s]Loading weights:  62%|██████▏   | 248/399 [00:02<00:01, 104.38it/s]Loading weights:  65%|██████▍   | 259/399 [00:02<00:01, 104.71it/s]Loading weights:  68%|██████▊   | 270/399 [00:03<00:01, 103.16it/s]Loading weights:  70%|███████   | 281/399 [00:03<00:01, 104.75it/s]Loading weights:  73%|███████▎  | 292/399 [00:03<00:01, 102.56it/s]Loading weights:  76%|███████▌  | 303/399 [00:03<00:00, 101.46it/s]Loading weights:  79%|███████▊  | 314/399 [00:03<00:00, 100.26it/s]Loading weights:  81%|████████▏ | 325/399 [00:03<00:00, 102.53it/s]Loading weights:  84%|████████▍ | 336/399 [00:03<00:00, 104.07it/s]Loading weights:  87%|████████▋ | 347/399 [00:03<00:00, 100.37it/s]Loading weights:  90%|████████▉ | 358/399 [00:03<00:00, 99.50it/s] Loading weights:  92%|█████████▏| 369/399 [00:04<00:00, 98.92it/s]Loading weights:  95%|█████████▌| 380/399 [00:04<00:00, 98.59it/s]Loading weights:  98%|█████████▊| 391/399 [00:04<00:00, 100.51it/s]Loading weights: 100%|██████████| 399/399 [00:04<00:00, 93.90it/s] 
+MODEL_LOADED seconds: 7.64
+[01/24] G01 JSON=True claims=1 tokens=451 seconds=12.88 peak_GiB=15.79 finish=stop
+FIRST_REAL_INFERENCE_COMPLETED
+[02/24] G02 JSON=True claims=1 tokens=339 seconds=9.3 peak_GiB=15.79 finish=stop
+[03/24] G03 JSON=True claims=1 tokens=395 seconds=10.78 peak_GiB=15.79 finish=stop
+[04/24] G04 JSON=True claims=1 tokens=384 seconds=10.48 peak_GiB=15.79 finish=stop
+[05/24] G05 JSON=True claims=1 tokens=350 seconds=9.54 peak_GiB=15.79 finish=stop
+[06/24] G06 JSON=True claims=1 tokens=389 seconds=10.65 peak_GiB=15.79 finish=stop
+[07/24] G07 JSON=True claims=1 tokens=366 seconds=10.04 peak_GiB=15.79 finish=stop
+[08/24] G08 JSON=True claims=1 tokens=348 seconds=9.47 peak_GiB=15.79 finish=stop
+[09/24] G09 JSON=True claims=1 tokens=342 seconds=9.37 peak_GiB=15.79 finish=stop
+[10/24] G10 JSON=True claims=1 tokens=359 seconds=9.79 peak_GiB=15.79 finish=stop
+[11/24] G11 JSON=True claims=1 tokens=355 seconds=9.74 peak_GiB=15.79 finish=stop
+[12/24] G12 JSON=True claims=1 tokens=353 seconds=9.63 peak_GiB=15.79 finish=stop
+[13/24] G13 JSON=True claims=2 tokens=738 seconds=19.91 peak_GiB=15.79 finish=stop
+[14/24] G14 JSON=True claims=3 tokens=999 seconds=26.91 peak_GiB=15.79 finish=stop
+[15/24] G15 JSON=True claims=2 tokens=696 seconds=18.8 peak_GiB=15.79 finish=stop
+[16/24] G16 JSON=True claims=2 tokens=614 seconds=16.66 peak_GiB=15.79 finish=stop
+[17/24] G17 JSON=True claims=2 tokens=811 seconds=21.87 peak_GiB=15.8 finish=stop
+[18/24] G18 JSON=True claims=2 tokens=754 seconds=20.44 peak_GiB=15.79 finish=stop
+[19/24] G19 JSON=True claims=1 tokens=451 seconds=12.26 peak_GiB=15.8 finish=stop
+[20/24] G20 JSON=True claims=1 tokens=376 seconds=10.24 peak_GiB=15.79 finish=stop
+[21/24] G21 JSON=True claims=1 tokens=432 seconds=11.75 peak_GiB=15.79 finish=stop
+[22/24] G22 JSON=True claims=2 tokens=679 seconds=18.33 peak_GiB=15.79 finish=stop
+[23/24] G23 JSON=True claims=2 tokens=686 seconds=18.51 peak_GiB=15.79 finish=stop
+[24/24] G24 JSON=True claims=2 tokens=705 seconds=19.09 peak_GiB=15.79 finish=stop
+INFERENCE_COMPLETE 24
+SCORING_COMPLETE 8B
+json_parse_rate 100.0
+evidence_coverage 100.0
+required_declaration_rate 85.61
+required_completeness 85.61
+claim_match_f1_proxy 76.47
+field_match_f1_proxy 65.38
+type_accuracy_matched 80.77
+polarity_direction 3.85
+polarity_exact 3.85
+raw_source_locatability 73.68
+Semantic review items: 26

@@ -1,0 +1,76 @@
+{
+  "evidence_id": "G12",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "background"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Enzyme X"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "is primarily located in"
+        },
+        "object": {
+          "state": "observed",
+          "value": "vascular endothelial cells"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Enzyme X is primarily located in vascular endothelial cells."
+        ],
+        "subject": [
+          "Enzyme X"
+        ],
+        "predicate": [
+          "is primarily located in"
+        ],
+        "object": [
+          "vascular endothelial cells"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2509,
+  "output_tokens": 408,
+  "seconds": 28.718580493237823,
+  "peak_GiB": 51.95972776412964,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"background\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Enzyme X\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"is primarily located in\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"vascular endothelial cells\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Enzyme X is primarily located in vascular endothelial cells.\"\n        ],\n        \"subject\": [\n          \"Enzyme X\"\n        ],\n        \"predicate\": [\n          \"is primarily located in\"\n        ],\n        \"object\": [\n          \"vascular endothelial cells\"\n        ]\n      }\n    }\n  ]\n}"
+}

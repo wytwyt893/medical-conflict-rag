@@ -1,0 +1,144 @@
+{
+  "evidence_id": "G24",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "2023 Guideline D"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "leans against"
+        },
+        "object": {
+          "state": "observed",
+          "value": "Drug M"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "The 2023 Guideline D leans against Drug M."
+        ],
+        "subject": [
+          "The 2023 Guideline D"
+        ],
+        "predicate": [
+          "leans against"
+        ],
+        "object": [
+          "Drug M"
+        ],
+        "polarity": [
+          "leans against"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "2025 Guideline D"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "may be considered"
+        },
+        "object": {
+          "state": "observed",
+          "value": "Drug M"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "The 2025 Guideline D states that Drug M may be considered."
+        ],
+        "subject": [
+          "The 2025 Guideline D"
+        ],
+        "predicate": [
+          "states that Drug M may be considered"
+        ],
+        "object": [
+          "Drug M"
+        ],
+        "polarity": [
+          "may be considered"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2528,
+  "output_tokens": 855,
+  "seconds": 58.60284294001758,
+  "peak_GiB": 51.9608097076416,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"2023 Guideline D\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"leans against\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug M\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"The 2023 Guideline D leans against Drug M.\"\n        ],\n        \"subject\": [\n          \"The 2023 Guideline D\"\n        ],\n        \"predicate\": [\n          \"leans against\"\n        ],\n        \"object\": [\n          \"Drug M\"\n        ],\n        \"polarity\": [\n          \"leans against\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"2025 Guideline D\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"may be considered\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug M\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"The 2025 Guideline D states that Drug M may be considered.\"\n        ],\n        \"subject\": [\n          \"The 2025 Guideline D\"\n        ],\n        \"predicate\": [\n          \"states that Drug M may be considered\"\n        ],\n        \"object\": [\n          \"Drug M\"\n        ],\n        \"polarity\": [\n          \"may be considered\"\n        ]\n      }\n    }\n  ]\n}"
+}

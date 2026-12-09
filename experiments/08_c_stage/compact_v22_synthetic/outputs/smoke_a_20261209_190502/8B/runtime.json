@@ -1,0 +1,10 @@
+{
+  "model": "8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "architecture": "Qwen3ForCausalLM",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.8.0",
+  "native_context": 40960,
+  "cuda_visible_devices": "0",
+  "load_seconds": 7.644729614723474
+}

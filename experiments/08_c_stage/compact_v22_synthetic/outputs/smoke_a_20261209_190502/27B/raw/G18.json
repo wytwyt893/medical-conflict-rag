@@ -1,0 +1,168 @@
+{
+  "evidence_id": "G18",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "5 mg/day"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug G"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "biomarker M"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "4 units"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "At 5 mg/day, Drug G reduced biomarker M by 4 units."
+        ],
+        "population": [],
+        "restriction": [
+          "At 5 mg/day"
+        ],
+        "subject": [
+          "Drug G"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "biomarker M"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "comparator": [],
+        "effect_direction": [
+          "reduced"
+        ],
+        "statistical_status": [],
+        "quantitative_result": [
+          "by 4 units"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "20 mg/day"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug G"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "biomarker M"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "15 units"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "At 20 mg/day, Drug G reduced biomarker M by 15 units."
+        ],
+        "population": [],
+        "restriction": [
+          "At 20 mg/day"
+        ],
+        "subject": [
+          "Drug G"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "biomarker M"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "comparator": [],
+        "effect_direction": [
+          "reduced"
+        ],
+        "statistical_status": [],
+        "quantitative_result": [
+          "by 15 units"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2533,
+  "output_tokens": 999,
+  "seconds": 68.20173012185842,
+  "peak_GiB": 51.962276458740234,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"5 mg/day\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug G\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"biomarker M\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"4 units\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"At 5 mg/day, Drug G reduced biomarker M by 4 units.\"\n        ],\n        \"population\": [],\n        \"restriction\": [\n          \"At 5 mg/day\"\n        ],\n        \"subject\": [\n          \"Drug G\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"biomarker M\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"comparator\": [],\n        \"effect_direction\": [\n          \"reduced\"\n        ],\n        \"statistical_status\": [],\n        \"quantitative_result\": [\n          \"by 4 units\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"20 mg/day\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug G\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"biomarker M\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"15 units\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"At 20 mg/day, Drug G reduced biomarker M by 15 units.\"\n        ],\n        \"population\": [],\n        \"restriction\": [\n          \"At 20 mg/day\"\n        ],\n        \"subject\": [\n          \"Drug G\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"biomarker M\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"comparator\": [],\n        \"effect_direction\": [\n          \"reduced\"\n        ],\n        \"statistical_status\": [],\n        \"quantitative_result\": [\n          \"by 15 units\"\n        ]\n      }\n    }\n  ]\n}"
+}

@@ -1,0 +1,12 @@
+TOPK_CPU_TEST=PASS
+E1_WRAPPER_CPU_TEST=PASS
+FROZEN_MEMORY_CPU_TEST=PASS
+TEMPO_FROZEN_PREPARED {"scores": {"E0+4B": {"correct": 81, "n": 100, "acc_pct": 81}, "E1+4B": {"correct": 77, "n": 100, "acc_pct": 77}, "E0+8B": {"correct": 62, "n": 100, "acc_pct": 62, "errors": {"OutputFormatError: Answer cites evidence outside its visible input": 18, "OutputFormatError: Duplicate answer citations": 1, "no_historical_reasoner": 2}}}, "jobs": 97, "missing": {"E1_unresolved_chunk_coverage": 1, "original_failure_carry_forward": 2}, "over_budget_4b_replay": 1}
+INDEX_VERIFIED_SHARD 0
+INDEX_VERIFIED_SHARD 100
+INDEX_VERIFIED_SHARD 200
+INDEX_VERIFIED_SHARD 300
+INDEX_VERIFIED_SHARD 400
+INDEX_VERIFIED_SHARD 500
+INDEX_VERIFIED_SHARD 600
+CPU_PREPARE=PASS; HotpotQA=100; TempoMed=100; API/GPU calls=0

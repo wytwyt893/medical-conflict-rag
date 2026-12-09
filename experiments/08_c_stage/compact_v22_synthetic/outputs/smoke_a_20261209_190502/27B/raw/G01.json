@@ -1,0 +1,90 @@
+{
+  "evidence_id": "G01",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "adults with hypertension"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "systolic blood pressure"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "placebo"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "significant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "10 mmHg, p = 0.01"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Drug A reduced systolic blood pressure by 10 mmHg compared with placebo",
+          "The reduction was statistically significant (p = 0.01)"
+        ],
+        "population": [
+          "In adults with hypertension"
+        ],
+        "subject": [
+          "Drug A"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "systolic blood pressure"
+        ],
+        "comparator": [
+          "compared with placebo"
+        ],
+        "statistical_status": [
+          "statistically significant (p = 0.01)"
+        ],
+        "quantitative_result": [
+          "by 10 mmHg",
+          "p = 0.01"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2533,
+  "output_tokens": 539,
+  "seconds": 38.00929754599929,
+  "peak_GiB": 51.962276458740234,
+  "peak_reserved_GiB": 56.56640625,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"adults with hypertension\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"systolic blood pressure\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"placebo\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"10 mmHg, p = 0.01\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Drug A reduced systolic blood pressure by 10 mmHg compared with placebo\",\n          \"The reduction was statistically significant (p = 0.01)\"\n        ],\n        \"population\": [\n          \"In adults with hypertension\"\n        ],\n        \"subject\": [\n          \"Drug A\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"systolic blood pressure\"\n        ],\n        \"comparator\": [\n          \"compared with placebo\"\n        ],\n        \"statistical_status\": [\n          \"statistically significant (p = 0.01)\"\n        ],\n        \"quantitative_result\": [\n          \"by 10 mmHg\",\n          \"p = 0.01\"\n        ]\n      }\n    }\n  ]\n}"
+}

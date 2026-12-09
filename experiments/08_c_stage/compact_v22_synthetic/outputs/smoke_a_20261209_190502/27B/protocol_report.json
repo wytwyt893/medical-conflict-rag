@@ -1,0 +1,672 @@
+{
+  "schema_version": "compact_v2.2",
+  "matrix_version": "v1",
+  "classification_version": "classification_v1",
+  "E0_format": {
+    "json_parse_rate": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "field_declaration_rate": {
+      "num": 374,
+      "den": 374,
+      "value": 1.0
+    },
+    "field_state_counts": {
+      "observed": 182,
+      "not_reported": 103,
+      "extraction_failed": 23,
+      "not_applicable": 66
+    },
+    "extra_fields": 0
+  },
+  "E1_retention": {
+    "evidence_coverage": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "claim_retention": {
+      "num": 34,
+      "den": 34,
+      "value": 1.0
+    },
+    "masked_fields": 23,
+    "quality_counts": {
+      "empty": 0,
+      "partial": 3,
+      "core_complete": 31
+    }
+  },
+  "E2_field_quality": {
+    "required_declaration_rate": {
+      "num": 147,
+      "den": 160,
+      "value": 0.91875
+    },
+    "required_completeness": {
+      "num": 146,
+      "den": 160,
+      "value": 0.9125
+    },
+    "conditional_field_recall_proxy": {
+      "num": 25,
+      "den": 51,
+      "value": 0.490196
+    },
+    "normally_na_observed_rate": {
+      "num": 0,
+      "den": 36,
+      "value": 0.0
+    },
+    "matched_state_accuracy": {
+      "num": 210,
+      "den": 242,
+      "value": 0.867769
+    },
+    "state_confusion": {
+      "observed->observed": 126,
+      "not_reported->not_reported": 62,
+      "observed->extraction_failed": 16,
+      "not_reported->not_applicable": 11,
+      "not_applicable->not_applicable": 22,
+      "observed->not_reported": 3,
+      "observed->not_applicable": 2
+    },
+    "numeric_attribute_match_proxy": {
+      "num": 19,
+      "den": 21,
+      "value": 0.904762
+    },
+    "by_field": {
+      "statement_type": {
+        "observed": 34
+      },
+      "population": {
+        "observed": 9,
+        "not_reported": 25
+      },
+      "restriction": {
+        "not_reported": 30,
+        "observed": 4
+      },
+      "subject": {
+        "observed": 34
+      },
+      "predicate": {
+        "observed": 31,
+        "extraction_failed": 3
+      },
+      "object": {
+        "observed": 34
+      },
+      "polarity": {
+        "extraction_failed": 10,
+        "observed": 13,
+        "not_applicable": 10,
+        "not_reported": 1
+      },
+      "comparator": {
+        "observed": 1,
+        "not_reported": 18,
+        "not_applicable": 15
+      },
+      "effect_direction": {
+        "extraction_failed": 9,
+        "not_applicable": 16,
+        "observed": 9
+      },
+      "statistical_status": {
+        "observed": 3,
+        "not_reported": 14,
+        "not_applicable": 16,
+        "extraction_failed": 1
+      },
+      "quantitative_result": {
+        "observed": 10,
+        "not_reported": 15,
+        "not_applicable": 9
+      }
+    },
+    "by_type": {
+      "result": {
+        "pred": 18,
+        "required_slots": 90,
+        "required_declared": 82,
+        "required_complete": 81,
+        "gold": 18,
+        "required_completeness": {
+          "num": 81,
+          "den": 90,
+          "value": 0.9
+        }
+      },
+      "recommendation": {
+        "pred": 6,
+        "required_slots": 30,
+        "required_declared": 26,
+        "required_complete": 26,
+        "gold": 6,
+        "required_completeness": {
+          "num": 26,
+          "den": 30,
+          "value": 0.866667
+        }
+      },
+      "definition": {
+        "pred": 2,
+        "required_slots": 8,
+        "required_declared": 7,
+        "required_complete": 7,
+        "gold": 2,
+        "required_completeness": {
+          "num": 7,
+          "den": 8,
+          "value": 0.875
+        }
+      },
+      "condition": {
+        "pred": 2,
+        "required_slots": 8,
+        "required_declared": 8,
+        "required_complete": 8,
+        "gold": 2,
+        "required_completeness": {
+          "num": 8,
+          "den": 8,
+          "value": 1.0
+        }
+      },
+      "method": {
+        "pred": 3,
+        "required_slots": 12,
+        "required_declared": 12,
+        "required_complete": 12,
+        "gold": 3,
+        "required_completeness": {
+          "num": 12,
+          "den": 12,
+          "value": 1.0
+        }
+      },
+      "background": {
+        "pred": 3,
+        "required_slots": 12,
+        "required_declared": 12,
+        "required_complete": 12,
+        "gold": 3,
+        "required_completeness": {
+          "num": 12,
+          "den": 12,
+          "value": 1.0
+        }
+      }
+    }
+  },
+  "E3_claim_quality": {
+    "claim_match_proxy": {
+      "precision": {
+        "num": 22,
+        "den": 34,
+        "value": 0.647059
+      },
+      "recall": {
+        "num": 22,
+        "den": 34,
+        "value": 0.647059
+      },
+      "f1": {
+        "num": 44,
+        "den": 68,
+        "value": 0.647059
+      }
+    },
+    "field_match_proxy": {
+      "precision": {
+        "num": 122,
+        "den": 182,
+        "value": 0.67033
+      },
+      "recall": {
+        "num": 122,
+        "den": 210,
+        "value": 0.580952
+      },
+      "f1": {
+        "num": 244,
+        "den": 392,
+        "value": 0.622449
+      }
+    },
+    "type_accuracy_matched": {
+      "num": 22,
+      "den": 22,
+      "value": 1.0
+    },
+    "type_macro_f1": 0.5370370370370371,
+    "type_confusion": {
+      "result": {
+        "result": 13,
+        "UNMATCHED": 5
+      },
+      "recommendation": {
+        "recommendation": 5,
+        "UNMATCHED": 1
+      },
+      "definition": {
+        "definition": 1,
+        "UNMATCHED": 1
+      },
+      "condition": {
+        "UNMATCHED": 1,
+        "condition": 1
+      },
+      "method": {
+        "UNMATCHED": 3
+      },
+      "background": {
+        "UNMATCHED": 1,
+        "background": 2
+      }
+    },
+    "polarity_exact": {
+      "num": 9,
+      "den": 26,
+      "value": 0.346154
+    },
+    "polarity_direction": {
+      "num": 9,
+      "den": 26,
+      "value": 0.346154
+    },
+    "polarity_adjacent": {
+      "num": 9,
+      "den": 26,
+      "value": 0.346154
+    },
+    "by_group": {
+      "single_result": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 1,
+        "type_correct": 1,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          }
+        }
+      },
+      "single_recommendation": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 2,
+        "type_correct": 2,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "recall": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "f1": {
+            "num": 4,
+            "den": 4,
+            "value": 1.0
+          }
+        }
+      },
+      "single_definition": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 1,
+        "type_correct": 1,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          }
+        }
+      },
+      "single_condition": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 1,
+        "type_correct": 1,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          }
+        }
+      },
+      "single_method": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 0,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 0,
+            "den": 2,
+            "value": 0.0
+          },
+          "recall": {
+            "num": 0,
+            "den": 2,
+            "value": 0.0
+          },
+          "f1": {
+            "num": 0,
+            "den": 4,
+            "value": 0.0
+          }
+        }
+      },
+      "single_background": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 1,
+        "type_correct": 1,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          }
+        }
+      },
+      "same_type_multiple": {
+        "evidence": 2,
+        "gold": 5,
+        "pred": 5,
+        "matched": 4,
+        "type_correct": 4,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 4,
+            "den": 5,
+            "value": 0.8
+          },
+          "recall": {
+            "num": 4,
+            "den": 5,
+            "value": 0.8
+          },
+          "f1": {
+            "num": 8,
+            "den": 10,
+            "value": 0.8
+          }
+        }
+      },
+      "mixed_types": {
+        "evidence": 2,
+        "gold": 4,
+        "pred": 4,
+        "matched": 3,
+        "type_correct": 3,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 3,
+            "den": 4,
+            "value": 0.75
+          },
+          "recall": {
+            "num": 3,
+            "den": 4,
+            "value": 0.75
+          },
+          "f1": {
+            "num": 6,
+            "den": 8,
+            "value": 0.75
+          }
+        }
+      },
+      "population_binding": {
+        "evidence": 1,
+        "gold": 2,
+        "pred": 2,
+        "matched": 2,
+        "type_correct": 2,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "recall": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "f1": {
+            "num": 4,
+            "den": 4,
+            "value": 1.0
+          }
+        }
+      },
+      "dose_binding": {
+        "evidence": 1,
+        "gold": 2,
+        "pred": 2,
+        "matched": 2,
+        "type_correct": 2,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "recall": {
+            "num": 2,
+            "den": 2,
+            "value": 1.0
+          },
+          "f1": {
+            "num": 4,
+            "den": 4,
+            "value": 1.0
+          }
+        }
+      },
+      "cross_sentence": {
+        "evidence": 2,
+        "gold": 2,
+        "pred": 2,
+        "matched": 1,
+        "type_correct": 1,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 1,
+            "den": 2,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          }
+        }
+      },
+      "negation_uncertainty": {
+        "evidence": 2,
+        "gold": 3,
+        "pred": 3,
+        "matched": 2,
+        "type_correct": 2,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 2,
+            "den": 3,
+            "value": 0.666667
+          },
+          "recall": {
+            "num": 2,
+            "den": 3,
+            "value": 0.666667
+          },
+          "f1": {
+            "num": 4,
+            "den": 6,
+            "value": 0.666667
+          }
+        }
+      },
+      "graded_polarity": {
+        "evidence": 2,
+        "gold": 4,
+        "pred": 4,
+        "matched": 2,
+        "type_correct": 2,
+        "claim_match_proxy": {
+          "precision": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          },
+          "recall": {
+            "num": 2,
+            "den": 4,
+            "value": 0.5
+          },
+          "f1": {
+            "num": 4,
+            "den": 8,
+            "value": 0.5
+          }
+        }
+      }
+    }
+  },
+  "E4_downstream_readiness": {
+    "typed_core_ready": {
+      "num": 31,
+      "den": 34,
+      "value": 0.911765
+    },
+    "conflict_feature_ready": {
+      "num": 12,
+      "den": 24,
+      "value": 0.5
+    },
+    "note": "Structural readiness only; not semantic correctness or Stage 2 accuracy."
+  },
+  "counts": {
+    "evidence": 24,
+    "parsed": 24,
+    "pred_claims": 34,
+    "retained": 34,
+    "covered": 24,
+    "field_slots": 374,
+    "quality_core_complete": 31,
+    "extra_fields": 0,
+    "declared": 374,
+    "valid_observed": 182,
+    "required_slots": 160,
+    "required_declared": 147,
+    "required_complete": 146,
+    "masked_fields": 23,
+    "core_ready": 31,
+    "conflict_type_retained": 24,
+    "conflict_ready": 12,
+    "matched": 22,
+    "type_correct": 22,
+    "matched_state_slots": 242,
+    "matched_state_correct": 210,
+    "matched_gold_observed": 147,
+    "matched_correct": 122,
+    "matched_missing": 21,
+    "matched_value_disagreement": 4,
+    "numeric_attribute_slots": 21,
+    "numeric_attribute_exact": 19,
+    "normally_na_slots": 36,
+    "normally_na_observed": 0,
+    "quality_partial": 3
+  },
+  "semantic_review_count": 28,
+  "limitations": [
+    "Source locatability is not semantic entailment.",
+    "Normally-not-applicable observations are flags, not automatic errors.",
+    "Gold matching uses limited normalization.",
+    "Atomicity and open semantic equivalence require further review.",
+    "Numeric attribute matching is a proxy, not full unit or binding validation."
+  ],
+  "raw_source_locatability": {
+    "num": 182,
+    "den": 205,
+    "value": 0.887805
+  },
+  "efficiency": {
+    "calls": 24,
+    "generation_seconds_total": 1024.524821501691,
+    "generation_seconds_mean": 42.68853422923712,
+    "input_tokens_total": 60427,
+    "output_tokens_total": 14808,
+    "peak_GiB": 51.965466022491455,
+    "peak_reserved_GiB": 56.568359375,
+    "finish_reasons": {
+      "stop": 24
+    }
+  }
+}

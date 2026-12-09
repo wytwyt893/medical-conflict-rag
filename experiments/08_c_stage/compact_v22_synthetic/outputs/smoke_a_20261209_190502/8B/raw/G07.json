@@ -1,0 +1,76 @@
+{
+  "evidence_id": "G07",
+  "parse_ok": true,
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "patients aged 65 years or older"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "aged 65 years or older"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "included only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "patients aged 65 years or older"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study A included only patients aged 65 years or older."
+        ],
+        "subject": [
+          "Study A"
+        ],
+        "predicate": [
+          "included only"
+        ],
+        "object": [
+          "patients aged 65 years or older"
+        ]
+      }
+    }
+  ],
+  "input_tokens": 2214,
+  "output_tokens": 366,
+  "seconds": 10.043985868804157,
+  "peak_GiB": 15.789329528808594,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"patients aged 65 years or older\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"aged 65 years or older\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"included only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"patients aged 65 years or older\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study A included only patients aged 65 years or older.\"\n        ],\n        \"subject\": [\n          \"Study A\"\n        ],\n        \"predicate\": [\n          \"included only\"\n        ],\n        \"object\": [\n          \"patients aged 65 years or older\"\n        ]\n      }\n    }\n  ]\n}"
+}
