@@ -1,0 +1,1210 @@
+{
+  "input_tokens": 2523,
+  "output_tokens": 878,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 10 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Reed admitted only older adults after 10 weeks\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"after 10 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Reed\"\n        ],\n        \"predicate\": [\n          \"admitted\"\n        ],\n        \"object\": [\n          \"older adults\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at 10 weeks follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Reed reduced effort rating\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"at that follow-up\",\n          \"after 10 weeks\"\n        ],\n        \"subject\": [\n          \"Session Reed\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 60.434665425000276,
+  "peak_GiB": 51.96180486679077,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 10 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted"
+        },
+        "object": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Reed admitted only older adults after 10 weeks"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "after 10 weeks"
+        ],
+        "subject": [
+          "Protocol Reed"
+        ],
+        "predicate": [
+          "admitted"
+        ],
+        "object": [
+          "older adults"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at 10 weeks follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Reed reduced effort rating"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "at that follow-up",
+          "after 10 weeks"
+        ],
+        "subject": [
+          "Session Reed"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "effort rating"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N126",
+  "fingerprint": "80539ed83091ea093c32c156c0f4eef1ca2c6438aa9dcd06314f03615634a458",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N126",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Reed admitted only older adults after 10 weeks"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 10 weeks"
+            ],
+            "subject": [
+              "Protocol Reed"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "older adults"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 10 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Reed reduced effort rating"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "at that follow-up",
+              "after 10 weeks"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "effort rating"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N126_P001",
+          "evidence_id": "N126",
+          "chunk_id": "syn_chunk_N126",
+          "document_id": "syn_doc_N126",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Reed admitted only older adults after 10 weeks",
+                  "start": 0,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 10 weeks",
+                  "start": 41,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Reed",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 14,
+                  "end": 22
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N126_P002",
+          "evidence_id": "N126",
+          "chunk_id": "syn_chunk_N126",
+          "document_id": "syn_doc_N126",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 10 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Reed reduced effort rating",
+                  "start": 57,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 72,
+                  "end": 89
+                },
+                {
+                  "quote": "after 10 weeks",
+                  "start": 41,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 91,
+                  "end": 103
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 104,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 112,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006032040000718553
+    },
+    "1": {
+      "evidence_id": "N126",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Reed admitted only older adults after 10 weeks"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 10 weeks"
+            ],
+            "subject": [
+              "Protocol Reed"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "older adults"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 10 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Reed reduced effort rating"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "at that follow-up",
+              "after 10 weeks"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "effort rating"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N126_P001",
+          "evidence_id": "N126",
+          "chunk_id": "syn_chunk_N126",
+          "document_id": "syn_doc_N126",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Reed admitted only older adults after 10 weeks",
+                  "start": 0,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 10 weeks",
+                  "start": 41,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Reed",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 14,
+                  "end": 22
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N126_P002",
+          "evidence_id": "N126",
+          "chunk_id": "syn_chunk_N126",
+          "document_id": "syn_doc_N126",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 10 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Reed reduced effort rating",
+                  "start": 57,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 72,
+                  "end": 89
+                },
+                {
+                  "quote": "after 10 weeks",
+                  "start": 41,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 91,
+                  "end": 103
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 104,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 112,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N126",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N126",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0005556729993259069
+    }
+  }
+}

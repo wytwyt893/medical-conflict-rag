@@ -1,0 +1,635 @@
+{
+  "input_tokens": 2617,
+  "output_tokens": 414,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Iris prohibits repeat measurement of task time\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Iris\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"prohibits\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time.\"\n        ],\n        \"population\": [\n          \"among day-shift workers\"\n        ],\n        \"restriction\": [\n          \"Study manual Iris prohibits repeat measurement of task time\"\n        ],\n        \"subject\": [\n          \"Study manual Iris\"\n        ],\n        \"predicate\": [\n          \"prohibits\"\n        ],\n        \"object\": [\n          \"repeat measurement of task time\"\n        ],\n        \"polarity\": [\n          \"prohibits\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 11.283715331000167,
+  "peak_GiB": 15.884664535522461,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "Study manual Iris prohibits repeat measurement of task time"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Iris"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "prohibits"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time."
+        ],
+        "population": [
+          "among day-shift workers"
+        ],
+        "restriction": [
+          "Study manual Iris prohibits repeat measurement of task time"
+        ],
+        "subject": [
+          "Study manual Iris"
+        ],
+        "predicate": [
+          "prohibits"
+        ],
+        "object": [
+          "repeat measurement of task time"
+        ],
+        "polarity": [
+          "prohibits"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N152",
+  "fingerprint": "4a6c6f9595a5157e654adada511c48f10c0696f7ab2eb7c0044d011530a0b4a2",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N152",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Iris prohibits repeat measurement of task time"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "prohibits"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "Study manual Iris prohibits repeat measurement of task time"
+            ],
+            "subject": [
+              "Study manual Iris"
+            ],
+            "predicate": [
+              "prohibits"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ],
+            "polarity": [
+              "prohibits"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N152_P001",
+          "evidence_id": "N152",
+          "chunk_id": "syn_chunk_N152",
+          "document_id": "syn_doc_N152",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Iris prohibits repeat measurement of task time"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "prohibits"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time.",
+                  "start": 0,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris prohibits repeat measurement of task time",
+                  "start": 39,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris",
+                  "start": 39,
+                  "end": 56
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "prohibits",
+                  "start": 57,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 67,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "prohibits",
+                  "start": 57,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0004021439999633003
+    },
+    "1": {
+      "evidence_id": "N152",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Iris prohibits repeat measurement of task time"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "prohibits"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "Study manual Iris prohibits repeat measurement of task time"
+            ],
+            "subject": [
+              "Study manual Iris"
+            ],
+            "predicate": [
+              "prohibits"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ],
+            "polarity": [
+              "prohibits"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N152_P001",
+          "evidence_id": "N152",
+          "chunk_id": "syn_chunk_N152",
+          "document_id": "syn_doc_N152",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Iris prohibits repeat measurement of task time"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "prohibits"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time.",
+                  "start": 0,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris prohibits repeat measurement of task time",
+                  "start": 39,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris",
+                  "start": 39,
+                  "end": 56
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "prohibits",
+                  "start": 57,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 67,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "prohibits",
+                  "start": 57,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.000322969000080775
+    }
+  }
+}

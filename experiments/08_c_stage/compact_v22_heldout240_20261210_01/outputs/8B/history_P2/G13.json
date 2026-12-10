@@ -1,0 +1,1016 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G13.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G13",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "quantitative_result": [
+              "10 mmHg"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "heart rate"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 beats/min"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "heart rate"
+            ],
+            "quantitative_result": [
+              "5 beats/min"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G13_P001",
+          "evidence_id": "G13",
+          "chunk_id": "synthetic_chunk_G13",
+          "document_id": "synthetic_doc_G13",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min.",
+                  "start": 0,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                },
+                {
+                  "quote": "reduced",
+                  "start": 54,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "10 mmHg",
+                  "start": 42,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G13_P002",
+          "evidence_id": "G13",
+          "chunk_id": "synthetic_chunk_G13",
+          "document_id": "synthetic_doc_G13",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "heart rate"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 beats/min"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min.",
+                  "start": 0,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                },
+                {
+                  "quote": "reduced",
+                  "start": 54,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "heart rate",
+                  "start": 62,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "5 beats/min",
+                  "start": 76,
+                  "end": 87
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0008970601484179497
+    },
+    "1": {
+      "evidence_id": "G13",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "quantitative_result": [
+              "10 mmHg"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "heart rate"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 beats/min"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "heart rate"
+            ],
+            "quantitative_result": [
+              "5 beats/min"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G13_P001",
+          "evidence_id": "G13",
+          "chunk_id": "synthetic_chunk_G13",
+          "document_id": "synthetic_doc_G13",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min.",
+                  "start": 0,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                },
+                {
+                  "quote": "reduced",
+                  "start": 54,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "10 mmHg",
+                  "start": 42,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G13_P002",
+          "evidence_id": "G13",
+          "chunk_id": "synthetic_chunk_G13",
+          "document_id": "synthetic_doc_G13",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "heart rate"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 beats/min"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min.",
+                  "start": 0,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                },
+                {
+                  "quote": "reduced",
+                  "start": 54,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "heart rate",
+                  "start": 62,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "5 beats/min",
+                  "start": 76,
+                  "end": 87
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G13",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "G13",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.001005842350423336
+    }
+  }
+}

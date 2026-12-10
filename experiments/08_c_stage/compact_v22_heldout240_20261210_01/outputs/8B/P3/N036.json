@@ -1,0 +1,664 @@
+{
+  "input_tokens": 2621,
+  "output_tokens": 425,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"4 sessions per week, after 2 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks.\"\n        ],\n        \"population\": [\n          \"night-shift workers\"\n        ],\n        \"restriction\": [\n          \"4 sessions per week, after 2 weeks\"\n        ],\n        \"subject\": [\n          \"Session Reed\"\n        ],\n        \"predicate\": [\n          \"slightly increased\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ],\n        \"polarity\": [\n          \"slightly increased\"\n        ],\n        \"effect_direction\": [\n          \"slightly increased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 11.615934788999766,
+  "peak_GiB": 15.885612487792969,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "4 sessions per week, after 2 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks."
+        ],
+        "population": [
+          "night-shift workers"
+        ],
+        "restriction": [
+          "4 sessions per week, after 2 weeks"
+        ],
+        "subject": [
+          "Session Reed"
+        ],
+        "predicate": [
+          "slightly increased"
+        ],
+        "object": [
+          "effort rating"
+        ],
+        "polarity": [
+          "slightly increased"
+        ],
+        "effect_direction": [
+          "slightly increased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N036",
+  "fingerprint": "2544c96384482d078a49d4b2a3f3bba3c5a3e056cbb171580a36ebd1c7bc087e",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N036",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "4 sessions per week, after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks."
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "4 sessions per week, after 2 weeks"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N036_P001",
+          "evidence_id": "N036",
+          "chunk_id": "syn_chunk_N036",
+          "document_id": "syn_doc_N036",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "4 sessions per week, after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks.",
+                  "start": 0,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 52,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "4 sessions per week, after 2 weeks",
+                  "start": 76,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 32,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.000364358999831893
+    },
+    "1": {
+      "evidence_id": "N036",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "4 sessions per week, after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks."
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "4 sessions per week, after 2 weeks"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N036_P001",
+          "evidence_id": "N036",
+          "chunk_id": "syn_chunk_N036",
+          "document_id": "syn_doc_N036",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "4 sessions per week, after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Reed slightly increased effort rating among night-shift workers, at 4 sessions per week, after 2 weeks.",
+                  "start": 0,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 52,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "4 sessions per week, after 2 weeks",
+                  "start": 76,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 32,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00030275300014181994
+    }
+  }
+}

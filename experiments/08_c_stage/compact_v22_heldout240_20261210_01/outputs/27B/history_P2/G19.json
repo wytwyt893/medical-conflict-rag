@@ -1,0 +1,653 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/27B/raw/G19.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G19",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "Adults with condition Z"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "for 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug H"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "symptom score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "8 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "The treatment reduced symptom score by 8 points."
+            ],
+            "population": [
+              "Adults with condition Z"
+            ],
+            "restriction": [
+              "for 12 weeks"
+            ],
+            "subject": [
+              "Drug H"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "symptom score"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ],
+            "statistical_status": [
+              "statistically significant (p = 0.02)"
+            ],
+            "quantitative_result": [
+              "by 8 points",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G19_P001",
+          "evidence_id": "G19",
+          "chunk_id": "synthetic_chunk_G19",
+          "document_id": "synthetic_doc_G19",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "Adults with condition Z"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "for 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug H"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "symptom score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "8 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "The treatment reduced symptom score by 8 points.",
+                  "start": 54,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "Adults with condition Z",
+                  "start": 0,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "for 12 weeks",
+                  "start": 40,
+                  "end": 52
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug H",
+                  "start": 33,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "symptom score",
+                  "start": 76,
+                  "end": 89
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant (p = 0.02)",
+                  "start": 122,
+                  "end": 158
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 8 points",
+                  "start": 90,
+                  "end": 101
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 149,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0008149431087076664
+    },
+    "1": {
+      "evidence_id": "G19",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "Adults with condition Z"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "for 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug H"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "symptom score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "8 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "The treatment reduced symptom score by 8 points."
+            ],
+            "population": [
+              "Adults with condition Z"
+            ],
+            "restriction": [
+              "for 12 weeks"
+            ],
+            "subject": [
+              "Drug H"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "symptom score"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ],
+            "statistical_status": [
+              "statistically significant (p = 0.02)"
+            ],
+            "quantitative_result": [
+              "by 8 points",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G19_P001",
+          "evidence_id": "G19",
+          "chunk_id": "synthetic_chunk_G19",
+          "document_id": "synthetic_doc_G19",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "Adults with condition Z"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "for 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug H"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "symptom score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "8 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "The treatment reduced symptom score by 8 points.",
+                  "start": 54,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "Adults with condition Z",
+                  "start": 0,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "for 12 weeks",
+                  "start": 40,
+                  "end": 52
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug H",
+                  "start": 33,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "symptom score",
+                  "start": 76,
+                  "end": 89
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 68,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant (p = 0.02)",
+                  "start": 122,
+                  "end": 158
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 8 points",
+                  "start": 90,
+                  "end": 101
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 149,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G19",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0005678669549524784
+    }
+  }
+}

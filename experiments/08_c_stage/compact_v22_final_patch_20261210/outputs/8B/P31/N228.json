@@ -1,0 +1,1174 @@
+{
+  "input_tokens": 2924,
+  "output_tokens": 741,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 6 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Maple admitted only younger adults after 6 weeks.\"\n        ],\n        \"population\": [\n          \"younger adults\"\n        ],\n        \"restriction\": [\n          \"after 6 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Maple\"\n        ],\n        \"predicate\": [\n          \"admitted only\"\n        ],\n        \"object\": [\n          \"younger adults\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"this cohort\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at that follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"did not change\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"recall score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Maple did not change recall score.\"\n        ],\n        \"population\": [\n          \"this cohort\"\n        ],\n        \"restriction\": [\n          \"at that follow-up\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"did not change\"\n        ],\n        \"object\": [\n          \"recall score\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 19.836488446002477,
+  "peak_GiB": 15.957428932189941,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "younger adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 6 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "younger adults"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Maple admitted only younger adults after 6 weeks."
+        ],
+        "population": [
+          "younger adults"
+        ],
+        "restriction": [
+          "after 6 weeks"
+        ],
+        "subject": [
+          "Protocol Maple"
+        ],
+        "predicate": [
+          "admitted only"
+        ],
+        "object": [
+          "younger adults"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "this cohort"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at that follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "did not change"
+        },
+        "object": {
+          "state": "observed",
+          "value": "recall score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Maple did not change recall score."
+        ],
+        "population": [
+          "this cohort"
+        ],
+        "restriction": [
+          "at that follow-up"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "did not change"
+        ],
+        "object": [
+          "recall score"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N228",
+  "fingerprint": "27cb9206a202a2486ff6901c7753f4b5246e6980e3855fd6f34816f074d5eb52",
+  "model": "8B",
+  "prompt": "P31",
+  "variants": {
+    "0": {
+      "evidence_id": "N228",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Maple admitted only younger adults after 6 weeks."
+            ],
+            "population": [
+              "younger adults"
+            ],
+            "restriction": [
+              "after 6 weeks"
+            ],
+            "subject": [
+              "Protocol Maple"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "younger adults"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Maple did not change recall score."
+            ],
+            "population": [
+              "this cohort"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "recall score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N228_P001",
+          "evidence_id": "N228",
+          "chunk_id": "syn_chunk_N228",
+          "document_id": "syn_doc_N228",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple admitted only younger adults after 6 weeks.",
+                  "start": 0,
+                  "end": 58
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 29,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 6 weeks",
+                  "start": 44,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 15,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 29,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N228_P002",
+          "evidence_id": "N228",
+          "chunk_id": "syn_chunk_N228",
+          "document_id": "syn_doc_N228",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "recall score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Maple did not change recall score.",
+                  "start": 59,
+                  "end": 135
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "this cohort",
+                  "start": 62,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 74,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 93,
+                  "end": 106
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 107,
+                  "end": 121
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "recall score",
+                  "start": 122,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.000514485000167042
+    },
+    "1": {
+      "evidence_id": "N228",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Maple admitted only younger adults after 6 weeks."
+            ],
+            "population": [
+              "younger adults"
+            ],
+            "restriction": [
+              "after 6 weeks"
+            ],
+            "subject": [
+              "Protocol Maple"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "younger adults"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Maple did not change recall score."
+            ],
+            "population": [
+              "this cohort"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "recall score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N228_P001",
+          "evidence_id": "N228",
+          "chunk_id": "syn_chunk_N228",
+          "document_id": "syn_doc_N228",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple admitted only younger adults after 6 weeks.",
+                  "start": 0,
+                  "end": 58
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 29,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 6 weeks",
+                  "start": 44,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 15,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 29,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N228_P002",
+          "evidence_id": "N228",
+          "chunk_id": "syn_chunk_N228",
+          "document_id": "syn_doc_N228",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "recall score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Maple did not change recall score.",
+                  "start": 59,
+                  "end": 135
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "this cohort",
+                  "start": 62,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 74,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 93,
+                  "end": 106
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 107,
+                  "end": 121
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "recall score",
+                  "start": 122,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0007005359984759707
+    }
+  }
+}

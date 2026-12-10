@@ -1,0 +1,1129 @@
+{
+  "input_tokens": 2923,
+  "output_tokens": 677,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 2 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Lake\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"walking time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Lake slightly increased walking time\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"after 2 weeks\"\n        ],\n        \"subject\": [\n          \"Session Lake\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"condition\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 2 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Lake\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"polarity\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Lake admitted only older adults after 2 weeks\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"after 2 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Lake\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 18.084346632000234,
+  "peak_GiB": 15.957200050354004,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 2 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Lake"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "walking time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Lake slightly increased walking time"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "after 2 weeks"
+        ],
+        "subject": [
+          "Session Lake"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "condition",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 2 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Lake"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "polarity": {
+          "state": "not_reported",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Lake admitted only older adults after 2 weeks"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "after 2 weeks"
+        ],
+        "subject": [
+          "Protocol Lake"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N011",
+  "fingerprint": "f2b6275e835160da92c5b7a2ab796bb386e748482290e00cad17ca7a36ca9e41",
+  "model": "8B",
+  "prompt": "P31",
+  "variants": {
+    "0": {
+      "evidence_id": "N011",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Lake slightly increased walking time"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 2 weeks"
+            ],
+            "subject": [
+              "Session Lake"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "condition",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Lake admitted only older adults after 2 weeks"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 2 weeks"
+            ],
+            "subject": [
+              "Protocol Lake"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N011_P001",
+          "evidence_id": "N011",
+          "chunk_id": "syn_chunk_N011",
+          "document_id": "syn_doc_N011",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "object": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Lake slightly increased walking time",
+                  "start": 90,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 2 weeks",
+                  "start": 41,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 90,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "object": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": false,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N011_P002",
+          "evidence_id": "N011",
+          "chunk_id": "syn_chunk_N011",
+          "document_id": "syn_doc_N011",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "object": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 2 weeks",
+                  "start": 41,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "invalid_model_state",
+              "raw_state": "condition",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "object": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": false,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0002996539988089353
+    },
+    "1": {
+      "evidence_id": "N011",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Lake slightly increased walking time"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 2 weeks"
+            ],
+            "subject": [
+              "Session Lake"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Lake admitted only older adults after 2 weeks"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "after 2 weeks"
+            ],
+            "subject": [
+              "Protocol Lake"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "older adults"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N011_P001",
+          "evidence_id": "N011",
+          "chunk_id": "syn_chunk_N011",
+          "document_id": "syn_doc_N011",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "object": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Lake slightly increased walking time",
+                  "start": 90,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 2 weeks",
+                  "start": 41,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 90,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "object": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": false,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N011_P002",
+          "evidence_id": "N011",
+          "chunk_id": "syn_chunk_N011",
+          "document_id": "syn_doc_N011",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 2 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake admitted only older adults after 2 weeks",
+                  "start": 0,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 2 weeks",
+                  "start": 41,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 14,
+                  "end": 27
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 28,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N011",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R1",
+          "evidence_id": "N011",
+          "claim_index": 1,
+          "field": "statement_type",
+          "before": {
+            "state": "condition",
+            "value": "condition"
+          },
+          "after": {
+            "state": "observed",
+            "value": "condition"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "N011",
+          "claim_index": 1,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "admitted only"
+          ],
+          "supporting_span": "admitted only",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "N011",
+          "claim_index": 1,
+          "field": "object",
+          "before": null,
+          "after": [
+            "older adults"
+          ],
+          "supporting_span": "older adults",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0005939589973422699
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "8B": {
+    "A0_original": {
+      "metrics": {
+        "source": 0.7368421052631579,
+        "required_completeness": 0.856061,
+        "claim_f1": 0.764706,
+        "field_f1": 0.653846,
+        "polarity_direction": 0.038462,
+        "polarity_exact": 0.038462
+      },
+      "edits": 0,
+      "edits_by_rule": {}
+    },
+    "R1_only": {
+      "metrics": {
+        "source": 0.7405660377358491,
+        "required_completeness": 0.856164,
+        "claim_f1": 0.764706,
+        "field_f1": 0.659401,
+        "polarity_direction": 0.038462,
+        "polarity_exact": 0.038462
+      },
+      "edits": 3,
+      "edits_by_rule": {
+        "R1": 3
+      }
+    },
+    "R2_only": {
+      "metrics": {
+        "source": 0.7511961722488039,
+        "required_completeness": 0.871212,
+        "claim_f1": 0.764706,
+        "field_f1": 0.6703,
+        "polarity_direction": 0.192308,
+        "polarity_exact": 0.192308
+      },
+      "edits": 8,
+      "edits_by_rule": {
+        "R2": 8
+      }
+    },
+    "R3_only": {
+      "metrics": {
+        "source": 0.7990430622009569,
+        "required_completeness": 0.893939,
+        "claim_f1": 0.764706,
+        "field_f1": 0.69496,
+        "polarity_direction": 0.269231,
+        "polarity_exact": 0.269231
+      },
+      "edits": 13,
+      "edits_by_rule": {
+        "R3": 13
+      }
+    },
+    "R4_only": {
+      "metrics": {
+        "source": 0.8133971291866029,
+        "required_completeness": 0.886364,
+        "claim_f1": 0.823529,
+        "field_f1": 0.705263,
+        "polarity_direction": 0.038462,
+        "polarity_exact": 0.038462
+      },
+      "edits": 16,
+      "edits_by_rule": {
+        "R4": 16
+      }
+    },
+    "A1_combined": {
+      "metrics": {
+        "source": 0.9009433962264151,
+        "required_completeness": 0.938356,
+        "claim_f1": 0.823529,
+        "field_f1": 0.76808,
+        "polarity_direction": 0.461538,
+        "polarity_exact": 0.461538
+      },
+      "edits": 42,
+      "edits_by_rule": {
+        "R4": 16,
+        "R2": 8,
+        "R3": 15,
+        "R1": 3
+      }
+    }
+  },
+  "27B": {
+    "A0_original": {
+      "metrics": {
+        "source": 0.8878048780487805,
+        "required_completeness": 0.9125,
+        "claim_f1": 0.647059,
+        "field_f1": 0.622449,
+        "polarity_direction": 0.346154,
+        "polarity_exact": 0.346154
+      },
+      "edits": 0,
+      "edits_by_rule": {}
+    },
+    "R1_only": {
+      "metrics": {
+        "source": 0.8878048780487805,
+        "required_completeness": 0.9125,
+        "claim_f1": 0.647059,
+        "field_f1": 0.622449,
+        "polarity_direction": 0.346154,
+        "polarity_exact": 0.346154
+      },
+      "edits": 0,
+      "edits_by_rule": {}
+    },
+    "R2_only": {
+      "metrics": {
+        "source": 0.8878048780487805,
+        "required_completeness": 0.9125,
+        "claim_f1": 0.647059,
+        "field_f1": 0.622449,
+        "polarity_direction": 0.346154,
+        "polarity_exact": 0.346154
+      },
+      "edits": 0,
+      "edits_by_rule": {}
+    },
+    "R3_only": {
+      "metrics": {
+        "source": 0.9512195121951219,
+        "required_completeness": 0.95625,
+        "claim_f1": 0.647059,
+        "field_f1": 0.661728,
+        "polarity_direction": 0.615385,
+        "polarity_exact": 0.615385
+      },
+      "edits": 13,
+      "edits_by_rule": {
+        "R3": 13
+      }
+    },
+    "R4_only": {
+      "metrics": {
+        "source": 0.8975609756097561,
+        "required_completeness": 0.925,
+        "claim_f1": 0.705882,
+        "field_f1": 0.670051,
+        "polarity_direction": 0.346154,
+        "polarity_exact": 0.346154
+      },
+      "edits": 2,
+      "edits_by_rule": {
+        "R4": 2
+      }
+    },
+    "A1_combined": {
+      "metrics": {
+        "source": 0.9658536585365853,
+        "required_completeness": 0.975,
+        "claim_f1": 0.705882,
+        "field_f1": 0.710784,
+        "polarity_direction": 0.653846,
+        "polarity_exact": 0.653846
+      },
+      "edits": 16,
+      "edits_by_rule": {
+        "R3": 14,
+        "R4": 2
+      }
+    }
+  }
+}

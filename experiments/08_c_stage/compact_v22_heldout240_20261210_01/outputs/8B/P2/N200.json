@@ -1,0 +1,676 @@
+{
+  "input_tokens": 2216,
+  "output_tokens": 385,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"might\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduce\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"mobility score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Reed might reduce mobility score\"\n        ],\n        \"population\": [\n          \"among rural residents\"\n        ],\n        \"restriction\": [\n          \"might\"\n        ],\n        \"subject\": [\n          \"Session Reed\"\n        ],\n        \"predicate\": [\n          \"reduce\"\n        ],\n        \"object\": [\n          \"mobility score\"\n        ],\n        \"polarity\": [\n          \"reduce\"\n        ],\n        \"effect_direction\": [\n          \"reduce\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 10.503176297999744,
+  "peak_GiB": 15.789620399475098,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "might"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduce"
+        },
+        "object": {
+          "state": "observed",
+          "value": "mobility score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Reed might reduce mobility score"
+        ],
+        "population": [
+          "among rural residents"
+        ],
+        "restriction": [
+          "might"
+        ],
+        "subject": [
+          "Session Reed"
+        ],
+        "predicate": [
+          "reduce"
+        ],
+        "object": [
+          "mobility score"
+        ],
+        "polarity": [
+          "reduce"
+        ],
+        "effect_direction": [
+          "reduce"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N200",
+  "fingerprint": "207fb7d4ca315b784b57320a80cd71ef3792817e1c1483ef16f6cf85fdbf7ab4",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N200",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Reed might reduce mobility score"
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "might"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "reduce"
+            ],
+            "object": [
+              "mobility score"
+            ],
+            "polarity": [
+              "reduce"
+            ],
+            "effect_direction": [
+              "reduce"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N200_P001",
+          "evidence_id": "N200",
+          "chunk_id": "syn_chunk_N200",
+          "document_id": "syn_doc_N200",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Reed might reduce mobility score",
+                  "start": 37,
+                  "end": 77
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "might",
+                  "start": 50,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "mobility score",
+                  "start": 63,
+                  "end": 77
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003169510000589071
+    },
+    "1": {
+      "evidence_id": "N200",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Reed might reduce mobility score"
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "might"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "reduce"
+            ],
+            "object": [
+              "mobility score"
+            ],
+            "polarity": [
+              "reduce"
+            ],
+            "effect_direction": [
+              "reduce"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N200_P001",
+          "evidence_id": "N200",
+          "chunk_id": "syn_chunk_N200",
+          "document_id": "syn_doc_N200",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Reed might reduce mobility score",
+                  "start": 37,
+                  "end": 77
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "might",
+                  "start": 50,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "mobility score",
+                  "start": 63,
+                  "end": 77
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 56,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N200",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.00027847199999087024
+    }
+  }
+}

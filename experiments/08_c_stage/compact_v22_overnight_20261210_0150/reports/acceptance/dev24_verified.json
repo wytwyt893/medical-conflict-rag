@@ -1,0 +1,323 @@
+{
+  "validated_ids": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24"
+  ],
+  "dev_gold_claims": 34,
+  "arms": {
+    "8B P2": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 64,
+        "den": 68,
+        "value": 0.941176
+      },
+      "Semantic Field F1": {
+        "num": 274,
+        "den": 364,
+        "value": 0.752747
+      },
+      "Polarity Direction Accuracy": {
+        "num": 1,
+        "den": 25,
+        "value": 0.04
+      },
+      "Required Completeness": {
+        "num": 113,
+        "den": 132,
+        "value": 0.856061
+      },
+      "Source Locatability": {
+        "num": 154,
+        "den": 209,
+        "value": 0.736842
+      },
+      "Peak Allocated VRAM": 15.795783996582031,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    },
+    "8B P2+Repair": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Semantic Field F1": {
+        "num": 300,
+        "den": 373,
+        "value": 0.80429
+      },
+      "Polarity Direction Accuracy": {
+        "num": 3,
+        "den": 26,
+        "value": 0.115385
+      },
+      "Required Completeness": {
+        "num": 130,
+        "den": 146,
+        "value": 0.890411
+      },
+      "Source Locatability": {
+        "num": 163,
+        "den": 212,
+        "value": 0.768868
+      },
+      "Peak Allocated VRAM": 15.795783996582031,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 10
+    },
+    "8B P3": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 35,
+      "Identity F1": {
+        "num": 68,
+        "den": 69,
+        "value": 0.985507
+      },
+      "Semantic Field F1": {
+        "num": 330,
+        "den": 399,
+        "value": 0.827068
+      },
+      "Polarity Direction Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Required Completeness": {
+        "num": 143,
+        "den": 150,
+        "value": 0.953333
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 216,
+        "value": 0.875
+      },
+      "Peak Allocated VRAM": 15.889880180358887,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    },
+    "8B P3+Repair": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 35,
+      "Identity F1": {
+        "num": 68,
+        "den": 69,
+        "value": 0.985507
+      },
+      "Semantic Field F1": {
+        "num": 330,
+        "den": 399,
+        "value": 0.827068
+      },
+      "Polarity Direction Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Required Completeness": {
+        "num": 143,
+        "den": 150,
+        "value": 0.953333
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 216,
+        "value": 0.875
+      },
+      "Peak Allocated VRAM": 15.889880180358887,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    },
+    "27B P2": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Semantic Field F1": {
+        "num": 346,
+        "den": 392,
+        "value": 0.882653
+      },
+      "Polarity Direction Accuracy": {
+        "num": 13,
+        "den": 26,
+        "value": 0.5
+      },
+      "Required Completeness": {
+        "num": 146,
+        "den": 160,
+        "value": 0.9125
+      },
+      "Source Locatability": {
+        "num": 182,
+        "den": 205,
+        "value": 0.887805
+      },
+      "Peak Allocated VRAM": 51.965466022491455,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    },
+    "27B P2+Repair": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Semantic Field F1": {
+        "num": 360,
+        "den": 399,
+        "value": 0.902256
+      },
+      "Polarity Direction Accuracy": {
+        "num": 16,
+        "den": 26,
+        "value": 0.615385
+      },
+      "Required Completeness": {
+        "num": 150,
+        "den": 160,
+        "value": 0.9375
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 205,
+        "value": 0.921951
+      },
+      "Peak Allocated VRAM": 51.965466022491455,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 7
+    },
+    "27B P3": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Semantic Field F1": {
+        "num": 394,
+        "den": 413,
+        "value": 0.953995
+      },
+      "Polarity Direction Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Required Completeness": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Source Locatability": {
+        "num": 203,
+        "den": 203,
+        "value": 1.0
+      },
+      "Peak Allocated VRAM": 52.10273599624634,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    },
+    "27B P3+Repair": {
+      "Evidence Count": 24,
+      "Predicted Claim Count": 34,
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Semantic Field F1": {
+        "num": 394,
+        "den": 413,
+        "value": 0.953995
+      },
+      "Polarity Direction Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Required Completeness": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Source Locatability": {
+        "num": 203,
+        "den": 203,
+        "value": 1.0
+      },
+      "Peak Allocated VRAM": 52.10273599624634,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0
+    }
+  },
+  "dev_exit_codes": {
+    "8B": 0,
+    "27B": 0
+  }
+}

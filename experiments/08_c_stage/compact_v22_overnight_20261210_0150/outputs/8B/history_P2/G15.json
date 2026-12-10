@@ -1,0 +1,936 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G15.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G15",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "result",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Enzyme X"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is primarily located in"
+            },
+            "object": {
+              "state": "observed",
+              "value": "vascular endothelial cells"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Enzyme X is primarily located in vascular endothelial cells."
+            ],
+            "subject": [
+              "Enzyme X"
+            ],
+            "predicate": [
+              "is primarily located in"
+            ],
+            "object": [
+              "vascular endothelial cells"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "recommendation",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2024 Guideline B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug E"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "The 2024 Guideline B recommends Drug E."
+            ],
+            "subject": [
+              "2024 Guideline B"
+            ],
+            "predicate": [
+              "recommends"
+            ],
+            "object": [
+              "Drug E"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G15_P001",
+          "evidence_id": "G15",
+          "chunk_id": "synthetic_chunk_G15",
+          "document_id": "synthetic_doc_G15",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Enzyme X"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is primarily located in"
+            },
+            "object": {
+              "state": "observed",
+              "value": "vascular endothelial cells"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Enzyme X",
+                  "start": 0,
+                  "end": 8
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "is primarily located in",
+                  "start": 9,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "vascular endothelial cells",
+                  "start": 33,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "invalid_model_state",
+              "raw_state": "result",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G15_P002",
+          "evidence_id": "G15",
+          "chunk_id": "synthetic_chunk_G15",
+          "document_id": "synthetic_doc_G15",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2024 Guideline B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug E"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "2024 Guideline B",
+                  "start": 65,
+                  "end": 81
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "recommends",
+                  "start": 82,
+                  "end": 92
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "Drug E",
+                  "start": 93,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "invalid_model_state",
+              "raw_state": "recommendation",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00047232676297426224
+    },
+    "1": {
+      "evidence_id": "G15",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Enzyme X"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is primarily located in"
+            },
+            "object": {
+              "state": "observed",
+              "value": "vascular endothelial cells"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Enzyme X is primarily located in vascular endothelial cells."
+            ],
+            "subject": [
+              "Enzyme X"
+            ],
+            "predicate": [
+              "is primarily located in"
+            ],
+            "object": [
+              "vascular endothelial cells"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2024 Guideline B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug E"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "The 2024 Guideline B recommends Drug E."
+            ],
+            "subject": [
+              "2024 Guideline B"
+            ],
+            "predicate": [
+              "recommends"
+            ],
+            "object": [
+              "Drug E"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G15_P001",
+          "evidence_id": "G15",
+          "chunk_id": "synthetic_chunk_G15",
+          "document_id": "synthetic_doc_G15",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Enzyme X"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is primarily located in"
+            },
+            "object": {
+              "state": "observed",
+              "value": "vascular endothelial cells"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Enzyme X is primarily located in vascular endothelial cells.",
+                  "start": 0,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Enzyme X",
+                  "start": 0,
+                  "end": 8
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "is primarily located in",
+                  "start": 9,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "vascular endothelial cells",
+                  "start": 33,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G15_P002",
+          "evidence_id": "G15",
+          "chunk_id": "synthetic_chunk_G15",
+          "document_id": "synthetic_doc_G15",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2024 Guideline B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug E"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "The 2024 Guideline B recommends Drug E.",
+                  "start": 61,
+                  "end": 100
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "2024 Guideline B",
+                  "start": 65,
+                  "end": 81
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "recommends",
+                  "start": 82,
+                  "end": 92
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "Drug E",
+                  "start": 93,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "G15",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "result",
+            "value": "result"
+          },
+          "after": {
+            "state": "observed",
+            "value": "result"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R1",
+          "evidence_id": "G15",
+          "claim_index": 1,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0009800638072192669
+    }
+  }
+}

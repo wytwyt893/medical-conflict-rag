@@ -1,0 +1,55 @@
+{
+  "approved": true,
+  "user_request": "8B全部完成后GPU0接力同版本27B，并行完成剩余任务",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "files": {
+    "configs/frozen_pipeline.json": "34ceeb25248626e323652f8e9e41364370b741516913a318b9523f61400f6c5a",
+    "run_manifest.json": "b9e9bee66e83bdafd2c13e0fd3714a165f5d09a82d13c251217084fe8eeeded8",
+    "configs/input_lock.json": "91106c74e786ed3928124559edc1ebf4ff5c9a251b7c7682e0b4ae6112009dc5",
+    "configs/new_data_frozen.json": "c0180d3ed1667445a7b50ce7ad17702e747f845a4f595fcc2bc1ca1163ac1610",
+    "configs/authorization.json": "223e7cfbe625b8a7aae3814fa84bfb3c47e5fd8ba31dfa9c82b8f7b6b769717a",
+    "data/new_plan.json": "8bb64a2fbd02daf9a4a14974473bb2befa9722a11f92e2ef0acd0322c693e2f2",
+    "scripts/worker.py": "eb65cba8b9a46cdd1034f4cc945999d8e4dbbd7768643b11cd837f3fbb412630",
+    "scripts/pipeline.py": "7e2dfc9ab472291f0c550374c5e35e8a246e3cdcbf072227a77efed1bda51a05",
+    "scripts/relay27.py": "ce5afe2e55b881a4ab6c5aecb0da290cc9e43e4d4f257008e7c3f53f0d4411be",
+    "scripts/report.py": "a6057c620a21418ffaf7bea5b4cf0dbf7d6a603c17b46b71fbb979e7c9af606c",
+    "scripts/progress.py": "ddecfea139eec69af36597c99af9562db20f09770f6d19d9bc9d87b30323bc49"
+  },
+  "original_results": {
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N096.json": "3410555c5de854a1cb374a12449150191af5c65bff73f8492d4e4a19fcf89cc4",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N096.json": "55e6e9e0e15beb94558f6dc77129a93170ac2df19f087448ff98b62ca0454690",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N239.json": "c285ddb96b8e3df20764429e775bc09c1633e6b84adae33b99580f2fa38cd56f",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N239.json": "f975bea5d3158d8bf2ca97611617f6a4584c6e3ac188af495891bf6a83f28d81",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N086.json": "32b54a202ccd1c009ac16eb37929b4141d6aadb8f937289bd3bc9de5fc0819b0",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N086.json": "a8d017c60dd13245c6d288323dd0ec7388dc62a65b826c1dc088bb1afe788c6f",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N184.json": "65fc1cee47c3083e1b8901537458ba44e363a062cfe0ecc90a4f57893b7d11c3",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N184.json": "79280f947e6569ca03c31f0f47e087fc9dd69b1979673933908854a4e79f5df2",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N063.json": "3dc0731cf59352ec6ac8e507ece811a9c73ac9aa3b4d3c8af847fef09964a657",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N063.json": "33e38e9ced3e1838bfeb10adcf20d4f1d174dc510009658886244a8fc020423c",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N165.json": "f270937c834ff70dedbbc273500d5f4b4e737d6bc3463048f9edcdb2dabfd3b1",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N165.json": "c517b9673d44b167354efe5124d1975227f7be8c312b0cf9a34cc2d4eb8fd01f",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N082.json": "3bd651a8834062e85d68318e009ca1daadbf19ad7cb7b5006994ea2e102b281e",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N082.json": "dff7501fb79990b4f306df810fef391c8a91aa5f79cbbff56d404c2edfc47a5c",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N211.json": "2605e70f5ae63f165e10eb3b389121c93da42f11d9c4d47e50cc2d5fb7d58ef3",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N211.json": "3f7cbd784eafa0250fb8c7e55d161e9f7d42203e4227f965f29f530349821a9c",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N188.json": "9ae2062f64daee0c84b52e2577e5b320e49dff4185db579cf4d2934219e69982",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N188.json": "6566697290b5ac2fd1f079d8533b42e16997c88388ebc138e041c1b2e5b6d21e",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N022.json": "ba4724dfab465ff7af01ee859b9e809852e71d5d5da94a35612327403d81ded9",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N022.json": "c8397f72936435ad5e9a904781897f0cfd6c68eb9152015277c6a6d33eb6113b",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N095.json": "d74acc6a1837a1c97471b2ece4f92c73028854e97a987040ae33ba3c0d25602c",
+    "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N095.json": "e76419a24b1b8911c79be47ff50e7ad10acce10968516701ac689dbef55c22ae"
+  },
+  "current_parent": {
+    "stage": "new",
+    "time": 1796881700.6626267,
+    "pid": 5511,
+    "workers": {
+      "8B": 5514,
+      "27B": 5515
+    }
+  },
+  "plan_size": 480,
+  "combined_max_calls": 480,
+  "new_datasets": 0,
+  "created": 1796882917.4166303
+}

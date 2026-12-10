@@ -1,0 +1,1257 @@
+{
+  "input_tokens": 3249,
+  "output_tokens": 915,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 12 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Elm\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Elm admitted only rural residents after 12 weeks\"\n        ],\n        \"population\": [\n          \"rural residents\"\n        ],\n        \"restriction\": [\n          \"after 12 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Elm\"\n        ],\n        \"predicate\": [\n          \"admitted only\"\n        ],\n        \"object\": [\n          \"rural residents\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at 12 weeks follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Elm\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Elm slightly decreased effort rating\"\n        ],\n        \"population\": [\n          \"rural residents\"\n        ],\n        \"restriction\": [\n          \"after 12 weeks\",\n          \"at that follow-up\"\n        ],\n        \"subject\": [\n          \"Session Elm\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"effect_direction\": [\n          \"slightly decreased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 62.51510566300203,
+  "peak_GiB": 52.213775634765625,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 12 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Elm"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Elm admitted only rural residents after 12 weeks"
+        ],
+        "population": [
+          "rural residents"
+        ],
+        "restriction": [
+          "after 12 weeks"
+        ],
+        "subject": [
+          "Protocol Elm"
+        ],
+        "predicate": [
+          "admitted only"
+        ],
+        "object": [
+          "rural residents"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at 12 weeks follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Elm"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Elm slightly decreased effort rating"
+        ],
+        "population": [
+          "rural residents"
+        ],
+        "restriction": [
+          "after 12 weeks",
+          "at that follow-up"
+        ],
+        "subject": [
+          "Session Elm"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "effort rating"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "effect_direction": [
+          "slightly decreased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N085",
+  "fingerprint": "1d48cc626a8d9f917fd0cb50c81e7f9eff17c5801a62261dd70d456d5c612561",
+  "model": "27B",
+  "prompt": "P31",
+  "variants": {
+    "0": {
+      "evidence_id": "N085",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Elm admitted only rural residents after 12 weeks"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "after 12 weeks"
+            ],
+            "subject": [
+              "Protocol Elm"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "rural residents"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 12 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Elm slightly decreased effort rating"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "after 12 weeks",
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Elm"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N085_P001",
+          "evidence_id": "N085",
+          "chunk_id": "syn_chunk_N085",
+          "document_id": "syn_doc_N085",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Elm admitted only rural residents after 12 weeks",
+                  "start": 0,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 12 weeks",
+                  "start": 43,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Elm",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 13,
+                  "end": 26
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N085_P002",
+          "evidence_id": "N085",
+          "chunk_id": "syn_chunk_N085",
+          "document_id": "syn_doc_N085",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 12 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Elm slightly decreased effort rating",
+                  "start": 93,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 12 weeks",
+                  "start": 43,
+                  "end": 57
+                },
+                {
+                  "quote": "at that follow-up",
+                  "start": 74,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Elm",
+                  "start": 93,
+                  "end": 104
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 124,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005924529978074133
+    },
+    "1": {
+      "evidence_id": "N085",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Elm admitted only rural residents after 12 weeks"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "after 12 weeks"
+            ],
+            "subject": [
+              "Protocol Elm"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "rural residents"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 12 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Elm slightly decreased effort rating"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "after 12 weeks",
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Elm"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N085_P001",
+          "evidence_id": "N085",
+          "chunk_id": "syn_chunk_N085",
+          "document_id": "syn_doc_N085",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Elm admitted only rural residents after 12 weeks",
+                  "start": 0,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 12 weeks",
+                  "start": 43,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Elm",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 13,
+                  "end": 26
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N085_P002",
+          "evidence_id": "N085",
+          "chunk_id": "syn_chunk_N085",
+          "document_id": "syn_doc_N085",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at 12 weeks follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Elm slightly decreased effort rating",
+                  "start": 93,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 27,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 12 weeks",
+                  "start": 43,
+                  "end": 57
+                },
+                {
+                  "quote": "at that follow-up",
+                  "start": 74,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Elm",
+                  "start": 93,
+                  "end": 104
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 124,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 105,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N085",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0006118709970905911
+    }
+  }
+}

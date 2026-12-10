@@ -1,0 +1,473 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G05.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G05",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "definition"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Condition Y"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is defined as"
+            },
+            "object": {
+              "state": "observed",
+              "value": "persistent elevation of biomarker M"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Condition Y is defined as persistent elevation of biomarker M."
+            ],
+            "subject": [
+              "Condition Y"
+            ],
+            "predicate": [
+              "is defined as"
+            ],
+            "object": [
+              "persistent elevation of biomarker M"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G05_P001",
+          "evidence_id": "G05",
+          "chunk_id": "synthetic_chunk_G05",
+          "document_id": "synthetic_doc_G05",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "definition"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Condition Y"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is defined as"
+            },
+            "object": {
+              "state": "observed",
+              "value": "persistent elevation of biomarker M"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Condition Y is defined as persistent elevation of biomarker M.",
+                  "start": 0,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Condition Y",
+                  "start": 0,
+                  "end": 11
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "is defined as",
+                  "start": 12,
+                  "end": 25
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "persistent elevation of biomarker M",
+                  "start": 26,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005377628840506077
+    },
+    "1": {
+      "evidence_id": "G05",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "definition"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Condition Y"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is defined as"
+            },
+            "object": {
+              "state": "observed",
+              "value": "persistent elevation of biomarker M"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Condition Y is defined as persistent elevation of biomarker M."
+            ],
+            "subject": [
+              "Condition Y"
+            ],
+            "predicate": [
+              "is defined as"
+            ],
+            "object": [
+              "persistent elevation of biomarker M"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G05_P001",
+          "evidence_id": "G05",
+          "chunk_id": "synthetic_chunk_G05",
+          "document_id": "synthetic_doc_G05",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "definition"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Condition Y"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "is defined as"
+            },
+            "object": {
+              "state": "observed",
+              "value": "persistent elevation of biomarker M"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Condition Y is defined as persistent elevation of biomarker M.",
+                  "start": 0,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Condition Y",
+                  "start": 0,
+                  "end": 11
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "is defined as",
+                  "start": 12,
+                  "end": 25
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "persistent elevation of biomarker M",
+                  "start": 26,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005546840839087963
+    }
+  }
+}

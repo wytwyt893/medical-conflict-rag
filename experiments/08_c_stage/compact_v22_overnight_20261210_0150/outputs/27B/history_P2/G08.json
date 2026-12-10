@@ -1,0 +1,499 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/27B/raw/G08.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G08",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "excludes"
+            },
+            "object": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol B excludes patients with severe renal impairment."
+            ],
+            "subject": [
+              "Protocol B"
+            ],
+            "predicate": [
+              "excludes"
+            ],
+            "object": [
+              "patients with severe renal impairment"
+            ],
+            "population": [
+              "patients with severe renal impairment"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G08_P001",
+          "evidence_id": "G08",
+          "chunk_id": "synthetic_chunk_G08",
+          "document_id": "synthetic_doc_G08",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "excludes"
+            },
+            "object": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol B excludes patients with severe renal impairment.",
+                  "start": 0,
+                  "end": 58
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients with severe renal impairment",
+                  "start": 20,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol B",
+                  "start": 0,
+                  "end": 10
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "excludes",
+                  "start": 11,
+                  "end": 19
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "patients with severe renal impairment",
+                  "start": 20,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005383668467402458
+    },
+    "1": {
+      "evidence_id": "G08",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "excludes"
+            },
+            "object": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol B excludes patients with severe renal impairment."
+            ],
+            "subject": [
+              "Protocol B"
+            ],
+            "predicate": [
+              "excludes"
+            ],
+            "object": [
+              "patients with severe renal impairment"
+            ],
+            "population": [
+              "patients with severe renal impairment"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G08_P001",
+          "evidence_id": "G08",
+          "chunk_id": "synthetic_chunk_G08",
+          "document_id": "synthetic_doc_G08",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol B"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "excludes"
+            },
+            "object": {
+              "state": "observed",
+              "value": "patients with severe renal impairment"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol B excludes patients with severe renal impairment.",
+                  "start": 0,
+                  "end": 58
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients with severe renal impairment",
+                  "start": 20,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol B",
+                  "start": 0,
+                  "end": 10
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "excludes",
+                  "start": 11,
+                  "end": 19
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "patients with severe renal impairment",
+                  "start": 20,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006271549500524998
+    }
+  }
+}

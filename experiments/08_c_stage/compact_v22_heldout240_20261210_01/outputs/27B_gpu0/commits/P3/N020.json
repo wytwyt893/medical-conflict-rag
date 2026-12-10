@@ -1,0 +1,735 @@
+{
+  "input_tokens": 2936,
+  "output_tokens": 551,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"first-time attendees\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Coral\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"steadiness score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Juniper\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"3 points, p = 0.02\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)\"\n        ],\n        \"population\": [\n          \"among first-time attendees\"\n        ],\n        \"subject\": [\n          \"Session Coral\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"steadiness score\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ],\n        \"comparator\": [\n          \"compared with Session Juniper\"\n        ],\n        \"effect_direction\": [\n          \"increased\"\n        ],\n        \"statistical_status\": [\n          \"statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"by 3 points\",\n          \"p = 0.02\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 38.709177587999875,
+  "peak_GiB": 52.10279083251953,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "first-time attendees"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Coral"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "steadiness score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session Juniper"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "significant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "3 points, p = 0.02"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)"
+        ],
+        "population": [
+          "among first-time attendees"
+        ],
+        "subject": [
+          "Session Coral"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "steadiness score"
+        ],
+        "polarity": [
+          "increased"
+        ],
+        "comparator": [
+          "compared with Session Juniper"
+        ],
+        "effect_direction": [
+          "increased"
+        ],
+        "statistical_status": [
+          "statistically significant"
+        ],
+        "quantitative_result": [
+          "by 3 points",
+          "p = 0.02"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N020",
+  "model": "27B",
+  "prompt": "P3",
+  "fingerprint": "8517fbaaed2b0c50ddc837253bb583fef8af95f21f705d8def4cc15f2f3d5794",
+  "variants": {
+    "0": {
+      "evidence_id": "N020",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Coral"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Juniper"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)"
+            ],
+            "population": [
+              "among first-time attendees"
+            ],
+            "subject": [
+              "Session Coral"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Juniper"
+            ],
+            "effect_direction": [
+              "increased"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 3 points",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N020_P001",
+          "evidence_id": "N020",
+          "chunk_id": "syn_chunk_N020",
+          "document_id": "syn_doc_N020",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Coral"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Juniper"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)",
+                  "start": 42,
+                  "end": 162
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among first-time attendees",
+                  "start": 14,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Coral",
+                  "start": 42,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 66,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Juniper",
+                  "start": 95,
+                  "end": 124
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 126,
+                  "end": 151
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 3 points",
+                  "start": 83,
+                  "end": 94
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 153,
+                  "end": 161
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00048744500054453965
+    },
+    "1": {
+      "evidence_id": "N020",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Coral"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Juniper"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)"
+            ],
+            "population": [
+              "among first-time attendees"
+            ],
+            "subject": [
+              "Session Coral"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Juniper"
+            ],
+            "effect_direction": [
+              "increased"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 3 points",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N020_P001",
+          "evidence_id": "N020",
+          "chunk_id": "syn_chunk_N020",
+          "document_id": "syn_doc_N020",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Coral"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Juniper"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Coral increased steadiness score by 3 points compared with Session Juniper (statistically significant, p = 0.02)",
+                  "start": 42,
+                  "end": 162
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among first-time attendees",
+                  "start": 14,
+                  "end": 40
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Coral",
+                  "start": 42,
+                  "end": 55
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 66,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Juniper",
+                  "start": 95,
+                  "end": 124
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 56,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 126,
+                  "end": 151
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 3 points",
+                  "start": 83,
+                  "end": 94
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 153,
+                  "end": 161
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00037458399856404867
+    }
+  }
+}

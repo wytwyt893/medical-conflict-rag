@@ -1,0 +1,1343 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G14.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G14",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker M"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D increased biomarker M"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "biomarker M"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker N"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D reduced biomarker N"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "biomarker N"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "left unchanged"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker P"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D left biomarker P unchanged"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "left unchanged"
+            ],
+            "object": [
+              "biomarker P"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G14_P001",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker M"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug D increased biomarker M",
+                  "start": 0,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 7,
+                  "end": 16
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker M",
+                  "start": 17,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G14_P002",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker N"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 30,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker N",
+                  "start": 38,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G14_P003",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker P"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker P",
+                  "start": 60,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 2,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": false,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0007958258502185345
+    },
+    "1": {
+      "evidence_id": "G14",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker M"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D increased biomarker M"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "biomarker M"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker N"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D reduced biomarker N"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "biomarker N"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "left unchanged"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker P"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug D left biomarker P unchanged"
+            ],
+            "subject": [
+              "Drug D"
+            ],
+            "predicate": [
+              "left unchanged"
+            ],
+            "object": [
+              "biomarker P"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G14_P001",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker M"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug D increased biomarker M",
+                  "start": 0,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 7,
+                  "end": 16
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker M",
+                  "start": 17,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G14_P002",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker N"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 30,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker N",
+                  "start": 38,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G14_P003",
+          "evidence_id": "G14",
+          "chunk_id": "synthetic_chunk_G14",
+          "document_id": "synthetic_doc_G14",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug D"
+            },
+            "predicate": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "object": {
+              "state": "observed",
+              "value": "biomarker P"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug D",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "biomarker P",
+                  "start": 60,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 2,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": false,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G14",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "G14",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "G14",
+          "claim_index": 2,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0014201966114342213
+    }
+  }
+}

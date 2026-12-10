@@ -1,0 +1,1257 @@
+{
+  "input_tokens": 2525,
+  "output_tokens": 928,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 14 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Amber\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Amber admitted only night-shift workers after 14 weeks\"\n        ],\n        \"population\": [\n          \"night-shift workers\"\n        ],\n        \"restriction\": [\n          \"after 14 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Amber\"\n        ],\n        \"predicate\": [\n          \"admitted only\"\n        ],\n        \"object\": [\n          \"night-shift workers\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers admitted after 14 weeks\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at that follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Amber\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"balance score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Amber slightly decreased balance score\"\n        ],\n        \"population\": [\n          \"In this cohort\",\n          \"night-shift workers after 14 weeks\"\n        ],\n        \"restriction\": [\n          \"at that follow-up\"\n        ],\n        \"subject\": [\n          \"Session Amber\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"balance score\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"effect_direction\": [\n          \"decreased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 63.71822303099907,
+  "peak_GiB": 51.961997985839844,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 14 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Amber"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Amber admitted only night-shift workers after 14 weeks"
+        ],
+        "population": [
+          "night-shift workers"
+        ],
+        "restriction": [
+          "after 14 weeks"
+        ],
+        "subject": [
+          "Protocol Amber"
+        ],
+        "predicate": [
+          "admitted only"
+        ],
+        "object": [
+          "night-shift workers"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers admitted after 14 weeks"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at that follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Amber"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "balance score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Amber slightly decreased balance score"
+        ],
+        "population": [
+          "In this cohort",
+          "night-shift workers after 14 weeks"
+        ],
+        "restriction": [
+          "at that follow-up"
+        ],
+        "subject": [
+          "Session Amber"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "balance score"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "effect_direction": [
+          "decreased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N001",
+  "fingerprint": "c056438529a1607e547cdb288e42af22f18be64fc4172a3727441062c3b56307",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N001",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Amber admitted only night-shift workers after 14 weeks"
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "after 14 weeks"
+            ],
+            "subject": [
+              "Protocol Amber"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "night-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers admitted after 14 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Amber slightly decreased balance score"
+            ],
+            "population": [
+              "In this cohort",
+              "night-shift workers after 14 weeks"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Amber"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N001_P001",
+          "evidence_id": "N001",
+          "chunk_id": "syn_chunk_N001",
+          "document_id": "syn_doc_N001",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Amber admitted only night-shift workers after 14 weeks",
+                  "start": 0,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 29,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 14 weeks",
+                  "start": 49,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Amber",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 15,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 29,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N001_P002",
+          "evidence_id": "N001",
+          "chunk_id": "syn_chunk_N001",
+          "document_id": "syn_doc_N001",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers admitted after 14 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Amber slightly decreased balance score",
+                  "start": 65,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "In this cohort",
+                  "start": 65,
+                  "end": 79
+                },
+                {
+                  "quote": "night-shift workers after 14 weeks",
+                  "start": 29,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 80,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Amber",
+                  "start": 99,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 113,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 132,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 113,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 122,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.000702500001352746
+    },
+    "1": {
+      "evidence_id": "N001",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Amber admitted only night-shift workers after 14 weeks"
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "after 14 weeks"
+            ],
+            "subject": [
+              "Protocol Amber"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "night-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers admitted after 14 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Amber slightly decreased balance score"
+            ],
+            "population": [
+              "In this cohort",
+              "night-shift workers after 14 weeks"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Amber"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N001_P001",
+          "evidence_id": "N001",
+          "chunk_id": "syn_chunk_N001",
+          "document_id": "syn_doc_N001",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Amber admitted only night-shift workers after 14 weeks",
+                  "start": 0,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 29,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 14 weeks",
+                  "start": 49,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Amber",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 15,
+                  "end": 28
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 29,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N001_P002",
+          "evidence_id": "N001",
+          "chunk_id": "syn_chunk_N001",
+          "document_id": "syn_doc_N001",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers admitted after 14 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Amber slightly decreased balance score",
+                  "start": 65,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "In this cohort",
+                  "start": 65,
+                  "end": 79
+                },
+                {
+                  "quote": "night-shift workers after 14 weeks",
+                  "start": 29,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 80,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Amber",
+                  "start": 99,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 113,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 132,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 113,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 122,
+                  "end": 131
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N001",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.000607559999480145
+    }
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "input_tokens": 2913,
+  "output_tokens": 441,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Hazel\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"may consider\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of recall score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Hazel may consider repeat measurement of recall score among younger adults.\"\n        ],\n        \"population\": [\n          \"younger adults\"\n        ],\n        \"subject\": [\n          \"Hazel\"\n        ],\n        \"predicate\": [\n          \"may consider\"\n        ],\n        \"object\": [\n          \"repeat measurement of recall score\"\n        ],\n        \"polarity\": [\n          \"may consider\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 31.313431783999476,
+  "peak_GiB": 52.096673011779785,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "younger adults"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Hazel"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "may consider"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of recall score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Hazel may consider repeat measurement of recall score among younger adults."
+        ],
+        "population": [
+          "younger adults"
+        ],
+        "subject": [
+          "Hazel"
+        ],
+        "predicate": [
+          "may consider"
+        ],
+        "object": [
+          "repeat measurement of recall score"
+        ],
+        "polarity": [
+          "may consider"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N235",
+  "model": "27B",
+  "prompt": "P3",
+  "fingerprint": "2d98f03f21c2c01616fa0761fe1614cd8b7b40b7307d7ffedf779948d8ffdaca",
+  "variants": {
+    "0": {
+      "evidence_id": "N235",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Hazel may consider repeat measurement of recall score among younger adults."
+            ],
+            "population": [
+              "younger adults"
+            ],
+            "subject": [
+              "Hazel"
+            ],
+            "predicate": [
+              "may consider"
+            ],
+            "object": [
+              "repeat measurement of recall score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N235_P001",
+          "evidence_id": "N235",
+          "chunk_id": "syn_chunk_N235",
+          "document_id": "syn_doc_N235",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Hazel may consider repeat measurement of recall score among younger adults.",
+                  "start": 13,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 73,
+                  "end": 87
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Hazel",
+                  "start": 13,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 19,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of recall score",
+                  "start": 32,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 19,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00030427499950747006
+    },
+    "1": {
+      "evidence_id": "N235",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Hazel may consider repeat measurement of recall score among younger adults."
+            ],
+            "population": [
+              "younger adults"
+            ],
+            "subject": [
+              "Hazel"
+            ],
+            "predicate": [
+              "may consider"
+            ],
+            "object": [
+              "repeat measurement of recall score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N235_P001",
+          "evidence_id": "N235",
+          "chunk_id": "syn_chunk_N235",
+          "document_id": "syn_doc_N235",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of recall score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Hazel may consider repeat measurement of recall score among younger adults.",
+                  "start": 13,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "younger adults",
+                  "start": 73,
+                  "end": 87
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Hazel",
+                  "start": 13,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 19,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of recall score",
+                  "start": 32,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 19,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00032282199936162215
+    }
+  }
+}

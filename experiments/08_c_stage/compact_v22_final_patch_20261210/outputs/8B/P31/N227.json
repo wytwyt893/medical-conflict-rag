@@ -1,0 +1,647 @@
+{
+  "input_tokens": 2924,
+  "output_tokens": 411,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants after 8 weeks\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 8 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Flint\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"did not change\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"movement time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time.\"\n        ],\n        \"population\": [\n          \"returning participants after 8 weeks\"\n        ],\n        \"restriction\": [\n          \"after 8 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Flint\"\n        ],\n        \"predicate\": [\n          \"did not change\"\n        ],\n        \"object\": [\n          \"movement time\"\n        ],\n        \"polarity\": [\n          \"did not change\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 11.109935848002351,
+  "peak_GiB": 15.957428932189941,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants after 8 weeks"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 8 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Flint"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "did not change"
+        },
+        "object": {
+          "state": "observed",
+          "value": "movement time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time."
+        ],
+        "population": [
+          "returning participants after 8 weeks"
+        ],
+        "restriction": [
+          "after 8 weeks"
+        ],
+        "subject": [
+          "Protocol Flint"
+        ],
+        "predicate": [
+          "did not change"
+        ],
+        "object": [
+          "movement time"
+        ],
+        "polarity": [
+          "did not change"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N227",
+  "fingerprint": "dfa3efe0288ce9501bf7079949cb6b16e083cf164b1ea3418bb00242099562bc",
+  "model": "8B",
+  "prompt": "P31",
+  "variants": {
+    "0": {
+      "evidence_id": "N227",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 8 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time."
+            ],
+            "population": [
+              "returning participants after 8 weeks"
+            ],
+            "restriction": [
+              "after 8 weeks"
+            ],
+            "subject": [
+              "Protocol Flint"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "movement time"
+            ],
+            "polarity": [
+              "did not change"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N227_P001",
+          "evidence_id": "N227",
+          "chunk_id": "syn_chunk_N227",
+          "document_id": "syn_doc_N227",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 8 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time.",
+                  "start": 0,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "returning participants after 8 weeks",
+                  "start": 29,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 8 weeks",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Flint",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 115,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "movement time",
+                  "start": 130,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 115,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00039312499939114787
+    },
+    "1": {
+      "evidence_id": "N227",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 8 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time."
+            ],
+            "population": [
+              "returning participants after 8 weeks"
+            ],
+            "restriction": [
+              "after 8 weeks"
+            ],
+            "subject": [
+              "Protocol Flint"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "movement time"
+            ],
+            "polarity": [
+              "did not change"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N227_P001",
+          "evidence_id": "N227",
+          "chunk_id": "syn_chunk_N227",
+          "document_id": "syn_doc_N227",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 8 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Flint admitted only returning participants after 8 weeks. In this cohort at that follow-up, Session Flint did not change movement time.",
+                  "start": 0,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "returning participants after 8 weeks",
+                  "start": 29,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 8 weeks",
+                  "start": 52,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Flint",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 115,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "movement time",
+                  "start": 130,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 115,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N227",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0002767089972621761
+    }
+  }
+}

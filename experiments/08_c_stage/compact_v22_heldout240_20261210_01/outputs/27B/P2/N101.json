@@ -1,0 +1,34 @@
+{
+  "input_tokens": 2516,
+  "output_tokens": 856,
+  "raw_text": "```json\n{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"urban residents\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Hazel\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"walking time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Hazel slightly increased walking time among urban residents.\"\n        ],\n        \"population\": [\n          \"urban residents\"\n        ],\n        \"subject\": [\n          \"Session Hazel\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"walking time\"\n        ],\n        \"polarity\": [\n          \"slightly increased\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Hazel\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Hazel increased effort rating among rural residents.\"\n        ],\n        \"population\": [\n          \"rural residents\"\n        ],\n        \"subject\": [\n          \"Session Hazel\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ]\n      }\n    }\n  ]\n}\n```",
+  "seconds": 58.98834653499944,
+  "peak_GiB": 51.961668491363525,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [],
+  "parse_ok": false,
+  "parse_error": "Expecting value: line 1 column 1 (char 0)",
+  "evidence_id": "N101",
+  "fingerprint": "f14bd0c7e784498257add5b3adc40c384a1692482db23f6706a97576dacbbdd3",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N101",
+      "parse_ok": false,
+      "claims": [],
+      "audited": [],
+      "events": [],
+      "postprocess_seconds": 4.551999154500663e-06
+    },
+    "1": {
+      "evidence_id": "N101",
+      "parse_ok": false,
+      "claims": [],
+      "audited": [],
+      "events": [],
+      "postprocess_seconds": 4.889989213552326e-07
+    }
+  }
+}

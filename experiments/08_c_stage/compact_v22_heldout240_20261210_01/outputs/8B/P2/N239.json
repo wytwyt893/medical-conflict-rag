@@ -1,0 +1,1197 @@
+{
+  "input_tokens": 2228,
+  "output_tokens": 741,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 6 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Lake\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Lake admitted only night-shift workers after 6 weeks.\"\n        ],\n        \"subject\": [\n          \"Protocol Lake\"\n        ],\n        \"predicate\": [\n          \"admitted\"\n        ],\n        \"object\": [\n          \"night-shift workers\"\n        ],\n        \"restriction\": [\n          \"after 6 weeks\"\n        ],\n        \"population\": [\n          \"night-shift workers\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at that follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Lake\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Lake slightly decreased activity score.\"\n        ],\n        \"subject\": [\n          \"Session Lake\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"activity score\"\n        ],\n        \"population\": [\n          \"night-shift workers\"\n        ],\n        \"restriction\": [\n          \"at that follow-up\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 20.16551833800031,
+  "peak_GiB": 15.792983055114746,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 6 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Lake"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted"
+        },
+        "object": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Lake admitted only night-shift workers after 6 weeks."
+        ],
+        "subject": [
+          "Protocol Lake"
+        ],
+        "predicate": [
+          "admitted"
+        ],
+        "object": [
+          "night-shift workers"
+        ],
+        "restriction": [
+          "after 6 weeks"
+        ],
+        "population": [
+          "night-shift workers"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at that follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Lake"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Lake slightly decreased activity score."
+        ],
+        "subject": [
+          "Session Lake"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "activity score"
+        ],
+        "population": [
+          "night-shift workers"
+        ],
+        "restriction": [
+          "at that follow-up"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N239",
+  "fingerprint": "dc8bc76f58c6590ca2b157c3e973d2ba9b9fe092ac1d8fffb07f2c7b4b41ce66",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N239",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Lake admitted only night-shift workers after 6 weeks."
+            ],
+            "subject": [
+              "Protocol Lake"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "after 6 weeks"
+            ],
+            "population": [
+              "night-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Lake slightly decreased activity score."
+            ],
+            "subject": [
+              "Session Lake"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N239_P001",
+          "evidence_id": "N239",
+          "chunk_id": "syn_chunk_N239",
+          "document_id": "syn_doc_N239",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake admitted only night-shift workers after 6 weeks.",
+                  "start": 0,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 6 weeks",
+                  "start": 48,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 14,
+                  "end": 22
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N239_P002",
+          "evidence_id": "N239",
+          "chunk_id": "syn_chunk_N239",
+          "document_id": "syn_doc_N239",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Lake slightly decreased activity score.",
+                  "start": 63,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 78,
+                  "end": 95
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 97,
+                  "end": 109
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 110,
+                  "end": 128
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 129,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0008024519997889001
+    },
+    "1": {
+      "evidence_id": "N239",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Lake admitted only night-shift workers after 6 weeks."
+            ],
+            "subject": [
+              "Protocol Lake"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "after 6 weeks"
+            ],
+            "population": [
+              "night-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Lake slightly decreased activity score."
+            ],
+            "subject": [
+              "Session Lake"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N239_P001",
+          "evidence_id": "N239",
+          "chunk_id": "syn_chunk_N239",
+          "document_id": "syn_doc_N239",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 6 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake admitted only night-shift workers after 6 weeks.",
+                  "start": 0,
+                  "end": 62
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 6 weeks",
+                  "start": 48,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Lake",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 14,
+                  "end": 22
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N239_P002",
+          "evidence_id": "N239",
+          "chunk_id": "syn_chunk_N239",
+          "document_id": "syn_doc_N239",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Lake slightly decreased activity score.",
+                  "start": 63,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 28,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 78,
+                  "end": 95
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 97,
+                  "end": 109
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 110,
+                  "end": 128
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 129,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N239",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N239",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0006140060004327097
+    }
+  }
+}

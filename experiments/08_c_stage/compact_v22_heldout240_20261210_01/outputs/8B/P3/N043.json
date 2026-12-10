@@ -1,0 +1,577 @@
+{
+  "input_tokens": 2609,
+  "output_tokens": 358,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 10 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Birch\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"recorded\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"sleep duration\"\n        },\n        \"polarity\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Birch recorded sleep duration after 10 weeks.\"\n        ],\n        \"subject\": [\n          \"Protocol Birch\"\n        ],\n        \"predicate\": [\n          \"recorded\"\n        ],\n        \"object\": [\n          \"sleep duration\"\n        ],\n        \"restriction\": [\n          \"after 10 weeks\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 9.830007196000224,
+  "peak_GiB": 15.882768630981445,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 10 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Birch"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "recorded"
+        },
+        "object": {
+          "state": "observed",
+          "value": "sleep duration"
+        },
+        "polarity": {
+          "state": "not_reported",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Birch recorded sleep duration after 10 weeks."
+        ],
+        "subject": [
+          "Protocol Birch"
+        ],
+        "predicate": [
+          "recorded"
+        ],
+        "object": [
+          "sleep duration"
+        ],
+        "restriction": [
+          "after 10 weeks"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N043",
+  "fingerprint": "c30284053bbc558170e721adb902ed2f869c17b738205ee30b8057cf2e9f8fef",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N043",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recorded"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Birch recorded sleep duration after 10 weeks."
+            ],
+            "subject": [
+              "Protocol Birch"
+            ],
+            "predicate": [
+              "recorded"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "restriction": [
+              "after 10 weeks"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N043_P001",
+          "evidence_id": "N043",
+          "chunk_id": "syn_chunk_N043",
+          "document_id": "syn_doc_N043",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recorded"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Birch recorded sleep duration after 10 weeks.",
+                  "start": 0,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 10 weeks",
+                  "start": 39,
+                  "end": 53
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Birch",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "recorded",
+                  "start": 15,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 24,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00024956100060080644
+    },
+    "1": {
+      "evidence_id": "N043",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recorded"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Birch recorded sleep duration after 10 weeks."
+            ],
+            "subject": [
+              "Protocol Birch"
+            ],
+            "predicate": [
+              "recorded"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "restriction": [
+              "after 10 weeks"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N043_P001",
+          "evidence_id": "N043",
+          "chunk_id": "syn_chunk_N043",
+          "document_id": "syn_doc_N043",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 10 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "recorded"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "not_reported",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Birch recorded sleep duration after 10 weeks.",
+                  "start": 0,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 10 weeks",
+                  "start": 39,
+                  "end": 53
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Birch",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "recorded",
+                  "start": 15,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 24,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0002693920005185646
+    }
+  }
+}

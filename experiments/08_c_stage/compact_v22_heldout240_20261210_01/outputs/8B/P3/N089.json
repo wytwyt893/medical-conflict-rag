@@ -1,0 +1,1189 @@
+{
+  "input_tokens": 2621,
+  "output_tokens": 705,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Sage\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"did not change\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"steadiness score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Sage did not change steadiness score among day-shift workers.\"\n        ],\n        \"subject\": [\n          \"Session Sage\"\n        ],\n        \"predicate\": [\n          \"did not change\"\n        ],\n        \"object\": [\n          \"steadiness score\"\n        ],\n        \"population\": [\n          \"day-shift workers\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Sage\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Sage slightly increased task time among rural residents.\"\n        ],\n        \"subject\": [\n          \"Session Sage\"\n        ],\n        \"predicate\": [\n          \"slightly increased\"\n        ],\n        \"object\": [\n          \"task time\"\n        ],\n        \"population\": [\n          \"rural residents\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 19.08369492499969,
+  "peak_GiB": 15.885612487792969,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Sage"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "did not change"
+        },
+        "object": {
+          "state": "observed",
+          "value": "steadiness score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Sage did not change steadiness score among day-shift workers."
+        ],
+        "subject": [
+          "Session Sage"
+        ],
+        "predicate": [
+          "did not change"
+        ],
+        "object": [
+          "steadiness score"
+        ],
+        "population": [
+          "day-shift workers"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Sage"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Sage slightly increased task time among rural residents."
+        ],
+        "subject": [
+          "Session Sage"
+        ],
+        "predicate": [
+          "slightly increased"
+        ],
+        "object": [
+          "task time"
+        ],
+        "population": [
+          "rural residents"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N089",
+  "fingerprint": "e20fc5e70e156dc9cd7b4247416526493ef8a77cf2c7fd15a311ce2f47e793d7",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N089",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Sage did not change steadiness score among day-shift workers."
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "population": [
+              "day-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Sage slightly increased task time among rural residents."
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "population": [
+              "rural residents"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N089_P001",
+          "evidence_id": "N089",
+          "chunk_id": "syn_chunk_N089",
+          "document_id": "syn_doc_N089",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Sage did not change steadiness score among day-shift workers.",
+                  "start": 0,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 51,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "quote": "Session Sage",
+                  "start": 70,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 13,
+                  "end": 27
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 28,
+                  "end": 44
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N089_P002",
+          "evidence_id": "N089",
+          "chunk_id": "syn_chunk_N089",
+          "document_id": "syn_doc_N089",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Sage slightly increased task time among rural residents.",
+                  "start": 70,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 118,
+                  "end": 133
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "quote": "Session Sage",
+                  "start": 70,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 83,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 102,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00044548400001076516
+    },
+    "1": {
+      "evidence_id": "N089",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Sage did not change steadiness score among day-shift workers."
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "population": [
+              "day-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Sage slightly increased task time among rural residents."
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ],
+            "polarity": [
+              "slightly increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N089_P001",
+          "evidence_id": "N089",
+          "chunk_id": "syn_chunk_N089",
+          "document_id": "syn_doc_N089",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Sage did not change steadiness score among day-shift workers.",
+                  "start": 0,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 51,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "quote": "Session Sage",
+                  "start": 70,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 13,
+                  "end": 27
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 28,
+                  "end": 44
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N089_P002",
+          "evidence_id": "N089",
+          "chunk_id": "syn_chunk_N089",
+          "document_id": "syn_doc_N089",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Sage slightly increased task time among rural residents.",
+                  "start": 70,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 118,
+                  "end": 133
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "quote": "Session Sage",
+                  "start": 70,
+                  "end": 82
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 83,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 102,
+                  "end": 111
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 83,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 83,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N089",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N089",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0008227659991462133
+    }
+  }
+}

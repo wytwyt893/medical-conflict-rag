@@ -1,0 +1,1267 @@
+{
+  "input_tokens": 2257,
+  "output_tokens": 795,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"urban residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"12 sessions per week, after 8 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Birch\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"did not change\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"walking time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time.\"\n        ],\n        \"population\": [\n          \"among urban residents\"\n        ],\n        \"restriction\": [\n          \"at 12 sessions per week, after 8 weeks\"\n        ],\n        \"subject\": [\n          \"Session Birch\"\n        ],\n        \"predicate\": [\n          \"did not change\"\n        ],\n        \"object\": [\n          \"walking time\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"13 sessions per week, after 8 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Birch\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"walking time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time.\"\n        ],\n        \"population\": [\n          \"among younger adults\"\n        ],\n        \"restriction\": [\n          \"at 13 sessions per week, after 8 weeks\"\n        ],\n        \"subject\": [\n          \"Session Birch\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"walking time\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 21.49317757999961,
+  "peak_GiB": 15.799339294433594,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "urban residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "12 sessions per week, after 8 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Birch"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "did not change"
+        },
+        "object": {
+          "state": "observed",
+          "value": "walking time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time."
+        ],
+        "population": [
+          "among urban residents"
+        ],
+        "restriction": [
+          "at 12 sessions per week, after 8 weeks"
+        ],
+        "subject": [
+          "Session Birch"
+        ],
+        "predicate": [
+          "did not change"
+        ],
+        "object": [
+          "walking time"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "younger adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "13 sessions per week, after 8 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Birch"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "walking time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time."
+        ],
+        "population": [
+          "among younger adults"
+        ],
+        "restriction": [
+          "at 13 sessions per week, after 8 weeks"
+        ],
+        "subject": [
+          "Session Birch"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "walking time"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N008",
+  "fingerprint": "1ec878ca6fcfd37c68d6f8dbabc05dbeaa17dea40dbd1e3e4c41b570e11d6e32",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N008",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time."
+            ],
+            "population": [
+              "among urban residents"
+            ],
+            "restriction": [
+              "at 12 sessions per week, after 8 weeks"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "walking time"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time."
+            ],
+            "population": [
+              "among younger adults"
+            ],
+            "restriction": [
+              "at 13 sessions per week, after 8 weeks"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "walking time"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N008_P001",
+          "evidence_id": "N008",
+          "chunk_id": "syn_chunk_N008",
+          "document_id": "syn_doc_N008",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time.",
+                  "start": 0,
+                  "end": 119
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among urban residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 12 sessions per week, after 8 weeks",
+                  "start": 37,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 77,
+                  "end": 90
+                },
+                {
+                  "quote": "Session Birch",
+                  "start": 196,
+                  "end": 209
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 91,
+                  "end": 105
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "walking time",
+                  "start": 106,
+                  "end": 118
+                },
+                {
+                  "quote": "walking time",
+                  "start": 220,
+                  "end": 232
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N008_P002",
+          "evidence_id": "N008",
+          "chunk_id": "syn_chunk_N008",
+          "document_id": "syn_doc_N008",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time.",
+                  "start": 120,
+                  "end": 233
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among younger adults",
+                  "start": 134,
+                  "end": 154
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 13 sessions per week, after 8 weeks",
+                  "start": 156,
+                  "end": 194
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 77,
+                  "end": 90
+                },
+                {
+                  "quote": "Session Birch",
+                  "start": 196,
+                  "end": 209
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 210,
+                  "end": 219
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "walking time",
+                  "start": 106,
+                  "end": 118
+                },
+                {
+                  "quote": "walking time",
+                  "start": 220,
+                  "end": 232
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006343420000121114
+    },
+    "1": {
+      "evidence_id": "N008",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time."
+            ],
+            "population": [
+              "among urban residents"
+            ],
+            "restriction": [
+              "at 12 sessions per week, after 8 weeks"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "walking time"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time."
+            ],
+            "population": [
+              "among younger adults"
+            ],
+            "restriction": [
+              "at 13 sessions per week, after 8 weeks"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "walking time"
+            ],
+            "effect_direction": [
+              "increased"
+            ],
+            "polarity": [
+              "increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N008_P001",
+          "evidence_id": "N008",
+          "chunk_id": "syn_chunk_N008",
+          "document_id": "syn_doc_N008",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among urban residents, at 12 sessions per week, after 8 weeks, Session Birch did not change walking time.",
+                  "start": 0,
+                  "end": 119
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among urban residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 12 sessions per week, after 8 weeks",
+                  "start": 37,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 77,
+                  "end": 90
+                },
+                {
+                  "quote": "Session Birch",
+                  "start": 196,
+                  "end": 209
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 91,
+                  "end": 105
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "walking time",
+                  "start": 106,
+                  "end": 118
+                },
+                {
+                  "quote": "walking time",
+                  "start": 220,
+                  "end": 232
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N008_P002",
+          "evidence_id": "N008",
+          "chunk_id": "syn_chunk_N008",
+          "document_id": "syn_doc_N008",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "younger adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 8 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "walking time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among younger adults, at 13 sessions per week, after 8 weeks, Session Birch increased walking time.",
+                  "start": 120,
+                  "end": 233
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among younger adults",
+                  "start": 134,
+                  "end": 154
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 13 sessions per week, after 8 weeks",
+                  "start": 156,
+                  "end": 194
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 77,
+                  "end": 90
+                },
+                {
+                  "quote": "Session Birch",
+                  "start": 196,
+                  "end": 209
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 210,
+                  "end": 219
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "walking time",
+                  "start": 106,
+                  "end": 118
+                },
+                {
+                  "quote": "walking time",
+                  "start": 220,
+                  "end": 232
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 210,
+                  "end": 219
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 210,
+                  "end": 219
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N008",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N008",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0005677579993061954
+    }
+  }
+}

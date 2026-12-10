@@ -1,0 +1,47 @@
+{
+  "calls": 960,
+  "unique_fingerprints": 960,
+  "variants_replayed": 1920,
+  "dev_variants_replayed": 192,
+  "params": {
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "batch_size": 1,
+    "do_sample": false,
+    "num_beams": 1,
+    "enable_thinking": false,
+    "quantization": null,
+    "truncation": false,
+    "automatic_retries": 0
+  },
+  "revisions": {
+    "8B": "b968826d9c46dd6066d109eabc6255188de91218",
+    "27B": "37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+  },
+  "data_lock": "c0180d3ed1667445a7b50ce7ad17702e747f845a4f595fcc2bc1ca1163ac1610",
+  "pipeline_lock": "34ceeb25248626e323652f8e9e41364370b741516913a318b9523f61400f6c5a",
+  "new_plan_sha256": "8bb64a2fbd02daf9a4a14974473bb2befa9722a11f92e2ef0acd0322c693e2f2",
+  "relay_sha256": "6e5cd9a4b48d641ac9f3c59e0d7ae53f1253ffbf7282747e352e098e06549d30",
+  "gpu_ownership": {
+    "8B": {
+      "0": 480
+    },
+    "27B": {
+      "1": 321,
+      "0": 159
+    }
+  },
+  "failures": [
+    {
+      "model": "27B",
+      "prompt": "P2",
+      "evidence_id": "N101",
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "finish": "stop",
+      "tokens": 856
+    }
+  ],
+  "score_comparisons": 16,
+  "new_group_score_comparisons": 48,
+  "exact_equality": true
+}

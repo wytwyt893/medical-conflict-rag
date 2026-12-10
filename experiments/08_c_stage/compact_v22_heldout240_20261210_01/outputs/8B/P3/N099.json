@@ -1,0 +1,606 @@
+{
+  "input_tokens": 2605,
+  "output_tokens": 365,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Amber\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Amber slightly decreased task time.\"\n        ],\n        \"subject\": [\n          \"Session Amber\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"task time\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"effect_direction\": [\n          \"slightly decreased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 10.000635792999674,
+  "peak_GiB": 15.881820678710938,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Amber"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Amber slightly decreased task time."
+        ],
+        "subject": [
+          "Session Amber"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "task time"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "effect_direction": [
+          "slightly decreased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N099",
+  "fingerprint": "d3ca0fab9ebb6c83a52c329bfc3666058c36aad52ca37d5c44e9636656148c1e",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N099",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Amber slightly decreased task time."
+            ],
+            "subject": [
+              "Session Amber"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N099_P001",
+          "evidence_id": "N099",
+          "chunk_id": "syn_chunk_N099",
+          "document_id": "syn_doc_N099",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Amber slightly decreased task time.",
+                  "start": 0,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Amber",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 33,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00018783500036079204
+    },
+    "1": {
+      "evidence_id": "N099",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Amber slightly decreased task time."
+            ],
+            "subject": [
+              "Session Amber"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N099_P001",
+          "evidence_id": "N099",
+          "chunk_id": "syn_chunk_N099",
+          "document_id": "syn_doc_N099",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Amber slightly decreased task time.",
+                  "start": 0,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Amber",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 33,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0002771049994407804
+    }
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G20.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G20",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with condition W"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2025 Guideline C"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug I"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "It advises against Drug I in this population."
+            ],
+            "subject": [
+              "The 2025 Guideline C"
+            ],
+            "population": [
+              "adults with condition W"
+            ],
+            "predicate": [
+              "advises against"
+            ],
+            "object": [
+              "Drug I"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G20_P001",
+          "evidence_id": "G20",
+          "chunk_id": "synthetic_chunk_G20",
+          "document_id": "synthetic_doc_G20",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with condition W"
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2025 Guideline C"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug I"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "It advises against Drug I in this population.",
+                  "start": 56,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "adults with condition W",
+                  "start": 31,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "The 2025 Guideline C",
+                  "start": 0,
+                  "end": 20
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "advises against",
+                  "start": 59,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "Drug I",
+                  "start": 75,
+                  "end": 81
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005706320516765118
+    },
+    "1": {
+      "evidence_id": "G20",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with condition W"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2025 Guideline C"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug I"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "It advises against Drug I in this population."
+            ],
+            "subject": [
+              "The 2025 Guideline C"
+            ],
+            "population": [
+              "adults with condition W"
+            ],
+            "predicate": [
+              "advises against"
+            ],
+            "object": [
+              "Drug I"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G20_P001",
+          "evidence_id": "G20",
+          "chunk_id": "synthetic_chunk_G20",
+          "document_id": "synthetic_doc_G20",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with condition W"
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "2025 Guideline C"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "Drug I"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "It advises against Drug I in this population.",
+                  "start": 56,
+                  "end": 101
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "adults with condition W",
+                  "start": 31,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "The 2025 Guideline C",
+                  "start": 0,
+                  "end": 20
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "advises against",
+                  "start": 59,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "Drug I",
+                  "start": 75,
+                  "end": 81
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G20",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0004958678036928177
+    }
+  }
+}

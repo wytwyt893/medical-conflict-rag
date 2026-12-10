@@ -1,0 +1,1273 @@
+{
+  "input_tokens": 2231,
+  "output_tokens": 775,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"comfort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among day-shift workers, Session Reed slightly decreased comfort rating.\"\n        ],\n        \"population\": [\n          \"among day-shift workers\"\n        ],\n        \"restriction\": [\n          \"slightly\"\n        ],\n        \"subject\": [\n          \"Session Reed\"\n        ],\n        \"predicate\": [\n          \"decreased\"\n        ],\n        \"object\": [\n          \"comfort rating\"\n        ],\n        \"polarity\": [\n          \"slightly\"\n        ],\n        \"effect_direction\": [\n          \"decreased\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among returning participants, Session Maple reduced task time.\"\n        ],\n        \"population\": [\n          \"among returning participants\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"task time\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"effect_direction\": [\n          \"reduced\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 20.91412563899985,
+  "peak_GiB": 15.793442726135254,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "slightly"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "comfort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among day-shift workers, Session Reed slightly decreased comfort rating."
+        ],
+        "population": [
+          "among day-shift workers"
+        ],
+        "restriction": [
+          "slightly"
+        ],
+        "subject": [
+          "Session Reed"
+        ],
+        "predicate": [
+          "decreased"
+        ],
+        "object": [
+          "comfort rating"
+        ],
+        "polarity": [
+          "slightly"
+        ],
+        "effect_direction": [
+          "decreased"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among returning participants, Session Maple reduced task time."
+        ],
+        "population": [
+          "among returning participants"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "task time"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "effect_direction": [
+          "reduced"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N097",
+  "fingerprint": "6c0fa90a81316da66dd53fdeaef0fe2ee9a6731806fd1c409c3f61b105d2185f",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N097",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, Session Reed slightly decreased comfort rating."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "slightly"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "decreased"
+            ],
+            "object": [
+              "comfort rating"
+            ],
+            "polarity": [
+              "slightly"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Session Maple reduced task time."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N097_P001",
+          "evidence_id": "N097",
+          "chunk_id": "syn_chunk_N097",
+          "document_id": "syn_doc_N097",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, Session Reed slightly decreased comfort rating.",
+                  "start": 0,
+                  "end": 86
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 52,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 39,
+                  "end": 51
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 61,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 71,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 52,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 61,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N097_P002",
+          "evidence_id": "N097",
+          "chunk_id": "syn_chunk_N097",
+          "document_id": "syn_doc_N097",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Session Maple reduced task time.",
+                  "start": 87,
+                  "end": 163
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 101,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 131,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 153,
+                  "end": 162
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006338200000755023
+    },
+    "1": {
+      "evidence_id": "N097",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, Session Reed slightly decreased comfort rating."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "slightly"
+            ],
+            "subject": [
+              "Session Reed"
+            ],
+            "predicate": [
+              "decreased"
+            ],
+            "object": [
+              "comfort rating"
+            ],
+            "polarity": [
+              "slightly"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Session Maple reduced task time."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N097_P001",
+          "evidence_id": "N097",
+          "chunk_id": "syn_chunk_N097",
+          "document_id": "syn_doc_N097",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, Session Reed slightly decreased comfort rating.",
+                  "start": 0,
+                  "end": 86
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 52,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Reed",
+                  "start": 39,
+                  "end": 51
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 61,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 71,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 52,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 61,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N097_P002",
+          "evidence_id": "N097",
+          "chunk_id": "syn_chunk_N097",
+          "document_id": "syn_doc_N097",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Session Maple reduced task time.",
+                  "start": 87,
+                  "end": 163
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 101,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 131,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 153,
+                  "end": 162
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N097",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0005506489997060271
+    }
+  }
+}

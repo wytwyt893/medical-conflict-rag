@@ -1,0 +1,1302 @@
+{
+  "input_tokens": 2232,
+  "output_tokens": 792,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Dune\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"steadiness score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among returning participants, Session Dune slightly decreased steadiness score.\"\n        ],\n        \"population\": [\n          \"among returning participants\"\n        ],\n        \"restriction\": [\n          \"slightly\"\n        ],\n        \"subject\": [\n          \"Session Dune\"\n        ],\n        \"predicate\": [\n          \"decreased\"\n        ],\n        \"object\": [\n          \"steadiness score\"\n        ],\n        \"polarity\": [\n          \"slightly\"\n        ],\n        \"effect_direction\": [\n          \"decreased\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Hazel\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"movement time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among rural residents, Session Hazel reduced movement time.\"\n        ],\n        \"population\": [\n          \"among rural residents\"\n        ],\n        \"restriction\": [\n          \"reduced\"\n        ],\n        \"subject\": [\n          \"Session Hazel\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"movement time\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"effect_direction\": [\n          \"reduced\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 21.42040646300029,
+  "peak_GiB": 15.793595314025879,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "slightly"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Dune"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "steadiness score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among returning participants, Session Dune slightly decreased steadiness score."
+        ],
+        "population": [
+          "among returning participants"
+        ],
+        "restriction": [
+          "slightly"
+        ],
+        "subject": [
+          "Session Dune"
+        ],
+        "predicate": [
+          "decreased"
+        ],
+        "object": [
+          "steadiness score"
+        ],
+        "polarity": [
+          "slightly"
+        ],
+        "effect_direction": [
+          "decreased"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Hazel"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "movement time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among rural residents, Session Hazel reduced movement time."
+        ],
+        "population": [
+          "among rural residents"
+        ],
+        "restriction": [
+          "reduced"
+        ],
+        "subject": [
+          "Session Hazel"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "movement time"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "effect_direction": [
+          "reduced"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N233",
+  "fingerprint": "5b7a7f3bbb57d6b4ee1547af5519b57a15c0e2383384b5e403bf5504b961fe5b",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N233",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Dune"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Session Dune slightly decreased steadiness score."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "restriction": [
+              "slightly"
+            ],
+            "subject": [
+              "Session Dune"
+            ],
+            "predicate": [
+              "decreased"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "polarity": [
+              "slightly"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among rural residents, Session Hazel reduced movement time."
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "reduced"
+            ],
+            "subject": [
+              "Session Hazel"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "movement time"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N233_P001",
+          "evidence_id": "N233",
+          "chunk_id": "syn_chunk_N233",
+          "document_id": "syn_doc_N233",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Dune"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Session Dune slightly decreased steadiness score.",
+                  "start": 0,
+                  "end": 93
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 57,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Dune",
+                  "start": 44,
+                  "end": 56
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 66,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 76,
+                  "end": 92
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 57,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 66,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N233_P002",
+          "evidence_id": "N233",
+          "chunk_id": "syn_chunk_N233",
+          "document_id": "syn_doc_N233",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among rural residents, Session Hazel reduced movement time.",
+                  "start": 94,
+                  "end": 167
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 108,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Hazel",
+                  "start": 131,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "movement time",
+                  "start": 153,
+                  "end": 166
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006646740002906881
+    },
+    "1": {
+      "evidence_id": "N233",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Dune"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Session Dune slightly decreased steadiness score."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "restriction": [
+              "slightly"
+            ],
+            "subject": [
+              "Session Dune"
+            ],
+            "predicate": [
+              "decreased"
+            ],
+            "object": [
+              "steadiness score"
+            ],
+            "polarity": [
+              "slightly"
+            ],
+            "effect_direction": [
+              "decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among rural residents, Session Hazel reduced movement time."
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "reduced"
+            ],
+            "subject": [
+              "Session Hazel"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "movement time"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "effect_direction": [
+              "reduced"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N233_P001",
+          "evidence_id": "N233",
+          "chunk_id": "syn_chunk_N233",
+          "document_id": "syn_doc_N233",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "slightly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Dune"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Session Dune slightly decreased steadiness score.",
+                  "start": 0,
+                  "end": 93
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 57,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Dune",
+                  "start": 44,
+                  "end": 56
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 66,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "steadiness score",
+                  "start": 76,
+                  "end": 92
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly",
+                  "start": 57,
+                  "end": 65
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 66,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N233_P002",
+          "evidence_id": "N233",
+          "chunk_id": "syn_chunk_N233",
+          "document_id": "syn_doc_N233",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "movement time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among rural residents, Session Hazel reduced movement time.",
+                  "start": 94,
+                  "end": 167
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 108,
+                  "end": 129
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Hazel",
+                  "start": 131,
+                  "end": 144
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "movement time",
+                  "start": 153,
+                  "end": 166
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 145,
+                  "end": 152
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N233",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0005918480001128046
+    }
+  }
+}

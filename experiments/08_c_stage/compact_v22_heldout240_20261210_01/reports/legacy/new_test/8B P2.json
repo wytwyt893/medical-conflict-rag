@@ -1,0 +1,7849 @@
+{
+  "scoring_scope": "Deterministic normalized matching; not final semantic accuracy",
+  "counts": {
+    "evidence": 240,
+    "parsed": 240,
+    "gold": 340,
+    "pred": 340,
+    "retained": 322,
+    "covered": 231,
+    "matched": 210,
+    "count_over": 2,
+    "count_under": 2,
+    "polarity_gold": 263,
+    "source_total": 1893,
+    "source_ok": 1893,
+    "type_correct": 199,
+    "polarity_matched": 41,
+    "polarity_exact": 30,
+    "polarity_direction": 38,
+    "polarity_adjacent": 38
+  },
+  "json_parse_rate": {
+    "num": 240,
+    "den": 240,
+    "value": 1.0
+  },
+  "coverage": {
+    "num": 231,
+    "den": 240,
+    "value": 0.9625
+  },
+  "retention": {
+    "num": 322,
+    "den": 340,
+    "value": 0.947059
+  },
+  "claim_match_proxy": {
+    "precision": {
+      "num": 210,
+      "den": 340,
+      "value": 0.617647
+    },
+    "recall": {
+      "num": 210,
+      "den": 340,
+      "value": 0.617647
+    },
+    "f1": {
+      "num": 420,
+      "den": 680,
+      "value": 0.617647
+    }
+  },
+  "field_match_proxy": {
+    "precision": {
+      "num": 1097,
+      "den": 1893,
+      "value": 0.579503
+    },
+    "recall": {
+      "num": 1097,
+      "den": 2383,
+      "value": 0.460344
+    },
+    "f1": {
+      "num": 2194,
+      "den": 4276,
+      "value": 0.513096
+    }
+  },
+  "fields": {
+    "statement_type": {
+      "precision": {
+        "num": 199,
+        "den": 297,
+        "value": 0.670034
+      },
+      "recall": {
+        "num": 199,
+        "den": 340,
+        "value": 0.585294
+      },
+      "f1": {
+        "num": 398,
+        "den": 637,
+        "value": 0.624804
+      }
+    },
+    "population": {
+      "precision": {
+        "num": 122,
+        "den": 204,
+        "value": 0.598039
+      },
+      "recall": {
+        "num": 122,
+        "den": 260,
+        "value": 0.469231
+      },
+      "f1": {
+        "num": 244,
+        "den": 464,
+        "value": 0.525862
+      }
+    },
+    "restriction": {
+      "precision": {
+        "num": 26,
+        "den": 177,
+        "value": 0.146893
+      },
+      "recall": {
+        "num": 26,
+        "den": 150,
+        "value": 0.173333
+      },
+      "f1": {
+        "num": 52,
+        "den": 327,
+        "value": 0.159021
+      }
+    },
+    "subject": {
+      "precision": {
+        "num": 210,
+        "den": 322,
+        "value": 0.652174
+      },
+      "recall": {
+        "num": 210,
+        "den": 340,
+        "value": 0.617647
+      },
+      "f1": {
+        "num": 420,
+        "den": 662,
+        "value": 0.634441
+      }
+    },
+    "predicate": {
+      "precision": {
+        "num": 210,
+        "den": 319,
+        "value": 0.658307
+      },
+      "recall": {
+        "num": 210,
+        "den": 340,
+        "value": 0.617647
+      },
+      "f1": {
+        "num": 420,
+        "den": 659,
+        "value": 0.637329
+      }
+    },
+    "object": {
+      "precision": {
+        "num": 210,
+        "den": 322,
+        "value": 0.652174
+      },
+      "recall": {
+        "num": 210,
+        "den": 340,
+        "value": 0.617647
+      },
+      "f1": {
+        "num": 420,
+        "den": 662,
+        "value": 0.634441
+      }
+    },
+    "polarity": {
+      "precision": {
+        "num": 30,
+        "den": 69,
+        "value": 0.434783
+      },
+      "recall": {
+        "num": 30,
+        "den": 263,
+        "value": 0.114068
+      },
+      "f1": {
+        "num": 60,
+        "den": 332,
+        "value": 0.180723
+      }
+    },
+    "comparator": {
+      "precision": {
+        "num": 27,
+        "den": 40,
+        "value": 0.675
+      },
+      "recall": {
+        "num": 27,
+        "den": 40,
+        "value": 0.675
+      },
+      "f1": {
+        "num": 54,
+        "den": 80,
+        "value": 0.675
+      }
+    },
+    "effect_direction": {
+      "precision": {
+        "num": 37,
+        "den": 62,
+        "value": 0.596774
+      },
+      "recall": {
+        "num": 37,
+        "den": 230,
+        "value": 0.16087
+      },
+      "f1": {
+        "num": 74,
+        "den": 292,
+        "value": 0.253425
+      }
+    },
+    "statistical_status": {
+      "precision": {
+        "num": 26,
+        "den": 39,
+        "value": 0.666667
+      },
+      "recall": {
+        "num": 26,
+        "den": 40,
+        "value": 0.65
+      },
+      "f1": {
+        "num": 52,
+        "den": 79,
+        "value": 0.658228
+      }
+    },
+    "quantitative_result": {
+      "precision": {
+        "num": 0,
+        "den": 42,
+        "value": 0.0
+      },
+      "recall": {
+        "num": 0,
+        "den": 40,
+        "value": 0.0
+      },
+      "f1": {
+        "num": 0,
+        "den": 82,
+        "value": 0.0
+      }
+    }
+  },
+  "type_accuracy_matched": {
+    "num": 199,
+    "den": 210,
+    "value": 0.947619
+  },
+  "type_macro_f1": 0.3021609519097817,
+  "types": {
+    "result": {
+      "precision": {
+        "num": 170,
+        "den": 224,
+        "value": 0.758929
+      },
+      "recall": {
+        "num": 170,
+        "den": 237,
+        "value": 0.7173
+      },
+      "f1": {
+        "num": 340,
+        "den": 461,
+        "value": 0.737527
+      }
+    },
+    "recommendation": {
+      "precision": {
+        "num": 13,
+        "den": 27,
+        "value": 0.481481
+      },
+      "recall": {
+        "num": 13,
+        "den": 33,
+        "value": 0.393939
+      },
+      "f1": {
+        "num": 26,
+        "den": 60,
+        "value": 0.433333
+      }
+    },
+    "definition": {
+      "precision": {
+        "num": 3,
+        "den": 10,
+        "value": 0.3
+      },
+      "recall": {
+        "num": 3,
+        "den": 10,
+        "value": 0.3
+      },
+      "f1": {
+        "num": 6,
+        "den": 20,
+        "value": 0.3
+      }
+    },
+    "condition": {
+      "precision": {
+        "num": 13,
+        "den": 36,
+        "value": 0.361111
+      },
+      "recall": {
+        "num": 13,
+        "den": 40,
+        "value": 0.325
+      },
+      "f1": {
+        "num": 26,
+        "den": 76,
+        "value": 0.342105
+      }
+    },
+    "method": {
+      "precision": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "recall": {
+        "num": 0,
+        "den": 10,
+        "value": 0.0
+      },
+      "f1": {
+        "num": 0,
+        "den": 10,
+        "value": 0.0
+      }
+    },
+    "background": {
+      "precision": {
+        "num": 0,
+        "den": 0,
+        "value": null
+      },
+      "recall": {
+        "num": 0,
+        "den": 10,
+        "value": 0.0
+      },
+      "f1": {
+        "num": 0,
+        "den": 10,
+        "value": 0.0
+      }
+    }
+  },
+  "polarity_exact_end_to_end": {
+    "num": 30,
+    "den": 263,
+    "value": 0.114068
+  },
+  "polarity_direction_end_to_end": {
+    "num": 38,
+    "den": 263,
+    "value": 0.144487
+  },
+  "polarity_adjacent_end_to_end": {
+    "num": 38,
+    "den": 263,
+    "value": 0.144487
+  },
+  "polarity_exact_matched": {
+    "num": 30,
+    "den": 41,
+    "value": 0.731707
+  },
+  "source_locatability": {
+    "num": 1893,
+    "den": 1893,
+    "value": 1.0
+  },
+  "claim_count_over_proxy": {
+    "num": 2,
+    "den": 240,
+    "value": 0.008333
+  },
+  "claim_count_under_proxy": {
+    "num": 2,
+    "den": 240,
+    "value": 0.008333
+  },
+  "details": [
+    {
+      "evidence_id": "N031",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "younger adults"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 11 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N173",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "2 points; p = 0.02",
+          "pred": "2 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N218",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N101",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N095",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 5 sessions per week, after 14 weeks",
+          "pred": "5 sessions per week, after 14 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N094",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N152",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "recommendation",
+          "pred": "result"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 0,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N041",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N057",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N146",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N131",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "night-shift workers",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 3 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N077",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 2 sessions per week, after 11 weeks",
+          "pred": "2 sessions per week, after 11 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 3 sessions per week, after 11 weeks",
+          "pred": "3 sessions per week, after 11 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N134",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 8 sessions per week, after 6 weeks",
+          "pred": "8 sessions per week, after 6 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N022",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 6 sessions per week, after 13 weeks",
+          "pred": "6 sessions per week, after 13 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N107",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N216",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N237",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statistical_status",
+          "gold": "significant",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "3 points; p = 0.02",
+          "pred": "3 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N126",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 10 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N185",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N230",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N012",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "condition",
+          "pred": "result"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 9 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N122",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N205",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N198",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N187",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N010",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N133",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "not statistically significant, p = 0.24"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "2 points; p = 0.24",
+          "pred": "2 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N109",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N110",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N019",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "2 points; p = 0.02",
+          "pred": "2 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N028",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N056",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 4 sessions per week, after 13 weeks",
+          "pred": "4 sessions per week, after 13 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 5 sessions per week, after 13 weeks",
+          "pred": "5 sessions per week, after 13 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N142",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N151",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N061",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "4 points; p = 0.02",
+          "pred": "4 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N118",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N069",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N153",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "older adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N063",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N106",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N158",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N018",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N145",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N055",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N180",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 2 sessions per week, after 13 weeks",
+          "pred": "2 sessions per week, after 13 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N163",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N075",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 8 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N184",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N219",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N222",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 11 sessions per week, after 11 weeks",
+          "pred": "11 sessions per week, after 11 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N175",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 2 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N104",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N117",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "2 points; p = 0.02",
+          "pred": "2 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N201",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 8 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N002",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N049",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N240",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 3 sessions per week, after 3 weeks",
+          "pred": "3 sessions per week, after 3 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N124",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N159",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N081",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "may consider"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N008",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 12 sessions per week, after 8 weeks",
+          "pred": "12 sessions per week, after 8 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 13 sessions per week, after 8 weeks",
+          "pred": "13 sessions per week, after 8 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N233",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": null,
+          "pred": "reduced"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N064",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": "result"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N021",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 8 sessions per week, after 2 weeks",
+          "pred": "8 sessions per week, after 2 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N129",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N108",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "5 points; p = 0.02",
+          "pred": "5 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N102",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 7 sessions per week, after 3 weeks",
+          "pred": "7 sessions per week, after 3 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N026",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N226",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N058",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N178",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "night-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N091",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N112",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "not statistically significant, p = 0.24"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "6 minutes; p = 0.24",
+          "pred": "6 minutes"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N120",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N137",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 4 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N212",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 8 sessions per week, after 8 weeks",
+          "pred": "8 sessions per week, after 8 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 9 sessions per week, after 8 weeks",
+          "pred": "9 sessions per week, after 8 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N053",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "6 points; p = 0.02",
+          "pred": "6 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N229",
+      "gold_count": 1,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 1,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N082",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N068",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N182",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N232",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "compared with Session Juniper"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "5 minutes; p = 0.24",
+          "pred": "5 minutes"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N085",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 12 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N025",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N074",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N139",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "first-time attendees"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 2 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N128",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "older adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N200",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N103",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 9 sessions per week, after 5 weeks",
+          "pred": "9 sessions per week, after 5 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N213",
+      "gold_count": 2,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        }
+      ]
+    },
+    {
+      "evidence_id": "N067",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "5 points; p = 0.02",
+          "pred": "5 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N073",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N170",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N097",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N211",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 7 sessions per week, after 5 weeks",
+          "pred": "7 sessions per week, after 5 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": 8
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 8 sessions per week, after 5 weeks",
+          "pred": "8 sessions per week, after 5 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N188",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 0,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N099",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N047",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 6 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N238",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 11 sessions per week, after 7 weeks",
+          "pred": "11 sessions per week, after 7 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N176",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N072",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N236",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N037",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N166",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "younger adults"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 14 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N033",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N024",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N011",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N231",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "7 points; p = 0.02",
+          "pred": "7 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N136",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N138",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N210",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "older adults"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N100",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N197",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N155",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N093",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "after 2 weeks",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": null,
+          "pred": "after 2 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N227",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "returning participants after 8 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 8 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N169",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "Study manual Iris"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N090",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N208",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "1 points; p = 0.02",
+          "pred": "1 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N217",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "1 points; p = 0.02",
+          "pred": "1 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N007",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N234",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 2 sessions per week, after 2 weeks",
+          "pred": "2 sessions per week, after 2 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 3 sessions per week, after 2 weeks",
+          "pred": "3 sessions per week, after 2 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N135",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N179",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N065",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N017",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N001",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 14 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N052",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N168",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "after 5 weeks",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": null,
+          "pred": "after 5 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N195",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N009",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N214",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N225",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N015",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N113",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "older adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N150",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N083",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N038",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N177",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 9 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N223",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 6 sessions per week, after 4 weeks",
+          "pred": "6 sessions per week, after 4 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N062",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N181",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 3 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N092",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N154",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "4 minutes; p = 0.02",
+          "pred": "4 minutes"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N121",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N157",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "not statistically significant, p = 0.24"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "3 points; p = 0.24",
+          "pred": "3 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N193",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N206",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N162",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "3 points; p = 0.02",
+          "pred": "3 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N114",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 13 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N111",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N042",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 7 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N189",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N105",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N013",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N196",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N034",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N048",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N224",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "first-time attendees"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 3 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N016",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N119",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N098",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "urban residents"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "urban residents",
+          "pred": "this cohort"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 12 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N207",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N186",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N143",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N215",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N023",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 13 weeks",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": 0
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N149",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N036",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N060",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 3 sessions per week, after 14 weeks",
+          "pred": "3 sessions per week, after 14 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 4 sessions per week, after 14 weeks",
+          "pred": "4 sessions per week, after 14 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N014",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "night-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N059",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 12 sessions per week, after 10 weeks",
+          "pred": "12 sessions per week, after 10 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N116",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N043",
+      "gold_count": 1,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 1,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N191",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "1 points; p = 0.02",
+          "pred": "1 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N220",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N174",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N171",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N079",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 11 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N030",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "night-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "older adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N115",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N044",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "5 minutes; p = 0.02",
+          "pred": "5 minutes"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N020",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "3 points; p = 0.02",
+          "pred": "3 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N066",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N076",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "not statistically significant, p = 0.24"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "7 points; p = 0.24",
+          "pred": "7 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N051",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N209",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N086",
+      "gold_count": 2,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N127",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N096",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N040",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N165",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 5 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N140",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N156",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 5 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N161",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "prohibits repeat measurement"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 0,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N084",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "rural residents",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N050",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N089",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N070",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 4 sessions per week, after 11 weeks",
+          "pred": "4 sessions per week, after 11 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N172",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 10 sessions per week, after 8 weeks",
+          "pred": "10 sessions per week, after 8 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N039",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "returning participants",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "returning participants"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "6 points; p = 0.24",
+          "pred": "6 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N239",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 6 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N054",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N199",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N164",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 5 sessions per week, after 3 weeks",
+          "pred": "5 sessions per week, after 3 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 6 sessions per week, after 3 weeks",
+          "pred": "6 sessions per week, after 3 weeks"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N167",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 3 sessions per week, after 12 weeks",
+          "pred": "3 sessions per week, after 12 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N006",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N194",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "6 points; p = 0.02",
+          "pred": "6 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N141",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N032",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "7 minutes; p = 0.02",
+          "pred": "7 minutes"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N029",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 7 weeks",
+          "pred": "at that follow-up"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N035",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 9 sessions per week, after 9 weeks",
+          "pred": "9 sessions per week, after 9 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": 0
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": "no_effect_reported"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N130",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 4 sessions per week, after 4 weeks",
+          "pred": "4 sessions per week, after 4 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 5 sessions per week, after 4 weeks",
+          "pred": "5 sessions per week, after 4 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N045",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N078",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N183",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "4 points; p = 0.02",
+          "pred": "4 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N228",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": null,
+          "pred": "younger adults"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N027",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N235",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N192",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N160",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N148",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N144",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N071",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "not statistically significant, p = 0.24"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": 2
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "5 points; p = 0.24",
+          "pred": "5 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N123",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "first-time attendees",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "after 13 weeks",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N005",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "day-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "younger adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N202",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N087",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N190",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 10,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N004",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N125",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "does not recommend"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N147",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N203",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 11 sessions per week, after 9 weeks",
+          "pred": "11 sessions per week, after 9 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "restriction",
+          "gold": "at 12 sessions per week, after 9 weeks",
+          "pred": "12 sessions per week, after 9 weeks"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N003",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N204",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "statistically significant, p = 0.02"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "7 points; p = 0.02",
+          "pred": "7 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N080",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "method",
+          "pred": "result"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N132",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 0,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N046",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 0,
+      "pairs": [],
+      "unmatched_gold": [
+        0,
+        1
+      ],
+      "unmatched_pred": [
+        0,
+        1
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "N088",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "at 7 sessions per week, after 7 weeks",
+          "pred": "7 sessions per week, after 7 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "N221",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "population",
+          "gold": "night-shift workers",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "higher",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "population",
+          "gold": "older adults",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    }
+  ]
+}

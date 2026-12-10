@@ -1,0 +1,763 @@
+{
+  "input_tokens": 2628,
+  "output_tokens": 463,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Lake\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Lake\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session North\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"nonsignificant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"3 points\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)\"\n        ],\n        \"population\": [\n          \"rural residents\"\n        ],\n        \"restriction\": [\n          \"Session Lake\"\n        ],\n        \"subject\": [\n          \"Session Lake\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"activity score\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"comparator\": [\n          \"Session North\"\n        ],\n        \"effect_direction\": [\n          \"decreased\"\n        ],\n        \"statistical_status\": [\n          \"not statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"3 points\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 12.594038553000246,
+  "peak_GiB": 15.887272834777832,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "Session Lake"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Lake"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session North"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "nonsignificant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "3 points"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)"
+        ],
+        "population": [
+          "rural residents"
+        ],
+        "restriction": [
+          "Session Lake"
+        ],
+        "subject": [
+          "Session Lake"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "activity score"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "comparator": [
+          "Session North"
+        ],
+        "effect_direction": [
+          "decreased"
+        ],
+        "statistical_status": [
+          "not statistically significant"
+        ],
+        "quantitative_result": [
+          "3 points"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N105",
+  "fingerprint": "3bde42a65df989e218387cf6230ee0b6d09d2eb1f5de7cf5ffe1afb9a49f8778",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N105",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "Session Lake"
+            ],
+            "subject": [
+              "Session Lake"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "comparator": [
+              "Session North"
+            ],
+            "effect_direction": [
+              "decreased"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ],
+            "quantitative_result": [
+              "3 points"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N105_P001",
+          "evidence_id": "N105",
+          "chunk_id": "syn_chunk_N105",
+          "document_id": "syn_doc_N105",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)",
+                  "start": 0,
+                  "end": 150
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 53,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 32,
+                  "end": 46
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 95,
+                  "end": 108
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 22,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 110,
+                  "end": 139
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "3 points",
+                  "start": 72,
+                  "end": 80
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 9,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003685910005515325
+    },
+    "1": {
+      "evidence_id": "N105",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)"
+            ],
+            "population": [
+              "rural residents"
+            ],
+            "restriction": [
+              "Session Lake"
+            ],
+            "subject": [
+              "Session Lake"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "comparator": [
+              "Session North"
+            ],
+            "effect_direction": [
+              "decreased"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ],
+            "quantitative_result": [
+              "3 points"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N105_P001",
+          "evidence_id": "N105",
+          "chunk_id": "syn_chunk_N105",
+          "document_id": "syn_doc_N105",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Lake"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Lake slightly decreased activity score among rural residents by 3 points compared with Session North (not statistically significant, p = 0.24)",
+                  "start": 0,
+                  "end": 150
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "rural residents",
+                  "start": 53,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Lake",
+                  "start": 0,
+                  "end": 12
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 32,
+                  "end": 46
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 13,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 95,
+                  "end": 108
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 22,
+                  "end": 31
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 110,
+                  "end": 139
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "3 points",
+                  "start": 72,
+                  "end": 80
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 9,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N105",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0003182439995725872
+    }
+  }
+}

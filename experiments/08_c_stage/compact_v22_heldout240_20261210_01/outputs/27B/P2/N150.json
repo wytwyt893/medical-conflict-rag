@@ -1,0 +1,618 @@
+{
+  "input_tokens": 2512,
+  "output_tokens": 426,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"might\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Birch\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduce\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Birch might reduce activity score\"\n        ],\n        \"population\": [\n          \"among returning participants\"\n        ],\n        \"subject\": [\n          \"Session Birch\"\n        ],\n        \"predicate\": [\n          \"reduce\"\n        ],\n        \"object\": [\n          \"activity score\"\n        ],\n        \"restriction\": [\n          \"might\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 29.950353193999945,
+  "peak_GiB": 51.96257448196411,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "might"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Birch"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduce"
+        },
+        "object": {
+          "state": "observed",
+          "value": "activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Birch might reduce activity score"
+        ],
+        "population": [
+          "among returning participants"
+        ],
+        "subject": [
+          "Session Birch"
+        ],
+        "predicate": [
+          "reduce"
+        ],
+        "object": [
+          "activity score"
+        ],
+        "restriction": [
+          "might"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N150",
+  "fingerprint": "79d518804fc9d583414e6abcab715ea37b35606a2c5c899641c4948163cbdd32",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N150",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Birch might reduce activity score"
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "reduce"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "restriction": [
+              "might"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N150_P001",
+          "evidence_id": "N150",
+          "chunk_id": "syn_chunk_N150",
+          "document_id": "syn_doc_N150",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Birch might reduce activity score",
+                  "start": 44,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "might",
+                  "start": 58,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 44,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 64,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 71,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003321089998280513
+    },
+    "1": {
+      "evidence_id": "N150",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Birch might reduce activity score"
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "subject": [
+              "Session Birch"
+            ],
+            "predicate": [
+              "reduce"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "restriction": [
+              "might"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N150_P001",
+          "evidence_id": "N150",
+          "chunk_id": "syn_chunk_N150",
+          "document_id": "syn_doc_N150",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "might"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduce"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Birch might reduce activity score",
+                  "start": 44,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "might",
+                  "start": 58,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Birch",
+                  "start": 44,
+                  "end": 57
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduce",
+                  "start": 64,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 71,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N150",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0002735500002017943
+    }
+  }
+}

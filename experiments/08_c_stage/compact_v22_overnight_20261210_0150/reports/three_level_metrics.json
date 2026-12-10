@@ -1,0 +1,1572 @@
+{
+  "dev24": {
+    "8B P2": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 113,
+        "den": 132,
+        "value": 0.856061
+      },
+      "Required Completeness": {
+        "num": 113,
+        "den": 132,
+        "value": 0.856061
+      },
+      "Source Locatability": {
+        "num": 154,
+        "den": 209,
+        "value": 0.736842
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 58,
+        "den": 374,
+        "value": 0.15508
+      },
+      "Legacy Claim F1": {
+        "num": 52,
+        "den": 68,
+        "value": 0.764706
+      },
+      "Legacy Field F1": {
+        "num": 238,
+        "den": 364,
+        "value": 0.653846
+      },
+      "Relation-ready Rate": {
+        "num": 26,
+        "den": 34,
+        "value": 0.764706
+      },
+      "Conflict-ready Rate": {
+        "num": 3,
+        "den": 20,
+        "value": 0.15
+      },
+      "Enum Validity": {
+        "num": 71,
+        "den": 71,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 371,
+        "den": 374,
+        "value": 0.991979
+      },
+      "Identity Precision": {
+        "num": 32,
+        "den": 34,
+        "value": 0.941176
+      },
+      "Identity Recall": {
+        "num": 32,
+        "den": 34,
+        "value": 0.941176
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 137,
+        "den": 154,
+        "value": 0.88961
+      },
+      "Semantic Field Recall": {
+        "num": 137,
+        "den": 210,
+        "value": 0.652381
+      },
+      "Polarity Direction Accuracy": {
+        "num": 1,
+        "den": 25,
+        "value": 0.04
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 1,
+        "den": 25,
+        "value": 0.04
+      },
+      "Polarity Exact Accuracy": {
+        "num": 1,
+        "den": 25,
+        "value": 0.04
+      },
+      "Conditional Field Recall": {
+        "num": 8,
+        "den": 18,
+        "value": 0.444444
+      },
+      "Quantitative Accuracy": {
+        "num": 7,
+        "den": 10,
+        "value": 0.7
+      },
+      "Condition Binding Accuracy": {
+        "num": 5,
+        "den": 12,
+        "value": 0.416667
+      },
+      "Source Semantic Support": {
+        "num": 105,
+        "den": 150,
+        "value": 0.7
+      },
+      "Semantic Completeness": {
+        "num": 3,
+        "den": 32,
+        "value": 0.09375
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 64,
+        "den": 68,
+        "value": 0.941176
+      },
+      "Field State Accuracy": {
+        "num": 262,
+        "den": 352,
+        "value": 0.744318
+      },
+      "Semantic Field F1": {
+        "num": 274,
+        "den": 364,
+        "value": 0.752747
+      },
+      "Strict Claim Semantic F1": {
+        "num": 6,
+        "den": 68,
+        "value": 0.088235
+      },
+      "Statement Type Accuracy": {
+        "num": 26,
+        "den": 32,
+        "value": 0.8125
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 0.885386119257087,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 336.48261233093217,
+      "Mean Evidence Latency": 14.020108847122174,
+      "Mean Claim Latency": 9.896547421498004,
+      "Input Tokens": 53329,
+      "Output Tokens": 12372,
+      "Mean Output Tokens": 515.5,
+      "Peak Allocated VRAM": 15.795783996582031,
+      "Peak Reserved VRAM": 17.830078125,
+      "Throughput": 0.07132612242202843,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.016279762610793114,
+      "End-to-end Latency": 14.02078717056429
+    },
+    "8B P2+Repair": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 132,
+        "den": 146,
+        "value": 0.90411
+      },
+      "Required Completeness": {
+        "num": 130,
+        "den": 146,
+        "value": 0.890411
+      },
+      "Source Locatability": {
+        "num": 163,
+        "den": 212,
+        "value": 0.768868
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 49,
+        "den": 374,
+        "value": 0.131016
+      },
+      "Legacy Claim F1": {
+        "num": 56,
+        "den": 68,
+        "value": 0.823529
+      },
+      "Legacy Field F1": {
+        "num": 264,
+        "den": 373,
+        "value": 0.707775
+      },
+      "Relation-ready Rate": {
+        "num": 31,
+        "den": 34,
+        "value": 0.911765
+      },
+      "Conflict-ready Rate": {
+        "num": 4,
+        "den": 22,
+        "value": 0.181818
+      },
+      "Enum Validity": {
+        "num": 74,
+        "den": 74,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 150,
+        "den": 163,
+        "value": 0.920245
+      },
+      "Semantic Field Recall": {
+        "num": 150,
+        "den": 210,
+        "value": 0.714286
+      },
+      "Polarity Direction Accuracy": {
+        "num": 3,
+        "den": 26,
+        "value": 0.115385
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 3,
+        "den": 26,
+        "value": 0.115385
+      },
+      "Polarity Exact Accuracy": {
+        "num": 3,
+        "den": 26,
+        "value": 0.115385
+      },
+      "Conditional Field Recall": {
+        "num": 8,
+        "den": 18,
+        "value": 0.444444
+      },
+      "Quantitative Accuracy": {
+        "num": 7,
+        "den": 10,
+        "value": 0.7
+      },
+      "Condition Binding Accuracy": {
+        "num": 5,
+        "den": 12,
+        "value": 0.416667
+      },
+      "Source Semantic Support": {
+        "num": 114,
+        "den": 163,
+        "value": 0.699387
+      },
+      "Semantic Completeness": {
+        "num": 5,
+        "den": 34,
+        "value": 0.147059
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Field State Accuracy": {
+        "num": 286,
+        "den": 374,
+        "value": 0.764706
+      },
+      "Semantic Field F1": {
+        "num": 300,
+        "den": 373,
+        "value": 0.80429
+      },
+      "Strict Claim Semantic F1": {
+        "num": 10,
+        "den": 68,
+        "value": 0.147059
+      },
+      "Statement Type Accuracy": {
+        "num": 30,
+        "den": 34,
+        "value": 0.882353
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 0.9470588235294118,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 336.48261233093217,
+      "Mean Evidence Latency": 14.020108847122174,
+      "Mean Claim Latency": 9.896547421498004,
+      "Input Tokens": 53329,
+      "Output Tokens": 12372,
+      "Mean Output Tokens": 515.5,
+      "Peak Allocated VRAM": 15.795783996582031,
+      "Peak Reserved VRAM": 17.830078125,
+      "Throughput": 0.07132612242202843,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 10,
+      "Repair Latency": 0.020034481305629015,
+      "End-to-end Latency": 14.020943617176576
+    },
+    "8B P3": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 385,
+        "den": 385,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 145,
+        "den": 150,
+        "value": 0.966667
+      },
+      "Required Completeness": {
+        "num": 143,
+        "den": 150,
+        "value": 0.953333
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 216,
+        "value": 0.875
+      },
+      "Claim Retention Rate": {
+        "num": 35,
+        "den": 35,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 27,
+        "den": 385,
+        "value": 0.07013
+      },
+      "Legacy Claim F1": {
+        "num": 60,
+        "den": 69,
+        "value": 0.869565
+      },
+      "Legacy Field F1": {
+        "num": 306,
+        "den": 399,
+        "value": 0.766917
+      },
+      "Relation-ready Rate": {
+        "num": 32,
+        "den": 35,
+        "value": 0.914286
+      },
+      "Conflict-ready Rate": {
+        "num": 13,
+        "den": 22,
+        "value": 0.590909
+      },
+      "Enum Validity": {
+        "num": 75,
+        "den": 75,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 385,
+        "den": 385,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 35,
+        "value": 0.971429
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 35,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 165,
+        "den": 189,
+        "value": 0.873016
+      },
+      "Semantic Field Recall": {
+        "num": 165,
+        "den": 210,
+        "value": 0.785714
+      },
+      "Polarity Direction Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Polarity Exact Accuracy": {
+        "num": 9,
+        "den": 26,
+        "value": 0.346154
+      },
+      "Conditional Field Recall": {
+        "num": 10,
+        "den": 18,
+        "value": 0.555556
+      },
+      "Quantitative Accuracy": {
+        "num": 7,
+        "den": 10,
+        "value": 0.7
+      },
+      "Condition Binding Accuracy": {
+        "num": 5,
+        "den": 12,
+        "value": 0.416667
+      },
+      "Source Semantic Support": {
+        "num": 124,
+        "den": 183,
+        "value": 0.677596
+      },
+      "Semantic Completeness": {
+        "num": 7,
+        "den": 34,
+        "value": 0.205882
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 35,
+      "Claim Count Accuracy": {
+        "num": 23,
+        "den": 24,
+        "value": 0.958333
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 69,
+        "value": 0.985507
+      },
+      "Field State Accuracy": {
+        "num": 304,
+        "den": 374,
+        "value": 0.812834
+      },
+      "Semantic Field F1": {
+        "num": 330,
+        "den": 399,
+        "value": 0.827068
+      },
+      "Strict Claim Semantic F1": {
+        "num": 14,
+        "den": 69,
+        "value": 0.202899
+      },
+      "Statement Type Accuracy": {
+        "num": 31,
+        "den": 34,
+        "value": 0.911765
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 0.9848484848484849,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 362.05784743558615,
+      "Mean Evidence Latency": 15.085743643149423,
+      "Mean Claim Latency": 10.344509926731034,
+      "Input Tokens": 62857,
+      "Output Tokens": 13208,
+      "Mean Output Tokens": 550.3333333333334,
+      "Peak Allocated VRAM": 15.889880180358887,
+      "Peak Reserved VRAM": 17.830078125,
+      "Throughput": 0.06628774978912685,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.011594451032578945,
+      "End-to-end Latency": 15.08622674527578
+    },
+    "8B P3+Repair": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 385,
+        "den": 385,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 145,
+        "den": 150,
+        "value": 0.966667
+      },
+      "Required Completeness": {
+        "num": 143,
+        "den": 150,
+        "value": 0.953333
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 216,
+        "value": 0.875
+      },
+      "Claim Retention Rate": {
+        "num": 35,
+        "den": 35,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 27,
+        "den": 385,
+        "value": 0.07013
+      },
+      "Legacy Claim F1": {
+        "num": 60,
+        "den": 69,
+        "value": 0.869565
+      },
+      "Legacy Field F1": {
+        "num": 306,
+        "den": 399,
+        "value": 0.766917
+      },
+      "Relation-ready Rate": {
+        "num": 32,
+        "den": 35,
+        "value": 0.914286
+      },
+      "Conflict-ready Rate": {
+        "num": 13,
+        "den": 22,
+        "value": 0.590909
+      },
+      "Enum Validity": {
+        "num": 75,
+        "den": 75,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 385,
+        "den": 385,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 35,
+        "value": 0.971429
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 35,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 165,
+        "den": 189,
+        "value": 0.873016
+      },
+      "Semantic Field Recall": {
+        "num": 165,
+        "den": 210,
+        "value": 0.785714
+      },
+      "Polarity Direction Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 11,
+        "den": 26,
+        "value": 0.423077
+      },
+      "Polarity Exact Accuracy": {
+        "num": 9,
+        "den": 26,
+        "value": 0.346154
+      },
+      "Conditional Field Recall": {
+        "num": 10,
+        "den": 18,
+        "value": 0.555556
+      },
+      "Quantitative Accuracy": {
+        "num": 7,
+        "den": 10,
+        "value": 0.7
+      },
+      "Condition Binding Accuracy": {
+        "num": 5,
+        "den": 12,
+        "value": 0.416667
+      },
+      "Source Semantic Support": {
+        "num": 124,
+        "den": 183,
+        "value": 0.677596
+      },
+      "Semantic Completeness": {
+        "num": 7,
+        "den": 34,
+        "value": 0.205882
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 35,
+      "Claim Count Accuracy": {
+        "num": 23,
+        "den": 24,
+        "value": 0.958333
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 69,
+        "value": 0.985507
+      },
+      "Field State Accuracy": {
+        "num": 304,
+        "den": 374,
+        "value": 0.812834
+      },
+      "Semantic Field F1": {
+        "num": 330,
+        "den": 399,
+        "value": 0.827068
+      },
+      "Strict Claim Semantic F1": {
+        "num": 14,
+        "den": 69,
+        "value": 0.202899
+      },
+      "Statement Type Accuracy": {
+        "num": 31,
+        "den": 34,
+        "value": 0.911765
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 0.9848484848484849,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 362.05784743558615,
+      "Mean Evidence Latency": 15.085743643149423,
+      "Mean Claim Latency": 10.344509926731034,
+      "Input Tokens": 62857,
+      "Output Tokens": 13208,
+      "Mean Output Tokens": 550.3333333333334,
+      "Peak Allocated VRAM": 15.889880180358887,
+      "Peak Reserved VRAM": 17.830078125,
+      "Throughput": 0.06628774978912685,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.009953676257282495,
+      "End-to-end Latency": 15.086158379660143
+    },
+    "27B P2": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 147,
+        "den": 160,
+        "value": 0.91875
+      },
+      "Required Completeness": {
+        "num": 146,
+        "den": 160,
+        "value": 0.9125
+      },
+      "Source Locatability": {
+        "num": 182,
+        "den": 205,
+        "value": 0.887805
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 23,
+        "den": 374,
+        "value": 0.061497
+      },
+      "Legacy Claim F1": {
+        "num": 44,
+        "den": 68,
+        "value": 0.647059
+      },
+      "Legacy Field F1": {
+        "num": 244,
+        "den": 392,
+        "value": 0.622449
+      },
+      "Relation-ready Rate": {
+        "num": 31,
+        "den": 34,
+        "value": 0.911765
+      },
+      "Conflict-ready Rate": {
+        "num": 12,
+        "den": 24,
+        "value": 0.5
+      },
+      "Enum Validity": {
+        "num": 79,
+        "den": 79,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 173,
+        "den": 182,
+        "value": 0.950549
+      },
+      "Semantic Field Recall": {
+        "num": 173,
+        "den": 210,
+        "value": 0.82381
+      },
+      "Polarity Direction Accuracy": {
+        "num": 13,
+        "den": 26,
+        "value": 0.5
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 13,
+        "den": 26,
+        "value": 0.5
+      },
+      "Polarity Exact Accuracy": {
+        "num": 13,
+        "den": 26,
+        "value": 0.5
+      },
+      "Conditional Field Recall": {
+        "num": 12,
+        "den": 18,
+        "value": 0.666667
+      },
+      "Quantitative Accuracy": {
+        "num": 10,
+        "den": 10,
+        "value": 1.0
+      },
+      "Condition Binding Accuracy": {
+        "num": 3,
+        "den": 12,
+        "value": 0.25
+      },
+      "Source Semantic Support": {
+        "num": 121,
+        "den": 182,
+        "value": 0.664835
+      },
+      "Semantic Completeness": {
+        "num": 13,
+        "den": 34,
+        "value": 0.382353
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Field State Accuracy": {
+        "num": 316,
+        "den": 374,
+        "value": 0.84492
+      },
+      "Semantic Field F1": {
+        "num": 346,
+        "den": 392,
+        "value": 0.882653
+      },
+      "Strict Claim Semantic F1": {
+        "num": 26,
+        "den": 68,
+        "value": 0.382353
+      },
+      "Statement Type Accuracy": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 1.0,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 1024.524821501691,
+      "Mean Evidence Latency": 42.68853422923712,
+      "Mean Claim Latency": 30.13308298534385,
+      "Input Tokens": 60427,
+      "Output Tokens": 14808,
+      "Mean Output Tokens": 617.0,
+      "Peak Allocated VRAM": 51.965466022491455,
+      "Peak Reserved VRAM": 56.568359375,
+      "Throughput": 0.023425493942471936,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.0175991365686059,
+      "End-to-end Latency": 42.68926752659414
+    },
+    "27B P2+Repair": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 151,
+        "den": 160,
+        "value": 0.94375
+      },
+      "Required Completeness": {
+        "num": 150,
+        "den": 160,
+        "value": 0.9375
+      },
+      "Source Locatability": {
+        "num": 189,
+        "den": 205,
+        "value": 0.921951
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 16,
+        "den": 374,
+        "value": 0.042781
+      },
+      "Legacy Claim F1": {
+        "num": 46,
+        "den": 68,
+        "value": 0.676471
+      },
+      "Legacy Field F1": {
+        "num": 266,
+        "den": 399,
+        "value": 0.666667
+      },
+      "Relation-ready Rate": {
+        "num": 32,
+        "den": 34,
+        "value": 0.941176
+      },
+      "Conflict-ready Rate": {
+        "num": 15,
+        "den": 24,
+        "value": 0.625
+      },
+      "Enum Validity": {
+        "num": 79,
+        "den": 79,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 180,
+        "den": 189,
+        "value": 0.952381
+      },
+      "Semantic Field Recall": {
+        "num": 180,
+        "den": 210,
+        "value": 0.857143
+      },
+      "Polarity Direction Accuracy": {
+        "num": 16,
+        "den": 26,
+        "value": 0.615385
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 16,
+        "den": 26,
+        "value": 0.615385
+      },
+      "Polarity Exact Accuracy": {
+        "num": 16,
+        "den": 26,
+        "value": 0.615385
+      },
+      "Conditional Field Recall": {
+        "num": 12,
+        "den": 18,
+        "value": 0.666667
+      },
+      "Quantitative Accuracy": {
+        "num": 10,
+        "den": 10,
+        "value": 1.0
+      },
+      "Condition Binding Accuracy": {
+        "num": 3,
+        "den": 12,
+        "value": 0.25
+      },
+      "Source Semantic Support": {
+        "num": 128,
+        "den": 189,
+        "value": 0.677249
+      },
+      "Semantic Completeness": {
+        "num": 16,
+        "den": 34,
+        "value": 0.470588
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Field State Accuracy": {
+        "num": 323,
+        "den": 374,
+        "value": 0.863636
+      },
+      "Semantic Field F1": {
+        "num": 360,
+        "den": 399,
+        "value": 0.902256
+      },
+      "Strict Claim Semantic F1": {
+        "num": 32,
+        "den": 68,
+        "value": 0.470588
+      },
+      "Statement Type Accuracy": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 1.0,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 1024.524821501691,
+      "Mean Evidence Latency": 42.68853422923712,
+      "Mean Claim Latency": 30.13308298534385,
+      "Input Tokens": 60427,
+      "Output Tokens": 14808,
+      "Mean Output Tokens": 617.0,
+      "Peak Allocated VRAM": 51.965466022491455,
+      "Peak Reserved VRAM": 56.568359375,
+      "Throughput": 0.023425493942471936,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 7,
+      "Repair Latency": 0.01918127667158842,
+      "End-to-end Latency": 42.689333449098434
+    },
+    "27B P3": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Required Completeness": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Source Locatability": {
+        "num": 203,
+        "den": 203,
+        "value": 1.0
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 0,
+        "den": 374,
+        "value": 0.0
+      },
+      "Legacy Claim F1": {
+        "num": 58,
+        "den": 68,
+        "value": 0.852941
+      },
+      "Legacy Field F1": {
+        "num": 352,
+        "den": 413,
+        "value": 0.8523
+      },
+      "Relation-ready Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Conflict-ready Rate": {
+        "num": 23,
+        "den": 24,
+        "value": 0.958333
+      },
+      "Enum Validity": {
+        "num": 77,
+        "den": 77,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 197,
+        "den": 203,
+        "value": 0.970443
+      },
+      "Semantic Field Recall": {
+        "num": 197,
+        "den": 210,
+        "value": 0.938095
+      },
+      "Polarity Direction Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Polarity Exact Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Conditional Field Recall": {
+        "num": 12,
+        "den": 18,
+        "value": 0.666667
+      },
+      "Quantitative Accuracy": {
+        "num": 9,
+        "den": 10,
+        "value": 0.9
+      },
+      "Condition Binding Accuracy": {
+        "num": 3,
+        "den": 12,
+        "value": 0.25
+      },
+      "Source Semantic Support": {
+        "num": 149,
+        "den": 203,
+        "value": 0.73399
+      },
+      "Semantic Completeness": {
+        "num": 22,
+        "den": 34,
+        "value": 0.647059
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Field State Accuracy": {
+        "num": 344,
+        "den": 374,
+        "value": 0.919786
+      },
+      "Semantic Field F1": {
+        "num": 394,
+        "den": 413,
+        "value": 0.953995
+      },
+      "Strict Claim Semantic F1": {
+        "num": 44,
+        "den": 68,
+        "value": 0.647059
+      },
+      "Statement Type Accuracy": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 1.0,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 1066.252627835609,
+      "Mean Evidence Latency": 44.42719282648371,
+      "Mean Claim Latency": 31.360371406929676,
+      "Input Tokens": 70075,
+      "Output Tokens": 15079,
+      "Mean Output Tokens": 628.2916666666666,
+      "Peak Allocated VRAM": 52.10273599624634,
+      "Peak Reserved VRAM": 56.568359375,
+      "Throughput": 0.022508737022967726,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.012498199008405209,
+      "End-to-end Latency": 44.427713584775724
+    },
+    "27B P3+Repair": {
+      "JSON Parse Rate": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Evidence Coverage": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Field Declaration Rate": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Required Declaration Rate": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Required Completeness": {
+        "num": 160,
+        "den": 160,
+        "value": 1.0
+      },
+      "Source Locatability": {
+        "num": 203,
+        "den": 203,
+        "value": 1.0
+      },
+      "Claim Retention Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Masked Field Rate": {
+        "num": 0,
+        "den": 374,
+        "value": 0.0
+      },
+      "Legacy Claim F1": {
+        "num": 58,
+        "den": 68,
+        "value": 0.852941
+      },
+      "Legacy Field F1": {
+        "num": 352,
+        "den": 413,
+        "value": 0.8523
+      },
+      "Relation-ready Rate": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Conflict-ready Rate": {
+        "num": 23,
+        "den": 24,
+        "value": 0.958333
+      },
+      "Enum Validity": {
+        "num": 77,
+        "den": 77,
+        "value": 1.0
+      },
+      "Field State Validity": {
+        "num": 374,
+        "den": 374,
+        "value": 1.0
+      },
+      "Identity Precision": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Identity Recall": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Duplicate Claim Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Ambiguous Alignment Rate": {
+        "num": 0,
+        "den": 34,
+        "value": 0.0
+      },
+      "Semantic Field Precision": {
+        "num": 197,
+        "den": 203,
+        "value": 0.970443
+      },
+      "Semantic Field Recall": {
+        "num": 197,
+        "den": 210,
+        "value": 0.938095
+      },
+      "Polarity Direction Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Polarity Adjacent Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Polarity Exact Accuracy": {
+        "num": 23,
+        "den": 26,
+        "value": 0.884615
+      },
+      "Conditional Field Recall": {
+        "num": 12,
+        "den": 18,
+        "value": 0.666667
+      },
+      "Quantitative Accuracy": {
+        "num": 9,
+        "den": 10,
+        "value": 0.9
+      },
+      "Condition Binding Accuracy": {
+        "num": 3,
+        "den": 12,
+        "value": 0.25
+      },
+      "Source Semantic Support": {
+        "num": 149,
+        "den": 203,
+        "value": 0.73399
+      },
+      "Semantic Completeness": {
+        "num": 22,
+        "den": 34,
+        "value": 0.647059
+      },
+      "Gold Claim Count": 34,
+      "Predicted Claim Count": 34,
+      "Claim Count Accuracy": {
+        "num": 24,
+        "den": 24,
+        "value": 1.0
+      },
+      "Identity F1": {
+        "num": 68,
+        "den": 68,
+        "value": 1.0
+      },
+      "Field State Accuracy": {
+        "num": 344,
+        "den": 374,
+        "value": 0.919786
+      },
+      "Semantic Field F1": {
+        "num": 394,
+        "den": 413,
+        "value": 0.953995
+      },
+      "Strict Claim Semantic F1": {
+        "num": 44,
+        "den": 68,
+        "value": 0.647059
+      },
+      "Statement Type Accuracy": {
+        "num": 34,
+        "den": 34,
+        "value": 1.0
+      },
+      "Over-splitting Rate": null,
+      "Under-splitting Rate": null,
+      "Statement Type Macro F1": 1.0,
+      "Evidence Count": 24,
+      "Inference Calls": 24,
+      "Total Generation Time": 1066.252627835609,
+      "Mean Evidence Latency": 44.42719282648371,
+      "Mean Claim Latency": 31.360371406929676,
+      "Input Tokens": 70075,
+      "Output Tokens": 15079,
+      "Mean Output Tokens": 628.2916666666666,
+      "Peak Allocated VRAM": 52.10273599624634,
+      "Peak Reserved VRAM": 56.568359375,
+      "Throughput": 0.022508737022967726,
+      "Truncation Rate": {
+        "num": 0,
+        "den": 24,
+        "value": 0.0
+      },
+      "Repair Events": 0,
+      "Repair Latency": 0.010135900229215622,
+      "End-to-end Latency": 44.42761515565993
+    }
+  }
+}

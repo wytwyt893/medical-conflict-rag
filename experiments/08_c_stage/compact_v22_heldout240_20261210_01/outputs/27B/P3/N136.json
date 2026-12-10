@@ -1,0 +1,747 @@
+{
+  "input_tokens": 2930,
+  "output_tokens": 556,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Willow\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"comfort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 4\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"nonsignificant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"4 points, p = 0.24\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24).\"\n        ],\n        \"population\": [\n          \"night-shift workers\"\n        ],\n        \"subject\": [\n          \"Session Willow\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"comfort rating\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"comparator\": [\n          \"compared with Session Maple\"\n        ],\n        \"effect_direction\": [\n          \"decreased\"\n        ],\n        \"statistical_status\": [\n          \"not statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"by 4 points\",\n          \"p = 0.24\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 38.95830227799888,
+  "peak_GiB": 52.097981452941895,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Willow"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "comfort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 4
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "nonsignificant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "4 points, p = 0.24"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24)."
+        ],
+        "population": [
+          "night-shift workers"
+        ],
+        "subject": [
+          "Session Willow"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "comfort rating"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "comparator": [
+          "compared with Session Maple"
+        ],
+        "effect_direction": [
+          "decreased"
+        ],
+        "statistical_status": [
+          "not statistically significant"
+        ],
+        "quantitative_result": [
+          "by 4 points",
+          "p = 0.24"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N136",
+  "fingerprint": "dfafe176856f58d3523c3defbc2f6ad481ae354bd3b46abbbfa87b6baa7eea3a",
+  "model": "27B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N136",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "4 points, p = 0.24"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24)."
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "subject": [
+              "Session Willow"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "comfort rating"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "comparator": [
+              "compared with Session Maple"
+            ],
+            "effect_direction": [
+              "decreased"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ],
+            "quantitative_result": [
+              "by 4 points",
+              "p = 0.24"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N136_P001",
+          "evidence_id": "N136",
+          "chunk_id": "syn_chunk_N136",
+          "document_id": "syn_doc_N136",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "4 points, p = 0.24"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24).",
+                  "start": 0,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Willow",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 15,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 34,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 15,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Maple",
+                  "start": 87,
+                  "end": 114
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 24,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 116,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 4 points",
+                  "start": 75,
+                  "end": 86
+                },
+                {
+                  "quote": "p = 0.24",
+                  "start": 147,
+                  "end": 155
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005475839989230735
+    },
+    "1": {
+      "evidence_id": "N136",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "4 points, p = 0.24"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24)."
+            ],
+            "population": [
+              "night-shift workers"
+            ],
+            "subject": [
+              "Session Willow"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "comfort rating"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "comparator": [
+              "compared with Session Maple"
+            ],
+            "effect_direction": [
+              "decreased"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ],
+            "quantitative_result": [
+              "by 4 points",
+              "p = 0.24"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N136_P001",
+          "evidence_id": "N136",
+          "chunk_id": "syn_chunk_N136",
+          "document_id": "syn_doc_N136",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "4 points, p = 0.24"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Willow slightly decreased comfort rating among night-shift workers by 4 points compared with Session Maple (not statistically significant, p = 0.24).",
+                  "start": 0,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "night-shift workers",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Willow",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 15,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 34,
+                  "end": 48
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 15,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Maple",
+                  "start": 87,
+                  "end": 114
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "decreased",
+                  "start": 24,
+                  "end": 33
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 116,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 4 points",
+                  "start": 75,
+                  "end": 86
+                },
+                {
+                  "quote": "p = 0.24",
+                  "start": 147,
+                  "end": 155
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N136",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.00033905900090758223
+    }
+  }
+}

@@ -1,0 +1,3371 @@
+{
+  "total": 480,
+  "gpu0": 159,
+  "gpu1": 321,
+  "distinct_evidence": 240,
+  "attempts": 480,
+  "protocol_sha256": "34ceeb25248626e323652f8e9e41364370b741516913a318b9523f61400f6c5a",
+  "plan_sha256": "8bb64a2fbd02daf9a4a14974473bb2befa9722a11f92e2ef0acd0322c693e2f2",
+  "records": [
+    {
+      "prompt": "P2",
+      "evidence_id": "N096",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N096.json",
+      "sha256": "3410555c5de854a1cb374a12449150191af5c65bff73f8492d4e4a19fcf89cc4"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N096",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N096.json",
+      "sha256": "55e6e9e0e15beb94558f6dc77129a93170ac2df19f087448ff98b62ca0454690"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N239",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N239.json",
+      "sha256": "c285ddb96b8e3df20764429e775bc09c1633e6b84adae33b99580f2fa38cd56f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N239",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N239.json",
+      "sha256": "f975bea5d3158d8bf2ca97611617f6a4584c6e3ac188af495891bf6a83f28d81"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N086",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N086.json",
+      "sha256": "32b54a202ccd1c009ac16eb37929b4141d6aadb8f937289bd3bc9de5fc0819b0"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N086",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N086.json",
+      "sha256": "a8d017c60dd13245c6d288323dd0ec7388dc62a65b826c1dc088bb1afe788c6f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N184",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N184.json",
+      "sha256": "65fc1cee47c3083e1b8901537458ba44e363a062cfe0ecc90a4f57893b7d11c3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N184",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N184.json",
+      "sha256": "79280f947e6569ca03c31f0f47e087fc9dd69b1979673933908854a4e79f5df2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N063",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N063.json",
+      "sha256": "3dc0731cf59352ec6ac8e507ece811a9c73ac9aa3b4d3c8af847fef09964a657"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N063",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N063.json",
+      "sha256": "33e38e9ced3e1838bfeb10adcf20d4f1d174dc510009658886244a8fc020423c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N165",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N165.json",
+      "sha256": "f270937c834ff70dedbbc273500d5f4b4e737d6bc3463048f9edcdb2dabfd3b1"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N165",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N165.json",
+      "sha256": "c517b9673d44b167354efe5124d1975227f7be8c312b0cf9a34cc2d4eb8fd01f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N082",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N082.json",
+      "sha256": "3bd651a8834062e85d68318e009ca1daadbf19ad7cb7b5006994ea2e102b281e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N082",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N082.json",
+      "sha256": "dff7501fb79990b4f306df810fef391c8a91aa5f79cbbff56d404c2edfc47a5c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N211",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N211.json",
+      "sha256": "2605e70f5ae63f165e10eb3b389121c93da42f11d9c4d47e50cc2d5fb7d58ef3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N211",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N211.json",
+      "sha256": "3f7cbd784eafa0250fb8c7e55d161e9f7d42203e4227f965f29f530349821a9c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N188",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N188.json",
+      "sha256": "9ae2062f64daee0c84b52e2577e5b320e49dff4185db579cf4d2934219e69982"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N188",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N188.json",
+      "sha256": "6566697290b5ac2fd1f079d8533b42e16997c88388ebc138e041c1b2e5b6d21e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N022",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N022.json",
+      "sha256": "ba4724dfab465ff7af01ee859b9e809852e71d5d5da94a35612327403d81ded9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N022",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N022.json",
+      "sha256": "c8397f72936435ad5e9a904781897f0cfd6c68eb9152015277c6a6d33eb6113b"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N095",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N095.json",
+      "sha256": "d74acc6a1837a1c97471b2ece4f92c73028854e97a987040ae33ba3c0d25602c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N095",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N095.json",
+      "sha256": "e76419a24b1b8911c79be47ff50e7ad10acce10968516701ac689dbef55c22ae"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N002",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N002.json",
+      "sha256": "5815d1d1d743e6af87567d4b5a5f0971ed7f23d64ba16540be68e9bcc671e8d7"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N002",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N002.json",
+      "sha256": "887b6e03631890337600dda861c17603dca64473e87464d385729f0dd0cee515"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N222",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N222.json",
+      "sha256": "5fbb42a1e22fb62403c3486d969a1b4b827da95ff2ecdb52ef3b3e6c0514af1f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N222",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N222.json",
+      "sha256": "1e33b6d11dba2624c8f71bd16fb1f315896e7ab83c4ab612eff7a02e3249b791"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N064",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N064.json",
+      "sha256": "d59a8a5a1eb4db8e5160823e684cef4c71a7fcbbf99c0526f1d1c5537092a4d9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N064",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N064.json",
+      "sha256": "04d8111c09cb12f7b4320a4eeec763381bff52562beca76c2f714d8c6ed4b0a2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N047",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N047.json",
+      "sha256": "fd432fd05115fbdf17362048a39bf6586923ecb2be0307e8be5aed9b673ba00b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N047",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N047.json",
+      "sha256": "e842d69f802fd9bfe1d4243e323bcbcbec208c97d86ed73e84f5cf5ed0a8d45a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N032",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N032.json",
+      "sha256": "d4abb35ff103e9f4322c8cf5479fe99cc4fb864f2f25cb0c0b5e74a6fd0912ac"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N032",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N032.json",
+      "sha256": "c067d92ab8cce615105ca6e15149dafdfa4dce34f2a901eb388ff02e80d79042"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N133",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N133.json",
+      "sha256": "02122b067d352c7e017c0c329046b5e2167910f14ded4922416b847d4ce3967a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N133",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N133.json",
+      "sha256": "e5821e232ce09ac84119208d8c4d2a89b48c7b2e60b4e88c5414af15fc3a590c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N112",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N112.json",
+      "sha256": "132070f1d76c7abe260ec857cf5f714b77c9d55290123e7cae2f113949c855c2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N112",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N112.json",
+      "sha256": "1ae9bf2d59a15d0e87db5ce606ef1def5109c4b8ae4777aeb1606e47a30b4b27"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N170",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N170.json",
+      "sha256": "cad4b0e3aab84663f77a6e49efc12afeb4efff4afdf8c4ab44df490a715ce8cf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N170",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N170.json",
+      "sha256": "1fcc049fdce343a9fbc92e47eba13dedd5a76f2f8943e07da657976f4ba779ee"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N051",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N051.json",
+      "sha256": "71a7cf39eda27ee2529e9faf5d451d7b86918cef84ab5597cb64b5368c5ba6c0"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N051",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N051.json",
+      "sha256": "d925def83e3d1abaa20a216bc19980bdcf01ee178ac52f503b81860be7a4de88"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N180",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N180.json",
+      "sha256": "4fc4d458998422b253d5ab92ddfddd3bc79b09e87cabbe23d7572a241f28f59c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N180",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N180.json",
+      "sha256": "c8f54f9c0f837a48c7bedb4b7fbbbedf37efd5ad8b0de961461e9bc9bca93af5"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N186",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N186.json",
+      "sha256": "511fc670070cfec334f3b409e4b4591a77b238ae5019bb6904d18f6e6d13ff4f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N186",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N186.json",
+      "sha256": "e763e0deb3e7c33bfdceeae342f6d04321d75121e50b2bef5de6f9e2b8fdf190"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N097",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N097.json",
+      "sha256": "e3438a9e0a71c0fd1795176d6e343ec442bae43b646d85f649b2fff154ebd746"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N097",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N097.json",
+      "sha256": "506d81cea9adc053617032d38980e6a2a8f11c7701113f94cc58e9059286c336"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N120",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N120.json",
+      "sha256": "ac8fcfc788e5590d1cb190def6836015fc820563856ae9ce39ee0d5903723b1a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N120",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N120.json",
+      "sha256": "f997fe448f0ec639af92149ae62108cfaccb3b68d3d6703ed6d63f7c783b1f32"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N118",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N118.json",
+      "sha256": "e7d8cb8acac19d53f2de67ab352159528337922e136857df2bbcd6d5bc7f7bc8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N118",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N118.json",
+      "sha256": "4bf4bbcdeaa377d9fcb34500663e22abacc39b59daf55946842ef4b5d6e4df97"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N141",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N141.json",
+      "sha256": "4f4900def386c87f45f76d81bc9000837ecca0d39820de65e35b0f119995d947"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N141",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N141.json",
+      "sha256": "7e7b69d0fdc5d77236fd2ff46903b40c0e3a2472035b426530d3606e02f559b2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N204",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N204.json",
+      "sha256": "0f2c1d828c16b48ee6ad68b8cb44806c9844e9e9338111ccfe035c5e0bf999f5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N204",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N204.json",
+      "sha256": "a83e4a16abbcf2b74b50133b41f8afb931e0f52160df5337e948890916fd1d88"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N084",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N084.json",
+      "sha256": "0d7966fce61911e6adf6e9b6ad3f337e050eb15a60fcd5532b40b267d1e9e638"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N084",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N084.json",
+      "sha256": "4d25307a60803b35691115ccf7b8cfbf843b3d3e0cb78bf484b69f451a9fb022"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N199",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N199.json",
+      "sha256": "0e61a9693eb025b00b1af930c86f8233b6fe2dd75ed783202c4cec2cfd0a2aaf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N199",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N199.json",
+      "sha256": "878f6ac592278f4b30a03f91d82a291ecd4cc64fc08c5bb97f0c5a8ea1ab3724"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N218",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N218.json",
+      "sha256": "76ea31da4002ecb7c7c447b0f48748fa5c7e664cede547351636d83f6738617f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N218",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N218.json",
+      "sha256": "507199512c526b1dbcd75c26dc4ed284f2f0296fd794fdb2ffa60a792bf69d3e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N205",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N205.json",
+      "sha256": "9db4aa0b50a2c65ee84180903dcd14f5c8f51e7ede0613e96eba5d250997ca3c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N205",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N205.json",
+      "sha256": "e6d5210a8980b1391dd475b389f9f7bbb5cb8380b14f45889b6805c1740ada63"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N134",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N134.json",
+      "sha256": "58511e69dac6438dade17f8c1fae4c4ee973a24ec7ed4850fa4dde1d9dad9406"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N134",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N134.json",
+      "sha256": "8a46b445b3c92fff8f4196e2677b977ab4b7c1548b3ec1bd30e243634f2ce507"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N016",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N016.json",
+      "sha256": "cb97e351a0b25765e08f015c190c2071d1ee4a496f2085cbeb08deb225418b38"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N016",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N016.json",
+      "sha256": "81058061b0805fb1a76cb1a3fbb237f1ebe6d1b4da41d36b4a1c0a8fb7fe6714"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N169",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N169.json",
+      "sha256": "993487c9fb9d2587772d448f5a98c6534e5dc7b0c098ae2a9119405bf0fe5b67"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N169",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N169.json",
+      "sha256": "8a0f03ba9ae89ea6173a1e91c8bc4dfa23a7bcf1c6390783912c3bbfc4ce6b89"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N079",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N079.json",
+      "sha256": "7bcf68b4ef7b185950f20ef8cfa107956080e2270618af3b5724a01f98d9b3bd"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N079",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N079.json",
+      "sha256": "ca2ecfec19554db0053ff032e41e2075abbbb0833c8ae4790c2ca2218483bb4b"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N012",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N012.json",
+      "sha256": "fe34145750f96bce639fec2d85cb7ccc55faee043009cb1f2e0976382b977bec"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N012",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N012.json",
+      "sha256": "c757f486eafff88fd3f834d18aa18968adb2f79ebaf0d46f6f2b94ba883aa26b"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N139",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N139.json",
+      "sha256": "26b4733ee05741e3896a81c28b7f0a9391e4c24ac18da635990542d2d22c2874"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N139",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N139.json",
+      "sha256": "ef14e4536a9b9c9da8c16c5a8ddeb741fc8179de6c82f9280008189f377649cb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N067",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N067.json",
+      "sha256": "b43944a2ad1bb184d9df59e24c7e3f47c66e39b8b38b9b41707d866ab78e7c56"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N067",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N067.json",
+      "sha256": "28e09abf3ea2a0a347655c7a6c4c74015c43db527460e47b2e19476048b0011d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N140",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N140.json",
+      "sha256": "53ae7676151f69f9a11c780b1611c7bdbd32a79c4c4cc0d63c49c147dd748a43"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N140",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N140.json",
+      "sha256": "d83844b5b3ce7e76833b4906596bf018c8d9ca23699fb96ebe3f08a08f91664e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N080",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N080.json",
+      "sha256": "e8a5d853ce1a74b4f625fb6e2e601c9b36688e2e586bf735fe452585bffbe730"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N080",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N080.json",
+      "sha256": "a31210de7d4afa0a2fef34e0bf4c16caec77960f838ea708704fa23b352988f0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N202",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N202.json",
+      "sha256": "74bf75c2b9610561784c84220c53d3f77e6ce70864fba5024f4048a6ecfa301e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N202",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N202.json",
+      "sha256": "8ee1facbd4421ac640c62c5a9178661e1a1e73a57fd382df7b9302500bd45996"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N009",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N009.json",
+      "sha256": "619e43c18f5cfde56ea6353e1ad7d53947fa07789f125e305ba3ce90e651e225"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N009",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N009.json",
+      "sha256": "84d1beb0fbf81c20fcce32463b9477cc406eac1f24b1e6559bad750895cad3b2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N232",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N232.json",
+      "sha256": "5ed57f03a5def9ffe456829feb06b1a164d887b4ec70b55c97ed48b2e62bffa8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N232",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N232.json",
+      "sha256": "5220eb91e5ae5456ef6e337004a6d1f9d402c06c6c9790b7a9c202508491f22f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N111",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N111.json",
+      "sha256": "2cd5b3c1d3dc064acbe4509bdca8a07521324db3e1285da2ba9327cbb764ad22"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N111",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N111.json",
+      "sha256": "71194a1edd9e6a264e6523e602341a1373ea2614d975a969b9633b665cf1b72c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N150",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N150.json",
+      "sha256": "4198fad2378b2492be8015098c49fa03ee4fcbb42ac95563bc3d484bcc88c53a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N150",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N150.json",
+      "sha256": "3c389e3d62f286f3b02d530df17f684473b987e9fea6482b6fdd220c0ad83350"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N102",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N102.json",
+      "sha256": "30517d28cbeec4b89ec31654b2fc0f237fa28bd99726ed419f1333cbf259653e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N102",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N102.json",
+      "sha256": "a569ed4cd666384c088e5c7e99b24ecf6656728fc06359fdf9f61ffd37ea5a93"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N159",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N159.json",
+      "sha256": "1568db70c4ca14b53279591d35f7446e9003f347275acd25886c45dd5380f64a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N159",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N159.json",
+      "sha256": "36880b4917ce8fee4b00aede006f1034f3d24b802107e9061ee85c40398ef1bb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N131",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N131.json",
+      "sha256": "e9ada4b2fadb7e2c694675efbb8bde9c1655c4fb733ab315bfa04bbeed96f6fa"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N131",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N131.json",
+      "sha256": "35b845e037f309e2fc5215121308d0463ad13f7d658efbee29b63f4bc65e245a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N031",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N031.json",
+      "sha256": "4eccf1b55b1c3d22b1e1ecd8d3e6fd51acd715204e00cec661fc1b7ef96ddc4e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N173",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N173.json",
+      "sha256": "2b63b5d3534d377cc6101aba09539fcec0de265d703d63edf0424d0d5a3dde8d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N101",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N101.json",
+      "sha256": "4cce1b633444bebe602d610d30818521bfb2c4b8bbeb9ecd2c9535ccf20ce6dc"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N094",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N094.json",
+      "sha256": "c0fbf315d6184a05691fa5308396ce251a5b01b454cebeb33b4e9a82c95f3679"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N152",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N152.json",
+      "sha256": "4a2f066475c5f7782740a290c498a68aae457def91472ccf36fb0e021531173c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N041",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N041.json",
+      "sha256": "50f1ee2533829e759b5e45551c070aa2e9aef59e6ff127bc96f8cb33b8303a5f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N057",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N057.json",
+      "sha256": "5223c73d9004ac1b70ca20f15990acde7c39906a71268bf073871a59ad64e416"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N146",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N146.json",
+      "sha256": "b3d54f6150175cf51f0629122d7baa0fa1e34ad7474c1655de948205f4d63ce7"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N077",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N077.json",
+      "sha256": "729e4498651c8031785c6783d8b87bc709f7642d34012cde740625219443a1c8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N107",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N107.json",
+      "sha256": "6798970b3acaa1c9e3787024fd16bd2a4dd2df32f9e84d4fd31e04402dea85d7"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N216",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N216.json",
+      "sha256": "cb790c89af12c85836426a9dcb6b61a8b56b01f215fb3921d0700ad67b5e2127"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N237",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N237.json",
+      "sha256": "649e8b392cf287778f9c9e1b76e2214c74e329b5235cdeff2315070604d580d5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N126",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N126.json",
+      "sha256": "74836613997015c393d46e85f360dc99717d57d009a2bf7827a81676fdc95237"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N185",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N185.json",
+      "sha256": "f7d0984d0a6485a58dcd800eeb849713178f5cbf01c5c62d80b35c7bd47bcfa3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N230",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N230.json",
+      "sha256": "79d8e5b8f85aa2e92214c0556a4922469719938202a9e2c31977ea87cf2027fc"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N122",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N122.json",
+      "sha256": "3e8c1140999fea1032a727e113c920614b403531f2b6dc08eaa8205b9b4aa08c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N198",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N198.json",
+      "sha256": "4a6c4e8373e450fb13f9957580cf3b33c8290fc14e15461376b052203be916ae"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N187",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N187.json",
+      "sha256": "83267a860f79279ee3532f6bfe0f4346e0a40d79ce3fa31b3c5be5842f0b2aca"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N010",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N010.json",
+      "sha256": "b4789cfcd7b5efc8489e5edd8ece2cd7aac78ca43f2bb511256803024cb4f6cd"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N109",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N109.json",
+      "sha256": "b7d614f33d42c8c439da8cf678ac9a64c69276534199476ef9af499aaa874c95"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N110",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N110.json",
+      "sha256": "21b7d7b5e428951394b8f93e3e38ea4f2d6db7e51ce2c183ca90d0ab44b515e8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N019",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N019.json",
+      "sha256": "f1014532002f10f444100316552b0f365d4cbbb4434c498b6d7d0bd1d58d4907"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N028",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N028.json",
+      "sha256": "d2f1267cf1b28938a83660fbfc5c24bafee08ca5efe51e7934a0ca30d2a4b9da"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N056",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N056.json",
+      "sha256": "1d1e016368ac95eff1ae03c415b535cf71338edc3ac0c944a643e56353a296e4"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N142",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N142.json",
+      "sha256": "fd7cd0106503d24c6963d87c8593d5ed7a9bd564b5d6dfcea69ff36084a489f2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N151",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N151.json",
+      "sha256": "b685a392427f83a197154d07551d6fd484a7607455e2a16e7ad8fc608a418e57"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N061",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N061.json",
+      "sha256": "70e1bfcbe515aa912864ed35feeb3a3784d9146273fdf1a49d734bffdd4f14f4"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N069",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N069.json",
+      "sha256": "b7574ba94f64a6e05a3bdaf23777b0300f0e681cf183bcecf6c18add6d862af8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N153",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N153.json",
+      "sha256": "8c568eed4758f82f0752122b43a58a8c997a0adad2df1e3f7d628932e7053384"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N106",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N106.json",
+      "sha256": "4da11aa9dfda91f08752f68109c12a49ecb9adb9bd51719f75c5c98ea623f123"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N158",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N158.json",
+      "sha256": "a0eae9d33b87c5a07580d377c0f567b28452279d4e0429a9d5827d33f4867d09"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N018",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N018.json",
+      "sha256": "89c6fc29baf9cc4e11f87db744f627ffa17cd1b9c1e238b547585a52bdac9a5c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N145",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N145.json",
+      "sha256": "37c724b081c685ace6d1b2c823078ed81e9e2aaee0b21bde5feff232b6815991"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N055",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N055.json",
+      "sha256": "e2cb13a9f07edccceaaf26d85ac3ea1f5bf578f692b230a21103f807bd65a35f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N163",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N163.json",
+      "sha256": "313a585a426325f2c453b454f62357c4c4e65fbc0f439e027ee7c9a2d61a6d29"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N075",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N075.json",
+      "sha256": "1ec1b5bd3f40f19c2effc2574415baf8e7b1ec857885049006a9f664273d91fb"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N219",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N219.json",
+      "sha256": "540ff91f12d4e6b5b1a0bd9af782242aedae7e3567babef4a9a6349a61b00d9e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N175",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N175.json",
+      "sha256": "f70b9e68eb00581e954a9ead6de18cf031f9e6799ca7bee6d1c64556ff914249"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N104",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N104.json",
+      "sha256": "fb3aba3fc91d49ea9b2cf0271e83639b0d636368945cdb349f2adf90994ef291"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N117",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N117.json",
+      "sha256": "679eaca109f6478ceb26e62aa02f11c0293becdcd16185bf93e48902ad76ac14"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N201",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N201.json",
+      "sha256": "5847dd003649c9f1573f3c89e287d493e1528919cfe9eff8b8c11090619868ca"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N049",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N049.json",
+      "sha256": "ce3aa03ef4ca2956ffaeed16c9311fb777b6062acac09ab0fa12ea601c9ed6ea"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N240",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N240.json",
+      "sha256": "a76777122d7237c778152ed8c4f76ca049e67782f09e7a7ff3713698dc3256f3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N124",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N124.json",
+      "sha256": "002edbf0c3e007eb7894951d7f94183dee9ff35904408b54a407cdd27caf4624"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N081",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N081.json",
+      "sha256": "ce732716f5876d7f6b9a4ff283299792790bee8729a069058863d9c698283e3b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N008",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N008.json",
+      "sha256": "ae2920fdba2b80274c386d862a2435983b523c487cb9638652ee00eac0bbc945"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N233",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N233.json",
+      "sha256": "45d61c74a8f53ed1bedd54953aabd822df1d073a1e32f1480d1ce66a2ea8f874"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N021",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N021.json",
+      "sha256": "c4322d8726d2e82c12c63b1f2b44d9b3c179eb201c9debe8da85d9a29fd5a214"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N129",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N129.json",
+      "sha256": "a2de14afb30d545c76fc4c6e236919fdd4b0ced12d8a3f182e9284a548b258a5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N108",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N108.json",
+      "sha256": "88a480455eed05f7df4f294523240b5877589f7f14249ad9fe03f7850ca37cc1"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N026",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N026.json",
+      "sha256": "1af66a3a8653b439a85279bbc3b8e252fde51718b336bde2a910349dd715937b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N226",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N226.json",
+      "sha256": "fd514dffc1aa3ba656532c73f93ba1920455552ee2a78670beb01337268eef79"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N058",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N058.json",
+      "sha256": "7e3d78da170a3990bf7f9f50f226f6050560435a8cda852326bd41c7d81ed3e3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N178",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N178.json",
+      "sha256": "7af2a6e004633aaf6c5b2e050163b566e0371abce4c3be9c40bd4ed76b011ba1"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N091",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N091.json",
+      "sha256": "feec31f0a8894f61a659095fe11a23faa4711cbbfe992220971ee1aab6330d8e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N137",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N137.json",
+      "sha256": "3b710529cec5a5f374598e07fe44747666745fef242028b27b3ce981dbc10b54"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N212",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N212.json",
+      "sha256": "2eec089f08c7ca4f448e96f43515d4aaa2cc16bb2902c59a60aa60b7aaab3b42"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N053",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N053.json",
+      "sha256": "69b6bbe8c5a2931f35314f5f8971b1ea5b68192edafec5cd561c8b9a16331c0e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N229",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N229.json",
+      "sha256": "a4a997fcc59cef36de65e719c15c34c9081996e28a76071154547e177f307dd0"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N068",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N068.json",
+      "sha256": "0b802a0c9e8f279b0e3cb54f1b6a20cd1f816f1d29dcf95cf394367ec1343e61"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N182",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N182.json",
+      "sha256": "cc4edc23f898cfa4b2bc2f2e4904bac9a0e6eb087e741d3ca4fc2f7deefa69cf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N085",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N085.json",
+      "sha256": "37dd8816a37cd9abc8f6dd51f52fd06eba86b5c88224afcd561568297dcfa96b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N025",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N025.json",
+      "sha256": "398c9e037c9bef93d0b0f7eb2a4864c868634bcf14ec7cbafa6eece0f120a02f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N074",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N074.json",
+      "sha256": "b0a2e54097f78e86baa46ccf5cf1523b72a0b5d930835adf5f6355703b2d747b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N128",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N128.json",
+      "sha256": "47aa5daa43d25f13e02d0b757446257785e73ad8dc2a2c062c56afa22f1aa946"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N200",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N200.json",
+      "sha256": "6d38c333fbc492d70239495cbffeab9e2da31e59ec22ffc83c5605475126aba2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N103",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N103.json",
+      "sha256": "91c8249bb297884ef3836d8a3a761f5549486d0d89722a9a6741f36b29c8c70f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N213",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N213.json",
+      "sha256": "e098bde3735a1f50b853c01bbc996a509e65805dbfc703aaff83cf700fbba3ed"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N073",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N073.json",
+      "sha256": "be786ef7c75643e709358d0eed229211663130e84494f3bcf4274ae0517c3343"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N099",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N099.json",
+      "sha256": "f1ff68a8d688a9d32e445a91e85fcf55def52fa5f2833125e70243fc4bf8d105"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N238",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N238.json",
+      "sha256": "eeb3f806a3684f202564c0498a4188f5c92cc341d756ade7a952ee0e53467070"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N176",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N176.json",
+      "sha256": "ac8de53e1a6fc77cbaa5dc6ff41790fe5d25e3682997c95c8b436d5acdd602ab"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N072",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N072.json",
+      "sha256": "826bc2a516b13057bc3f3ad0a1032ed6143495e868e3f9b10f38c59dc90d68a4"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N236",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N236.json",
+      "sha256": "ec2bb5b94a7b4df1fa252fdf7e318156300750443cf49b6548e0be28876a7cb9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N037",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N037.json",
+      "sha256": "92de9c99bf2002a042f76da3e57ca4ed2ce9ddb7183a361ffef89064613eb750"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N166",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N166.json",
+      "sha256": "7f4cd60acde58af3e2d561821654ae785c122323930b10423e7a5fe08c3dc349"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N033",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N033.json",
+      "sha256": "8eb4e8555bf8d373b125acb9f1ea0e597d83be9511abb956483d2ca1624b774d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N024",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N024.json",
+      "sha256": "84932ce25c1bfc3f79047ec514e3edea374280ec6c93041e8ee3f840c146eae7"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N011",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N011.json",
+      "sha256": "865d9dd6937952701330ce98bc27ee2bcd8a5206849f5588a8413e936b21e79d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N231",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N231.json",
+      "sha256": "26e03a33af797c56a3d32913f1ccd4c87f8b04674f03763cb39fa706746d45c6"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N136",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N136.json",
+      "sha256": "6910cef284b5cbaded4b7dda68a7378451c4d6c6ed435149086e73c2fbb9c127"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N138",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N138.json",
+      "sha256": "8e44dce9d7d5338531ca1cb296b8f40ce73969b4a55135d1102034887d565215"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N210",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N210.json",
+      "sha256": "1580b56c18273008029e739edd6e777b3ab4b57eb95909d6487075fa3ce36e55"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N100",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N100.json",
+      "sha256": "10220cf45bbeed9528d9f23eb535ca9d13e999a0d2e41cbad41b9e1c250807f7"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N197",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N197.json",
+      "sha256": "27d57a8bbba172371a38dab12963082ef1ea3b0d38437dcd1ad5a9e19e25b610"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N155",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N155.json",
+      "sha256": "8276e3153032f949e575a2a8f3aa375e92a17a65ebef98b7e415354bfd42a3f9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N093",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N093.json",
+      "sha256": "3ee4e74da481fca1e5870498d75bbab7cff1cb46bd66d4e60aac45891e7402ca"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N227",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N227.json",
+      "sha256": "8d24043c994a5e349d2860ede06c6aabb82bf8e00617a048423467046ef1b046"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N090",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N090.json",
+      "sha256": "d25f48a154a0318c5dc2657097d585e83802cbf0174900389a66f28cbd97eca5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N208",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N208.json",
+      "sha256": "66034da2829d2f64182c9e6f62af9ec7d79f8383b062738f65e7f5e35745b964"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N217",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N217.json",
+      "sha256": "cf038d842deb82ab7a01ec5752d5d173695b048b28ceb332c6a01f19910fd5c2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N007",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N007.json",
+      "sha256": "e01c75aa0ba43d951785919695e73b6c3a7a312e308398c7275f3fb2b4e9faec"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N234",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N234.json",
+      "sha256": "0bd2aa810afdec51107b2b479840b626235aff76d73d18e0f4c779536b61a83c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N135",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N135.json",
+      "sha256": "b1143ab3156ea13a54a448b363f0ac90d07ee9d589d4d77af4190038bea1847e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N179",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N179.json",
+      "sha256": "050e703b7abe343f6b92198b09e6c6f3dbcdae3518923dc9711884c9a07f7719"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N065",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N065.json",
+      "sha256": "ef9cf6c9d9c73730d217d32bddf74d26c6c304e7e44ec938a6ee7af5469f22f5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N017",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N017.json",
+      "sha256": "76070cf09a2af9aca61f0cdf72dcb304b8f8d2f51f6c828db3ca0ed61cc5a89f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N001",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N001.json",
+      "sha256": "d5d684d06603d58a39f9029ee131033cbbd3a852b7104c613aca3459f27785dd"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N052",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N052.json",
+      "sha256": "92788020f920b4c92ec8160371b20c1661ffa7e0539e35989ea2cf19773850dd"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N168",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N168.json",
+      "sha256": "2eb72ef9e4073dd02009156a9b602bddb8ebe933f56dac6ec4704a94bd53a361"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N195",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N195.json",
+      "sha256": "c99f06631a86d63a34442f9cbc7060298e461d574ad25a1717ebe8c7e08aedcf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N214",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N214.json",
+      "sha256": "96dc9fefd77a7400c461afa6af30ba4b1836386d5448a0d2fe82cb11395a630a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N225",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N225.json",
+      "sha256": "56cb1370de590d49094057997a8f86471b9a4ee8ef9bc2e714f254ddf7ad8409"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N015",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N015.json",
+      "sha256": "03dba3f67e856f5f1fafe26d5d668ceb3451812180b1e01173edf571606e2695"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N113",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N113.json",
+      "sha256": "0334e75e7028bbea563669b8e3b184062248076e3a5931f7120054a2f20495ef"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N083",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N083.json",
+      "sha256": "5716cd74790be7228fba3b8bbd3d5259c624c3d1392ab8628b4b5721e0ddda8c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N038",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N038.json",
+      "sha256": "a84e873672da7d6b304b3acbbe430519c4e2c42495c373aada8d5744b82024b5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N177",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N177.json",
+      "sha256": "7e6b51ff7e81acd4cd5e5b3f3c2b15f243cdd39b23cd71b3be7981215c7ae317"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N223",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N223.json",
+      "sha256": "67bf5e2ec7ceb37ae669b05de54b1dba2b4f1492f1211ffd686f4092a22a403f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N062",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N062.json",
+      "sha256": "74f5cafff3106a31799d718db3a5a67cfa8910bbcfe6188d32a7455662c5b9bd"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N181",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N181.json",
+      "sha256": "de965503daf021456d55a7a49b3ce65064873ab784a3b56a1125758d68e5d8d9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N092",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N092.json",
+      "sha256": "16e70247fe707eb56f4fbde19363d1646b1434076079c9237ba4628633a0ab21"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N154",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N154.json",
+      "sha256": "405bd7011ca54c0eec4e135c808fbf6adaf1dc1c8ea52558afb731cf85fde779"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N121",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N121.json",
+      "sha256": "8096fd20612407175d5de730a4c9a30e4ad6af481808b990d1d8befafc9663a9"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N157",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N157.json",
+      "sha256": "fbf337d3abc07a61ec33cd858a3e53185baa51b08436e392d6ec6ffa317fff38"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N193",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N193.json",
+      "sha256": "f1c3decb73ee3050eaa1a41e682ece8cd7985608d6fd8e782701cdc503a2be8b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N206",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N206.json",
+      "sha256": "e1f19df5a24b20d139e683c0d7620a60069b8de9c516e14d54f46368c6dfc4ee"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N162",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N162.json",
+      "sha256": "f722c11e0949573f52a8fd5bdefa2ee6087f1fcf94b38440ae81c418aa43b0e8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N114",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N114.json",
+      "sha256": "6d871a0d3b462017a5abe95710e7d10244ce5d8879dc6c6a29a433e4ca4e352c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N042",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N042.json",
+      "sha256": "5588b6ef372aeaa88c6ff7f480e1f296de77dc295560b738728edf0ea918fec6"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N189",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N189.json",
+      "sha256": "18cd9e07c1b73f688815189bfc8002cc701dab6862c688c25e17bc0fa7adb042"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N105",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N105.json",
+      "sha256": "9e33c5e733e99bf16fd78fb42e29822d610b93025288d796f751c93371490f04"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N013",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N013.json",
+      "sha256": "e427acbeeaba179bb7dc456dc5b6ff1947fe93496f402d0bc81be27956ba7aaf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N196",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N196.json",
+      "sha256": "3588f28be3d98d8e5cfc593b029cdecb0e6fd96e5e725f3941bad24458afd968"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N034",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N034.json",
+      "sha256": "bc5c4064f6199f1d3ecd6d25fcf7f17a145924d733835788d554cb896536fed2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N048",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N048.json",
+      "sha256": "fd6dabb037f2aad38d25068307138e509fbfba6409e2d7accf6983a25173b386"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N224",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P3/N224.json",
+      "sha256": "0cee5a8df91607a1d8a0849e6c67ee1a948da78008ab778f96d05b74006ad612"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N119",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N119.json",
+      "sha256": "1af7336e3ddfe10a1bd8a52381590a132197d9307d7d5e5ec314f1ce85be7340"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N098",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N098.json",
+      "sha256": "a5b05704c57b3caf250fb7f06d1d7ac803eb20a0b52457bd5cea3c6d5750215b"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N207",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N207.json",
+      "sha256": "9d1a31bc44e758a6007941b53c0e98db1dae771b7662dd432d1aa6582cef3a20"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N143",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N143.json",
+      "sha256": "4387467c65ed4cf9873e8ae8bad516f79068907117199b645753cb4aa3ed7fde"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N215",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N215.json",
+      "sha256": "0d9b9a4274be1e91469f335d1116372f7dfeaccb27b1a13b5b6f5e90a5a76e57"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N023",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N023.json",
+      "sha256": "e1ef88b472bb9379f123496feafbcb31d6a3455e2bb58833ac50fe1ff09b5e64"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N149",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N149.json",
+      "sha256": "a29d8f193c6265a672546e676c1c6fdddc19c864963f67a2a80e6f62d0821c8f"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N036",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N036.json",
+      "sha256": "f6af7ae7ce81317b279b5e13ea12e202285835b51cec5f02c165ab94c0acc2da"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N060",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N060.json",
+      "sha256": "789670afa04cd08627de095cbb69ab6ac8921dab9657b9a1e591ccf3ca63858e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N014",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N014.json",
+      "sha256": "e3ed68ef4f8d9220137fda6aa3eca6ff28dc8e2b6636a816de672d5cc6736948"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N059",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N059.json",
+      "sha256": "68d18578a212e036b70b828d4c62515d4ff6b514fa36df8a50a407249beb77c2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N116",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N116.json",
+      "sha256": "1b5d9b6cc8e88b8e0e684dfbbf3c6d6a40620514e8138689b2be99022d9c9474"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N043",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N043.json",
+      "sha256": "5610831b5b19498c453999dfc332ff4c91ec4ff12df417d65d798ef54ba80f75"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N191",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N191.json",
+      "sha256": "400881fcea5fbe849e047f56cf99f044be48298446d81ad9d101bed5bdcd7544"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N220",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N220.json",
+      "sha256": "1318c0b3c75492c4841cb3206c3e07e8632ed3a89cab7ad954bef9f498f6b4a8"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N174",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N174.json",
+      "sha256": "6ff18020f54e3bf3c26384bed0dd172878442df68d7cb53d4300280920fe4846"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N171",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N171.json",
+      "sha256": "a0ee22e5567e25b444a4c098c5eed7117ed9c93d9cca67d1a7f73025424cce3c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N030",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N030.json",
+      "sha256": "ac3427fa04c9e351d0fe6da904e75656007f90dfc442f5728cef4289d9931064"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N115",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N115.json",
+      "sha256": "b6a62d25dbc2670a4ca3a8794f4a2383e3756ffcc75b296a9de2888af2fc7305"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N044",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N044.json",
+      "sha256": "0226f33cf1bbc3504a65fb5d74767e420d14d826c620d897486d9b8c9f35ecb5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N020",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N020.json",
+      "sha256": "d91153b276db3ae80a313a673847d4f3624c8b2ee3b0e1268fc633933d8c4546"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N066",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N066.json",
+      "sha256": "43db903a01a25afed3ef27e3119cf591c175ac90d11fa9484c1524a0fb3c96dc"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N076",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N076.json",
+      "sha256": "cc3dc64c70b2a3ad7be2af476fa0a335555520e040a7c7993f9fcd4da235f0b6"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N209",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N209.json",
+      "sha256": "318276ca76e25a77954a85c5621f39472c802afc9d3ac513f96e10e231523fcb"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N127",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N127.json",
+      "sha256": "38be950d671b5dcc6c3050842898008252ce90007421aeec3fcf54f23fddc655"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N040",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N040.json",
+      "sha256": "23871a02f3f0a258a4b08cfdf4977269666ca311858708c3bcf6405f2efb9932"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N156",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N156.json",
+      "sha256": "56da991503fab64d5f033b770724788afc7b60d88499310a1f52ed90d814adeb"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N161",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N161.json",
+      "sha256": "a5df258b53b9b433ce2816ac6cb80f5fa4a232fbc45a3e9a1982801b960e1424"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N050",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N050.json",
+      "sha256": "7831da6a9ec81b81591cebfe0c5e3df8c1dc0867a9c22e66d0e2028b19fc251d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N089",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N089.json",
+      "sha256": "5a4114facd03fbfaff0bbaf2589e71567e83fcbb89bb3939c0bff5610b3f17c3"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N070",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N070.json",
+      "sha256": "7dfa054e5b47d35f01fadd04387e45fe66b80a2d38055fc4293e196976eb8577"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N172",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N172.json",
+      "sha256": "b910b7905a5e95645500df5e3840de92a0b5105420fdf2dceca694aec6791895"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N039",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N039.json",
+      "sha256": "cc12a54d5eab907a5e08d4ef35ca6034e4708f709c26a4c8b96fc22f6abd0612"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N054",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N054.json",
+      "sha256": "bf3899b819a1a5e08cbe10c261ce355db414122706e808c5aea087de3f9fa0c2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N164",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N164.json",
+      "sha256": "b1b4997e7363b8aa138159a2bf912d43b44e266f6511e60d34fa58d4fdf3f453"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N167",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N167.json",
+      "sha256": "1971efc189dbfd36558916a0427aea0a907f072002b67a1dc97b4fe661fa3c6d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N006",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N006.json",
+      "sha256": "4de7551fce633b3316861a08c9c7140737e1a8989f659615e6f5bd3f385b9728"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N194",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N194.json",
+      "sha256": "f8a8f86b5f2944d2879be863bb72987614d503e2263dd975c64e31f963b52243"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N029",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N029.json",
+      "sha256": "7e4d06757c3cc997d55373f036e84c2dba8cea726c6912b9b6f51165f239af45"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N035",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N035.json",
+      "sha256": "6c789803c6dd1ca108e0f399c797100ac7c59e6b774f8f78644f0486d729e144"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N130",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N130.json",
+      "sha256": "f077983425d76f5d0602d84d56513e06df4b037bcb73ba36a7e49cad321a1cdf"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N045",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N045.json",
+      "sha256": "87d6c86a4f3e2d8a12ae27278b746562394255ad88834f8198caeab1b6d543e5"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N078",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N078.json",
+      "sha256": "1f6602002089da05fac35224ea62dbadaec28f7f9bfa542069e6e60f465bff41"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N183",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N183.json",
+      "sha256": "7a40694e65c7d3f290a675f03819987464cb8612990325f8e8fbf9b827c5e054"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N228",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N228.json",
+      "sha256": "fd6caaef4708d3109011838002a754eccb6851f9d94492a4f374bce82befec15"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N027",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N027.json",
+      "sha256": "3aa65ad93a2b47f3ba45a4d560797be461f932ca6eddfd2387fb7d16d88f0955"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N235",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N235.json",
+      "sha256": "85c79f2c7f1211dc7b336a05ade53d285eea5097f372f86d1b0be046833c0bc6"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N192",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N192.json",
+      "sha256": "8f931d8ace1819043e2a51e73b57ddd4d8f257924a8523b5587a6da3a5b8ad5d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N160",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N160.json",
+      "sha256": "743800baaf033a199ba0990026abb17ac7afabd3dff5684055dc030f6636c27d"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N148",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N148.json",
+      "sha256": "acf2c3d7fdb61f1872aaa164c10d288f4ff84f9af8430843f91addb201d99a75"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N144",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N144.json",
+      "sha256": "0ef3bdfa526581280ee18142b701b1ad16938a41db353da2255ecf6bb2da79c2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N071",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N071.json",
+      "sha256": "6d4ad32729ebbebaccab4a08ff9fdd421ca83aebd568e3a684b2391fa0adc444"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N123",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N123.json",
+      "sha256": "d0961dced19503ebbc8d62277287bd6c8e4de2c53d3f89af057d31af041fe9b1"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N005",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N005.json",
+      "sha256": "8010d4868f2809a21a426f8d0d779f611f4a6bc1388d6e3de72cc2146929c0dc"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N087",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N087.json",
+      "sha256": "4e31343132dba53fc69d2845b36e53ef307f93baaaff022e84e8649998e1ae0e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N190",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N190.json",
+      "sha256": "3f154301bb1ca55dcda5f8a008614d84ddc85e60f531f68976de3f214daab4a2"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N004",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N004.json",
+      "sha256": "12ffb1cdbf16954b532ab3dacfd1c58dbde020ea25a9b6948b3c32337fea5238"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N125",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N125.json",
+      "sha256": "39a3136dbc88d97f28ac4e3703691e796dbfe5b277841f1a3d9ef5a86842497e"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N147",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N147.json",
+      "sha256": "30068e5461b9caa6360b862959d9a38dd7d12486973fe7069f69d0e791cfa54a"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N203",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N203.json",
+      "sha256": "5cbba05960f95272b5434f88a0acd6af990cec6f44bbcb6a961847308664eb7c"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N003",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N003.json",
+      "sha256": "a360bb416d4ba046b5e4460aad85f32cef6b811d1c52a35a445f4e012adeb480"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N132",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N132.json",
+      "sha256": "3f83ad6558e5a4da4ce82f7012177c9735d898bb5feaeb44c57c6c64bd9b75eb"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N046",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N046.json",
+      "sha256": "0d12ff07dde6a81775707c4116329d4ff749bcb9a0e8da1686b7b87f5bdd06ee"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N088",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N088.json",
+      "sha256": "8a36c591fea0e77e7fd8b257f84a97cff244aefe2b456e28d43d6ee9251b4b79"
+    },
+    {
+      "prompt": "P3",
+      "evidence_id": "N221",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P3/N221.json",
+      "sha256": "e50e4be08040e0204016866e483dfb6ccb3b62e8d6cd827d1609da5dd6d1f7f0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N031",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N031.json",
+      "sha256": "ab5a0ae09753bc331b875cc2ee11d811f247704178f989cb09b6ab0283c13a6c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N173",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N173.json",
+      "sha256": "f2bb667c209fbabc43a26f7e17356b0c192552ee74df9de432283fab11666c48"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N101",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N101.json",
+      "sha256": "b810395ad725f79d97424cbb03c3663cfabf0ec1f10d8f681eefe42517d6f001"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N094",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N094.json",
+      "sha256": "09f04469bba459cd1c5bf5c3a902d69d5a7c338b72849faba9ae01f1da14d3a4"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N152",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N152.json",
+      "sha256": "d818d43708fc78a33d5a2370faccce24b1abe149f157fdca49469a96290525a6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N041",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N041.json",
+      "sha256": "d256d6515cafb90b62ed89ee2b88435576a9f5ff77aac007b332afaac00174dc"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N057",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N057.json",
+      "sha256": "710dc14d1e542678b9229c2188b600223d9889ea246de1ae79ed6df118b0e248"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N146",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N146.json",
+      "sha256": "90dab124be784b4844666c1ef2343ea0579b1e07750075a8dcfbc862fe99a77e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N077",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N077.json",
+      "sha256": "d5ba8f683f9dbbf59f1731d685de8f981e6eabfbc3ccd7006c735dba34819f7a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N107",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N107.json",
+      "sha256": "2a65c2f341d6e4e0e99a969f5c3a8a0a6eaa73f1fce187f503a14b701fbb86cb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N216",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N216.json",
+      "sha256": "1c0ab56938660ee5abd14525376bd1e285192b69ce8c46dbd57b4a776665c326"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N237",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N237.json",
+      "sha256": "71f4c546478f4ab53b6f689f0cddc7413de6542d8730a726884d113a0133eaa0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N126",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N126.json",
+      "sha256": "c7aacd2c55a8936f8da56df292ad8161e94a629ec308ea26065c07d29560c4b0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N185",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N185.json",
+      "sha256": "080e43df00234ff3dfa8401d7d8a8e275707c0bdf2f5aca84ff7584f16d822ca"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N230",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N230.json",
+      "sha256": "098e2a277c59a5bfb1fcbcbf6310f0ae619ef3604f6d76f4acd17ac9b25122af"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N122",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N122.json",
+      "sha256": "ce4c8a54b11dcc366c14fd6474d94e7984b322863770af9f4a3fe5b4d8b702ec"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N198",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N198.json",
+      "sha256": "785590f231b32ae41064db939032db8f9b0edcf2b618267030cb65f9aa257395"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N187",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N187.json",
+      "sha256": "71bd8e9c6dba33150613b9d26cef4ccc1cf81ba95202c4693f1e96a70dcac4b1"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N010",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N010.json",
+      "sha256": "92516fa583ca43e7cd834244b975fccb69edcdcfdf92964eabffd5fdf9915a3d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N109",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N109.json",
+      "sha256": "e38f7e7afacaf612a4cc7f1d7e0deff412278a25c404e353ca8afe1a06aede7c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N110",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N110.json",
+      "sha256": "aa42aa6045f57026198d6c782b9b46e79d50e8c31eb1c84f3343ad2e1a68a024"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N019",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N019.json",
+      "sha256": "f93926c76b26376f25eaa5e05f22d2b8cc6295f7a7dfd838fda5d047d5cd1d22"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N028",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N028.json",
+      "sha256": "5a91015ca483d9433c5a693b7d7d83e5db680c00006beef665a2dfc2df530785"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N056",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N056.json",
+      "sha256": "d2bce337c236ec64057b422e419a93978d5fdb0eec55e9842bb6115e032a081d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N142",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N142.json",
+      "sha256": "20c58b548c3b6f40bbbd19c4472847ba5f2e59d16c5396d38a539df81e6b2507"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N151",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N151.json",
+      "sha256": "7792184c31934f6ef80e3c044b69f2a24727d88c7f0e3a2c2856bf9a3447a239"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N061",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N061.json",
+      "sha256": "1592e25950d31bc63f428d1dc02c3489b09dce5431ccc57b4399cf33d40fc1ed"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N069",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N069.json",
+      "sha256": "deeb41fbb9d5cb6c9e56aa152b1608347b2be1fb44f842743ae57dab2a0ad15a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N153",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N153.json",
+      "sha256": "663bf5488326bcfb8e44f311bd3b646f37e9ee69dffeebce0b7c8f2bb865e822"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N106",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N106.json",
+      "sha256": "4aea761d56481af39af211f29b262747178433d7fcf3b23ffd028371983b9dc4"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N158",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N158.json",
+      "sha256": "80be3865493b7a0ab5a150d506c7041a8da89eac9f835a655da9eb2ebec9139a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N018",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N018.json",
+      "sha256": "7e6056d638edf263f5b7ee5c14d2e3faeb87ea67767d61b66c3e297d1ada9618"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N145",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N145.json",
+      "sha256": "882bd8fa44eb1a4d60d3ef3b53d1bc70333fc7598002136a0d3393a83d1264a3"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N055",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N055.json",
+      "sha256": "5f1f0e9b5844da96f83b6c321dc398de2a9a9518f0482f1504c449b34b515740"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N163",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N163.json",
+      "sha256": "bf1f7dcbbfd68e799190daf50cf439c655398b0a9090076d264f0ffeb47ee297"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N075",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N075.json",
+      "sha256": "9c70cdaa0d584f7f4b5a2b5b6d0224ec6322c440f9bdd6780a3f2a8f2318fdd8"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N219",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N219.json",
+      "sha256": "ea4ed6a7c7f820ac42433f3d9f01184ecc528c3796233eecd5f2ce6235f34fec"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N175",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N175.json",
+      "sha256": "32266f8b82a60852c3d14ec0fb3309257c69ac035c6ffd60f129a06ebfe72ac5"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N104",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N104.json",
+      "sha256": "97d483e89ec91f51d51894c10fae3594ebbd204308e63e46034cbcd2ecb36534"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N117",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N117.json",
+      "sha256": "de0e9ccb0761293b2904b32c7a16fb222bad81e1c53f195dcf235942236626e5"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N201",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N201.json",
+      "sha256": "cd64bd7b70f38bb09cedcf04abb0da57215df0048f65b7ed1ac996f2a8c737ba"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N049",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N049.json",
+      "sha256": "8cb405e8f35aef61c10a927db7912fc8ed5a61fae2233fe43877ef7a58870486"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N240",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N240.json",
+      "sha256": "e4267069c5a2eb1b25d3b44d01da95af886f0500eb433267fa9ef1b3597dbbb0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N124",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N124.json",
+      "sha256": "a8b2bf15de01bbdbf5b68385f5f0deddddd358adf50c1890792a02aebb747c75"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N081",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N081.json",
+      "sha256": "df87e6bbe5682a347e8b7b90f3367c29fda2a76ed0eb6da602cc75f39b0f27cf"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N008",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N008.json",
+      "sha256": "5aab812274d28368403c6a2cceb6934989b1b9973f2efb4e4c555f092fcffeb6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N233",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N233.json",
+      "sha256": "8789dc937158270bb90b7c6264c1fde3f7777c0dd506270938bd3524a6b328d9"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N021",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N021.json",
+      "sha256": "d6342c2640491f995d61593ac999b778d123a9c2051def30f96503c812b32ece"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N129",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N129.json",
+      "sha256": "d99ef8c1b24d7172a76f6fad2a97c5c183a72f843afd393c3c1b95c99c2f14a7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N108",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N108.json",
+      "sha256": "55b5babc3f2039a3a5243ecf07f5782b3218b2fcfbcb67d666a41d54d839d1ed"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N026",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N026.json",
+      "sha256": "d90c4fcf54680c1296cf8bd595093c5318f9b3d1ddcea50e9206f4c74617289f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N226",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N226.json",
+      "sha256": "456e2d686ec028e9478ab1aeb74b113bf0b8892218fe2378d45aad3dbd155247"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N058",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N058.json",
+      "sha256": "e15d340e2e6a82d33512b99e133597f9c1f42dbf3ef2963a9d3b6a3304d9484c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N178",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N178.json",
+      "sha256": "23d2b080400f70cd2931db70dbce341176bab2c72d1cac4c14ba7a583c5ce6b7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N091",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N091.json",
+      "sha256": "3b0591652506dc4ce63d21467d7506ec6b678cdb4b4ae0e7e4f4921e22c32d94"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N137",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N137.json",
+      "sha256": "fef3e3b638fb58794ead8729f2c0a29cbb0321b3c0a4db95188f466c87778cdb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N212",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N212.json",
+      "sha256": "c04408c047fdd99c3481b72448933428245d91aad871d278fa6a5f748419a50d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N053",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N053.json",
+      "sha256": "4f18d15a3ecf066d252cbddff44c22ee353162a36cf826b6d6874d5dba763a44"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N229",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N229.json",
+      "sha256": "4e76d68b056e597ec7e9bfb0073c6e6263ae87f4acec3cdab4efb0efcf0eb792"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N068",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N068.json",
+      "sha256": "176182904477ebf2218248be963f9bdee006c8f2b76e70466903a2303e7e6403"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N182",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N182.json",
+      "sha256": "bf189fbe4b6ec625d731d23d2517f66c4a2dc89b8544495bfd580920f3d103b2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N085",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N085.json",
+      "sha256": "73274e428ce41c9e8d1ed61e12049ae3e87d242debe862c3fea6ccd1cec2fa80"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N025",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N025.json",
+      "sha256": "f5c278b04f22f8cedb6c200fbd2ac7c75bf1d932a1115203fa878418e452ad1e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N074",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N074.json",
+      "sha256": "4b1878d2fbd7e93863a7c989bd4e6fcef7d4737ebb2fc310df3aeac9a1c9e35a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N128",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N128.json",
+      "sha256": "a68169e5d980eaf857d2b63f81815a552be643af9376f4f111b5f724f17ed423"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N200",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N200.json",
+      "sha256": "00bd10744f1d595558e6b73085334f306a716da95095c923bc5c9005bd3ddab1"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N103",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N103.json",
+      "sha256": "7f2b79d86b15b3238fb4ab6a78c032df96429553cf95bf512b42782ff848a9e6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N213",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N213.json",
+      "sha256": "cd162452ba55b98f51da6dd54f71ab1e8419914b2679b948263bf327f57d6f3a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N073",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N073.json",
+      "sha256": "ec2b86909838fdb93631a87307998cb99ca3920b7d65bc233545a569b463e37a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N099",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N099.json",
+      "sha256": "c61931041013f5e9cd8de39c512105b8cdafff4ea12d1ef307e2863fa5a029db"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N238",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N238.json",
+      "sha256": "a4c2e6d4afd0e6e4ab5bd5ce65470aea7adfda0cdaf02c5918ea04b072e06977"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N176",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N176.json",
+      "sha256": "88fe60f14c7fee512143a34f66dc81f8d71620c3a60f2f6f400a5ef66920c09d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N072",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N072.json",
+      "sha256": "99bacbd0f2b7c3a2311dd3c78565daf7a523c2cbff475ef17f2d18a7d11e494d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N236",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N236.json",
+      "sha256": "1bfd0b10d20cb82bd6c0bc0426061cb14deb35beeddf5663c9d7f686d2536f0c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N037",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N037.json",
+      "sha256": "284999e14ca0517ee170b7f707db6734807a97fbbdc7a46528423cdb6361db54"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N166",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N166.json",
+      "sha256": "e9cf1a401188cf4c4fb897afad542899a8034e1d6f85f7b0f52beea55657501e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N033",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N033.json",
+      "sha256": "e4a99437186aaeb7f0b86ef4889d6e9aa3737458af4e34d0191a089d1b842d52"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N024",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N024.json",
+      "sha256": "5605604087449566561df2376d790bbf1581fbd7217dfd58a3dee9f02d766668"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N011",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N011.json",
+      "sha256": "38b9c2b74a0935e0af62598330cee152a144798d545e3388a3adf85e61094e5f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N231",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N231.json",
+      "sha256": "e0535f663c89fa0c4c9f689ae7786077cc5517dcde48394b29e482d25a32867d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N136",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N136.json",
+      "sha256": "a05ddbb7f69a03fc7ff3d5e33d645ec7cd11e94c266cd14af12f871f47f22b40"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N138",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N138.json",
+      "sha256": "87b7953077a666acf1ea2f0e9e2880217d1585d0937744f0f23206bc99c65ced"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N210",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N210.json",
+      "sha256": "a9d90c155f112efd624ee8c14282381dedc1a15f3069972b4e125bc989ed6c9e"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N100",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N100.json",
+      "sha256": "783e2f7d20a82582989e72062ab0db093202b099806d90f18f11e1f21d683802"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N197",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N197.json",
+      "sha256": "827902c85c0af0b3e15bf7971e5db1615ff7ebee028366da9f85435c42ca966f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N155",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N155.json",
+      "sha256": "deb93b906b0be32463068ea1eaadf1e8d946378c0210c78d4dbeaf8f692c3217"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N093",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N093.json",
+      "sha256": "e0b09d143253ae27e84328f30a449abc5c90ffa00823e4973344b78d5a1b7bde"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N227",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N227.json",
+      "sha256": "80936f95e1f374b1f2fb9c04fa647da417db1e172085acb94a321d28d41aa956"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N090",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N090.json",
+      "sha256": "27c2eff1f6b3f3ef66ee82878524d0531de3d60aa752ccda3f18105286ca97e0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N208",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N208.json",
+      "sha256": "0ae7c6256210f8ee557086d8353bbffd4c8d59e0b31dc0b7e07a64b5ccc9b2a2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N217",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N217.json",
+      "sha256": "b11a5db8e131781c890259ab96d2bf3969d5706644a4ae402ac675768cd3aa83"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N007",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N007.json",
+      "sha256": "67b8c506f3864bbb388ab6670116d968d8f97ac9fa6ae62bc41189fda7d739ec"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N234",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N234.json",
+      "sha256": "50154af759d4e3748a13d258a18237cf3d1adc69443232ce54f34b6a2faf0656"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N135",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N135.json",
+      "sha256": "a3afe0fcfec8b5c13f8da276d0b15203e54a3bc368ec1bb4a9ce143b0980410c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N179",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N179.json",
+      "sha256": "02227db1a1ceaf4a4a63ff6627ef998844fa4edebbdf2a48f028b0e0914ca090"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N065",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N065.json",
+      "sha256": "2ee31e5cab86a9f1d61d19e5f4aba7a2272c8104bcdea4b94f9b303176350a74"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N017",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N017.json",
+      "sha256": "e4c018ab5b80dbd00ee82ecfda5d192d62ea5e7fb2acb239b54aecdfd74de5b3"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N001",
+      "gpu": 1,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B/P2/N001.json",
+      "sha256": "714737e7d93798d4829bf90a6b535efe352eb047a879373db0c69bf8436f3799"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N052",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N052.json",
+      "sha256": "2928d24474a1b8592694e720dee01ca1e946365a649ae285dbb8e8e7c8af6ee2"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N168",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N168.json",
+      "sha256": "f3b389d612dfc865012f1516827275ac5d4dbe75ede3461211b6b4041f1754c4"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N195",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N195.json",
+      "sha256": "b60bb8feb5f4d97d81cc1bd336847766e1a1395a2c43423d662a70e7242f5020"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N214",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N214.json",
+      "sha256": "b4e2b4758e717b43fa2a327bf42c773fb4600ccc81b58a9005bf63d3b23eda7f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N225",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N225.json",
+      "sha256": "d071376401685a0a10c466c670742fcce5b43f36dd728425cfa4ef78bcbed624"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N015",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N015.json",
+      "sha256": "c752a1402f308ac239a24ce7744bd3c97da085bbd6eec1a69ade8aaa32dfe280"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N113",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N113.json",
+      "sha256": "3e8aef52c464690e72ee2266a72db66a668ef5ad8c877055bb7963c4e2276544"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N083",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N083.json",
+      "sha256": "f4e858a3a18f14b73f1fbd6006c8fd73903e34750d5f1ad8fe0bf27b17e2e8c1"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N038",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N038.json",
+      "sha256": "536ff3e122fcbfd13a6dd60eb7e3ac2c082f0c1643a06e223698a81ab39bbcd3"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N177",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N177.json",
+      "sha256": "81f3d354e6a147d574a0209ea028e3afe7caceca15c0cf07ae40a7dd4f76cd69"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N223",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N223.json",
+      "sha256": "d06c796bb4aeb6dcf32f9b87743742a256778fc53339e61b395eb82df494ee23"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N062",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N062.json",
+      "sha256": "d4af67fdb23a3640e006d19fed261bf067aed71c4ee150705038cb0fab3f2c93"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N181",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N181.json",
+      "sha256": "953e734fcec6105c316469af087754d870e78ac0ef9f3c624a417227c5089484"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N092",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N092.json",
+      "sha256": "de0def199260cf7e3851e3761aa4941aebfa05f42e66cce1861cc4183e667a4a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N154",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N154.json",
+      "sha256": "717d91c1614fd53ca88dcddc71aa3b01bb2ef90a2d6bb36229eadd8acb4153f0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N121",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N121.json",
+      "sha256": "5c59f781e5b5c67f54515c6187801fca677fba3e217edc750f47b7982ef8a7c6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N157",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N157.json",
+      "sha256": "704dac49e5dffca9b256f165dceb0c606f4eb60baf3c1507d576d798211caf3a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N193",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N193.json",
+      "sha256": "7013ab01edb3b61be1f1c5223a1fb87b3f6e3fa22011f9b18f1b99d511c426b7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N206",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N206.json",
+      "sha256": "676fcfcb1f20aa24576b131576d7743bbe80198e6882b4bd00924c0ec6a5dc6c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N162",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N162.json",
+      "sha256": "dafac1266812e6fa276f4657ffd5c6f6c4705fc52156a1940780e0c8929176e0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N114",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N114.json",
+      "sha256": "49dc76bae13550e53ab4d830bc1c18707ef2365ec212f3470bfa34fde4d47676"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N042",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N042.json",
+      "sha256": "d8815383f0e5f3f1531858a950996a92f10a041483771b9ee9269e7161ff0335"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N189",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N189.json",
+      "sha256": "4c9a6438e3f892c2ab4b48d85e4abab5b49f7eac843652805d9ee5cb2a17b786"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N105",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N105.json",
+      "sha256": "4902bf8d3187823ce005f2b706719a044bce4c5f92f42e85c93a0b8e774c864a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N013",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N013.json",
+      "sha256": "ee512c4669f607eda2ad91e2570b288889543cba06f74f02ce5d349d94160b06"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N196",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N196.json",
+      "sha256": "c448c4d19be8d1d06e5b62395d580a41acfa1ce9c26550aabd1cee51404fd12c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N034",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N034.json",
+      "sha256": "5fb9ad464096fbf06069dfaa610176f0d91a4a7f0b576418fc684d9678b50b8f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N048",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N048.json",
+      "sha256": "f5693bd43e89defc6c6ba6fd35a12f9044d054c51625e9005d1edaf3b5f791c3"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N224",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N224.json",
+      "sha256": "4cddc37a3723426cb2d62395c4ce869c35de46fae54a9e5242f4d389121f151c"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N119",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N119.json",
+      "sha256": "70d5bc117a38864af01d32100f63e42bcb0aa788c4e539c7642d53a5751e237d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N098",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N098.json",
+      "sha256": "747fb0c8984d9fdfe06ebadff5f6f96486463021db6cf9640167750adb701961"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N207",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N207.json",
+      "sha256": "bc9ee6b0d09abca8b39d4cfb12423009fbc02a64deff65d3bc262da1a01c25c7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N143",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N143.json",
+      "sha256": "af89b50f3a7d25d5d1daeedd62530f81846239e0dd85938ba8706d5343cbb661"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N215",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N215.json",
+      "sha256": "39734dd5b4382e6b113c4ba50d56f518aac7d6848e4178b7f4d6d83afb0302c4"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N023",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N023.json",
+      "sha256": "24ac0e6251802b96a79696bc59dc13f29f6559513512aad2d0f3d6a0b6e052c7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N149",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N149.json",
+      "sha256": "1f380ddddca5b37d2978ff74d0b178947a902c0a53adfc6236d92b577253b98f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N036",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N036.json",
+      "sha256": "fb0d119ee0d12ddf18cf7fbae8e8fc2f249857d1fd3c24c698e2127399dbcd3a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N060",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N060.json",
+      "sha256": "98d4eaf1ae407dda0a33d66428c8f8986be24551f54b1851cad464eff8772159"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N014",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N014.json",
+      "sha256": "fdf9a3b7ba5852553e8e533123ae06c68ec3d1777aad6ad9e6f0fd6ba1183e9b"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N059",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N059.json",
+      "sha256": "df480e77bf9998892de1e4bc1aa02796152acd51b976ee7763f76869e4ef8d14"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N116",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N116.json",
+      "sha256": "0ce7dd12752f65e65c555ffab28ad015bdde1d75d339d28452fcd9bc26153d60"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N043",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N043.json",
+      "sha256": "c6d58e0d5f0ec35784efd1f7cbff2b841b32365a1c265def97935ecab5e554fd"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N191",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N191.json",
+      "sha256": "8662cbc0480eb8c578501b637810bfcc913de0b34db703bf9423820e038445bf"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N220",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N220.json",
+      "sha256": "15d14a1ffddd51e27c1dc832bed4522a8a48fbfe7bab638ec48598042ae72168"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N174",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N174.json",
+      "sha256": "faff2f32dfc6eac4c2c8c73e4d09a5d3cd74e0d2aa8623c975fc48609766feec"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N171",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N171.json",
+      "sha256": "821504d568b1043ddf4321ee3a9edf86995bb3876d6919bd853f409952770aa5"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N030",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N030.json",
+      "sha256": "82106f26f36c993b31483676cb39bee03e790aa1f9e6e1c4e1276d85170586f0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N115",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N115.json",
+      "sha256": "08471e31e260fa0583a263622390f9b31073f15dc19ba60018369c4f362b1e6b"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N044",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N044.json",
+      "sha256": "7e991576d4a780d1d185cbe87555061855c1066cb3d6edde7b6f89a0f44c198d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N020",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N020.json",
+      "sha256": "65b42a4afa13722d571bfdf2eb723571ea04bf51240758e3bb861b03022302cf"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N066",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N066.json",
+      "sha256": "55931f215e2692421cee797b1c057eefd14577d028f4c0bad178495a29dcae77"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N076",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N076.json",
+      "sha256": "91f134f6e419bc99483b078b9941fff36b0d2eea93b8fada519d4cc26e78dc57"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N209",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N209.json",
+      "sha256": "c969b88a8530b47d74168fccd4a96ecfdb10107120cf86950f11bb5f21c24374"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N127",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N127.json",
+      "sha256": "d3b5a55edfb08da41ddee522837d52bf21aee6436b7d6673616ee8c9a08c087f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N040",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N040.json",
+      "sha256": "6df13e57d0847c0d2ea886a63e5b039738c5236ad89fcf1e785d3949c7996025"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N156",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N156.json",
+      "sha256": "19e0e194ec5f8b20d9fd77f8b35efeb301e31eb2899b0ff822ee8a82fa126a53"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N161",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N161.json",
+      "sha256": "9e4f6260b438758bc7ab6a3cfae4e7977aa22a9a721d263e2021f7e91118f5ad"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N050",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N050.json",
+      "sha256": "869ef7dcd08dcc5b5454d4a45942104e221632b1dc799ea1058aa77af04c4395"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N089",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N089.json",
+      "sha256": "5df4969be4880d0ad71c17eca8e2333563d32311c966323ff3489c62200f7f94"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N070",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N070.json",
+      "sha256": "ac8c4dad94db3a8651bc77d235f1c5121dfb24de8cc702ae1c34b9bedd8ebde9"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N172",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N172.json",
+      "sha256": "34cd336ece47fc103a369c4e2639331aeed4ecad6e2b04e28058a638c6de1b0a"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N039",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N039.json",
+      "sha256": "123f30b3a1e19b9f75a7b5c4d27163b4b03b3b2859996da94ed2204adf2eaaa0"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N054",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N054.json",
+      "sha256": "b9c32754a2918ecd4bb3d9b58a213e010e1de5c0e9107accd82e80d18749814f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N164",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N164.json",
+      "sha256": "1487955a94b0db0a6f690e9ec57f80b8f43317ef2819c26f63b0bdc0a51ccdab"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N167",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N167.json",
+      "sha256": "5879327f97bc70766045e8fce42667b3e1b7940f8b4a48d59daf5c4f18272728"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N006",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N006.json",
+      "sha256": "f97a97e2d9401d193f65b8b205e7f20b6a53103e101ab3def537b27fca0ddf5f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N194",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N194.json",
+      "sha256": "b01208a6cca93c892bb9095b898d1d1c4f62fa6a46e521eb4abc2f23ca01e041"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N029",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N029.json",
+      "sha256": "9a1eaf440fc14676cd7f7a1c9de7f91cd682eb91fbe8530c8673bfdc44d5bb34"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N035",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N035.json",
+      "sha256": "31ba169d7859bdaf6910b56c58db95932ad7b1ccbe5dccd9ff56723c0908e11f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N130",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N130.json",
+      "sha256": "7196cc62936febd7aaa22392fb5cab69c7b8b7e9bf4b219710996690afd12f4f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N045",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N045.json",
+      "sha256": "34fc2abc795d2bf3b1ed0f1a15d079ffcf40ad37c95d3d99f3ca3a34c62901a7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N078",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N078.json",
+      "sha256": "7118d4b6724e3bca09fe9b6ad0bec592203497335142405130363ed7c0aeef11"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N183",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N183.json",
+      "sha256": "5d2ebc2f20a1d1aa62cde224a640e93b5ae96af8d842ab52e8971019ca4b6bba"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N228",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N228.json",
+      "sha256": "387c214f6c4553a2ded2a3bbe74489487a8765a3227ad297758d131aa9714196"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N027",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N027.json",
+      "sha256": "491bdde6e73a382fcc716f8d2583c977f1c9a755d5fdd58ab9b4c07bc4eaf2b7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N235",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N235.json",
+      "sha256": "de1ae0fb7aef1fbfd1999c68ae234342679f805e116578dd9714ea211328d1c8"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N192",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N192.json",
+      "sha256": "db65c878e9aac324f16a4b26c8e0c59160f30bbcbec41bf31b0473b13beef2b6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N160",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N160.json",
+      "sha256": "bb290db2d76abae10588bc14ad37f10238afec120dd5a72491de613952b6cf3f"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N148",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N148.json",
+      "sha256": "184d1fa197eeef69ed0e28df59851ce2e552cccad7e17cb83c655ba83f4abb12"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N144",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N144.json",
+      "sha256": "e7814eb4d79e40b495ac31d5866b7dcd3c45fa4dea455ba7d38fe1a9acffbe6d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N071",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N071.json",
+      "sha256": "de40bb9e67b866e09a627fb7485c2ff41d560d2a8b5d4db88da647fd85beb685"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N123",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N123.json",
+      "sha256": "a1de6a04ca9ec728f3af3e6fa58d4b5e3bea5a3965aac00f91187aafcada800d"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N005",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N005.json",
+      "sha256": "d569bcdfeb0d88b66530380bfe9ea6e8ad2f0a1e6d8168e40c1816b2e35b9112"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N087",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N087.json",
+      "sha256": "130e7f0c093ab079981e11f43a3baa3cac4c4cdcadcf154b286f84891056e3af"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N190",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N190.json",
+      "sha256": "1f46aa1fc0e674f8d285cabc048d9456eb540a68c0c405f2f83e579082ab2857"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N004",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N004.json",
+      "sha256": "f162d2481ae3336061383438b6aa36bf95493a02d17fc7d3a9b4c7fb67b92262"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N125",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N125.json",
+      "sha256": "7d46a196982149260e705b8f2e841dbd867420ad3b8b668027ea51541aa68afb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N147",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N147.json",
+      "sha256": "fcc2f600bee89af70aa02bde27c1a2ed9b4194c91f59d6fdaf9c32269ad6fca4"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N203",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N203.json",
+      "sha256": "46e6e585e61e5252f7962db440c27cf00c4a97ea0a1f7aef4d66c0b1dc48c0fb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N003",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N003.json",
+      "sha256": "0f5d0b200e610e4742ed5de251e26c4b750cb372484d0b648965acc218aa8201"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N132",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N132.json",
+      "sha256": "1fe0c736286613c71e848d1218e259721b46d6ac7a87e8efa39b6bc1000b4dc7"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N046",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N046.json",
+      "sha256": "7cbb40f646bccfcabb47c5c5aa5665947150cb64a1dc9680f20c6f67bbc4c3f6"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N088",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N088.json",
+      "sha256": "59641bf9486e4e1bdcd201e6917050dc448e12aa88a97d861496a0ff929aafdb"
+    },
+    {
+      "prompt": "P2",
+      "evidence_id": "N221",
+      "gpu": 0,
+      "file": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_heldout240_20261210_01/outputs/27B_gpu0/P2/N221.json",
+      "sha256": "d93b02059904252535a370eb61ecb036b7f6086771825e8c913b814e1a40c961"
+    }
+  ]
+}

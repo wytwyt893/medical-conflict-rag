@@ -1,0 +1,1081 @@
+{
+  "input_tokens": 2228,
+  "output_tokens": 716,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants after 12 weeks\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only returning participants after 12 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants after 12 weeks\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Maple admitted only returning participants after 12 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Maple\"\n        ],\n        \"predicate\": [\n          \"admitted\"\n        ],\n        \"object\": [\n          \"returning participants after 12 weeks\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants after 12 weeks\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"in this cohort at that follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"fatigue score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Maple slightly increased fatigue score\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"fatigue score\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 19.369475280000188,
+  "peak_GiB": 15.792983055114746,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants after 12 weeks"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "admitted only returning participants after 12 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted"
+        },
+        "object": {
+          "state": "observed",
+          "value": "returning participants after 12 weeks"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Maple admitted only returning participants after 12 weeks"
+        ],
+        "subject": [
+          "Protocol Maple"
+        ],
+        "predicate": [
+          "admitted"
+        ],
+        "object": [
+          "returning participants after 12 weeks"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants after 12 weeks"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "in this cohort at that follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "fatigue score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Maple slightly increased fatigue score"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "fatigue score"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N048",
+  "fingerprint": "b5de4a69f0c90886baf2604c15cb89c1eacf2f469c698c8c9d459b446da80f4d",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N048",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "admitted only returning participants after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Maple admitted only returning participants after 12 weeks"
+            ],
+            "subject": [
+              "Protocol Maple"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "returning participants after 12 weeks"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "in this cohort at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Maple slightly increased fatigue score"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "fatigue score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N048_P001",
+          "evidence_id": "N048",
+          "chunk_id": "syn_chunk_N048",
+          "document_id": "syn_doc_N048",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple admitted only returning participants after 12 weeks",
+                  "start": 0,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 15,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "returning participants after 12 weeks",
+                  "start": 29,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N048_P002",
+          "evidence_id": "N048",
+          "chunk_id": "syn_chunk_N048",
+          "document_id": "syn_doc_N048",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "fatigue score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Maple slightly increased fatigue score",
+                  "start": 68,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 102,
+                  "end": 115
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 125,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "fatigue score",
+                  "start": 135,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0004674240008171182
+    },
+    "1": {
+      "evidence_id": "N048",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "admitted only returning participants after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Maple admitted only returning participants after 12 weeks"
+            ],
+            "subject": [
+              "Protocol Maple"
+            ],
+            "predicate": [
+              "admitted"
+            ],
+            "object": [
+              "returning participants after 12 weeks"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "in this cohort at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Maple slightly increased fatigue score"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "fatigue score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N048_P001",
+          "evidence_id": "N048",
+          "chunk_id": "syn_chunk_N048",
+          "document_id": "syn_doc_N048",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted"
+            },
+            "object": {
+              "state": "observed",
+              "value": "returning participants after 12 weeks"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple admitted only returning participants after 12 weeks",
+                  "start": 0,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Maple",
+                  "start": 0,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted",
+                  "start": 15,
+                  "end": 23
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "returning participants after 12 weeks",
+                  "start": 29,
+                  "end": 66
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N048_P002",
+          "evidence_id": "N048",
+          "chunk_id": "syn_chunk_N048",
+          "document_id": "syn_doc_N048",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "fatigue score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Maple slightly increased fatigue score",
+                  "start": 68,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 102,
+                  "end": 115
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 125,
+                  "end": 134
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "fatigue score",
+                  "start": 135,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 3,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N048",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N048",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.00046637100058433134
+    }
+  }
+}

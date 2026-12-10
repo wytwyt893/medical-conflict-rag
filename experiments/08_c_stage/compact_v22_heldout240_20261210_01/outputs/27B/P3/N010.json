@@ -1,0 +1,606 @@
+{
+  "input_tokens": 2914,
+  "output_tokens": 438,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Willow\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"does not recommend\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Willow does not recommend\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"subject\": [\n          \"Study manual Willow\"\n        ],\n        \"predicate\": [\n          \"does not recommend\"\n        ],\n        \"object\": [\n          \"repeat measurement of task time\"\n        ],\n        \"polarity\": [\n          \"does not recommend\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 31.02266506199885,
+  "peak_GiB": 52.09506702423096,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Willow"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "does not recommend"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Willow does not recommend"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "subject": [
+          "Study manual Willow"
+        ],
+        "predicate": [
+          "does not recommend"
+        ],
+        "object": [
+          "repeat measurement of task time"
+        ],
+        "polarity": [
+          "does not recommend"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N010",
+  "fingerprint": "9fe66141f321955127f09b6271cc271b56b475d6de75c1e731a218743acdc188",
+  "model": "27B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N010",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Willow does not recommend"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "subject": [
+              "Study manual Willow"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ],
+            "polarity": [
+              "does not recommend"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N010_P001",
+          "evidence_id": "N010",
+          "chunk_id": "syn_chunk_N010",
+          "document_id": "syn_doc_N010",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow does not recommend",
+                  "start": 0,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 77,
+                  "end": 89
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 0,
+                  "end": 19
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 20,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 39,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 20,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003092839997407282
+    },
+    "1": {
+      "evidence_id": "N010",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Willow does not recommend"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "subject": [
+              "Study manual Willow"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ],
+            "polarity": [
+              "does not recommend"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N010_P001",
+          "evidence_id": "N010",
+          "chunk_id": "syn_chunk_N010",
+          "document_id": "syn_doc_N010",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow does not recommend",
+                  "start": 0,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 77,
+                  "end": 89
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 0,
+                  "end": 19
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 20,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 39,
+                  "end": 70
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 20,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003280669989180751
+    }
+  }
+}

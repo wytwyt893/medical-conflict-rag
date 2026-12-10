@@ -1,0 +1,635 @@
+{
+  "input_tokens": 2906,
+  "output_tokens": 448,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Flint\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Flint\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Flint slightly increased effort rating.\"\n        ],\n        \"restriction\": [\n          \"Session Flint\"\n        ],\n        \"subject\": [\n          \"Session Flint\"\n        ],\n        \"predicate\": [\n          \"slightly increased\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ],\n        \"polarity\": [\n          \"slightly increased\"\n        ],\n        \"effect_direction\": [\n          \"increased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 31.643272287999935,
+  "peak_GiB": 52.09503746032715,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "Session Flint"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Flint"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Flint slightly increased effort rating."
+        ],
+        "restriction": [
+          "Session Flint"
+        ],
+        "subject": [
+          "Session Flint"
+        ],
+        "predicate": [
+          "slightly increased"
+        ],
+        "object": [
+          "effort rating"
+        ],
+        "polarity": [
+          "slightly increased"
+        ],
+        "effect_direction": [
+          "increased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N226",
+  "fingerprint": "c2e3852f3afa36e858a6e8bf96de6bc623eb5c583fcc5af03997296cdf2ba0d5",
+  "model": "27B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N226",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Flint slightly increased effort rating."
+            ],
+            "restriction": [
+              "Session Flint"
+            ],
+            "subject": [
+              "Session Flint"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N226_P001",
+          "evidence_id": "N226",
+          "chunk_id": "syn_chunk_N226",
+          "document_id": "syn_doc_N226",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Flint slightly increased effort rating.",
+                  "start": 0,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Session Flint",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Flint",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 33,
+                  "end": 46
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 23,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00030416099980357103
+    },
+    "1": {
+      "evidence_id": "N226",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Flint slightly increased effort rating."
+            ],
+            "restriction": [
+              "Session Flint"
+            ],
+            "subject": [
+              "Session Flint"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N226_P001",
+          "evidence_id": "N226",
+          "chunk_id": "syn_chunk_N226",
+          "document_id": "syn_doc_N226",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Flint"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Flint slightly increased effort rating.",
+                  "start": 0,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Session Flint",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Flint",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 33,
+                  "end": 46
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 23,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00033393299963790923
+    }
+  }
+}

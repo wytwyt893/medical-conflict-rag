@@ -1,0 +1,751 @@
+{
+  "input_tokens": 2632,
+  "output_tokens": 486,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"statistically significant, p = 0.02\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Sage\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"5 points\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02).\"\n        ],\n        \"population\": [\n          \"among rural residents\"\n        ],\n        \"restriction\": [\n          \"(statistically significant, p = 0.02)\"\n        ],\n        \"subject\": [\n          \"Session Sage\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"effort rating\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ],\n        \"comparator\": [\n          \"compared with Session Reed\"\n        ],\n        \"effect_direction\": [\n          \"increased\"\n        ],\n        \"statistical_status\": [\n          \"statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"by 5 points\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 13.301653597999575,
+  "peak_GiB": 15.88822078704834,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "statistically significant, p = 0.02"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Sage"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session Reed"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "significant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "5 points"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02)."
+        ],
+        "population": [
+          "among rural residents"
+        ],
+        "restriction": [
+          "(statistically significant, p = 0.02)"
+        ],
+        "subject": [
+          "Session Sage"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "effort rating"
+        ],
+        "polarity": [
+          "increased"
+        ],
+        "comparator": [
+          "compared with Session Reed"
+        ],
+        "effect_direction": [
+          "increased"
+        ],
+        "statistical_status": [
+          "statistically significant"
+        ],
+        "quantitative_result": [
+          "by 5 points"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N108",
+  "fingerprint": "34be3a343bd203b497c274f2baf400c76491f771c5e9e4638728e393fe69209d",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N108",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "statistically significant, p = 0.02"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02)."
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "(statistically significant, p = 0.02)"
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Reed"
+            ],
+            "effect_direction": [
+              "increased"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 5 points"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N108_P001",
+          "evidence_id": "N108",
+          "chunk_id": "syn_chunk_N108",
+          "document_id": "syn_doc_N108",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "statistically significant, p = 0.02"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02).",
+                  "start": 0,
+                  "end": 151
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "(statistically significant, p = 0.02)",
+                  "start": 113,
+                  "end": 150
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 60,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Reed",
+                  "start": 86,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 114,
+                  "end": 139
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 5 points",
+                  "start": 74,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 9,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0004888929997832747
+    },
+    "1": {
+      "evidence_id": "N108",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "statistically significant, p = 0.02"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02)."
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "restriction": [
+              "(statistically significant, p = 0.02)"
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "effort rating"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Reed"
+            ],
+            "effect_direction": [
+              "increased"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 5 points"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N108_P001",
+          "evidence_id": "N108",
+          "chunk_id": "syn_chunk_N108",
+          "document_id": "syn_doc_N108",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "statistically significant, p = 0.02"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Reed"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "5 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among rural residents, Session Sage increased effort rating by 5 points compared with Session Reed (statistically significant, p = 0.02).",
+                  "start": 0,
+                  "end": 151
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "(statistically significant, p = 0.02)",
+                  "start": 113,
+                  "end": 150
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "effort rating",
+                  "start": 60,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Reed",
+                  "start": 86,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 114,
+                  "end": 139
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 5 points",
+                  "start": 74,
+                  "end": 85
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 9,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00036119899959885515
+    }
+  }
+}

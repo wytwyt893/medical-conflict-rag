@@ -1,0 +1,577 @@
+{
+  "input_tokens": 2512,
+  "output_tokens": 420,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"does not recommend\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"does not recommend\"\n        ],\n        \"population\": [\n          \"returning participants\"\n        ],\n        \"subject\": [\n          \"Study manual Reed\"\n        ],\n        \"predicate\": [\n          \"does not recommend\"\n        ],\n        \"object\": [\n          \"repeat measurement of task time\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 29.54087344200161,
+  "peak_GiB": 51.96257448196411,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Reed"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "does not recommend"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "does not recommend"
+        ],
+        "population": [
+          "returning participants"
+        ],
+        "subject": [
+          "Study manual Reed"
+        ],
+        "predicate": [
+          "does not recommend"
+        ],
+        "object": [
+          "repeat measurement of task time"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N007",
+  "fingerprint": "375c1306f1e93e1acea2c3c82bd42e2325b015dfc8536cfea4587a7ac68c119a",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N007",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "does not recommend"
+            ],
+            "population": [
+              "returning participants"
+            ],
+            "subject": [
+              "Study manual Reed"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N007_P001",
+          "evidence_id": "N007",
+          "chunk_id": "syn_chunk_N007",
+          "document_id": "syn_doc_N007",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 18,
+                  "end": 36
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "returning participants",
+                  "start": 75,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Reed",
+                  "start": 0,
+                  "end": 17
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 18,
+                  "end": 36
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 37,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0002948729998024646
+    },
+    "1": {
+      "evidence_id": "N007",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "does not recommend"
+            ],
+            "population": [
+              "returning participants"
+            ],
+            "subject": [
+              "Study manual Reed"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of task time"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N007_P001",
+          "evidence_id": "N007",
+          "chunk_id": "syn_chunk_N007",
+          "document_id": "syn_doc_N007",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Reed"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of task time"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 18,
+                  "end": 36
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "returning participants",
+                  "start": 75,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Reed",
+                  "start": 0,
+                  "end": 17
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 18,
+                  "end": 36
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of task time",
+                  "start": 37,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.000320672999805538
+    }
+  }
+}

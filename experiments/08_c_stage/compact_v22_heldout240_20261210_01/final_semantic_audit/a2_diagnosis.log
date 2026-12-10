@@ -1,0 +1,141 @@
+
+========== 27B ==========
+Field votes: 3740
+Aligned claims: 340
+Proxy decisions: {'correct': 2259, 'uncertain': 1201, 'not_applicable': 256, 'incorrect': 4, 'partial': 20}
+
+--- Non-correct votes by field ---
+comparator                300
+statistical_status        300
+quantitative_result       300
+restriction               256
+effect_direction          110
+population                 85
+polarity                   81
+predicate                  43
+statement_type              4
+subject                     2
+
+--- Difference categories ---
+other_proxy_difference              1139
+empty_state_difference               155
+observed_value_difference            119
+extra_observed_field                  63
+missing_observed_field                 5
+
+--- Cross-sentence TOP 15 ---
+comparator           other_proxy_difference           80
+statistical_status   other_proxy_difference           80
+quantitative_result  other_proxy_difference           80
+population           extra_observed_field             40
+polarity             empty_state_difference           40
+effect_direction     other_proxy_difference           40
+restriction          observed_value_difference        40
+predicate            observed_value_difference        11
+population           observed_value_difference        5
+
+--- Claims with diagnostic differences ---
+Count: 340
+Note: diagnostic count, not strict-F1 recomputation
+
+--- Cross-sentence condition diagnostics ---
+Condition differences: 165
+Reference found elsewhere: 1
+Prediction duplicated elsewhere: 40
+
+--- Quantitative diagnostics ---
+Aligned quantitative claims: 40
+All numbers in correct field: 40
+All numbers across fields: 40
+
+--- Representative condition cases ---
+N031 population Gold: None | Pred: younger adults | duplicate: ['object']
+N031 comparator Gold: None | Pred: None | duplicate: []
+N031 restriction Gold: after 11 weeks | Pred: at 11 weeks follow-up | duplicate: []
+N031 comparator Gold: None | Pred: None | duplicate: []
+N094 population Gold: None | Pred: day-shift workers | duplicate: ['object']
+
+--- Representative quantitative cases ---
+N173 Gold: 2 points; p = 0.02 | Pred: 2 points, p = 0.02 | elsewhere: []
+N057 Gold: 5 points; p = 0.24 | Pred: 5 points, p = 0.24 | elsewhere: []
+N237 Gold: 3 points; p = 0.02 | Pred: 3 points, p = 0.02 | elsewhere: []
+
+========== 8B ==========
+Field votes: 3421
+Aligned claims: 311
+Proxy decisions: {'correct': 1874, 'uncertain': 1395, 'not_applicable': 75, 'incorrect': 75, 'partial': 2}
+
+--- Non-correct votes by field ---
+quantitative_result       311
+comparator                272
+statistical_status        272
+restriction               250
+population                133
+polarity                  124
+effect_direction          123
+statement_type             17
+object                     16
+subject                    16
+predicate                  13
+
+--- Difference categories ---
+other_proxy_difference               897
+observed_value_difference            230
+empty_state_difference               213
+missing_observed_field               122
+extra_observed_field                  85
+
+--- Cross-sentence TOP 15 ---
+comparator           other_proxy_difference           38
+statistical_status   other_proxy_difference           38
+quantitative_result  empty_state_difference           28
+quantitative_result  other_proxy_difference           25
+effect_direction     missing_observed_field           18
+polarity             observed_value_difference        17
+subject              observed_value_difference        16
+comparator           empty_state_difference           15
+statistical_status   empty_state_difference           15
+polarity             empty_state_difference           14
+effect_direction     other_proxy_difference           14
+restriction          observed_value_difference        11
+population           observed_value_difference        9
+population           empty_state_difference           8
+population           extra_observed_field             7
+
+--- Claims with diagnostic differences ---
+Count: 311
+Note: diagnostic count, not strict-F1 recomputation
+
+--- Cross-sentence condition diagnostics ---
+Condition differences: 88
+Reference found elsewhere: 0
+Prediction duplicated elsewhere: 6
+
+--- Quantitative diagnostics ---
+Aligned quantitative claims: 39
+All numbers in correct field: 0
+All numbers across fields: 17
+
+--- Representative condition cases ---
+N031 population Gold: None | Pred: None | duplicate: []
+N031 comparator Gold: None | Pred: None | duplicate: []
+N031 comparator Gold: None | Pred: None | duplicate: []
+N094 population Gold: None | Pred: day-shift workers | duplicate: ['object']
+N094 comparator Gold: None | Pred: None | duplicate: []
+
+--- Representative quantitative cases ---
+N173 Gold: 2 points; p = 0.02 | Pred: 2 points | elsewhere: ['0.02']
+N057 Gold: 5 points; p = 0.24 | Pred: 5 points | elsewhere: []
+N133 Gold: 2 points; p = 0.24 | Pred: 2 points | elsewhere: []
+
+========== Repair negative effects ==========
+8B P2 Semantic Field F1 8
+8B P2 Source Semantic Support 23
+
+========== Limitations ==========
+Numeric presence does not establish correct units or binding.
+Field duplication does not establish semantic equivalence.
+Proxy differences are not verified medical errors.
+Original evaluator and predictions unchanged.
+
+CPU_AUDIT_A2_DONE

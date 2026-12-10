@@ -1,0 +1,1227 @@
+{
+  "input_tokens": 2925,
+  "output_tokens": 744,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 14 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Sage\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Sage admitted only day-shift workers after 14 weeks.\"\n        ],\n        \"population\": [\n          \"day-shift workers\"\n        ],\n        \"restriction\": [\n          \"after 14 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Sage\"\n        ],\n        \"predicate\": [\n          \"admitted only\"\n        ],\n        \"object\": [\n          \"day-shift workers\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"this cohort\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"at that follow-up\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Sage\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"comfort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In this cohort at that follow-up, Session Sage slightly increased comfort rating.\"\n        ],\n        \"population\": [\n          \"this cohort\"\n        ],\n        \"restriction\": [\n          \"at that follow-up\"\n        ],\n        \"subject\": [\n          \"Session Sage\"\n        ],\n        \"predicate\": [\n          \"slightly increased\"\n        ],\n        \"object\": [\n          \"comfort rating\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 19.910650600002555,
+  "peak_GiB": 15.957666397094727,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "condition"
+        },
+        "population": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "after 14 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Protocol Sage"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "admitted only"
+        },
+        "object": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "polarity": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Protocol Sage admitted only day-shift workers after 14 weeks."
+        ],
+        "population": [
+          "day-shift workers"
+        ],
+        "restriction": [
+          "after 14 weeks"
+        ],
+        "subject": [
+          "Protocol Sage"
+        ],
+        "predicate": [
+          "admitted only"
+        ],
+        "object": [
+          "day-shift workers"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "this cohort"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "at that follow-up"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Sage"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "comfort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In this cohort at that follow-up, Session Sage slightly increased comfort rating."
+        ],
+        "population": [
+          "this cohort"
+        ],
+        "restriction": [
+          "at that follow-up"
+        ],
+        "subject": [
+          "Session Sage"
+        ],
+        "predicate": [
+          "slightly increased"
+        ],
+        "object": [
+          "comfort rating"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N094",
+  "fingerprint": "c189ee7ec96c4557cfdd08eaaad3bb7f3fb7b2fb0788dd8110c83c59b30d8831",
+  "model": "8B",
+  "prompt": "P31",
+  "variants": {
+    "0": {
+      "evidence_id": "N094",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Sage admitted only day-shift workers after 14 weeks."
+            ],
+            "population": [
+              "day-shift workers"
+            ],
+            "restriction": [
+              "after 14 weeks"
+            ],
+            "subject": [
+              "Protocol Sage"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "day-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Sage slightly increased comfort rating."
+            ],
+            "population": [
+              "this cohort"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "comfort rating"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N094_P001",
+          "evidence_id": "N094",
+          "chunk_id": "syn_chunk_N094",
+          "document_id": "syn_doc_N094",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Sage admitted only day-shift workers after 14 weeks.",
+                  "start": 0,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 28,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 14 weeks",
+                  "start": 46,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Sage",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 14,
+                  "end": 27
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 28,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N094_P002",
+          "evidence_id": "N094",
+          "chunk_id": "syn_chunk_N094",
+          "document_id": "syn_doc_N094",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Sage slightly increased comfort rating.",
+                  "start": 62,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "this cohort",
+                  "start": 65,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 77,
+                  "end": 94
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 96,
+                  "end": 108
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 109,
+                  "end": 127
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 128,
+                  "end": 142
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0005419180015451275
+    },
+    "1": {
+      "evidence_id": "N094",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Protocol Sage admitted only day-shift workers after 14 weeks."
+            ],
+            "population": [
+              "day-shift workers"
+            ],
+            "restriction": [
+              "after 14 weeks"
+            ],
+            "subject": [
+              "Protocol Sage"
+            ],
+            "predicate": [
+              "admitted only"
+            ],
+            "object": [
+              "day-shift workers"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In this cohort at that follow-up, Session Sage slightly increased comfort rating."
+            ],
+            "population": [
+              "this cohort"
+            ],
+            "restriction": [
+              "at that follow-up"
+            ],
+            "subject": [
+              "Session Sage"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "comfort rating"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ],
+            "polarity": [
+              "slightly increased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N094_P001",
+          "evidence_id": "N094",
+          "chunk_id": "syn_chunk_N094",
+          "document_id": "syn_doc_N094",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "condition"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "after 14 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Protocol Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "admitted only"
+            },
+            "object": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "polarity": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Protocol Sage admitted only day-shift workers after 14 weeks.",
+                  "start": 0,
+                  "end": 61
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 28,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "after 14 weeks",
+                  "start": 46,
+                  "end": 60
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Protocol Sage",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "admitted only",
+                  "start": 14,
+                  "end": 27
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "day-shift workers",
+                  "start": 28,
+                  "end": 45
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N094_P002",
+          "evidence_id": "N094",
+          "chunk_id": "syn_chunk_N094",
+          "document_id": "syn_doc_N094",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "this cohort"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "at that follow-up"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Sage"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "comfort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In this cohort at that follow-up, Session Sage slightly increased comfort rating.",
+                  "start": 62,
+                  "end": 143
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "this cohort",
+                  "start": 65,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at that follow-up",
+                  "start": 77,
+                  "end": 94
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Sage",
+                  "start": 96,
+                  "end": 108
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 109,
+                  "end": 127
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "comfort rating",
+                  "start": 128,
+                  "end": 142
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 109,
+                  "end": 127
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 109,
+                  "end": 127
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N094",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N094",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0005624490004265681
+    }
+  }
+}

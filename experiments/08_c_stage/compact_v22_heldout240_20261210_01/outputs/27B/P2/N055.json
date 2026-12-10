@@ -1,0 +1,577 @@
+{
+  "input_tokens": 2512,
+  "output_tokens": 433,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"first-time attendees\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Amber\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"advises against\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of mobility score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Amber advises against repeat measurement of mobility score among first-time attendees.\"\n        ],\n        \"population\": [\n          \"first-time attendees\"\n        ],\n        \"subject\": [\n          \"Study manual Amber\"\n        ],\n        \"predicate\": [\n          \"advises against\"\n        ],\n        \"object\": [\n          \"repeat measurement of mobility score\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 30.465510717998768,
+  "peak_GiB": 51.96257448196411,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "first-time attendees"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Amber"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "advises against"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of mobility score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Amber advises against repeat measurement of mobility score among first-time attendees."
+        ],
+        "population": [
+          "first-time attendees"
+        ],
+        "subject": [
+          "Study manual Amber"
+        ],
+        "predicate": [
+          "advises against"
+        ],
+        "object": [
+          "repeat measurement of mobility score"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N055",
+  "fingerprint": "909b9c5e3947673dccdd8962d2b687901dc1678134b8695934c9faa5f270ec0c",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N055",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Amber advises against repeat measurement of mobility score among first-time attendees."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "subject": [
+              "Study manual Amber"
+            ],
+            "predicate": [
+              "advises against"
+            ],
+            "object": [
+              "repeat measurement of mobility score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N055_P001",
+          "evidence_id": "N055",
+          "chunk_id": "syn_chunk_N055",
+          "document_id": "syn_doc_N055",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of mobility score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Amber advises against repeat measurement of mobility score among first-time attendees.",
+                  "start": 0,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 78,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Amber",
+                  "start": 0,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "advises against",
+                  "start": 19,
+                  "end": 34
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of mobility score",
+                  "start": 35,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0004112939986953279
+    },
+    "1": {
+      "evidence_id": "N055",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of mobility score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Amber advises against repeat measurement of mobility score among first-time attendees."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "subject": [
+              "Study manual Amber"
+            ],
+            "predicate": [
+              "advises against"
+            ],
+            "object": [
+              "repeat measurement of mobility score"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N055_P001",
+          "evidence_id": "N055",
+          "chunk_id": "syn_chunk_N055",
+          "document_id": "syn_doc_N055",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Amber"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "advises against"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of mobility score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Amber advises against repeat measurement of mobility score among first-time attendees.",
+                  "start": 0,
+                  "end": 99
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 78,
+                  "end": 98
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Amber",
+                  "start": 0,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "advises against",
+                  "start": 19,
+                  "end": 34
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of mobility score",
+                  "start": 35,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003508610006974777
+    }
+  }
+}

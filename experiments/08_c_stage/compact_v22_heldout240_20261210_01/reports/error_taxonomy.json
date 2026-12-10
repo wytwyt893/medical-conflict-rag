@@ -1,0 +1,2752 @@
+{
+  "dev24/8B P2/source_not_locatable": {
+    "occurrences": 55,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 24,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 24,
+      "value": 0.666667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P2/source_semantics_needs_review": {
+    "occurrences": 45,
+    "affected_evidence": 21,
+    "affected_prediction_claims": 26,
+    "evidence_prevalence": {
+      "num": 21,
+      "den": 24,
+      "value": 0.875
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P2/field_population": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_polarity": {
+    "occurrences": 24,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 24,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 24,
+      "value": 0.666667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_quantitative_result": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_predicate": {
+    "occurrences": 5,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_effect_direction": {
+    "occurrences": 14,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 14,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 24,
+      "value": 0.333333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_restriction": {
+    "occurrences": 5,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_object": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/invalid_model_state": {
+    "occurrences": 3,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/field_statement_type": {
+    "occurrences": 6,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/unmatched_reference": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "dev24/8B P2/unmatched_prediction": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "dev24/8B P2/field_comparator": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/wrong_polarity_direction": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/missing_population": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/extra_restriction_review": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/extra_comparator_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/source_not_locatable": {
+    "occurrences": 49,
+    "affected_evidence": 15,
+    "affected_prediction_claims": 22,
+    "evidence_prevalence": {
+      "num": 15,
+      "den": 24,
+      "value": 0.625
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P2+Repair/source_semantics_needs_review": {
+    "occurrences": 49,
+    "affected_evidence": 24,
+    "affected_prediction_claims": 31,
+    "evidence_prevalence": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P2+Repair/field_population": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_quantitative_result": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_predicate": {
+    "occurrences": 5,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_polarity": {
+    "occurrences": 23,
+    "affected_evidence": 15,
+    "affected_prediction_claims": 23,
+    "evidence_prevalence": {
+      "num": 15,
+      "den": 24,
+      "value": 0.625
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_effect_direction": {
+    "occurrences": 14,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 14,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 24,
+      "value": 0.333333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_restriction": {
+    "occurrences": 5,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_object": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_statement_type": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/field_comparator": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/missing_population": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/extra_restriction_review": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/wrong_polarity_direction": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/extra_comparator_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P2+Repair/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/source_semantics_needs_review": {
+    "occurrences": 59,
+    "affected_evidence": 24,
+    "affected_prediction_claims": 33,
+    "evidence_prevalence": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P3/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 6,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 6,
+      "den": 24,
+      "value": 0.25
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_polarity": {
+    "occurrences": 17,
+    "affected_evidence": 13,
+    "affected_prediction_claims": 17,
+    "evidence_prevalence": {
+      "num": 13,
+      "den": 24,
+      "value": 0.541667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_effect_direction": {
+    "occurrences": 10,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 10,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 24,
+      "value": 0.291667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_quantitative_result": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/source_not_locatable": {
+    "occurrences": 27,
+    "affected_evidence": 12,
+    "affected_prediction_claims": 18,
+    "evidence_prevalence": {
+      "num": 12,
+      "den": 24,
+      "value": 0.5
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P3/field_population": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_predicate": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_object": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_statement_type": {
+    "occurrences": 3,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/field_comparator": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/unmatched_prediction": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "dev24/8B P3/wrong_polarity_direction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/extra_restriction_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/wrong_polarity_strength": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/missing_population": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/missing_restriction": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/extra_comparator_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/count_excess_proxy": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/source_semantics_needs_review": {
+    "occurrences": 59,
+    "affected_evidence": 24,
+    "affected_prediction_claims": 33,
+    "evidence_prevalence": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P3+Repair/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 6,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 6,
+      "den": 24,
+      "value": 0.25
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_polarity": {
+    "occurrences": 17,
+    "affected_evidence": 13,
+    "affected_prediction_claims": 17,
+    "evidence_prevalence": {
+      "num": 13,
+      "den": 24,
+      "value": 0.541667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_effect_direction": {
+    "occurrences": 10,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 10,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 24,
+      "value": 0.291667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_quantitative_result": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/source_not_locatable": {
+    "occurrences": 27,
+    "affected_evidence": 12,
+    "affected_prediction_claims": 18,
+    "evidence_prevalence": {
+      "num": 12,
+      "den": 24,
+      "value": 0.5
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/8B P3+Repair/field_population": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_predicate": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_object": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_statement_type": {
+    "occurrences": 3,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/field_comparator": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/unmatched_prediction": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "dev24/8B P3+Repair/wrong_polarity_direction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/extra_restriction_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/wrong_polarity_strength": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/missing_population": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 24,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/missing_restriction": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/extra_comparator_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 24,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/count_excess_proxy": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/8B P3+Repair/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/source_not_locatable": {
+    "occurrences": 23,
+    "affected_evidence": 11,
+    "affected_prediction_claims": 14,
+    "evidence_prevalence": {
+      "num": 11,
+      "den": 24,
+      "value": 0.458333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P2/source_semantics_needs_review": {
+    "occurrences": 61,
+    "affected_evidence": 24,
+    "affected_prediction_claims": 34,
+    "evidence_prevalence": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P2/field_polarity": {
+    "occurrences": 13,
+    "affected_evidence": 10,
+    "affected_prediction_claims": 13,
+    "evidence_prevalence": {
+      "num": 10,
+      "den": 24,
+      "value": 0.416667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/field_effect_direction": {
+    "occurrences": 8,
+    "affected_evidence": 6,
+    "affected_prediction_claims": 8,
+    "evidence_prevalence": {
+      "num": 6,
+      "den": 24,
+      "value": 0.25
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/field_predicate": {
+    "occurrences": 10,
+    "affected_evidence": 9,
+    "affected_prediction_claims": 10,
+    "evidence_prevalence": {
+      "num": 9,
+      "den": 24,
+      "value": 0.375
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/source_semantics_needs_review": {
+    "occurrences": 61,
+    "affected_evidence": 24,
+    "affected_prediction_claims": 34,
+    "evidence_prevalence": {
+      "num": 24,
+      "den": 24,
+      "value": 1.0
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P2+Repair/source_not_locatable": {
+    "occurrences": 16,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 10,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 24,
+      "value": 0.333333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P2+Repair/field_predicate": {
+    "occurrences": 9,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 9,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 24,
+      "value": 0.333333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/field_effect_direction": {
+    "occurrences": 5,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/field_polarity": {
+    "occurrences": 10,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 10,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 24,
+      "value": 0.291667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P2+Repair/uncertainty_state_change": {
+    "occurrences": 2,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3/source_semantics_needs_review": {
+    "occurrences": 54,
+    "affected_evidence": 23,
+    "affected_prediction_claims": 33,
+    "evidence_prevalence": {
+      "num": 23,
+      "den": 24,
+      "value": 0.958333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P3/field_quantitative_result": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3/field_predicate": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3/field_polarity": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3+Repair/source_semantics_needs_review": {
+    "occurrences": 54,
+    "affected_evidence": 23,
+    "affected_prediction_claims": 33,
+    "evidence_prevalence": {
+      "num": 23,
+      "den": 24,
+      "value": 0.958333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "dev24/27B P3+Repair/field_quantitative_result": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 24,
+      "value": 0.041667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3+Repair/field_restriction": {
+    "occurrences": 6,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 6,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 24,
+      "value": 0.208333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3+Repair/field_predicate": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3+Repair/field_polarity": {
+    "occurrences": 3,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 3,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "dev24/27B P3+Repair/missing_restriction": {
+    "occurrences": 4,
+    "affected_evidence": 3,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 3,
+      "den": 24,
+      "value": 0.125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/source_not_locatable": {
+    "occurrences": 580,
+    "affected_evidence": 154,
+    "affected_prediction_claims": 223,
+    "evidence_prevalence": {
+      "num": 154,
+      "den": 240,
+      "value": 0.641667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P2/source_semantics_needs_review": {
+    "occurrences": 759,
+    "affected_evidence": 226,
+    "affected_prediction_claims": 311,
+    "evidence_prevalence": {
+      "num": 226,
+      "den": 240,
+      "value": 0.941667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P2/field_population": {
+    "occurrences": 91,
+    "affected_evidence": 61,
+    "affected_prediction_claims": 91,
+    "evidence_prevalence": {
+      "num": 61,
+      "den": 240,
+      "value": 0.254167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_restriction": {
+    "occurrences": 137,
+    "affected_evidence": 123,
+    "affected_prediction_claims": 137,
+    "evidence_prevalence": {
+      "num": 123,
+      "den": 240,
+      "value": 0.5125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_polarity": {
+    "occurrences": 215,
+    "affected_evidence": 169,
+    "affected_prediction_claims": 215,
+    "evidence_prevalence": {
+      "num": 169,
+      "den": 240,
+      "value": 0.704167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_effect_direction": {
+    "occurrences": 155,
+    "affected_evidence": 111,
+    "affected_prediction_claims": 155,
+    "evidence_prevalence": {
+      "num": 111,
+      "den": 240,
+      "value": 0.4625
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_quantitative_result": {
+    "occurrences": 42,
+    "affected_evidence": 42,
+    "affected_prediction_claims": 42,
+    "evidence_prevalence": {
+      "num": 42,
+      "den": 240,
+      "value": 0.175
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_predicate": {
+    "occurrences": 97,
+    "affected_evidence": 90,
+    "affected_prediction_claims": 97,
+    "evidence_prevalence": {
+      "num": 90,
+      "den": 240,
+      "value": 0.375
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_statement_type": {
+    "occurrences": 28,
+    "affected_evidence": 28,
+    "affected_prediction_claims": 28,
+    "evidence_prevalence": {
+      "num": 28,
+      "den": 240,
+      "value": 0.116667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_object": {
+    "occurrences": 19,
+    "affected_evidence": 19,
+    "affected_prediction_claims": 19,
+    "evidence_prevalence": {
+      "num": 19,
+      "den": 240,
+      "value": 0.079167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/field_statistical_status": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/invalid_model_state": {
+    "occurrences": 25,
+    "affected_evidence": 23,
+    "affected_prediction_claims": 25,
+    "evidence_prevalence": {
+      "num": 23,
+      "den": 240,
+      "value": 0.095833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/unmatched_reference": {
+    "occurrences": 15,
+    "affected_evidence": 15,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 15,
+      "den": 240,
+      "value": 0.0625
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P2/unmatched_prediction": {
+    "occurrences": 6,
+    "affected_evidence": 6,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 6,
+      "den": 240,
+      "value": 0.025
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P2/field_subject": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/extra_population_review": {
+    "occurrences": 20,
+    "affected_evidence": 20,
+    "affected_prediction_claims": 20,
+    "evidence_prevalence": {
+      "num": 20,
+      "den": 240,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/extra_restriction_review": {
+    "occurrences": 57,
+    "affected_evidence": 56,
+    "affected_prediction_claims": 57,
+    "evidence_prevalence": {
+      "num": 56,
+      "den": 240,
+      "value": 0.233333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/wrong_polarity_strength": {
+    "occurrences": 28,
+    "affected_evidence": 27,
+    "affected_prediction_claims": 28,
+    "evidence_prevalence": {
+      "num": 27,
+      "den": 240,
+      "value": 0.1125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/missing_population": {
+    "occurrences": 58,
+    "affected_evidence": 34,
+    "affected_prediction_claims": 58,
+    "evidence_prevalence": {
+      "num": 34,
+      "den": 240,
+      "value": 0.141667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/count_deficit_proxy": {
+    "occurrences": 11,
+    "affected_evidence": 11,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 11,
+      "den": 240,
+      "value": 0.045833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/count_excess_proxy": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/missing_restriction": {
+    "occurrences": 9,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 9,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/wrong_polarity_direction": {
+    "occurrences": 5,
+    "affected_evidence": 5,
+    "affected_prediction_claims": 5,
+    "evidence_prevalence": {
+      "num": 5,
+      "den": 240,
+      "value": 0.020833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2/extra_quantitative_result_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/source_not_locatable": {
+    "occurrences": 403,
+    "affected_evidence": 123,
+    "affected_prediction_claims": 168,
+    "evidence_prevalence": {
+      "num": 123,
+      "den": 240,
+      "value": 0.5125
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P2+Repair/source_semantics_needs_review": {
+    "occurrences": 780,
+    "affected_evidence": 231,
+    "affected_prediction_claims": 316,
+    "evidence_prevalence": {
+      "num": 231,
+      "den": 240,
+      "value": 0.9625
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P2+Repair/field_population": {
+    "occurrences": 91,
+    "affected_evidence": 61,
+    "affected_prediction_claims": 91,
+    "evidence_prevalence": {
+      "num": 61,
+      "den": 240,
+      "value": 0.254167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_restriction": {
+    "occurrences": 137,
+    "affected_evidence": 123,
+    "affected_prediction_claims": 137,
+    "evidence_prevalence": {
+      "num": 123,
+      "den": 240,
+      "value": 0.5125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_polarity": {
+    "occurrences": 126,
+    "affected_evidence": 115,
+    "affected_prediction_claims": 126,
+    "evidence_prevalence": {
+      "num": 115,
+      "den": 240,
+      "value": 0.479167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_effect_direction": {
+    "occurrences": 68,
+    "affected_evidence": 59,
+    "affected_prediction_claims": 68,
+    "evidence_prevalence": {
+      "num": 59,
+      "den": 240,
+      "value": 0.245833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_quantitative_result": {
+    "occurrences": 42,
+    "affected_evidence": 42,
+    "affected_prediction_claims": 42,
+    "evidence_prevalence": {
+      "num": 42,
+      "den": 240,
+      "value": 0.175
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_predicate": {
+    "occurrences": 94,
+    "affected_evidence": 88,
+    "affected_prediction_claims": 94,
+    "evidence_prevalence": {
+      "num": 88,
+      "den": 240,
+      "value": 0.366667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_statement_type": {
+    "occurrences": 13,
+    "affected_evidence": 13,
+    "affected_prediction_claims": 13,
+    "evidence_prevalence": {
+      "num": 13,
+      "den": 240,
+      "value": 0.054167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_object": {
+    "occurrences": 19,
+    "affected_evidence": 19,
+    "affected_prediction_claims": 19,
+    "evidence_prevalence": {
+      "num": 19,
+      "den": 240,
+      "value": 0.079167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/field_statistical_status": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/unmatched_reference": {
+    "occurrences": 15,
+    "affected_evidence": 15,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 15,
+      "den": 240,
+      "value": 0.0625
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P2+Repair/unmatched_prediction": {
+    "occurrences": 6,
+    "affected_evidence": 6,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 6,
+      "den": 240,
+      "value": 0.025
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P2+Repair/field_subject": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/extra_population_review": {
+    "occurrences": 20,
+    "affected_evidence": 20,
+    "affected_prediction_claims": 20,
+    "evidence_prevalence": {
+      "num": 20,
+      "den": 240,
+      "value": 0.083333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/extra_restriction_review": {
+    "occurrences": 57,
+    "affected_evidence": 56,
+    "affected_prediction_claims": 57,
+    "evidence_prevalence": {
+      "num": 56,
+      "den": 240,
+      "value": 0.233333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/wrong_polarity_strength": {
+    "occurrences": 27,
+    "affected_evidence": 26,
+    "affected_prediction_claims": 27,
+    "evidence_prevalence": {
+      "num": 26,
+      "den": 240,
+      "value": 0.108333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/missing_population": {
+    "occurrences": 58,
+    "affected_evidence": 34,
+    "affected_prediction_claims": 58,
+    "evidence_prevalence": {
+      "num": 34,
+      "den": 240,
+      "value": 0.141667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/count_deficit_proxy": {
+    "occurrences": 11,
+    "affected_evidence": 11,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 11,
+      "den": 240,
+      "value": 0.045833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/count_excess_proxy": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/missing_restriction": {
+    "occurrences": 9,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 9,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/wrong_polarity_direction": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P2+Repair/extra_quantitative_result_review": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/source_not_locatable": {
+    "occurrences": 135,
+    "affected_evidence": 77,
+    "affected_prediction_claims": 121,
+    "evidence_prevalence": {
+      "num": 77,
+      "den": 240,
+      "value": 0.320833
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P3/source_semantics_needs_review": {
+    "occurrences": 787,
+    "affected_evidence": 236,
+    "affected_prediction_claims": 311,
+    "evidence_prevalence": {
+      "num": 236,
+      "den": 240,
+      "value": 0.983333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P3/field_polarity": {
+    "occurrences": 117,
+    "affected_evidence": 113,
+    "affected_prediction_claims": 117,
+    "evidence_prevalence": {
+      "num": 113,
+      "den": 240,
+      "value": 0.470833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_effect_direction": {
+    "occurrences": 67,
+    "affected_evidence": 55,
+    "affected_prediction_claims": 67,
+    "evidence_prevalence": {
+      "num": 55,
+      "den": 240,
+      "value": 0.229167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_restriction": {
+    "occurrences": 127,
+    "affected_evidence": 112,
+    "affected_prediction_claims": 127,
+    "evidence_prevalence": {
+      "num": 112,
+      "den": 240,
+      "value": 0.466667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_quantitative_result": {
+    "occurrences": 39,
+    "affected_evidence": 39,
+    "affected_prediction_claims": 39,
+    "evidence_prevalence": {
+      "num": 39,
+      "den": 240,
+      "value": 0.1625
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_population": {
+    "occurrences": 85,
+    "affected_evidence": 49,
+    "affected_prediction_claims": 85,
+    "evidence_prevalence": {
+      "num": 49,
+      "den": 240,
+      "value": 0.204167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_predicate": {
+    "occurrences": 13,
+    "affected_evidence": 13,
+    "affected_prediction_claims": 13,
+    "evidence_prevalence": {
+      "num": 13,
+      "den": 240,
+      "value": 0.054167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_statement_type": {
+    "occurrences": 17,
+    "affected_evidence": 17,
+    "affected_prediction_claims": 17,
+    "evidence_prevalence": {
+      "num": 17,
+      "den": 240,
+      "value": 0.070833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/field_object": {
+    "occurrences": 16,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 16,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 240,
+      "value": 0.066667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/unmatched_reference": {
+    "occurrences": 27,
+    "affected_evidence": 27,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 27,
+      "den": 240,
+      "value": 0.1125
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P3/unmatched_prediction": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P3/field_subject": {
+    "occurrences": 16,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 16,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 240,
+      "value": 0.066667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/extra_restriction_review": {
+    "occurrences": 65,
+    "affected_evidence": 65,
+    "affected_prediction_claims": 65,
+    "evidence_prevalence": {
+      "num": 65,
+      "den": 240,
+      "value": 0.270833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/wrong_polarity_strength": {
+    "occurrences": 59,
+    "affected_evidence": 56,
+    "affected_prediction_claims": 59,
+    "evidence_prevalence": {
+      "num": 56,
+      "den": 240,
+      "value": 0.233333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/missing_population": {
+    "occurrences": 69,
+    "affected_evidence": 36,
+    "affected_prediction_claims": 69,
+    "evidence_prevalence": {
+      "num": 36,
+      "den": 240,
+      "value": 0.15
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/extra_population_review": {
+    "occurrences": 7,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/wrong_polarity_direction": {
+    "occurrences": 32,
+    "affected_evidence": 32,
+    "affected_prediction_claims": 32,
+    "evidence_prevalence": {
+      "num": 32,
+      "den": 240,
+      "value": 0.133333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3/count_deficit_proxy": {
+    "occurrences": 25,
+    "affected_evidence": 25,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 25,
+      "den": 240,
+      "value": 0.104167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/source_not_locatable": {
+    "occurrences": 108,
+    "affected_evidence": 63,
+    "affected_prediction_claims": 99,
+    "evidence_prevalence": {
+      "num": 63,
+      "den": 240,
+      "value": 0.2625
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P3+Repair/source_semantics_needs_review": {
+    "occurrences": 754,
+    "affected_evidence": 236,
+    "affected_prediction_claims": 311,
+    "evidence_prevalence": {
+      "num": 236,
+      "den": 240,
+      "value": 0.983333
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/8B P3+Repair/field_polarity": {
+    "occurrences": 79,
+    "affected_evidence": 79,
+    "affected_prediction_claims": 79,
+    "evidence_prevalence": {
+      "num": 79,
+      "den": 240,
+      "value": 0.329167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_effect_direction": {
+    "occurrences": 45,
+    "affected_evidence": 41,
+    "affected_prediction_claims": 45,
+    "evidence_prevalence": {
+      "num": 41,
+      "den": 240,
+      "value": 0.170833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_restriction": {
+    "occurrences": 127,
+    "affected_evidence": 112,
+    "affected_prediction_claims": 127,
+    "evidence_prevalence": {
+      "num": 112,
+      "den": 240,
+      "value": 0.466667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_quantitative_result": {
+    "occurrences": 39,
+    "affected_evidence": 39,
+    "affected_prediction_claims": 39,
+    "evidence_prevalence": {
+      "num": 39,
+      "den": 240,
+      "value": 0.1625
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_population": {
+    "occurrences": 85,
+    "affected_evidence": 49,
+    "affected_prediction_claims": 85,
+    "evidence_prevalence": {
+      "num": 49,
+      "den": 240,
+      "value": 0.204167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_predicate": {
+    "occurrences": 13,
+    "affected_evidence": 13,
+    "affected_prediction_claims": 13,
+    "evidence_prevalence": {
+      "num": 13,
+      "den": 240,
+      "value": 0.054167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_statement_type": {
+    "occurrences": 17,
+    "affected_evidence": 17,
+    "affected_prediction_claims": 17,
+    "evidence_prevalence": {
+      "num": 17,
+      "den": 240,
+      "value": 0.070833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/field_object": {
+    "occurrences": 16,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 16,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 240,
+      "value": 0.066667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/unmatched_reference": {
+    "occurrences": 27,
+    "affected_evidence": 27,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 27,
+      "den": 240,
+      "value": 0.1125
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P3+Repair/unmatched_prediction": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/8B P3+Repair/field_subject": {
+    "occurrences": 16,
+    "affected_evidence": 16,
+    "affected_prediction_claims": 16,
+    "evidence_prevalence": {
+      "num": 16,
+      "den": 240,
+      "value": 0.066667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/extra_restriction_review": {
+    "occurrences": 65,
+    "affected_evidence": 65,
+    "affected_prediction_claims": 65,
+    "evidence_prevalence": {
+      "num": 65,
+      "den": 240,
+      "value": 0.270833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/wrong_polarity_strength": {
+    "occurrences": 35,
+    "affected_evidence": 35,
+    "affected_prediction_claims": 35,
+    "evidence_prevalence": {
+      "num": 35,
+      "den": 240,
+      "value": 0.145833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/missing_population": {
+    "occurrences": 69,
+    "affected_evidence": 36,
+    "affected_prediction_claims": 69,
+    "evidence_prevalence": {
+      "num": 36,
+      "den": 240,
+      "value": 0.15
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/extra_population_review": {
+    "occurrences": 7,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/wrong_polarity_direction": {
+    "occurrences": 23,
+    "affected_evidence": 23,
+    "affected_prediction_claims": 23,
+    "evidence_prevalence": {
+      "num": 23,
+      "den": 240,
+      "value": 0.095833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/8B P3+Repair/count_deficit_proxy": {
+    "occurrences": 25,
+    "affected_evidence": 25,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 25,
+      "den": 240,
+      "value": 0.104167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/source_not_locatable": {
+    "occurrences": 373,
+    "affected_evidence": 148,
+    "affected_prediction_claims": 200,
+    "evidence_prevalence": {
+      "num": 148,
+      "den": 240,
+      "value": 0.616667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P2/source_semantics_needs_review": {
+    "occurrences": 803,
+    "affected_evidence": 232,
+    "affected_prediction_claims": 331,
+    "evidence_prevalence": {
+      "num": 232,
+      "den": 240,
+      "value": 0.966667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P2/field_population": {
+    "occurrences": 53,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 53,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_predicate": {
+    "occurrences": 100,
+    "affected_evidence": 91,
+    "affected_prediction_claims": 100,
+    "evidence_prevalence": {
+      "num": 91,
+      "den": 240,
+      "value": 0.379167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_restriction": {
+    "occurrences": 93,
+    "affected_evidence": 83,
+    "affected_prediction_claims": 93,
+    "evidence_prevalence": {
+      "num": 83,
+      "den": 240,
+      "value": 0.345833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_polarity": {
+    "occurrences": 178,
+    "affected_evidence": 130,
+    "affected_prediction_claims": 178,
+    "evidence_prevalence": {
+      "num": 130,
+      "den": 240,
+      "value": 0.541667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_effect_direction": {
+    "occurrences": 173,
+    "affected_evidence": 123,
+    "affected_prediction_claims": 173,
+    "evidence_prevalence": {
+      "num": 123,
+      "den": 240,
+      "value": 0.5125
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/format": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/unmatched_reference": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/27B P2/field_statement_type": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_subject": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/field_quantitative_result": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/extra_population_review": {
+    "occurrences": 40,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 40,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/extra_restriction_review": {
+    "occurrences": 29,
+    "affected_evidence": 26,
+    "affected_prediction_claims": 29,
+    "evidence_prevalence": {
+      "num": 26,
+      "den": 240,
+      "value": 0.108333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2/count_deficit_proxy": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/source_not_locatable": {
+    "occurrences": 151,
+    "affected_evidence": 84,
+    "affected_prediction_claims": 92,
+    "evidence_prevalence": {
+      "num": 84,
+      "den": 240,
+      "value": 0.35
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P2+Repair/source_semantics_needs_review": {
+    "occurrences": 803,
+    "affected_evidence": 232,
+    "affected_prediction_claims": 331,
+    "evidence_prevalence": {
+      "num": 232,
+      "den": 240,
+      "value": 0.966667
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P2+Repair/field_population": {
+    "occurrences": 53,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 53,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_predicate": {
+    "occurrences": 99,
+    "affected_evidence": 91,
+    "affected_prediction_claims": 99,
+    "evidence_prevalence": {
+      "num": 91,
+      "den": 240,
+      "value": 0.379167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_restriction": {
+    "occurrences": 93,
+    "affected_evidence": 83,
+    "affected_prediction_claims": 93,
+    "evidence_prevalence": {
+      "num": 83,
+      "den": 240,
+      "value": 0.345833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_polarity": {
+    "occurrences": 68,
+    "affected_evidence": 65,
+    "affected_prediction_claims": 68,
+    "evidence_prevalence": {
+      "num": 65,
+      "den": 240,
+      "value": 0.270833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_effect_direction": {
+    "occurrences": 62,
+    "affected_evidence": 58,
+    "affected_prediction_claims": 62,
+    "evidence_prevalence": {
+      "num": 58,
+      "den": 240,
+      "value": 0.241667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/format": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/unmatched_reference": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "alignment/manual review"
+  },
+  "new_test/27B P2+Repair/field_statement_type": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_subject": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/field_quantitative_result": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/extra_population_review": {
+    "occurrences": 40,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 40,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/extra_restriction_review": {
+    "occurrences": 29,
+    "affected_evidence": 26,
+    "affected_prediction_claims": 29,
+    "evidence_prevalence": {
+      "num": 26,
+      "den": 240,
+      "value": 0.108333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P2+Repair/count_deficit_proxy": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 0,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/source_semantics_needs_review": {
+    "occurrences": 708,
+    "affected_evidence": 234,
+    "affected_prediction_claims": 334,
+    "evidence_prevalence": {
+      "num": 234,
+      "den": 240,
+      "value": 0.975
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P3/field_population": {
+    "occurrences": 45,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 45,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_restriction": {
+    "occurrences": 75,
+    "affected_evidence": 67,
+    "affected_prediction_claims": 75,
+    "evidence_prevalence": {
+      "num": 67,
+      "den": 240,
+      "value": 0.279167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_polarity": {
+    "occurrences": 11,
+    "affected_evidence": 11,
+    "affected_prediction_claims": 11,
+    "evidence_prevalence": {
+      "num": 11,
+      "den": 240,
+      "value": 0.045833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_effect_direction": {
+    "occurrences": 7,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_statement_type": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_predicate": {
+    "occurrences": 43,
+    "affected_evidence": 43,
+    "affected_prediction_claims": 43,
+    "evidence_prevalence": {
+      "num": 43,
+      "den": 240,
+      "value": 0.179167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/field_subject": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/source_not_locatable": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P3/extra_population_review": {
+    "occurrences": 40,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 40,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3/extra_restriction_review": {
+    "occurrences": 9,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 9,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 240,
+      "value": 0.033333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/source_semantics_needs_review": {
+    "occurrences": 708,
+    "affected_evidence": 234,
+    "affected_prediction_claims": 334,
+    "evidence_prevalence": {
+      "num": 234,
+      "den": 240,
+      "value": 0.975
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P3+Repair/field_population": {
+    "occurrences": 45,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 45,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_restriction": {
+    "occurrences": 75,
+    "affected_evidence": 67,
+    "affected_prediction_claims": 75,
+    "evidence_prevalence": {
+      "num": 67,
+      "den": 240,
+      "value": 0.279167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_polarity": {
+    "occurrences": 11,
+    "affected_evidence": 11,
+    "affected_prediction_claims": 11,
+    "evidence_prevalence": {
+      "num": 11,
+      "den": 240,
+      "value": 0.045833
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_effect_direction": {
+    "occurrences": 7,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_statement_type": {
+    "occurrences": 4,
+    "affected_evidence": 4,
+    "affected_prediction_claims": 4,
+    "evidence_prevalence": {
+      "num": 4,
+      "den": 240,
+      "value": 0.016667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_predicate": {
+    "occurrences": 43,
+    "affected_evidence": 43,
+    "affected_prediction_claims": 43,
+    "evidence_prevalence": {
+      "num": 43,
+      "den": 240,
+      "value": 0.179167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/field_subject": {
+    "occurrences": 2,
+    "affected_evidence": 2,
+    "affected_prediction_claims": 2,
+    "evidence_prevalence": {
+      "num": 2,
+      "den": 240,
+      "value": 0.008333
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/source_not_locatable": {
+    "occurrences": 1,
+    "affected_evidence": 1,
+    "affected_prediction_claims": 1,
+    "evidence_prevalence": {
+      "num": 1,
+      "den": 240,
+      "value": 0.004167
+    },
+    "attribution": "source verification/manual review"
+  },
+  "new_test/27B P3+Repair/extra_population_review": {
+    "occurrences": 40,
+    "affected_evidence": 40,
+    "affected_prediction_claims": 40,
+    "evidence_prevalence": {
+      "num": 40,
+      "den": 240,
+      "value": 0.166667
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/uncertainty_state_change": {
+    "occurrences": 14,
+    "affected_evidence": 7,
+    "affected_prediction_claims": 7,
+    "evidence_prevalence": {
+      "num": 7,
+      "den": 240,
+      "value": 0.029167
+    },
+    "attribution": "extraction or deterministic grading"
+  },
+  "new_test/27B P3+Repair/extra_restriction_review": {
+    "occurrences": 9,
+    "affected_evidence": 8,
+    "affected_prediction_claims": 9,
+    "evidence_prevalence": {
+      "num": 8,
+      "den": 240,
+      "value": 0.033333
+    },
+    "attribution": "extraction or deterministic grading"
+  }
+}

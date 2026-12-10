@@ -1,0 +1,67 @@
+========== A1. 数据完整性 ==========
+Evidence: 240
+Gold Claims: 340
+cross_sentence 40
+quantitative 40
+modality 40
+multi 40
+conditions 40
+atomic 40
+
+========== A2. 逐字段评价记录 ==========
+
+FILE: 27B P3+Repair_field_votes.jsonl
+ROWS: 3740
+KEYS: ['evidence_id', 'gold_index', 'raw_claim_index', 'field', 'reference', 'prediction', 'reference_state', 'predicted_state', 'proxy_decision', 'shared_reference_offset', 'semantic_entailment']
+FIRST RECORD:
+{"evidence_id": "N031", "gold_index": 0, "raw_claim_index": 0, "field": "statement_type", "reference": "condition", "prediction": "condition", "reference_state": "observed", "predicted_state": "observed", "proxy_decision": "correct", "shared_reference_offset": false, "semantic_entailment": "not_human_verified"}
+
+FILE: 27B P3+Repair.jsonl
+ROWS: 959
+KEYS: ['evidence_id', 'claim_index', 'field', 'kind', 'status']
+FIRST RECORD:
+{"evidence_id": "N031", "claim_index": 0, "field": "statement_type", "kind": "source_semantics_needs_review", "status": "uncertain"}
+
+FILE: 8B P3+Repair_field_votes.jsonl
+ROWS: 3421
+KEYS: ['evidence_id', 'gold_index', 'raw_claim_index', 'field', 'reference', 'prediction', 'reference_state', 'predicted_state', 'proxy_decision', 'shared_reference_offset', 'semantic_entailment']
+FIRST RECORD:
+{"evidence_id": "N031", "gold_index": 0, "raw_claim_index": 0, "field": "statement_type", "reference": "condition", "prediction": "condition", "reference_state": "observed", "predicted_state": "observed", "proxy_decision": "correct", "shared_reference_offset": false, "semantic_entailment": "not_human_verified"}
+
+FILE: 8B P3+Repair.jsonl
+ROWS: 1568
+KEYS: ['evidence_id', 'claim_index', 'field', 'kind', 'status']
+FIRST RECORD:
+{"evidence_id": "N031", "claim_index": 0, "field": "population", "kind": "source_not_locatable", "status": "incorrect"}
+
+========== A3. 实际推理结果 ==========
+
+CASE: 27B N031
+EVIDENCE: Protocol Amber admitted only younger adults after 11 weeks. In this cohort at that follow-up, Session Amber increased comfort rating.
+OUTPUT KEYS: ['input_tokens', 'output_tokens', 'raw_text', 'seconds', 'peak_GiB', 'peak_reserved_GiB', 'finish_reason', 'claims', 'parse_ok', 'evidence_id', 'fingerprint', 'model', 'prompt', 'variants']
+GOLD FIRST CLAIM:
+{"statement_type": {"state": "observed", "value": "condition"}, "population": {"state": "not_reported", "value": null}, "restriction": {"state": "observed", "value": "after 11 weeks"}, "subject": {"state": "observed", "value": "Protocol Amber"}, "predicate": {"state": "observed", "value": "admitted only"}, "object": {"state": "observed", "value": "younger adults"}, "polarity": {"state": "not_reported", "value": null}, "comparator": {"state": "not_applicable", "value": null}, "effect_direction": {"state": "not_applicable", "value": null}, "statistical_status": {"state": "not_applicable", "value": null}, "quantitative_result": {"state": "not_reported", "value": null}}
+RAW OUTPUT PREVIEW:
+{"input_tokens": 2925, "output_tokens": 916, "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"condition\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"after 11 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Protocol Amber\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"admitted only\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"polarity\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Protocol Amber admitted only younger adults after 11 weeks\"\n        ],\n        \"population\": [\n          \"younger adults\"\n        ],\n        \"restriction\": [\n          \"after 11 weeks\"\n        ],\n        \"subject\": [\n          \"Protocol Amber\"\n        ],\n        \"predicate\": [\n          \"admitted only\"\n        ],\n        \"object\": [\n          \"younger adults\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"younger adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"
+
+CASE: 8B N173
+EVIDENCE: In the study, among day-shift workers, Session Reed increased steadiness score by 2 points compared with Session Dune (statistically significant, p = 0.02).
+OUTPUT KEYS: ['input_tokens', 'output_tokens', 'raw_text', 'seconds', 'peak_GiB', 'peak_reserved_GiB', 'finish_reason', 'claims', 'parse_ok', 'evidence_id', 'fingerprint', 'model', 'prompt', 'variants']
+GOLD FIRST CLAIM:
+{"statement_type": {"state": "observed", "value": "result"}, "population": {"state": "observed", "value": "day-shift workers"}, "restriction": {"state": "not_reported", "value": null}, "subject": {"state": "observed", "value": "Session Reed"}, "predicate": {"state": "observed", "value": "increased"}, "object": {"state": "observed", "value": "steadiness score"}, "polarity": {"state": "observed", "value": 8}, "comparator": {"state": "observed", "value": "Session Dune"}, "effect_direction": {"state": "observed", "value": "higher"}, "statistical_status": {"state": "observed", "value": "significant"}, "quantitative_result": {"state": "observed", "value": "2 points; p = 0.02"}}
+RAW OUTPUT PREVIEW:
+{"input_tokens": 2635, "output_tokens": 492, "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"statistically significant, p = 0.02\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Reed\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"steadiness score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Dune\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"2 points\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among day-shift workers, Session Reed increased steadiness score by 2 points compared with Session Dune (statistically significant, p = 0.02).\"\n        ],\n        \"population\": [\n          \"among day-shift workers\"\n        ],\n        \"restriction\": [\n          \"(statistically significant, p = 0.02)\"\n        ],\n        \"subject\": [\n          \"Session Reed\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"steadiness score\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ],\n        \"comparator\": [\n          \"compared with Session Dune\"\n        ],\n        \"effect_direction\": [\n          \"increased\"\n        ]
+
+========== A4. Repair负收益 ==========
+8B P2 Semantic Field F1 loss_count= 8 examples= ['N142', 'N163', 'N002', 'N229', 'N093']
+8B P2 Source Semantic Support loss_count= 23 examples= ['N142', 'N163', 'N002', 'N229', 'N025']
+
+========== A5. 评价器函数入口 ==========
+evaluation.py
+['tokens', 'sim', 'quotes', 'identity', 'calibrate', 'align', 'sign', 'equal', 'semantic', 'evaluate']
+review.py
+['decisions']
+pipeline.py
+['value', 'local_triple', 'repair', 'audit', 'process']
+
+CPU_AUDIT_A1_DONE

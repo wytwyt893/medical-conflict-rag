@@ -1,0 +1,1699 @@
+[
+  {
+    "evidence_id": "G01",
+    "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01).",
+    "gold": [
+      {
+        "statement_type": "result",
+        "population": "adults with hypertension",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "comparator": "placebo",
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "10 mmHg; p = 0.01"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "population": "adults with hypertension",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "comparator": "placebo",
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "10 mmHg, p = 0.01"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "population": "adults with hypertension",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "comparator": "placebo",
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "10 mmHg, p = 0.01"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "population": "adults with hypertension",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "comparator": "placebo",
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "10 mmHg, p = 0.01"
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G02",
+    "evidence": "Drug B completely inhibited enzyme X activity.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "completely inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G03",
+    "evidence": "The 2024 Guideline A strongly recommends Drug C for adults with condition X.",
+    "gold": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2024 Guideline A",
+        "predicate": "strongly recommends",
+        "object": "Drug C",
+        "polarity": 10
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2024 Guideline A",
+        "predicate": "strongly recommends",
+        "object": "Drug C",
+        "polarity": 10
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2024 Guideline A",
+        "predicate": "strongly recommends",
+        "object": "Drug C",
+        "polarity": 10
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2024 Guideline A",
+        "predicate": "strongly recommends",
+        "object": "Drug C",
+        "polarity": 10
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G04",
+    "evidence": "The 2020 Guideline A does not recommend Drug C for adults with condition X.",
+    "gold": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2020 Guideline A",
+        "predicate": "does not recommend",
+        "object": "Drug C",
+        "polarity": 2
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2020 Guideline A",
+        "predicate": "does not recommend",
+        "object": "Drug C",
+        "polarity": 2
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2020 Guideline A",
+        "predicate": "does not recommend",
+        "object": "Drug C",
+        "polarity": 2
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition X",
+        "subject": "2020 Guideline A",
+        "predicate": "does not recommend",
+        "object": "Drug C",
+        "polarity": 2
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G05",
+    "evidence": "Condition Y is defined as persistent elevation of biomarker M.",
+    "gold": [
+      {
+        "statement_type": "definition",
+        "subject": "Condition Y",
+        "predicate": "is defined as",
+        "object": "persistent elevation of biomarker M"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "definition",
+        "subject": "Condition Y",
+        "predicate": "is defined as",
+        "object": "persistent elevation of biomarker M"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "definition",
+        "subject": "Condition Y",
+        "predicate": "is defined as",
+        "object": "persistent elevation of biomarker M"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "definition",
+        "subject": "Condition Y",
+        "predicate": "is defined as",
+        "object": "persistent elevation of biomarker M"
+      }
+    ],
+    "pair_scores": [
+      [
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G06",
+    "evidence": "In this protocol, response is defined as a reduction of at least 20% in symptom score.",
+    "gold": [
+      {
+        "statement_type": "definition",
+        "restriction": "In this protocol",
+        "subject": "response",
+        "predicate": "is defined as",
+        "object": "a reduction of at least 20% in symptom score",
+        "quantitative_result": "at least 20%"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "definition",
+        "subject": "response",
+        "predicate": "is defined as",
+        "object": "a reduction of at least 20% in symptom score",
+        "quantitative_result": "at least 20%"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "definition",
+        "subject": "response",
+        "predicate": "is defined as",
+        "object": "a reduction of at least 20% in symptom score",
+        "quantitative_result": "at least 20%"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "definition",
+        "subject": "response",
+        "predicate": "is defined as",
+        "object": "a reduction of at least 20% in symptom score",
+        "quantitative_result": "at least 20%"
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G07",
+    "evidence": "Study A included only patients aged 65 years or older.",
+    "gold": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included only",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G08",
+    "evidence": "Protocol B excludes patients with severe renal impairment.",
+    "gold": [
+      {
+        "statement_type": "condition",
+        "population": "patients with severe renal impairment",
+        "restriction": "severe renal impairment",
+        "subject": "Protocol B",
+        "predicate": "excludes",
+        "object": "patients with severe renal impairment"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "condition",
+        "population": "patients with severe renal impairment",
+        "subject": "Protocol B",
+        "predicate": "excludes",
+        "object": "patients with severe renal impairment"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "condition",
+        "population": "patients with severe renal impairment",
+        "subject": "Protocol B",
+        "predicate": "excludes",
+        "object": "patients with severe renal impairment"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "condition",
+        "population": "patients with severe renal impairment",
+        "subject": "Protocol B",
+        "predicate": "excludes",
+        "object": "patients with severe renal impairment"
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G09",
+    "evidence": "Study C used a double-blind randomized controlled design.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "a double-blind randomized controlled design"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G10",
+    "evidence": "Biomarker N was measured using enzyme-linked immunosorbent assay.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "was measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G11",
+    "evidence": "Hypertension is an important risk factor for cardiovascular disease.",
+    "gold": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is an important risk factor for",
+        "object": "cardiovascular disease",
+        "polarity": 8
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G12",
+    "evidence": "Enzyme X is primarily located in vascular endothelial cells.",
+    "gold": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells",
+        "polarity": 5
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      }
+    ],
+    "pair_scores": [
+      [
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G13",
+    "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "10 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "heart rate",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "5 beats/min"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "10 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "heart rate",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "5 beats/min"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "10 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "heart rate",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "5 beats/min"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": "[extraction_failed]",
+        "effect_direction": "[extraction_failed]",
+        "quantitative_result": "10 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "heart rate",
+        "polarity": "[extraction_failed]",
+        "effect_direction": "[extraction_failed]",
+        "quantitative_result": "5 beats/min"
+      }
+    ],
+    "pair_scores": [
+      [
+        12,
+        null
+      ],
+      [
+        null,
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G14",
+    "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "[extraction_failed]",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "pair_scores": [
+      [
+        10,
+        null,
+        null
+      ],
+      [
+        null,
+        10,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G15",
+    "evidence": "Enzyme X is primarily located in vascular endothelial cells. The 2024 Guideline B recommends Drug E.",
+    "gold": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells",
+        "polarity": 5
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2024 Guideline B",
+        "predicate": "recommends",
+        "object": "Drug E",
+        "polarity": 8
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2024 Guideline B",
+        "predicate": "recommends",
+        "object": "Drug E",
+        "polarity": 8
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2024 Guideline B",
+        "predicate": "recommends",
+        "object": "Drug E",
+        "polarity": 8
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "background",
+        "subject": "Enzyme X",
+        "predicate": "is primarily located in",
+        "object": "vascular endothelial cells"
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2024 Guideline B",
+        "predicate": "recommends",
+        "object": "Drug E",
+        "polarity": 8
+      }
+    ],
+    "pair_scores": [
+      [
+        10,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G16",
+    "evidence": "Study D used a randomized design. Drug F increased biomarker Q.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "a randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G17",
+    "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "population": "patients younger than 65 years",
+        "restriction": "younger than 65 years",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "12 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "population": "patients aged 65 years or older",
+        "restriction": "aged 65 years or older",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "higher",
+        "quantitative_result": "3 mmHg"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "population": "patients younger than 65 years",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "12 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "population": "patients aged 65 years or older",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "higher",
+        "quantitative_result": "3 mmHg"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "population": "patients younger than 65 years",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "12 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "population": "patients aged 65 years or older",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "higher",
+        "quantitative_result": "3 mmHg"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "population": "patients younger than 65 years",
+        "subject": "Drug A",
+        "predicate": "reduced",
+        "object": "systolic blood pressure",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "12 mmHg"
+      },
+      {
+        "statement_type": "result",
+        "population": "patients aged 65 years or older",
+        "subject": "Drug A",
+        "predicate": "increased",
+        "object": "systolic blood pressure",
+        "polarity": 8,
+        "effect_direction": "higher",
+        "quantitative_result": "3 mmHg"
+      }
+    ],
+    "pair_scores": [
+      [
+        14,
+        null
+      ],
+      [
+        null,
+        14
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G18",
+    "evidence": "At 5 mg/day, Drug G reduced biomarker M by 4 units. At 20 mg/day, Drug G reduced biomarker M by 15 units.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "restriction": "5 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "4 units"
+      },
+      {
+        "statement_type": "result",
+        "restriction": "20 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "15 units"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "restriction": "5 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "4 units"
+      },
+      {
+        "statement_type": "result",
+        "restriction": "20 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "15 units"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "restriction": "5 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "4 units"
+      },
+      {
+        "statement_type": "result",
+        "restriction": "20 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "15 units"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "restriction": "5 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "4 units"
+      },
+      {
+        "statement_type": "result",
+        "restriction": "20 mg/day",
+        "subject": "Drug G",
+        "predicate": "reduced",
+        "object": "biomarker M",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "quantitative_result": "15 units"
+      }
+    ],
+    "pair_scores": [
+      [
+        14,
+        6
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G19",
+    "evidence": "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02).",
+    "gold": [
+      {
+        "statement_type": "result",
+        "population": "Adults with condition Z",
+        "restriction": "12 weeks",
+        "subject": "Drug H",
+        "predicate": "reduced",
+        "object": "symptom score",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "8 points; p = 0.02"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "population": "Adults with condition Z",
+        "restriction": "for 12 weeks",
+        "subject": "Drug H",
+        "predicate": "reduced",
+        "object": "symptom score",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "8 points, p = 0.02"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "population": "Adults with condition Z",
+        "restriction": "for 12 weeks",
+        "subject": "Drug H",
+        "predicate": "reduced",
+        "object": "symptom score",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "8 points, p = 0.02"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "population": "Adults with condition Z",
+        "restriction": "for 12 weeks",
+        "subject": "Drug H",
+        "predicate": "reduced",
+        "object": "symptom score",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "significant",
+        "quantitative_result": "8 points, p = 0.02"
+      }
+    ],
+    "pair_scores": [
+      [
+        8
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G20",
+    "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population.",
+    "gold": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition W",
+        "subject": "2025 Guideline C",
+        "predicate": "advises against",
+        "object": "Drug I",
+        "polarity": 2
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition W",
+        "subject": "2025 Guideline C",
+        "predicate": "advises against",
+        "object": "Drug I",
+        "polarity": 2
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition W",
+        "subject": "2025 Guideline C",
+        "predicate": "advises against",
+        "object": "Drug I",
+        "polarity": 2
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "recommendation",
+        "population": "adults with condition W",
+        "subject": "2025 Guideline C",
+        "predicate": "advises against",
+        "object": "Drug I",
+        "polarity": 2
+      }
+    ],
+    "pair_scores": [
+      [
+        12
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G21",
+    "evidence": "Drug J reduced biomarker R by 2 units, but the difference was not statistically significant (p = 0.31).",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug J",
+        "predicate": "reduced",
+        "object": "biomarker R",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "nonsignificant",
+        "quantitative_result": "2 units; p = 0.31"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug J",
+        "predicate": "reduced",
+        "object": "biomarker R",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "nonsignificant",
+        "quantitative_result": "2 units, p = 0.31"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug J",
+        "predicate": "reduced",
+        "object": "biomarker R",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "nonsignificant",
+        "quantitative_result": "2 units, p = 0.31"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug J",
+        "predicate": "reduced",
+        "object": "biomarker R",
+        "polarity": 2,
+        "effect_direction": "lower",
+        "statistical_status": "nonsignificant",
+        "quantitative_result": "2 units, p = 0.31"
+      }
+    ],
+    "pair_scores": [
+      [
+        8
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G22",
+    "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "effect remains uncertain",
+        "object": "biomarker S",
+        "polarity": "[uncertain]",
+        "effect_direction": "[uncertain]"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "no_effect_reported",
+        "statistical_status": "descriptive"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "no_effect_reported",
+        "statistical_status": "descriptive"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "[extraction_failed]",
+        "statistical_status": "[extraction_failed]"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "evidence_id": "G23",
+    "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "slightly decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "slightly increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ],
+    "match_result": []
+  },
+  {
+    "evidence_id": "G24",
+    "evidence": "The 2023 Guideline D leans against Drug M. The 2025 Guideline D states that Drug M may be considered.",
+    "gold": [
+      {
+        "statement_type": "recommendation",
+        "subject": "2023 Guideline D",
+        "predicate": "leans against",
+        "object": "Drug M",
+        "polarity": 4
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2025 Guideline D",
+        "predicate": "may be considered",
+        "object": "Drug M",
+        "polarity": 6
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "recommendation",
+        "subject": "2023 Guideline D",
+        "predicate": "leans against",
+        "object": "Drug M",
+        "polarity": 4
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2025 Guideline D",
+        "predicate": "may be considered",
+        "object": "Drug M",
+        "polarity": 6
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "recommendation",
+        "subject": "2023 Guideline D",
+        "predicate": "leans against",
+        "object": "Drug M",
+        "polarity": 4
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2025 Guideline D",
+        "predicate": "may be considered",
+        "object": "Drug M",
+        "polarity": 6
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "recommendation",
+        "subject": "2023 Guideline D",
+        "predicate": "leans against",
+        "object": "Drug M",
+        "polarity": 4
+      },
+      {
+        "statement_type": "recommendation",
+        "subject": "2025 Guideline D",
+        "predicate": "may be considered",
+        "object": "Drug M",
+        "polarity": 6
+      }
+    ],
+    "pair_scores": [
+      [
+        10,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+]

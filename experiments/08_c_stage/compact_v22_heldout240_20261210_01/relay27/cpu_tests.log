@@ -1,0 +1,22 @@
+test_existing_primary_result_is_untouched (test_gpu0_relay.TestRendezvous.test_existing_primary_result_is_untouched) ... ok
+test_primary_arrives_after_publication (test_gpu0_relay.TestRendezvous.test_primary_arrives_after_publication) ... ok
+test_primary_arrives_before_publication (test_gpu0_relay.TestRendezvous.test_primary_arrives_before_publication) ... ok
+test_two_owners_cannot_reserve (test_gpu0_relay.TestRendezvous.test_two_owners_cannot_reserve) ... ok
+test_ambiguous (test_pipeline.Tests.test_ambiguous) ... ok
+test_boundary (test_pipeline.Tests.test_boundary) ... ok
+test_crosssentence (test_pipeline.Tests.test_crosssentence) ... ok
+test_degree (test_pipeline.Tests.test_degree) ... ok
+test_direction (test_pipeline.Tests.test_direction) ... ok
+test_dose (test_pipeline.Tests.test_dose) ... ok
+test_mask (test_pipeline.Tests.test_mask) ... ok
+test_missing_unknown (test_pipeline.Tests.test_missing_unknown) ... ok
+test_modifiers (test_pipeline.Tests.test_modifiers) ... ok
+test_repair (test_pipeline.Tests.test_repair) ... ok
+test_shape (test_pipeline.Tests.test_shape) ... ok
+test_unbound (test_pipeline.Tests.test_unbound) ... ok
+test_unsupported (test_pipeline.Tests.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.078s
+
+OK

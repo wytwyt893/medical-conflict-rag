@@ -1,0 +1,33 @@
+{
+  "input_tokens": 2503,
+  "output_tokens": 10,
+  "raw_text": "{\n  \"claims\": []\n}",
+  "seconds": 2.0519786330005445,
+  "peak_GiB": 51.95987844467163,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [],
+  "parse_ok": true,
+  "evidence_id": "N028",
+  "fingerprint": "c95f88a648a8e09cc048e9b32b757b3ee9760f87099668c0a6cd9de67126af3a",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N028",
+      "parse_ok": true,
+      "claims": [],
+      "audited": [],
+      "events": [],
+      "postprocess_seconds": 1.4039997040526941e-06
+    },
+    "1": {
+      "evidence_id": "N028",
+      "parse_ok": true,
+      "claims": [],
+      "audited": [],
+      "events": [],
+      "postprocess_seconds": 3.910008672391996e-07
+    }
+  }
+}

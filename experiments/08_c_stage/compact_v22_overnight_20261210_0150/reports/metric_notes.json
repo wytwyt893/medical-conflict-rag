@@ -1,0 +1,8 @@
+{
+  "Required Declaration Rate": "分母为有合法预测类型的命题对应的必填槽位。分子须有合法的审计后模型状态。类型识别失败时该命题没有进入此分母。",
+  "Required Completeness": "分母同上。除 observed 外，polarity 的 uncertain 或 not_applicable 也按历史定义视作完整声明。",
+  "Masked Field Rate": "仅计 extraction_failed/全部原始命题×11；undeclared 单列，未计为 masked。",
+  "Source Locatability": "逐条检查屏蔽前明确输出为 observed 的字段，分母包括失败引用；沿用冻结 08_score_smoke_a.py 的 raw_source_locatability。历史 base_report 中屏蔽后的同名值另存于 legacy，不用于总表。",
+  "End-to-end Latency": "可比工作段的秒/条：生成时间加该臂逐字段后处理时间；不含模型加载、排队、tokenization 与持久化。完整请求端到端墙钟未单独计时。",
+  "Source Semantic Support": "字段值一致且至少一处引用原文相同，为严格词面代理。重复引用位置可能不唯一；field_votes 文件另列共享精确偏移。人工医学引用蕴涵率目前为 NA。"
+}

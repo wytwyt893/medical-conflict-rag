@@ -1,0 +1,17 @@
+{
+  "approved": true,
+  "user_statement": "可以开始240条evidence的测试",
+  "manifest_sha256": "b9e9bee66e83bdafd2c13e0fd3714a165f5d09a82d13c251217084fe8eeeded8",
+  "input_lock_sha256": "91106c74e786ed3928124559edc1ebf4ff5c9a251b7c7682e0b4ae6112009dc5",
+  "frozen_pipeline_sha256": "34ceeb25248626e323652f8e9e41364370b741516913a318b9523f61400f6c5a",
+  "models": [
+    "8B",
+    "27B"
+  ],
+  "phase": "new",
+  "gpu": {
+    "8B": 0,
+    "27B": 1
+  },
+  "max_new_generations": 960
+}

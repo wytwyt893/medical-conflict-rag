@@ -1,0 +1,635 @@
+{
+  "input_tokens": 2618,
+  "output_tokens": 392,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"strongly\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Grove\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"strongly recommends\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of sleep duration\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Grove strongly recommends repeat measurement of sleep duration.\"\n        ],\n        \"population\": [\n          \"among night-shift workers\"\n        ],\n        \"restriction\": [\n          \"strongly\"\n        ],\n        \"subject\": [\n          \"Study manual Grove\"\n        ],\n        \"predicate\": [\n          \"strongly recommends\"\n        ],\n        \"object\": [\n          \"repeat measurement of sleep duration\"\n        ],\n        \"polarity\": [\n          \"strongly\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 10.753145872999994,
+  "peak_GiB": 15.88490104675293,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "strongly"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Grove"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "strongly recommends"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of sleep duration"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Grove strongly recommends repeat measurement of sleep duration."
+        ],
+        "population": [
+          "among night-shift workers"
+        ],
+        "restriction": [
+          "strongly"
+        ],
+        "subject": [
+          "Study manual Grove"
+        ],
+        "predicate": [
+          "strongly recommends"
+        ],
+        "object": [
+          "repeat measurement of sleep duration"
+        ],
+        "polarity": [
+          "strongly"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N050",
+  "fingerprint": "d26d80b178a0eb16acc74f387eece4281bc4c1a0b343167507239939a9397bab",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N050",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "strongly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Grove"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Grove strongly recommends repeat measurement of sleep duration."
+            ],
+            "population": [
+              "among night-shift workers"
+            ],
+            "restriction": [
+              "strongly"
+            ],
+            "subject": [
+              "Study manual Grove"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of sleep duration"
+            ],
+            "polarity": [
+              "strongly"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N050_P001",
+          "evidence_id": "N050",
+          "chunk_id": "syn_chunk_N050",
+          "document_id": "syn_doc_N050",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "strongly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Grove"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Grove strongly recommends repeat measurement of sleep duration.",
+                  "start": 41,
+                  "end": 117
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among night-shift workers",
+                  "start": 14,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "strongly",
+                  "start": 60,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Grove",
+                  "start": 41,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 60,
+                  "end": 79
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of sleep duration",
+                  "start": 80,
+                  "end": 116
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly",
+                  "start": 60,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003169490000800579
+    },
+    "1": {
+      "evidence_id": "N050",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "strongly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Grove"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Grove strongly recommends repeat measurement of sleep duration."
+            ],
+            "population": [
+              "among night-shift workers"
+            ],
+            "restriction": [
+              "strongly"
+            ],
+            "subject": [
+              "Study manual Grove"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of sleep duration"
+            ],
+            "polarity": [
+              "strongly"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N050_P001",
+          "evidence_id": "N050",
+          "chunk_id": "syn_chunk_N050",
+          "document_id": "syn_doc_N050",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "strongly"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Grove"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Grove strongly recommends repeat measurement of sleep duration.",
+                  "start": 41,
+                  "end": 117
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among night-shift workers",
+                  "start": 14,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "strongly",
+                  "start": 60,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Grove",
+                  "start": 41,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 60,
+                  "end": 79
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of sleep duration",
+                  "start": 80,
+                  "end": 116
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly",
+                  "start": 60,
+                  "end": 68
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003476330002740724
+    }
+  }
+}

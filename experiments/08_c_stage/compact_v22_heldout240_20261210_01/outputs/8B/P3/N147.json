@@ -1,0 +1,635 @@
+{
+  "input_tokens": 2613,
+  "output_tokens": 406,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"does not recommend repeat measurement of effort rating\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Elm\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"does not recommend\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of effort rating\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 0\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Elm does not recommend repeat measurement of effort rating among older adults.\"\n        ],\n        \"subject\": [\n          \"Study manual Elm\"\n        ],\n        \"predicate\": [\n          \"does not recommend\"\n        ],\n        \"object\": [\n          \"repeat measurement of effort rating\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"does not recommend repeat measurement of effort rating\"\n        ],\n        \"polarity\": [\n          \"does not recommend\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 11.136592878000556,
+  "peak_GiB": 15.883716583251953,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "does not recommend repeat measurement of effort rating"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Elm"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "does not recommend"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of effort rating"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 0
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Elm does not recommend repeat measurement of effort rating among older adults."
+        ],
+        "subject": [
+          "Study manual Elm"
+        ],
+        "predicate": [
+          "does not recommend"
+        ],
+        "object": [
+          "repeat measurement of effort rating"
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "does not recommend repeat measurement of effort rating"
+        ],
+        "polarity": [
+          "does not recommend"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N147",
+  "fingerprint": "663eaad37a9d968c41800010e89d848dee70a94004f243d48b726b646be41c87",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N147",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "does not recommend repeat measurement of effort rating"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Elm does not recommend repeat measurement of effort rating among older adults."
+            ],
+            "subject": [
+              "Study manual Elm"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of effort rating"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "does not recommend repeat measurement of effort rating"
+            ],
+            "polarity": [
+              "does not recommend"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N147_P001",
+          "evidence_id": "N147",
+          "chunk_id": "syn_chunk_N147",
+          "document_id": "syn_doc_N147",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "does not recommend repeat measurement of effort rating"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Elm does not recommend repeat measurement of effort rating among older adults.",
+                  "start": 0,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 78,
+                  "end": 90
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "does not recommend repeat measurement of effort rating",
+                  "start": 17,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Elm",
+                  "start": 0,
+                  "end": 16
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 17,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of effort rating",
+                  "start": 36,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 17,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00047137399997154716
+    },
+    "1": {
+      "evidence_id": "N147",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "does not recommend repeat measurement of effort rating"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Elm does not recommend repeat measurement of effort rating among older adults."
+            ],
+            "subject": [
+              "Study manual Elm"
+            ],
+            "predicate": [
+              "does not recommend"
+            ],
+            "object": [
+              "repeat measurement of effort rating"
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "does not recommend repeat measurement of effort rating"
+            ],
+            "polarity": [
+              "does not recommend"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N147_P001",
+          "evidence_id": "N147",
+          "chunk_id": "syn_chunk_N147",
+          "document_id": "syn_doc_N147",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "does not recommend repeat measurement of effort rating"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Elm"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "does not recommend"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of effort rating"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 0
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Elm does not recommend repeat measurement of effort rating among older adults.",
+                  "start": 0,
+                  "end": 91
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 78,
+                  "end": 90
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "does not recommend repeat measurement of effort rating",
+                  "start": 17,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Elm",
+                  "start": 0,
+                  "end": 16
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 17,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of effort rating",
+                  "start": 36,
+                  "end": 71
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "does not recommend",
+                  "start": 17,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00033720100054779323
+    }
+  }
+}

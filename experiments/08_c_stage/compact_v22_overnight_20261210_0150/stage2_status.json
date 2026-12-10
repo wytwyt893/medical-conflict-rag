@@ -1,0 +1,119 @@
+{
+  "2.1": {
+    "task_id": "2.1",
+    "status": "passed",
+    "inputs": [
+      "historical P2",
+      "live P3"
+    ],
+    "outputs": [
+      "reports/three_level_metrics_dev24.csv"
+    ],
+    "files_changed": [
+      "reports/three_level_metrics_dev24.csv"
+    ],
+    "validation_results": [
+      "completed models=['8B', '27B']",
+      "historical pre-mask locatability reproduced",
+      "dev degradation gates passed"
+    ],
+    "decisions": [
+      "freeze rules for held-out"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.2",
+    "time": 1796840247.2291157
+  },
+  "2.2": {
+    "task_id": "2.2",
+    "status": "passed",
+    "inputs": [
+      "dev comparison",
+      "deterministic grammar"
+    ],
+    "outputs": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "files_changed": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "validation_results": [
+      "all observed gold spans rebound and verified",
+      "six strata x40; eight per stratum paired"
+    ],
+    "decisions": [
+      "240 deterministic; preserve near duplicates as disclosed related templates"
+    ],
+    "unresolved_issues": [
+      "natural clinical generalization unmeasured"
+    ],
+    "next_task": "2.3",
+    "time": 1796880668.300265
+  },
+  "2.3": {
+    "task_id": "2.3",
+    "status": "passed",
+    "inputs": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "outputs": [
+      "reports/dataset_statistics.json",
+      "configs/input_lock.json"
+    ],
+    "files_changed": [
+      "reports/dataset_statistics.json",
+      "configs/input_lock.json"
+    ],
+    "validation_results": [
+      "actual tokenizer lengths fit both models"
+    ],
+    "decisions": [
+      "retain 2048 for both; record exhausted calls"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.4",
+    "time": 1796880668.300698
+  },
+  "2.4": {
+    "task_id": "2.4",
+    "status": "prepared",
+    "inputs": [
+      "data/new_plan.json"
+    ],
+    "outputs": [
+      "outputs/8B",
+      "outputs/27B"
+    ],
+    "files_changed": [
+      "outputs/8B",
+      "outputs/27B"
+    ],
+    "validation_results": [
+      "480 distinct prompt/evidence combinations per model"
+    ],
+    "decisions": [
+      "first 48 paired, then remaining P3 before P2"
+    ],
+    "unresolved_issues": [],
+    "next_task": "GPU worker launch within authorized window",
+    "time": 1796880668.315761
+  }
+}

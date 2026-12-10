@@ -1,0 +1,683 @@
+[
+  {
+    "evidence_id": "G02",
+    "evidence": "Drug B completely inhibited enzyme X activity.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "completely inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug B",
+        "predicate": "inhibited",
+        "object": "enzyme X activity",
+        "polarity": 0,
+        "effect_direction": "lower"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G07",
+    "evidence": "Study A included only patients aged 65 years or older.",
+    "gold": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included only",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "condition",
+        "population": "patients aged 65 years or older",
+        "restriction": "only patients aged 65 years or older",
+        "subject": "Study A",
+        "predicate": "included",
+        "object": "patients aged 65 years or older"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G09",
+    "evidence": "Study C used a double-blind randomized controlled design.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "a double-blind randomized controlled design"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Study C",
+        "predicate": "used",
+        "object": "double-blind randomized controlled design"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G10",
+    "evidence": "Biomarker N was measured using enzyme-linked immunosorbent assay.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "was measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Biomarker N",
+        "predicate": "measured using",
+        "object": "enzyme-linked immunosorbent assay"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G11",
+    "evidence": "Hypertension is an important risk factor for cardiovascular disease.",
+    "gold": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is an important risk factor for",
+        "object": "cardiovascular disease",
+        "polarity": 8
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "background",
+        "subject": "Hypertension",
+        "predicate": "is a risk factor for",
+        "object": "cardiovascular disease"
+      }
+    ],
+    "pair_scores": [
+      [
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G14",
+    "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "left unchanged",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "increased",
+        "object": "biomarker M",
+        "polarity": 8,
+        "effect_direction": "higher"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "reduced",
+        "object": "biomarker N",
+        "polarity": 2,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug D",
+        "predicate": "[extraction_failed]",
+        "object": "biomarker P",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "pair_scores": [
+      [
+        10,
+        null,
+        null
+      ],
+      [
+        null,
+        10,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ],
+    "match_result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "gold_without_candidate": [
+      2
+    ],
+    "pred_without_candidate": [
+      2
+    ]
+  },
+  {
+    "evidence_id": "G16",
+    "evidence": "Study D used a randomized design. Drug F increased biomarker Q.",
+    "gold": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "a randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "method",
+        "subject": "Study D",
+        "predicate": "used",
+        "object": "randomized design"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug F",
+        "predicate": "increased",
+        "object": "biomarker Q",
+        "polarity": 8,
+        "effect_direction": "higher"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G22",
+    "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "effect remains uncertain",
+        "object": "biomarker S",
+        "polarity": "[uncertain]",
+        "effect_direction": "[uncertain]"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "no_effect_reported",
+        "statistical_status": "descriptive"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "no_effect_reported",
+        "statistical_status": "descriptive"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "has uncertain effect on",
+        "object": "biomarker S",
+        "effect_direction": "[extraction_failed]",
+        "statistical_status": "[extraction_failed]"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug K",
+        "predicate": "did not change",
+        "object": "biomarker T",
+        "polarity": 5,
+        "effect_direction": "unchanged"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        10
+      ]
+    ],
+    "match_result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "gold_without_candidate": [
+      0
+    ],
+    "pred_without_candidate": [
+      0
+    ]
+  },
+  {
+    "evidence_id": "G23",
+    "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V.",
+    "gold": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "slightly decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "slightly increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "original": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "repaired": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "audited": [
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "decreased",
+        "object": "biomarker U",
+        "polarity": 4,
+        "effect_direction": "lower"
+      },
+      {
+        "statement_type": "result",
+        "subject": "Drug L",
+        "predicate": "increased",
+        "object": "biomarker V",
+        "polarity": 6,
+        "effect_direction": "higher"
+      }
+    ],
+    "pair_scores": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ],
+    "match_result": [],
+    "gold_without_candidate": [
+      0,
+      1
+    ],
+    "pred_without_candidate": [
+      0,
+      1
+    ]
+  }
+]

@@ -1,0 +1,621 @@
+{
+  "history_raw": "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_synthetic/outputs/smoke_a_20261209_190502/8B/raw/G01.json",
+  "variants": {
+    "0": {
+      "evidence_id": "G01",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with hypertension"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "placebo"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "comparator": [
+              "placebo"
+            ],
+            "effect_direction": [
+              "reduced"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "10 mmHg"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G01_P001",
+          "evidence_id": "G01",
+          "chunk_id": "synthetic_chunk_G01",
+          "document_id": "synthetic_doc_G01",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "placebo"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01).",
+                  "start": 0,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 29,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 44,
+                  "end": 67
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "placebo",
+                  "start": 93,
+                  "end": 100
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 120,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "10 mmHg",
+                  "start": 71,
+                  "end": 78
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 7,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0009913286194205284
+    },
+    "1": {
+      "evidence_id": "G01",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "adults with hypertension"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "placebo"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "comparator": [
+              "placebo"
+            ],
+            "effect_direction": [
+              "reduced"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "10 mmHg"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G01_P001",
+          "evidence_id": "G01",
+          "chunk_id": "synthetic_chunk_G01",
+          "document_id": "synthetic_doc_G01",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "placebo"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "10 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01).",
+                  "start": 0,
+                  "end": 157
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 29,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 44,
+                  "end": 67
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "placebo",
+                  "start": 93,
+                  "end": 100
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 36,
+                  "end": 43
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 120,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "10 mmHg",
+                  "start": 71,
+                  "end": 78
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 7,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": false,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "G01",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0012080310843884945
+    }
+  }
+}

@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/development.py", line 3, in <module>
+    from transformers import AutoTokenizer
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/__init__.py", line 30, in <module>
+    from . import dependency_versions_check
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/dependency_versions_check.py", line 16, in <module>
+    from .utils.versions import require_version, require_version_core
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/utils/__init__.py", line 22, in <module>
+    from .auto_docstring import (
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/utils/auto_docstring.py", line 32, in <module>
+    from .generic import ModelOutput
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/utils/generic.py", line 37, in <module>
+    from ..utils import logging
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/transformers/utils/logging.py", line 35, in <module>
+    import huggingface_hub.utils as hf_hub_utils
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/huggingface_hub/utils/__init__.py", line 113, in <module>
+    from ._telemetry import send_telemetry
+  File "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/lib/python3.11/site-packages/huggingface_hub/utils/_telemetry.py", line 1, in <module>
+    from queue import Queue
+ImportError: cannot import name 'Queue' from 'queue' (/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/queue.py)
+2026-12-10 01:57:14 stopped {'error': "CalledProcessError(1, ['/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python', '-B', '/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/development.py'])"}
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/queue.py", line 27, in main
+    if not (ROOT/"data/dev_plan.json").exists():subprocess.run([sys.executable,"-B",str(ROOT/"scripts/development.py")],check=True)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/setr_repro/qwen_env/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python', '-B', '/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/development.py']' returned non-zero exit status 1.
+2026-12-10 01:58:45 dev {'workers': {'8B': 364959, '27B': 364960}}
+2026-12-10 02:17:27 preparing_heldout {}
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/dataset.py", line 168, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/dataset.py", line 112, in main
+    assert len(set(texts[:240]))==240 and not set(texts[:240])&set(texts[240:])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+2026-12-10 02:17:32 stopped {'error': "CalledProcessError(1, ['/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python', '-B', '/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/dataset.py'])"}
+Traceback (most recent call last):
+  File "/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/orchestrate.py", line 33, in main
+    subprocess.run([sys.executable,"-B",str(ROOT/"scripts/dataset.py")],check=True)
+  File "/data/setr_repro/qwen_env/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python', '-B', '/data/wyt/medical_conflict_rag/experiments/08_c_stage/compact_v22_overnight_20261210_0150/scripts/dataset.py']' returned non-zero exit status 1.

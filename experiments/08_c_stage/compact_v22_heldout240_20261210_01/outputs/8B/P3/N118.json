@@ -1,0 +1,1365 @@
+{
+  "input_tokens": 2655,
+  "output_tokens": 855,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"day-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"9 sessions per week, after 7 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"balance score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score.\"\n        ],\n        \"population\": [\n          \"among day-shift workers\"\n        ],\n        \"restriction\": [\n          \"at 9 sessions per week, after 7 weeks\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"slightly increased\"\n        ],\n        \"object\": [\n          \"balance score\"\n        ],\n        \"polarity\": [\n          \"slightly increased\"\n        ],\n        \"effect_direction\": [\n          \"slightly increased\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"first-time attendees\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"10 sessions per week, after 7 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"balance score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score.\"\n        ],\n        \"population\": [\n          \"among first-time attendees\"\n        ],\n        \"restriction\": [\n          \"at 10 sessions per week, after 7 weeks\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"balance score\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"effect_direction\": [\n          \"slightly decreased\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 23.078089162000197,
+  "peak_GiB": 15.893803596496582,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "day-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "9 sessions per week, after 7 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "balance score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score."
+        ],
+        "population": [
+          "among day-shift workers"
+        ],
+        "restriction": [
+          "at 9 sessions per week, after 7 weeks"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "slightly increased"
+        ],
+        "object": [
+          "balance score"
+        ],
+        "polarity": [
+          "slightly increased"
+        ],
+        "effect_direction": [
+          "slightly increased"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "first-time attendees"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "10 sessions per week, after 7 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "balance score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score."
+        ],
+        "population": [
+          "among first-time attendees"
+        ],
+        "restriction": [
+          "at 10 sessions per week, after 7 weeks"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "balance score"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "effect_direction": [
+          "slightly decreased"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N118",
+  "fingerprint": "096c14ac561a1287806bd3e081bdf52fe07ca45664bab3f623953e5ca49745e9",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N118",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "9 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "at 9 sessions per week, after 7 weeks"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "10 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score."
+            ],
+            "population": [
+              "among first-time attendees"
+            ],
+            "restriction": [
+              "at 10 sessions per week, after 7 weeks"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N118_P001",
+          "evidence_id": "N118",
+          "chunk_id": "syn_chunk_N118",
+          "document_id": "syn_doc_N118",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "9 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score.",
+                  "start": 0,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 9 sessions per week, after 7 weeks",
+                  "start": 39,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 78,
+                  "end": 91
+                },
+                {
+                  "quote": "Session Maple",
+                  "start": 208,
+                  "end": 221
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 111,
+                  "end": 124
+                },
+                {
+                  "quote": "balance score",
+                  "start": 241,
+                  "end": 254
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N118_P002",
+          "evidence_id": "N118",
+          "chunk_id": "syn_chunk_N118",
+          "document_id": "syn_doc_N118",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "10 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score.",
+                  "start": 126,
+                  "end": 255
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among first-time attendees",
+                  "start": 140,
+                  "end": 166
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 10 sessions per week, after 7 weeks",
+                  "start": 168,
+                  "end": 206
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 78,
+                  "end": 91
+                },
+                {
+                  "quote": "Session Maple",
+                  "start": 208,
+                  "end": 221
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 111,
+                  "end": 124
+                },
+                {
+                  "quote": "balance score",
+                  "start": 241,
+                  "end": 254
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0007186709999587038
+    },
+    "1": {
+      "evidence_id": "N118",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "9 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score."
+            ],
+            "population": [
+              "among day-shift workers"
+            ],
+            "restriction": [
+              "at 9 sessions per week, after 7 weeks"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly increased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly increased"
+            ],
+            "effect_direction": [
+              "slightly increased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "10 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score."
+            ],
+            "population": [
+              "among first-time attendees"
+            ],
+            "restriction": [
+              "at 10 sessions per week, after 7 weeks"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "balance score"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N118_P001",
+          "evidence_id": "N118",
+          "chunk_id": "syn_chunk_N118",
+          "document_id": "syn_doc_N118",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "day-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "9 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among day-shift workers, at 9 sessions per week, after 7 weeks, Session Maple slightly increased balance score.",
+                  "start": 0,
+                  "end": 125
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among day-shift workers",
+                  "start": 14,
+                  "end": 37
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 9 sessions per week, after 7 weeks",
+                  "start": 39,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 78,
+                  "end": 91
+                },
+                {
+                  "quote": "Session Maple",
+                  "start": 208,
+                  "end": 221
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 111,
+                  "end": 124
+                },
+                {
+                  "quote": "balance score",
+                  "start": 241,
+                  "end": 254
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly increased",
+                  "start": 92,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N118_P002",
+          "evidence_id": "N118",
+          "chunk_id": "syn_chunk_N118",
+          "document_id": "syn_doc_N118",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "10 sessions per week, after 7 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "balance score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among first-time attendees, at 10 sessions per week, after 7 weeks, Session Maple slightly decreased balance score.",
+                  "start": 126,
+                  "end": 255
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among first-time attendees",
+                  "start": 140,
+                  "end": 166
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "at 10 sessions per week, after 7 weeks",
+                  "start": 168,
+                  "end": 206
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 78,
+                  "end": 91
+                },
+                {
+                  "quote": "Session Maple",
+                  "start": 208,
+                  "end": 221
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "balance score",
+                  "start": 111,
+                  "end": 124
+                },
+                {
+                  "quote": "balance score",
+                  "start": 241,
+                  "end": 254
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 222,
+                  "end": 240
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N118",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 6
+          },
+          "supporting_span": "slightly increased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N118",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0006783859998904518
+    }
+  }
+}

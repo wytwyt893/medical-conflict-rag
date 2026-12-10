@@ -1,0 +1,37 @@
+
+FINAL EXTRACTION CLARIFICATIONS
+
+1. Cross-sentence reference resolution:
+Each claim must be independently interpretable.
+Resolve explicit references such as "that follow-up",
+"this cohort", "the same dose", and "these patients"
+when their antecedents are unambiguous in the Evidence.
+Preserve the actual time, population, dose, and conditions.
+Cite both antecedent and referring expressions when needed.
+Never guess an unresolved antecedent or alter its meaning.
+
+2. Normative prohibition versus factual condition:
+A normative statement that recommends, advises against,
+or prohibits an action is a recommendation.
+An explicit prohibition of an action has polarity 0.
+A factual description of study eligibility, inclusion,
+exclusion, or applicability remains a condition.
+Classify by the central proposition, not isolated keywords.
+
+3. Cross-dimensional overlap:
+Subject-predicate-object preserves proposition structure.
+Population and restriction expose semantic features.
+The same supported information may appear in both
+dimensions when it legitimately serves both roles.
+Do not remove meaningful information solely to avoid overlap.
+Do not place statistical significance or p-values in
+restriction merely because they modify a reported result.
+
+4. Preserve uncertainty:
+Never turn a tentative statement into an asserted fact.
+Retain modal expressions such as might, may, and could.
+Follow the existing uncertain-state protocol.
+Do not confuse uncertainty with information not reported.
+
+All existing Compact V2.2 fields, states, polarity levels,
+source-span requirements and output JSON format remain unchanged.

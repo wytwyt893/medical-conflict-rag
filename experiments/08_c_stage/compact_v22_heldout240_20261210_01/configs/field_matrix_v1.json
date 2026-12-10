@@ -1,0 +1,111 @@
+{
+  "schema_version": "compact_v2.2",
+  "matrix_version": "v1",
+  "purpose": "completeness_only",
+  "reject_claim_on_missing": false,
+  "legend": {
+    "R": "required",
+    "C": "conditional",
+    "N": "normally_not_applicable"
+  },
+  "statement_types": [
+    "result",
+    "recommendation",
+    "definition",
+    "condition",
+    "method",
+    "background"
+  ],
+  "fields": {
+    "statement_type": {
+      "result": "R",
+      "recommendation": "R",
+      "definition": "R",
+      "condition": "R",
+      "method": "R",
+      "background": "R"
+    },
+    "population": {
+      "result": "C",
+      "recommendation": "C",
+      "definition": "C",
+      "condition": "C",
+      "method": "C",
+      "background": "C"
+    },
+    "restriction": {
+      "result": "C",
+      "recommendation": "C",
+      "definition": "C",
+      "condition": "C",
+      "method": "C",
+      "background": "C"
+    },
+    "subject": {
+      "result": "R",
+      "recommendation": "R",
+      "definition": "R",
+      "condition": "R",
+      "method": "R",
+      "background": "R"
+    },
+    "predicate": {
+      "result": "R",
+      "recommendation": "R",
+      "definition": "R",
+      "condition": "R",
+      "method": "R",
+      "background": "R"
+    },
+    "object": {
+      "result": "R",
+      "recommendation": "R",
+      "definition": "R",
+      "condition": "R",
+      "method": "R",
+      "background": "R"
+    },
+    "polarity": {
+      "result": "R",
+      "recommendation": "R",
+      "definition": "C",
+      "condition": "C",
+      "method": "C",
+      "background": "C"
+    },
+    "comparator": {
+      "result": "C",
+      "recommendation": "C",
+      "definition": "N",
+      "condition": "N",
+      "method": "C",
+      "background": "N"
+    },
+    "effect_direction": {
+      "result": "C",
+      "recommendation": "N",
+      "definition": "N",
+      "condition": "N",
+      "method": "N",
+      "background": "N"
+    },
+    "statistical_status": {
+      "result": "C",
+      "recommendation": "N",
+      "definition": "N",
+      "condition": "N",
+      "method": "C",
+      "background": "N"
+    },
+    "quantitative_result": {
+      "result": "C",
+      "recommendation": "C",
+      "definition": "C",
+      "condition": "C",
+      "method": "C",
+      "background": "C"
+    }
+  },
+  "condition_rule": "Require an explicit scope or restriction relation, not necessarily nonempty population and restriction fields.",
+  "polarity_rule": "Required declaration does not force a numeric value when the source is genuinely uncertain."
+}

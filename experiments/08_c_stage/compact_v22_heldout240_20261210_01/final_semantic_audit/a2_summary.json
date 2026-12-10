@@ -1,0 +1,55 @@
+{
+  "27B": {
+    "field_votes": 3740,
+    "aligned_claims": 340,
+    "field_differences": {
+      "population": 85,
+      "polarity": 81,
+      "comparator": 300,
+      "effect_direction": 110,
+      "statistical_status": 300,
+      "quantitative_result": 300,
+      "restriction": 256,
+      "statement_type": 4,
+      "predicate": 43,
+      "subject": 2
+    },
+    "difference_categories": {
+      "extra_observed_field": 63,
+      "empty_state_difference": 155,
+      "other_proxy_difference": 1139,
+      "observed_value_difference": 119,
+      "missing_observed_field": 5
+    },
+    "claim_diagnostic_cases": 340,
+    "cross_condition_cases": 165,
+    "quantitative_cases": 40
+  },
+  "8B": {
+    "field_votes": 3421,
+    "aligned_claims": 311,
+    "field_differences": {
+      "population": 133,
+      "polarity": 124,
+      "comparator": 272,
+      "effect_direction": 123,
+      "statistical_status": 272,
+      "quantitative_result": 311,
+      "restriction": 250,
+      "predicate": 13,
+      "statement_type": 17,
+      "object": 16,
+      "subject": 16
+    },
+    "difference_categories": {
+      "empty_state_difference": 213,
+      "other_proxy_difference": 897,
+      "missing_observed_field": 122,
+      "extra_observed_field": 85,
+      "observed_value_difference": 230
+    },
+    "claim_diagnostic_cases": 311,
+    "cross_condition_cases": 88,
+    "quantitative_cases": 39
+  }
+}

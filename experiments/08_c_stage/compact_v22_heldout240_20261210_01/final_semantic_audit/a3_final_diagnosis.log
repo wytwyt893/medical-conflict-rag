@@ -1,0 +1,178 @@
+========== A3.1 有效差异重新统计 ==========
+正常空字段: 1139
+参考观察字段未有效提取: 5
+额外观察字段: 63
+观察字段值代理不匹配: 119
+空字段状态差异: 155
+
+========== A3.2 全部遗漏字段 ==========
+N152 claim 0 polarity
+  Gold: 0
+  Pred: None
+  State: not_applicable
+  Evidence: In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time.
+N049 claim 0 polarity
+  Gold: 0
+  Pred: None
+  State: not_applicable
+  Evidence: Study manual Flint prohibits repeat measurement of mobility score among returning participants.
+N188 claim 0 polarity
+  Gold: 0
+  Pred: None
+  State: not_applicable
+  Evidence: In the study, among first-time attendees, Study manual Grove prohibits repeat measurement of movement time.
+N140 claim 0 predicate
+  Gold: is routinely used to track
+  Pred: None
+  State: extraction_failed
+  Evidence: Session Grove is routinely used to track task time.
+N161 claim 0 polarity
+  Gold: 0
+  Pred: None
+  State: not_applicable
+  Evidence: In the study, among younger adults, Study manual Hazel prohibits repeat measurement of fatigue score.
+
+========== A3.3 跨句时间条件 ==========
+时间条件差异数: 40
+不同表达模式数: 4
+26 | after <NUM> weeks -> at that follow-up
+11 | after <NUM> weeks -> at <NUM> weeks follow-up
+2 | after <NUM> weeks -> at that follow-up (<NUM> weeks)
+1 | after <NUM> weeks -> at that follow-up (after <NUM> weeks)
+
+代表案例:
+N031 claim 1 restriction
+  Gold: after 11 weeks
+  Pred: at 11 weeks follow-up
+  State: observed
+  Evidence: Protocol Amber admitted only younger adults after 11 weeks. In this cohort at that follow-up, Session Amber increased comfort rating.
+N094 claim 1 restriction
+  Gold: after 14 weeks
+  Pred: at that follow-up
+  State: observed
+  Evidence: Protocol Sage admitted only day-shift workers after 14 weeks. In this cohort at that follow-up, Session Sage slightly increased comfort rating.
+N131 claim 1 restriction
+  Gold: after 3 weeks
+  Pred: at that follow-up
+  State: observed
+  Evidence: Protocol Juniper admitted only night-shift workers after 3 weeks. In this cohort at that follow-up, Session Juniper increased steadiness score.
+N126 claim 1 restriction
+  Gold: after 10 weeks
+  Pred: at that follow-up
+  State: observed
+  Evidence: Protocol Reed admitted only older adults after 10 weeks. In this cohort at that follow-up, Session Reed reduced effort rating.
+
+========== A3.4 额外字段与重复表达 ==========
+重复表达: 42
+其他额外字段: 21
+重复字段分布: {'population': 40, 'restriction': 2}
+其他额外字段分布: {'polarity': 7, 'effect_direction': 7, 'restriction': 7}
+N218 claim 0 polarity
+  Gold: None
+  Pred: 2
+  State: observed
+  Evidence: In the study, among day-shift workers, Session Lake might reduce steadiness score.
+N218 claim 0 effect_direction
+  Gold: None
+  Pred: lower
+  State: observed
+  Evidence: In the study, among day-shift workers, Session Lake might reduce steadiness score.
+N159 claim 0 restriction
+  Gold: None
+  Pred: In the study
+  State: observed
+  Evidence: In the study, among night-shift workers, Session North might reduce mobility score.
+N159 claim 0 polarity
+  Gold: None
+  Pred: 2
+  State: observed
+  Evidence: In the study, among night-shift workers, Session North might reduce mobility score.
+N159 claim 0 effect_direction
+  Gold: None
+  Pred: lower
+  State: observed
+  Evidence: In the study, among night-shift workers, Session North might reduce mobility score.
+
+========== A3.5 核心语义差异 ==========
+核心字段差异: 48
+字段分布: {'statement_type': 4, 'predicate': 42, 'subject': 2}
+
+FIELD: predicate COUNT: 42
+N057 claim 0 predicate
+  Gold: slightly decreased
+  Pred: decreased
+  State: observed
+  Evidence: Session Birch slightly decreased recall score among older adults by 5 points compared with Session Amber (not statistically significant, p = 0.24).
+N107 claim 0 predicate
+  Gold: was defined as
+  Pred: is defined as
+  State: observed
+  Evidence: Index Grove was defined as sleep duration.
+N126 claim 0 predicate
+  Gold: admitted only
+  Pred: admitted
+  State: observed
+  Evidence: Protocol Reed admitted only older adults after 10 weeks. In this cohort at that follow-up, Session Reed reduced effort rating.
+
+FIELD: statement_type COUNT: 4
+N152 claim 0 statement_type
+  Gold: recommendation
+  Pred: condition
+  State: observed
+  Evidence: In the study, among day-shift workers, Study manual Iris prohibits repeat measurement of task time.
+N049 claim 0 statement_type
+  Gold: recommendation
+  Pred: condition
+  State: observed
+  Evidence: Study manual Flint prohibits repeat measurement of mobility score among returning participants.
+N188 claim 0 statement_type
+  Gold: recommendation
+  Pred: condition
+  State: observed
+  Evidence: In the study, among first-time attendees, Study manual Grove prohibits repeat measurement of movement time.
+
+FIELD: subject COUNT: 2
+N174 claim 0 subject
+  Gold: Study manual Hazel
+  Pred: Hazel
+  State: observed
+  Evidence: Study manual Hazel advises against repeat measurement of effort rating among day-shift workers.
+N235 claim 0 subject
+  Gold: Study manual Hazel
+  Pred: Hazel
+  State: observed
+  Evidence: Study manual Hazel may consider repeat measurement of recall score among younger adults.
+
+========== A3.6 其他条件差异 ==========
+其他条件值差异: 31
+N095 claim 0 restriction
+  Gold: at 5 sessions per week, after 14 weeks
+  Pred: 5 sessions per week, after 14 weeks
+  State: observed
+  Evidence: Session Willow slightly decreased effort rating among night-shift workers, at 5 sessions per week, after 14 weeks.
+N094 claim 1 population
+  Gold: day-shift workers
+  Pred: cohort of day-shift workers admitted by Protocol Sage after 14 weeks
+  State: observed
+  Evidence: Protocol Sage admitted only day-shift workers after 14 weeks. In this cohort at that follow-up, Session Sage slightly increased comfort rating.
+N077 claim 0 restriction
+  Gold: at 2 sessions per week, after 11 weeks
+  Pred: 2 sessions per week, after 11 weeks
+  State: observed
+  Evidence: In the study, among rural residents, at 2 sessions per week, after 11 weeks, Session Iris did not change mobility score. In the study, among urban residents, at 3 sessions per week, after 11 weeks, Session Iris increased mobility score.
+N077 claim 1 restriction
+  Gold: at 3 sessions per week, after 11 weeks
+  Pred: 3 sessions per week, after 11 weeks
+  State: observed
+  Evidence: In the study, among rural residents, at 2 sessions per week, after 11 weeks, Session Iris did not change mobility score. In the study, among urban residents, at 3 sessions per week, after 11 weeks, Session Iris increased mobility score.
+N012 claim 1 population
+  Gold: returning participants
+  Pred: cohort of returning participants
+  State: observed
+  Evidence: Protocol Hazel admitted only returning participants after 9 weeks. In this cohort at that follow-up, Session Hazel did not change recall score.
+
+========== 审计完成 ==========
+完整报告: experiments/08_c_stage/compact_v22_heldout240_20261210_01/final_semantic_audit/a3_final_diagnosis.json
+未修改正式评价器、Gold或模型预测
+语义等价性仍需复核
+CPU_AUDIT_A3_DONE

@@ -1,0 +1,1348 @@
+{
+  "input_tokens": 2658,
+  "output_tokens": 857,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"older adults\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"12 sessions per week, after 12 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session North\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"sleep duration\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration.\"\n        ],\n        \"population\": [\n          \"older adults\"\n        ],\n        \"restriction\": [\n          \"12 sessions per week, after 12 weeks\"\n        ],\n        \"subject\": [\n          \"Session North\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"sleep duration\"\n        ],\n        \"polarity\": [\n          \"slightly decreased\"\n        ],\n        \"effect_direction\": [\n          \"slightly decreased\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"first-time attendees\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"13 sessions per week, after 12 weeks\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session North\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"did not change\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"sleep duration\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 5\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"unchanged\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration.\"\n        ],\n        \"population\": [\n          \"first-time attendees\"\n        ],\n        \"restriction\": [\n          \"13 sessions per week, after 12 weeks\"\n        ],\n        \"subject\": [\n          \"Session North\"\n        ],\n        \"predicate\": [\n          \"did not change\"\n        ],\n        \"object\": [\n          \"sleep duration\"\n        ],\n        \"polarity\": [\n          \"did not change\"\n        ],\n        \"effect_direction\": [\n          \"did not change\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 23.148403299000165,
+  "peak_GiB": 15.89438247680664,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "older adults"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "12 sessions per week, after 12 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session North"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "sleep duration"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration."
+        ],
+        "population": [
+          "older adults"
+        ],
+        "restriction": [
+          "12 sessions per week, after 12 weeks"
+        ],
+        "subject": [
+          "Session North"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "sleep duration"
+        ],
+        "polarity": [
+          "slightly decreased"
+        ],
+        "effect_direction": [
+          "slightly decreased"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "first-time attendees"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "13 sessions per week, after 12 weeks"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session North"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "did not change"
+        },
+        "object": {
+          "state": "observed",
+          "value": "sleep duration"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 5
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "unchanged"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration."
+        ],
+        "population": [
+          "first-time attendees"
+        ],
+        "restriction": [
+          "13 sessions per week, after 12 weeks"
+        ],
+        "subject": [
+          "Session North"
+        ],
+        "predicate": [
+          "did not change"
+        ],
+        "object": [
+          "sleep duration"
+        ],
+        "polarity": [
+          "did not change"
+        ],
+        "effect_direction": [
+          "did not change"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N209",
+  "fingerprint": "172302d1ffe4065c94889df961dbba553be186686bf8a3cfcf47fc4e813871c4",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N209",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration."
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "12 sessions per week, after 12 weeks"
+            ],
+            "subject": [
+              "Session North"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "restriction": [
+              "13 sessions per week, after 12 weeks"
+            ],
+            "subject": [
+              "Session North"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "polarity": [
+              "did not change"
+            ],
+            "effect_direction": [
+              "did not change"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N209_P001",
+          "evidence_id": "N209",
+          "chunk_id": "syn_chunk_N209",
+          "document_id": "syn_doc_N209",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration.",
+                  "start": 0,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 20,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "12 sessions per week, after 12 weeks",
+                  "start": 37,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 75,
+                  "end": 88
+                },
+                {
+                  "quote": "Session North",
+                  "start": 207,
+                  "end": 220
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 108,
+                  "end": 122
+                },
+                {
+                  "quote": "sleep duration",
+                  "start": 236,
+                  "end": 250
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N209_P002",
+          "evidence_id": "N209",
+          "chunk_id": "syn_chunk_N209",
+          "document_id": "syn_doc_N209",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration.",
+                  "start": 124,
+                  "end": 251
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 144,
+                  "end": 164
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "13 sessions per week, after 12 weeks",
+                  "start": 169,
+                  "end": 205
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 75,
+                  "end": 88
+                },
+                {
+                  "quote": "Session North",
+                  "start": 207,
+                  "end": 220
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 108,
+                  "end": 122
+                },
+                {
+                  "quote": "sleep duration",
+                  "start": 236,
+                  "end": 250
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006849159999546828
+    },
+    "1": {
+      "evidence_id": "N209",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration."
+            ],
+            "population": [
+              "older adults"
+            ],
+            "restriction": [
+              "12 sessions per week, after 12 weeks"
+            ],
+            "subject": [
+              "Session North"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "polarity": [
+              "slightly decreased"
+            ],
+            "effect_direction": [
+              "slightly decreased"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "restriction": [
+              "13 sessions per week, after 12 weeks"
+            ],
+            "subject": [
+              "Session North"
+            ],
+            "predicate": [
+              "did not change"
+            ],
+            "object": [
+              "sleep duration"
+            ],
+            "polarity": [
+              "did not change"
+            ],
+            "effect_direction": [
+              "did not change"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N209_P001",
+          "evidence_id": "N209",
+          "chunk_id": "syn_chunk_N209",
+          "document_id": "syn_doc_N209",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "older adults"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "12 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 4
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among older adults, at 12 sessions per week, after 12 weeks, Session North slightly decreased sleep duration.",
+                  "start": 0,
+                  "end": 123
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "older adults",
+                  "start": 20,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "12 sessions per week, after 12 weeks",
+                  "start": 37,
+                  "end": 73
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 75,
+                  "end": 88
+                },
+                {
+                  "quote": "Session North",
+                  "start": 207,
+                  "end": 220
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 108,
+                  "end": 122
+                },
+                {
+                  "quote": "sleep duration",
+                  "start": 236,
+                  "end": 250
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 89,
+                  "end": 107
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "N209_P002",
+          "evidence_id": "N209",
+          "chunk_id": "syn_chunk_N209",
+          "document_id": "syn_doc_N209",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "13 sessions per week, after 12 weeks"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session North"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "did not change"
+            },
+            "object": {
+              "state": "observed",
+              "value": "sleep duration"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 5
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "unchanged"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among first-time attendees, at 13 sessions per week, after 12 weeks, Session North did not change sleep duration.",
+                  "start": 124,
+                  "end": 251
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 144,
+                  "end": 164
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "13 sessions per week, after 12 weeks",
+                  "start": 169,
+                  "end": 205
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session North",
+                  "start": 75,
+                  "end": 88
+                },
+                {
+                  "quote": "Session North",
+                  "start": 207,
+                  "end": 220
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "sleep duration",
+                  "start": 108,
+                  "end": 122
+                },
+                {
+                  "quote": "sleep duration",
+                  "start": 236,
+                  "end": 250
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "did not change",
+                  "start": 221,
+                  "end": 235
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N209",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ],
+      "postprocess_seconds": 0.0006330070000331034
+    }
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "input_tokens": 2231,
+  "output_tokens": 422,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"slightly decreased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Hazel\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"nonsignificant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"6 points\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)\"\n        ],\n        \"subject\": [\n          \"Session Maple\"\n        ],\n        \"predicate\": [\n          \"slightly decreased\"\n        ],\n        \"object\": [\n          \"activity score\"\n        ],\n        \"restriction\": [\n          \"returning participants\"\n        ],\n        \"comparator\": [\n          \"Session Hazel\"\n        ],\n        \"quantitative_result\": [\n          \"6 points\"\n        ],\n        \"statistical_status\": [\n          \"not statistically significant\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 11.498823291000008,
+  "peak_GiB": 15.793442726135254,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "not_reported",
+          "value": null
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "slightly decreased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session Hazel"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "nonsignificant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "6 points"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)"
+        ],
+        "subject": [
+          "Session Maple"
+        ],
+        "predicate": [
+          "slightly decreased"
+        ],
+        "object": [
+          "activity score"
+        ],
+        "restriction": [
+          "returning participants"
+        ],
+        "comparator": [
+          "Session Hazel"
+        ],
+        "quantitative_result": [
+          "6 points"
+        ],
+        "statistical_status": [
+          "not statistically significant"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N039",
+  "fingerprint": "63ac837a000500e93282f486a446607753d6286265d88a902f622f2cd9cdb21f",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N039",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "6 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "restriction": [
+              "returning participants"
+            ],
+            "comparator": [
+              "Session Hazel"
+            ],
+            "quantitative_result": [
+              "6 points"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N039_P001",
+          "evidence_id": "N039",
+          "chunk_id": "syn_chunk_N039",
+          "document_id": "syn_doc_N039",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "6 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)",
+                  "start": 0,
+                  "end": 158
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "returning participants",
+                  "start": 54,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 33,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "Session Hazel",
+                  "start": 103,
+                  "end": 116
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 118,
+                  "end": 147
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "6 points",
+                  "start": 80,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 7,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0004130929992243182
+    },
+    "1": {
+      "evidence_id": "N039",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "6 points"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)"
+            ],
+            "subject": [
+              "Session Maple"
+            ],
+            "predicate": [
+              "slightly decreased"
+            ],
+            "object": [
+              "activity score"
+            ],
+            "restriction": [
+              "returning participants"
+            ],
+            "comparator": [
+              "Session Hazel"
+            ],
+            "quantitative_result": [
+              "6 points"
+            ],
+            "statistical_status": [
+              "not statistically significant"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N039_P001",
+          "evidence_id": "N039",
+          "chunk_id": "syn_chunk_N039",
+          "document_id": "syn_doc_N039",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "not_reported",
+              "value": null
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "slightly decreased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "activity score"
+            },
+            "polarity": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Hazel"
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "nonsignificant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "6 points"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Maple slightly decreased activity score among returning participants by 6 points compared with Session Hazel (not statistically significant, p = 0.24)",
+                  "start": 0,
+                  "end": 158
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "returning participants",
+                  "start": 54,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Maple",
+                  "start": 0,
+                  "end": 13
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "slightly decreased",
+                  "start": 14,
+                  "end": 32
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "activity score",
+                  "start": 33,
+                  "end": 47
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "Session Hazel",
+                  "start": 103,
+                  "end": 116
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "not statistically significant",
+                  "start": 118,
+                  "end": 147
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "6 points",
+                  "start": 80,
+                  "end": 88
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 7,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": false,
+            "population_present": false,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N039",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0003512369985401165
+    }
+  }
+}

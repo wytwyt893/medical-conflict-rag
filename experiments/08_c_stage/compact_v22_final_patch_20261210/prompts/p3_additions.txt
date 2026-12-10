@@ -1,0 +1,10 @@
+
+Apply the following rules to the original Evidence only. Extract zero or more atomic propositions; do not predict a target number. Preserve the condition, the participants and the conclusion of each proposition together. Produce the same eleven fields and the same field-state and source_span JSON structure shown above.
+
+Use polarity for the objective proposition, not clinical benefit or harm. In a reported result, completely inhibited can express 0, inhibited 2, slightly decreased 4, explicitly did not change 5, slightly increased 6, increased 8. Check the direction, modifiers, negation, modality and scope in the source before choosing. An unknown effect is uncertain, not neutral. Significance alone never establishes direction, strength or absence of effect. In a recommendation, preserve its actual force. In a definition or method a directional effect may not apply.
+
+Keep negation, degree, uncertainty, recommendation strength and scope in the predicate when they change its meaning. Restriction is the population scope, dose, time or applicability condition; do not move predicate modifiers such as "strongly" or "does not recommend" there. Enter a comparator only when its actual referent is supported. Never infer placebo or baseline from an unqualified change.
+
+Give a source_span for EVERY observed field, including type and polarity. Each field takes a list of literal substrings of this Evidence. Multiple fields may share a quote; one field may cite multiple separated substrings, including in different sentences. Do not concatenate discontinuous fragments into an invented quotation. Check that each quote supports this value for THIS claim, not just that it appears somewhere in the passage. Keep different outcomes and conditions bound to their own results.
+
+A measured study finding is a result. Prior knowledge or rationale alone is background. A standalone eligibility rule can be a condition; a dose or time qualifying an observed outcome is a restriction of that result. Keep the original six categories, the states and the applicability rules. Return only the JSON object.

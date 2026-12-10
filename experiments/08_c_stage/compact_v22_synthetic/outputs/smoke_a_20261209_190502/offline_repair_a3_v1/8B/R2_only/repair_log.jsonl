@@ -1,0 +1,8 @@
+{"evidence_id": "G01", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G02", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 10}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G02", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["inhibited"]}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["reduced"]}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 2}, "after": {"state": "observed", "value": 8}}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G19", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}

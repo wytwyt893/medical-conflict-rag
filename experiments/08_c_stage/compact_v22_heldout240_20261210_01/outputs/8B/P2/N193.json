@@ -1,0 +1,654 @@
+{
+  "input_tokens": 2221,
+  "output_tokens": 388,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"recommendation\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"night-shift workers\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"may consider\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Maple\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"consider\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Maple may consider repeat measurement of activity score.\"\n        ],\n        \"population\": [\n          \"among night-shift workers\"\n        ],\n        \"restriction\": [\n          \"may consider\"\n        ],\n        \"subject\": [\n          \"Study manual Maple\"\n        ],\n        \"predicate\": [\n          \"consider\"\n        ],\n        \"object\": [\n          \"repeat measurement of activity score\"\n        ],\n        \"polarity\": [\n          \"may consider\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 10.530022126000404,
+  "peak_GiB": 15.79080581665039,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "recommendation",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "night-shift workers"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "may consider"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Maple"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "consider"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Maple may consider repeat measurement of activity score."
+        ],
+        "population": [
+          "among night-shift workers"
+        ],
+        "restriction": [
+          "may consider"
+        ],
+        "subject": [
+          "Study manual Maple"
+        ],
+        "predicate": [
+          "consider"
+        ],
+        "object": [
+          "repeat measurement of activity score"
+        ],
+        "polarity": [
+          "may consider"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N193",
+  "fingerprint": "0f9df7010e961ce1e3ddde43c36142b4eb3fbb7184a1a03783b0a79e7cd25db9",
+  "model": "8B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N193",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "recommendation",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Maple may consider repeat measurement of activity score."
+            ],
+            "population": [
+              "among night-shift workers"
+            ],
+            "restriction": [
+              "may consider"
+            ],
+            "subject": [
+              "Study manual Maple"
+            ],
+            "predicate": [
+              "consider"
+            ],
+            "object": [
+              "repeat measurement of activity score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N193_P001",
+          "evidence_id": "N193",
+          "chunk_id": "syn_chunk_N193",
+          "document_id": "syn_doc_N193",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among night-shift workers",
+                  "start": 14,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 60,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Maple",
+                  "start": 41,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "consider",
+                  "start": 64,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of activity score",
+                  "start": 73,
+                  "end": 109
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 60,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "invalid_model_state",
+              "raw_state": "recommendation",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00025955599994631484
+    },
+    "1": {
+      "evidence_id": "N193",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Maple may consider repeat measurement of activity score."
+            ],
+            "population": [
+              "among night-shift workers"
+            ],
+            "restriction": [
+              "may consider"
+            ],
+            "subject": [
+              "Study manual Maple"
+            ],
+            "predicate": [
+              "consider"
+            ],
+            "object": [
+              "repeat measurement of activity score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N193_P001",
+          "evidence_id": "N193",
+          "chunk_id": "syn_chunk_N193",
+          "document_id": "syn_doc_N193",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "night-shift workers"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Maple"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Maple may consider repeat measurement of activity score.",
+                  "start": 41,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among night-shift workers",
+                  "start": 14,
+                  "end": 39
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 60,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Maple",
+                  "start": 41,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "consider",
+                  "start": 64,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of activity score",
+                  "start": 73,
+                  "end": 109
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 60,
+                  "end": 72
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N193",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N193",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.000371537000319222
+    }
+  }
+}

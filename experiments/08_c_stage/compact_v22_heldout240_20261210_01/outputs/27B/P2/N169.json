@@ -1,0 +1,606 @@
+{
+  "input_tokens": 2517,
+  "output_tokens": 447,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"urban residents\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Iris\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"strongly recommends\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of steadiness score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 10\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Iris strongly recommends repeat measurement of steadiness score\"\n        ],\n        \"population\": [\n          \"among urban residents\"\n        ],\n        \"subject\": [\n          \"Study manual Iris\"\n        ],\n        \"predicate\": [\n          \"strongly recommends\"\n        ],\n        \"object\": [\n          \"repeat measurement of steadiness score\"\n        ],\n        \"polarity\": [\n          \"strongly recommends\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 31.337221127000703,
+  "peak_GiB": 51.961731910705566,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "urban residents"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Iris"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "strongly recommends"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of steadiness score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 10
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Iris strongly recommends repeat measurement of steadiness score"
+        ],
+        "population": [
+          "among urban residents"
+        ],
+        "subject": [
+          "Study manual Iris"
+        ],
+        "predicate": [
+          "strongly recommends"
+        ],
+        "object": [
+          "repeat measurement of steadiness score"
+        ],
+        "polarity": [
+          "strongly recommends"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N169",
+  "fingerprint": "7c6d76cd2ebad7d6309a7c69b407f5ecb18ac806bbc8d775e3be45bb0575bfed",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N169",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Iris strongly recommends repeat measurement of steadiness score"
+            ],
+            "population": [
+              "among urban residents"
+            ],
+            "subject": [
+              "Study manual Iris"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of steadiness score"
+            ],
+            "polarity": [
+              "strongly recommends"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N169_P001",
+          "evidence_id": "N169",
+          "chunk_id": "syn_chunk_N169",
+          "document_id": "syn_doc_N169",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris strongly recommends repeat measurement of steadiness score",
+                  "start": 37,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among urban residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris",
+                  "start": 37,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of steadiness score",
+                  "start": 75,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00044211200020072283
+    },
+    "1": {
+      "evidence_id": "N169",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Iris strongly recommends repeat measurement of steadiness score"
+            ],
+            "population": [
+              "among urban residents"
+            ],
+            "subject": [
+              "Study manual Iris"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of steadiness score"
+            ],
+            "polarity": [
+              "strongly recommends"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N169_P001",
+          "evidence_id": "N169",
+          "chunk_id": "syn_chunk_N169",
+          "document_id": "syn_doc_N169",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "urban residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of steadiness score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris strongly recommends repeat measurement of steadiness score",
+                  "start": 37,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among urban residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Iris",
+                  "start": 37,
+                  "end": 54
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of steadiness score",
+                  "start": 75,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 55,
+                  "end": 74
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003576200006136787
+    }
+  }
+}

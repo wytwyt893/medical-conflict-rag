@@ -1,0 +1,606 @@
+{
+  "input_tokens": 2512,
+  "output_tokens": 449,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"first-time attendees\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Birch\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"strongly recommends\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of activity score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 10\n        },\n        \"comparator\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_applicable\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees.\"\n        ],\n        \"population\": [\n          \"first-time attendees\"\n        ],\n        \"subject\": [\n          \"Study manual Birch\"\n        ],\n        \"predicate\": [\n          \"strongly recommends\"\n        ],\n        \"object\": [\n          \"repeat measurement of activity score\"\n        ],\n        \"polarity\": [\n          \"strongly recommends\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 31.53942819599979,
+  "peak_GiB": 51.96257448196411,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "first-time attendees"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Birch"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "strongly recommends"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of activity score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 10
+        },
+        "comparator": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_applicable",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_applicable",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees."
+        ],
+        "population": [
+          "first-time attendees"
+        ],
+        "subject": [
+          "Study manual Birch"
+        ],
+        "predicate": [
+          "strongly recommends"
+        ],
+        "object": [
+          "repeat measurement of activity score"
+        ],
+        "polarity": [
+          "strongly recommends"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N230",
+  "fingerprint": "816313763a6d2e74e9a2efb0cca7507d385bbebe3a99389a6772beace9ed3fac",
+  "model": "27B",
+  "prompt": "P2",
+  "variants": {
+    "0": {
+      "evidence_id": "N230",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "subject": [
+              "Study manual Birch"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of activity score"
+            ],
+            "polarity": [
+              "strongly recommends"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N230_P001",
+          "evidence_id": "N230",
+          "chunk_id": "syn_chunk_N230",
+          "document_id": "syn_doc_N230",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees.",
+                  "start": 0,
+                  "end": 103
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 82,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Birch",
+                  "start": 0,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 19,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of activity score",
+                  "start": 39,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 19,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00046397999904002063
+    },
+    "1": {
+      "evidence_id": "N230",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees."
+            ],
+            "population": [
+              "first-time attendees"
+            ],
+            "subject": [
+              "Study manual Birch"
+            ],
+            "predicate": [
+              "strongly recommends"
+            ],
+            "object": [
+              "repeat measurement of activity score"
+            ],
+            "polarity": [
+              "strongly recommends"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N230_P001",
+          "evidence_id": "N230",
+          "chunk_id": "syn_chunk_N230",
+          "document_id": "syn_doc_N230",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "first-time attendees"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Birch"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "strongly recommends"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of activity score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 10
+            },
+            "comparator": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_applicable",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_applicable",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Study manual Birch strongly recommends repeat measurement of activity score among first-time attendees.",
+                  "start": 0,
+                  "end": 103
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "first-time attendees",
+                  "start": 82,
+                  "end": 102
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Birch",
+                  "start": 0,
+                  "end": 18
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 19,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of activity score",
+                  "start": 39,
+                  "end": 75
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "strongly recommends",
+                  "start": 19,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_applicable",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 4,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00036900800114381127
+    }
+  }
+}

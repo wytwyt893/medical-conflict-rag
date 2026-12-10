@@ -1,0 +1,200 @@
+{
+  "2.1": {
+    "task_id": "2.1",
+    "status": "passed",
+    "inputs": [
+      "historical P2",
+      "live P3"
+    ],
+    "outputs": [
+      "reports/three_level_metrics_dev24.csv"
+    ],
+    "files_changed": [
+      "reports/three_level_metrics_dev24.csv"
+    ],
+    "validation_results": [
+      "completed models=['8B', '27B']",
+      "historical pre-mask locatability reproduced",
+      "dev degradation gates passed"
+    ],
+    "decisions": [
+      "freeze rules for held-out"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.2",
+    "time": 1796840247.2291157
+  },
+  "2.2": {
+    "task_id": "2.2",
+    "status": "passed",
+    "inputs": [
+      "dev comparison",
+      "deterministic grammar"
+    ],
+    "outputs": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "files_changed": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "validation_results": [
+      "all observed gold spans rebound and verified",
+      "six strata x40; eight per stratum paired"
+    ],
+    "decisions": [
+      "240 deterministic; preserve near duplicates as disclosed related templates"
+    ],
+    "unresolved_issues": [
+      "natural clinical generalization unmeasured"
+    ],
+    "next_task": "2.3",
+    "time": 1796880668.300265
+  },
+  "2.3": {
+    "task_id": "2.3",
+    "status": "passed",
+    "inputs": [
+      "data/new_plan.json",
+      "data/new_gold.jsonl",
+      "data/new_blind.jsonl",
+      "data/pair48.json",
+      "reports/dataset_statistics.json",
+      "scripts/dataset.py",
+      "scripts/data_check.py"
+    ],
+    "outputs": [
+      "reports/dataset_statistics.json",
+      "configs/input_lock.json"
+    ],
+    "files_changed": [
+      "reports/dataset_statistics.json",
+      "configs/input_lock.json"
+    ],
+    "validation_results": [
+      "actual tokenizer lengths fit both models"
+    ],
+    "decisions": [
+      "retain 2048 for both; record exhausted calls"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.4",
+    "time": 1796880668.300698
+  },
+  "2.4": {
+    "task_id": "2.4",
+    "status": "complete",
+    "inputs": [
+      "per-Evidence commits"
+    ],
+    "outputs": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "files_changed": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "validation_results": [
+      {
+        "8B P2": 240,
+        "8B P2+Repair": 240,
+        "8B P3": 240,
+        "8B P3+Repair": 240,
+        "27B P2": 240,
+        "27B P2+Repair": 240,
+        "27B P3": 240,
+        "27B P3+Repair": 240
+      }
+    ],
+    "decisions": [
+      "no imputation of missing generations"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.6",
+    "time": 1796896369.0116491
+  },
+  "2.5": {
+    "task_id": "2.5",
+    "status": "complete",
+    "inputs": [
+      "per-Evidence commits"
+    ],
+    "outputs": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "files_changed": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "validation_results": [
+      {
+        "8B P2": 240,
+        "8B P2+Repair": 240,
+        "8B P3": 240,
+        "8B P3+Repair": 240,
+        "27B P2": 240,
+        "27B P2+Repair": 240,
+        "27B P3": 240,
+        "27B P3+Repair": 240
+      }
+    ],
+    "decisions": [
+      "no imputation of missing generations"
+    ],
+    "unresolved_issues": [],
+    "next_task": "2.6",
+    "time": 1796896369.0119698
+  },
+  "2.6": {
+    "task_id": "2.6",
+    "status": "complete",
+    "inputs": [
+      "per-Evidence commits"
+    ],
+    "outputs": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "files_changed": [
+      "reports",
+      "logs",
+      "outputs"
+    ],
+    "validation_results": [
+      {
+        "8B P2": 240,
+        "8B P2+Repair": 240,
+        "8B P3": 240,
+        "8B P3+Repair": 240,
+        "27B P2": 240,
+        "27B P2+Repair": 240,
+        "27B P3": 240,
+        "27B P3+Repair": 240
+      }
+    ],
+    "decisions": [
+      "no imputation of missing generations"
+    ],
+    "unresolved_issues": [],
+    "next_task": "end",
+    "time": 1796896369.0353374
+  }
+}

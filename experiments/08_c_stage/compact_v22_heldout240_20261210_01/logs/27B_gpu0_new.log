@@ -1,0 +1,166 @@
+2026-12-10 14:08:46 waiting_for_8B_completion {'original_workers': {'8B': 5514, '27B': 5515}}
+2026-12-10 15:45:17 waiting_for_idle_gpu0 {}
+2026-12-10 15:45:47 loading_27B {'worker_pid': 20116, 'gpu': 0, 'revision': '37561816e66b5b9153b1b64c10968c18c1e6f4a0'}
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<05:25,  3.63it/s]Loading weights:   0%|          | 2/1184 [00:00<06:44,  2.92it/s]Loading weights:   1%|          | 13/1184 [00:00<00:55, 21.26it/s]Loading weights:   2%|▏         | 28/1184 [00:00<00:25, 45.05it/s]Loading weights:   3%|▎         | 41/1184 [00:01<00:18, 60.18it/s]Loading weights:   4%|▍         | 50/1184 [00:01<00:20, 55.49it/s]Loading weights:   5%|▌         | 64/1184 [00:01<00:15, 72.96it/s]Loading weights:   6%|▋         | 74/1184 [00:01<00:14, 76.09it/s]Loading weights:   7%|▋         | 83/1184 [00:01<00:16, 67.58it/s]Loading weights:   8%|▊         | 95/1184 [00:01<00:14, 73.90it/s]Loading weights:   9%|▉         | 104/1184 [00:01<00:15, 68.77it/s]Loading weights:  10%|▉         | 117/1184 [00:02<00:13, 82.00it/s]Loading weights:  11%|█         | 126/1184 [00:02<00:13, 80.14it/s]Loading weights:  11%|█▏        | 135/1184 [00:02<00:15, 69.59it/s]Loading weights:  12%|█▎        | 148/1184 [00:02<00:13, 79.68it/s]Loading weights:  13%|█▎        | 157/1184 [00:02<00:13, 74.09it/s]Loading weights:  15%|█▍        | 172/1184 [00:02<00:11, 85.27it/s]Loading weights:  15%|█▌        | 182/1184 [00:02<00:11, 87.46it/s]Loading weights:  16%|█▌        | 192/1184 [00:02<00:12, 81.03it/s]Loading weights:  17%|█▋        | 201/1184 [00:03<00:12, 77.45it/s]Loading weights:  18%|█▊        | 209/1184 [00:03<00:14, 68.02it/s]Loading weights:  19%|█▉        | 223/1184 [00:03<00:11, 81.95it/s]Loading weights:  20%|█▉        | 232/1184 [00:03<00:11, 80.35it/s]Loading weights:  20%|██        | 241/1184 [00:03<00:13, 69.95it/s]Loading weights:  21%|██▏       | 254/1184 [00:03<00:11, 79.12it/s]Loading weights:  22%|██▏       | 263/1184 [00:03<00:12, 72.83it/s]Loading weights:  23%|██▎       | 277/1184 [00:04<00:10, 87.94it/s]Loading weights:  24%|██▍       | 287/1184 [00:04<00:10, 87.51it/s]Loading weights:  25%|██▌       | 297/1184 [00:04<00:11, 75.95it/s]Loading weights:  26%|██▌       | 307/1184 [00:04<00:12, 70.00it/s]Loading weights:  27%|██▋       | 315/1184 [00:04<00:12, 70.47it/s]Loading weights:  28%|██▊       | 328/1184 [00:04<00:10, 81.33it/s]Loading weights:  28%|██▊       | 337/1184 [00:04<00:11, 76.94it/s]Loading weights:  29%|██▉       | 346/1184 [00:05<00:10, 76.61it/s]Loading weights:  30%|███       | 359/1184 [00:05<00:09, 83.36it/s]Loading weights:  31%|███       | 368/1184 [00:05<00:11, 69.93it/s]Loading weights:  32%|███▏      | 383/1184 [00:05<00:09, 85.33it/s]Loading weights:  33%|███▎      | 393/1184 [00:05<00:09, 84.81it/s]Loading weights:  34%|███▍      | 402/1184 [00:05<00:10, 71.38it/s]Loading weights:  35%|███▍      | 413/1184 [00:05<00:10, 76.86it/s]Loading weights:  36%|███▌      | 422/1184 [00:06<00:10, 70.49it/s]Loading weights:  37%|███▋      | 434/1184 [00:06<00:09, 79.56it/s]Loading weights:  37%|███▋      | 443/1184 [00:06<00:09, 74.68it/s]Loading weights:  38%|███▊      | 452/1184 [00:06<00:10, 72.50it/s]Loading weights:  39%|███▉      | 464/1184 [00:06<00:08, 83.53it/s]Loading weights:  40%|███▉      | 473/1184 [00:06<00:11, 63.89it/s]Loading weights:  41%|████▏     | 489/1184 [00:06<00:08, 84.42it/s]Loading weights:  42%|████▏     | 499/1184 [00:06<00:08, 82.03it/s]Loading weights:  43%|████▎     | 509/1184 [00:07<00:08, 76.61it/s]Loading weights:  44%|████▍     | 519/1184 [00:07<00:08, 76.42it/s]Loading weights:  45%|████▍     | 528/1184 [00:07<00:09, 70.54it/s]Loading weights:  46%|████▌     | 540/1184 [00:07<00:07, 80.53it/s]Loading weights:  46%|████▋     | 549/1184 [00:07<00:08, 76.31it/s]Loading weights:  47%|████▋     | 558/1184 [00:07<00:08, 76.20it/s]Loading weights:  48%|████▊     | 571/1184 [00:07<00:07, 84.99it/s]Loading weights:  49%|████▉     | 580/1184 [00:08<00:08, 70.75it/s]Loading weights:  50%|█████     | 594/1184 [00:08<00:07, 81.42it/s]Loading weights:  51%|█████     | 606/1184 [00:08<00:06, 86.84it/s]Loading weights:  52%|█████▏    | 616/1184 [00:08<00:06, 81.58it/s]Loading weights:  53%|█████▎    | 625/1184 [00:08<00:07, 79.44it/s]Loading weights:  54%|█████▎    | 634/1184 [00:08<00:07, 72.24it/s]Loading weights:  55%|█████▍    | 648/1184 [00:08<00:06, 86.37it/s]Loading weights:  56%|█████▌    | 658/1184 [00:09<00:06, 82.02it/s]Loading weights:  56%|█████▋    | 667/1184 [00:09<00:06, 74.84it/s]Loading weights:  57%|█████▋    | 677/1184 [00:09<00:06, 80.08it/s]Loading weights:  58%|█████▊    | 686/1184 [00:09<00:07, 67.76it/s]Loading weights:  59%|█████▉    | 701/1184 [00:09<00:05, 85.61it/s]Loading weights:  60%|██████    | 711/1184 [00:09<00:05, 84.33it/s]Loading weights:  61%|██████    | 721/1184 [00:09<00:05, 79.02it/s]Loading weights:  62%|██████▏   | 731/1184 [00:09<00:05, 78.35it/s]Loading weights:  62%|██████▎   | 740/1184 [00:10<00:06, 70.81it/s]Loading weights:  64%|██████▍   | 755/1184 [00:10<00:05, 82.23it/s]Loading weights:  65%|██████▍   | 765/1184 [00:10<00:04, 85.08it/s]Loading weights:  65%|██████▌   | 774/1184 [00:10<00:05, 76.30it/s]Loading weights:  66%|██████▌   | 784/1184 [00:10<00:05, 76.47it/s]Loading weights:  67%|██████▋   | 792/1184 [00:10<00:05, 68.80it/s]Loading weights:  68%|██████▊   | 807/1184 [00:10<00:04, 86.39it/s]Loading weights:  69%|██████▉   | 817/1184 [00:11<00:04, 82.65it/s]Loading weights:  70%|██████▉   | 826/1184 [00:11<00:04, 74.83it/s]Loading weights:  71%|███████   | 837/1184 [00:11<00:04, 76.52it/s]Loading weights:  71%|███████▏  | 845/1184 [00:11<00:04, 69.10it/s]Loading weights:  78%|███████▊  | 919/1184 [00:11<00:01, 225.26it/s]Loading weights:  88%|████████▊ | 1037/1184 [00:11<00:00, 460.54it/s]Loading weights:  97%|█████████▋| 1151/1184 [00:11<00:00, 637.76it/s]Loading weights: 100%|██████████| 1184/1184 [00:11<00:00, 100.15it/s]
+2026-12-10 15:46:08 generating {'worker_pid': 20116, 'plan_position': 288, 'prompt': 'P3', 'evidence_id': 'N221'}
+2026-12-10 15:47:10 generating {'worker_pid': 20116, 'plan_position': 287, 'prompt': 'P3', 'evidence_id': 'N088'}
+2026-12-10 15:47:45 generating {'worker_pid': 20116, 'plan_position': 286, 'prompt': 'P3', 'evidence_id': 'N046'}
+2026-12-10 15:48:47 generating {'worker_pid': 20116, 'plan_position': 285, 'prompt': 'P3', 'evidence_id': 'N132'}
+2026-12-10 15:49:19 generating {'worker_pid': 20116, 'plan_position': 284, 'prompt': 'P3', 'evidence_id': 'N003'}
+2026-12-10 15:49:56 generating {'worker_pid': 20116, 'plan_position': 283, 'prompt': 'P3', 'evidence_id': 'N203'}
+2026-12-10 15:51:03 generating {'worker_pid': 20116, 'plan_position': 282, 'prompt': 'P3', 'evidence_id': 'N147'}
+2026-12-10 15:51:34 generating {'worker_pid': 20116, 'plan_position': 281, 'prompt': 'P3', 'evidence_id': 'N125'}
+2026-12-10 15:52:06 generating {'worker_pid': 20116, 'plan_position': 280, 'prompt': 'P3', 'evidence_id': 'N004'}
+2026-12-10 15:52:38 generating {'worker_pid': 20116, 'plan_position': 279, 'prompt': 'P3', 'evidence_id': 'N190'}
+2026-12-10 15:53:10 generating {'worker_pid': 20116, 'plan_position': 278, 'prompt': 'P3', 'evidence_id': 'N087'}
+2026-12-10 15:53:39 generating {'worker_pid': 20116, 'plan_position': 277, 'prompt': 'P3', 'evidence_id': 'N005'}
+2026-12-10 15:54:41 generating {'worker_pid': 20116, 'plan_position': 276, 'prompt': 'P3', 'evidence_id': 'N123'}
+2026-12-10 15:55:44 generating {'worker_pid': 20116, 'plan_position': 275, 'prompt': 'P3', 'evidence_id': 'N071'}
+2026-12-10 15:56:23 generating {'worker_pid': 20116, 'plan_position': 274, 'prompt': 'P3', 'evidence_id': 'N144'}
+2026-12-10 15:56:55 generating {'worker_pid': 20116, 'plan_position': 273, 'prompt': 'P3', 'evidence_id': 'N148'}
+2026-12-10 15:57:25 generating {'worker_pid': 20116, 'plan_position': 272, 'prompt': 'P3', 'evidence_id': 'N160'}
+2026-12-10 15:58:04 generating {'worker_pid': 20116, 'plan_position': 271, 'prompt': 'P3', 'evidence_id': 'N192'}
+2026-12-10 15:58:43 generating {'worker_pid': 20116, 'plan_position': 270, 'prompt': 'P3', 'evidence_id': 'N235'}
+2026-12-10 15:59:14 generating {'worker_pid': 20116, 'plan_position': 269, 'prompt': 'P3', 'evidence_id': 'N027'}
+2026-12-10 16:00:16 generating {'worker_pid': 20116, 'plan_position': 268, 'prompt': 'P3', 'evidence_id': 'N228'}
+2026-12-10 16:01:19 generating {'worker_pid': 20116, 'plan_position': 267, 'prompt': 'P3', 'evidence_id': 'N183'}
+2026-12-10 16:01:57 generating {'worker_pid': 20116, 'plan_position': 266, 'prompt': 'P3', 'evidence_id': 'N078'}
+2026-12-10 16:02:26 generating {'worker_pid': 20116, 'plan_position': 265, 'prompt': 'P3', 'evidence_id': 'N045'}
+2026-12-10 16:03:00 generating {'worker_pid': 20116, 'plan_position': 264, 'prompt': 'P3', 'evidence_id': 'N130'}
+2026-12-10 16:04:06 generating {'worker_pid': 20116, 'plan_position': 263, 'prompt': 'P3', 'evidence_id': 'N035'}
+2026-12-10 16:04:40 generating {'worker_pid': 20116, 'plan_position': 262, 'prompt': 'P3', 'evidence_id': 'N029'}
+2026-12-10 16:05:42 generating {'worker_pid': 20116, 'plan_position': 261, 'prompt': 'P3', 'evidence_id': 'N194'}
+2026-12-10 16:06:21 generating {'worker_pid': 20116, 'plan_position': 260, 'prompt': 'P3', 'evidence_id': 'N006'}
+2026-12-10 16:06:52 generating {'worker_pid': 20116, 'plan_position': 259, 'prompt': 'P3', 'evidence_id': 'N167'}
+2026-12-10 16:07:27 generating {'worker_pid': 20116, 'plan_position': 258, 'prompt': 'P3', 'evidence_id': 'N164'}
+2026-12-10 16:08:35 generating {'worker_pid': 20116, 'plan_position': 257, 'prompt': 'P3', 'evidence_id': 'N054'}
+2026-12-10 16:09:43 generating {'worker_pid': 20116, 'plan_position': 256, 'prompt': 'P3', 'evidence_id': 'N039'}
+2026-12-10 16:10:22 generating {'worker_pid': 20116, 'plan_position': 255, 'prompt': 'P3', 'evidence_id': 'N172'}
+2026-12-10 16:10:56 generating {'worker_pid': 20116, 'plan_position': 254, 'prompt': 'P3', 'evidence_id': 'N070'}
+2026-12-10 16:11:31 generating {'worker_pid': 20116, 'plan_position': 253, 'prompt': 'P3', 'evidence_id': 'N089'}
+2026-12-10 16:12:33 generating {'worker_pid': 20116, 'plan_position': 252, 'prompt': 'P3', 'evidence_id': 'N050'}
+2026-12-10 16:13:04 generating {'worker_pid': 20116, 'plan_position': 251, 'prompt': 'P3', 'evidence_id': 'N161'}
+2026-12-10 16:13:36 generating {'worker_pid': 20116, 'plan_position': 250, 'prompt': 'P3', 'evidence_id': 'N156'}
+2026-12-10 16:14:38 generating {'worker_pid': 20116, 'plan_position': 249, 'prompt': 'P3', 'evidence_id': 'N040'}
+2026-12-10 16:15:09 generating {'worker_pid': 20116, 'plan_position': 248, 'prompt': 'P3', 'evidence_id': 'N127'}
+2026-12-10 16:16:11 generating {'worker_pid': 20116, 'plan_position': 247, 'prompt': 'P3', 'evidence_id': 'N209'}
+2026-12-10 16:17:17 generating {'worker_pid': 20116, 'plan_position': 246, 'prompt': 'P3', 'evidence_id': 'N076'}
+2026-12-10 16:17:56 generating {'worker_pid': 20116, 'plan_position': 245, 'prompt': 'P3', 'evidence_id': 'N066'}
+2026-12-10 16:18:28 generating {'worker_pid': 20116, 'plan_position': 244, 'prompt': 'P3', 'evidence_id': 'N020'}
+2026-12-10 16:19:07 generating {'worker_pid': 20116, 'plan_position': 243, 'prompt': 'P3', 'evidence_id': 'N044'}
+2026-12-10 16:19:46 generating {'worker_pid': 20116, 'plan_position': 242, 'prompt': 'P3', 'evidence_id': 'N115'}
+2026-12-10 16:20:52 generating {'worker_pid': 20116, 'plan_position': 241, 'prompt': 'P3', 'evidence_id': 'N030'}
+2026-12-10 16:21:54 generating {'worker_pid': 20116, 'plan_position': 240, 'prompt': 'P3', 'evidence_id': 'N171'}
+2026-12-10 16:22:26 generating {'worker_pid': 20116, 'plan_position': 239, 'prompt': 'P3', 'evidence_id': 'N174'}
+2026-12-10 16:22:57 generating {'worker_pid': 20116, 'plan_position': 238, 'prompt': 'P3', 'evidence_id': 'N220'}
+2026-12-10 16:24:00 generating {'worker_pid': 20116, 'plan_position': 237, 'prompt': 'P3', 'evidence_id': 'N191'}
+2026-12-10 16:24:38 generating {'worker_pid': 20116, 'plan_position': 236, 'prompt': 'P3', 'evidence_id': 'N043'}
+2026-12-10 16:25:08 generating {'worker_pid': 20116, 'plan_position': 235, 'prompt': 'P3', 'evidence_id': 'N116'}
+2026-12-10 16:25:37 generating {'worker_pid': 20116, 'plan_position': 234, 'prompt': 'P3', 'evidence_id': 'N059'}
+2026-12-10 16:26:11 generating {'worker_pid': 20116, 'plan_position': 233, 'prompt': 'P3', 'evidence_id': 'N014'}
+2026-12-10 16:27:12 generating {'worker_pid': 20116, 'plan_position': 232, 'prompt': 'P3', 'evidence_id': 'N060'}
+2026-12-10 16:28:18 generating {'worker_pid': 20116, 'plan_position': 231, 'prompt': 'P3', 'evidence_id': 'N036'}
+2026-12-10 16:28:53 generating {'worker_pid': 20116, 'plan_position': 230, 'prompt': 'P3', 'evidence_id': 'N149'}
+2026-12-10 16:29:58 generating {'worker_pid': 20116, 'plan_position': 229, 'prompt': 'P3', 'evidence_id': 'N023'}
+2026-12-10 16:31:01 generating {'worker_pid': 20116, 'plan_position': 228, 'prompt': 'P3', 'evidence_id': 'N215'}
+2026-12-10 16:32:06 generating {'worker_pid': 20116, 'plan_position': 227, 'prompt': 'P3', 'evidence_id': 'N143'}
+2026-12-10 16:32:34 generating {'worker_pid': 20116, 'plan_position': 226, 'prompt': 'P3', 'evidence_id': 'N207'}
+2026-12-10 16:33:14 generating {'worker_pid': 20116, 'plan_position': 225, 'prompt': 'P3', 'evidence_id': 'N098'}
+2026-12-10 16:34:15 generating {'worker_pid': 20116, 'plan_position': 224, 'prompt': 'P3', 'evidence_id': 'N119'}
+2026-12-10 16:40:15 generating {'worker_pid': 20116, 'plan_position': 480, 'prompt': 'P2', 'evidence_id': 'N221'}
+2026-12-10 16:41:13 generating {'worker_pid': 20116, 'plan_position': 479, 'prompt': 'P2', 'evidence_id': 'N088'}
+2026-12-10 16:41:44 generating {'worker_pid': 20116, 'plan_position': 478, 'prompt': 'P2', 'evidence_id': 'N046'}
+2026-12-10 16:42:42 generating {'worker_pid': 20116, 'plan_position': 477, 'prompt': 'P2', 'evidence_id': 'N132'}
+2026-12-10 16:43:13 generating {'worker_pid': 20116, 'plan_position': 476, 'prompt': 'P2', 'evidence_id': 'N003'}
+2026-12-10 16:43:52 generating {'worker_pid': 20116, 'plan_position': 475, 'prompt': 'P2', 'evidence_id': 'N203'}
+2026-12-10 16:44:53 generating {'worker_pid': 20116, 'plan_position': 474, 'prompt': 'P2', 'evidence_id': 'N147'}
+2026-12-10 16:45:23 generating {'worker_pid': 20116, 'plan_position': 473, 'prompt': 'P2', 'evidence_id': 'N125'}
+2026-12-10 16:45:53 generating {'worker_pid': 20116, 'plan_position': 472, 'prompt': 'P2', 'evidence_id': 'N004'}
+2026-12-10 16:46:25 generating {'worker_pid': 20116, 'plan_position': 471, 'prompt': 'P2', 'evidence_id': 'N190'}
+2026-12-10 16:46:57 generating {'worker_pid': 20116, 'plan_position': 470, 'prompt': 'P2', 'evidence_id': 'N087'}
+2026-12-10 16:47:26 generating {'worker_pid': 20116, 'plan_position': 469, 'prompt': 'P2', 'evidence_id': 'N005'}
+2026-12-10 16:48:28 generating {'worker_pid': 20116, 'plan_position': 468, 'prompt': 'P2', 'evidence_id': 'N123'}
+2026-12-10 16:49:29 generating {'worker_pid': 20116, 'plan_position': 467, 'prompt': 'P2', 'evidence_id': 'N071'}
+2026-12-10 16:50:08 generating {'worker_pid': 20116, 'plan_position': 466, 'prompt': 'P2', 'evidence_id': 'N144'}
+2026-12-10 16:50:38 generating {'worker_pid': 20116, 'plan_position': 465, 'prompt': 'P2', 'evidence_id': 'N148'}
+2026-12-10 16:51:08 generating {'worker_pid': 20116, 'plan_position': 464, 'prompt': 'P2', 'evidence_id': 'N160'}
+2026-12-10 16:51:46 generating {'worker_pid': 20116, 'plan_position': 463, 'prompt': 'P2', 'evidence_id': 'N192'}
+2026-12-10 16:52:24 generating {'worker_pid': 20116, 'plan_position': 462, 'prompt': 'P2', 'evidence_id': 'N235'}
+2026-12-10 16:52:54 generating {'worker_pid': 20116, 'plan_position': 461, 'prompt': 'P2', 'evidence_id': 'N027'}
+2026-12-10 16:53:53 generating {'worker_pid': 20116, 'plan_position': 460, 'prompt': 'P2', 'evidence_id': 'N228'}
+2026-12-10 16:54:54 generating {'worker_pid': 20116, 'plan_position': 459, 'prompt': 'P2', 'evidence_id': 'N183'}
+2026-12-10 16:55:31 generating {'worker_pid': 20116, 'plan_position': 458, 'prompt': 'P2', 'evidence_id': 'N078'}
+2026-12-10 16:56:00 generating {'worker_pid': 20116, 'plan_position': 457, 'prompt': 'P2', 'evidence_id': 'N045'}
+2026-12-10 16:56:33 generating {'worker_pid': 20116, 'plan_position': 456, 'prompt': 'P2', 'evidence_id': 'N130'}
+2026-12-10 16:57:34 generating {'worker_pid': 20116, 'plan_position': 455, 'prompt': 'P2', 'evidence_id': 'N035'}
+2026-12-10 16:58:08 generating {'worker_pid': 20116, 'plan_position': 454, 'prompt': 'P2', 'evidence_id': 'N029'}
+2026-12-10 16:59:11 generating {'worker_pid': 20116, 'plan_position': 453, 'prompt': 'P2', 'evidence_id': 'N194'}
+2026-12-10 16:59:48 generating {'worker_pid': 20116, 'plan_position': 452, 'prompt': 'P2', 'evidence_id': 'N006'}
+2026-12-10 17:00:20 generating {'worker_pid': 20116, 'plan_position': 451, 'prompt': 'P2', 'evidence_id': 'N167'}
+2026-12-10 17:00:54 generating {'worker_pid': 20116, 'plan_position': 450, 'prompt': 'P2', 'evidence_id': 'N164'}
+2026-12-10 17:01:57 generating {'worker_pid': 20116, 'plan_position': 449, 'prompt': 'P2', 'evidence_id': 'N054'}
+2026-12-10 17:03:01 generating {'worker_pid': 20116, 'plan_position': 448, 'prompt': 'P2', 'evidence_id': 'N039'}
+2026-12-10 17:03:40 generating {'worker_pid': 20116, 'plan_position': 447, 'prompt': 'P2', 'evidence_id': 'N172'}
+2026-12-10 17:04:11 generating {'worker_pid': 20116, 'plan_position': 446, 'prompt': 'P2', 'evidence_id': 'N070'}
+2026-12-10 17:04:43 generating {'worker_pid': 20116, 'plan_position': 445, 'prompt': 'P2', 'evidence_id': 'N089'}
+2026-12-10 17:05:40 generating {'worker_pid': 20116, 'plan_position': 444, 'prompt': 'P2', 'evidence_id': 'N050'}
+2026-12-10 17:06:12 generating {'worker_pid': 20116, 'plan_position': 443, 'prompt': 'P2', 'evidence_id': 'N161'}
+2026-12-10 17:06:43 generating {'worker_pid': 20116, 'plan_position': 442, 'prompt': 'P2', 'evidence_id': 'N156'}
+2026-12-10 17:07:44 generating {'worker_pid': 20116, 'plan_position': 441, 'prompt': 'P2', 'evidence_id': 'N040'}
+2026-12-10 17:08:15 generating {'worker_pid': 20116, 'plan_position': 440, 'prompt': 'P2', 'evidence_id': 'N127'}
+2026-12-10 17:09:16 generating {'worker_pid': 20116, 'plan_position': 439, 'prompt': 'P2', 'evidence_id': 'N209'}
+2026-12-10 17:10:17 generating {'worker_pid': 20116, 'plan_position': 438, 'prompt': 'P2', 'evidence_id': 'N076'}
+2026-12-10 17:10:55 generating {'worker_pid': 20116, 'plan_position': 437, 'prompt': 'P2', 'evidence_id': 'N066'}
+2026-12-10 17:11:27 generating {'worker_pid': 20116, 'plan_position': 436, 'prompt': 'P2', 'evidence_id': 'N020'}
+2026-12-10 17:12:04 generating {'worker_pid': 20116, 'plan_position': 435, 'prompt': 'P2', 'evidence_id': 'N044'}
+2026-12-10 17:12:39 generating {'worker_pid': 20116, 'plan_position': 434, 'prompt': 'P2', 'evidence_id': 'N115'}
+2026-12-10 17:13:41 generating {'worker_pid': 20116, 'plan_position': 433, 'prompt': 'P2', 'evidence_id': 'N030'}
+2026-12-10 17:14:39 generating {'worker_pid': 20116, 'plan_position': 432, 'prompt': 'P2', 'evidence_id': 'N171'}
+2026-12-10 17:15:09 generating {'worker_pid': 20116, 'plan_position': 431, 'prompt': 'P2', 'evidence_id': 'N174'}
+2026-12-10 17:15:39 generating {'worker_pid': 20116, 'plan_position': 430, 'prompt': 'P2', 'evidence_id': 'N220'}
+2026-12-10 17:16:40 generating {'worker_pid': 20116, 'plan_position': 429, 'prompt': 'P2', 'evidence_id': 'N191'}
+2026-12-10 17:17:16 generating {'worker_pid': 20116, 'plan_position': 428, 'prompt': 'P2', 'evidence_id': 'N043'}
+2026-12-10 17:17:45 generating {'worker_pid': 20116, 'plan_position': 427, 'prompt': 'P2', 'evidence_id': 'N116'}
+2026-12-10 17:18:15 generating {'worker_pid': 20116, 'plan_position': 426, 'prompt': 'P2', 'evidence_id': 'N059'}
+2026-12-10 17:18:47 generating {'worker_pid': 20116, 'plan_position': 425, 'prompt': 'P2', 'evidence_id': 'N014'}
+2026-12-10 17:19:44 generating {'worker_pid': 20116, 'plan_position': 424, 'prompt': 'P2', 'evidence_id': 'N060'}
+2026-12-10 17:20:46 generating {'worker_pid': 20116, 'plan_position': 423, 'prompt': 'P2', 'evidence_id': 'N036'}
+2026-12-10 17:21:19 generating {'worker_pid': 20116, 'plan_position': 422, 'prompt': 'P2', 'evidence_id': 'N149'}
+2026-12-10 17:22:19 generating {'worker_pid': 20116, 'plan_position': 421, 'prompt': 'P2', 'evidence_id': 'N023'}
+2026-12-10 17:23:22 generating {'worker_pid': 20116, 'plan_position': 420, 'prompt': 'P2', 'evidence_id': 'N215'}
+2026-12-10 17:24:20 generating {'worker_pid': 20116, 'plan_position': 419, 'prompt': 'P2', 'evidence_id': 'N143'}
+2026-12-10 17:24:48 generating {'worker_pid': 20116, 'plan_position': 418, 'prompt': 'P2', 'evidence_id': 'N207'}
+2026-12-10 17:25:27 generating {'worker_pid': 20116, 'plan_position': 417, 'prompt': 'P2', 'evidence_id': 'N098'}
+2026-12-10 17:26:27 generating {'worker_pid': 20116, 'plan_position': 416, 'prompt': 'P2', 'evidence_id': 'N119'}
+2026-12-10 17:27:29 generating {'worker_pid': 20116, 'plan_position': 415, 'prompt': 'P2', 'evidence_id': 'N224'}
+2026-12-10 17:28:30 generating {'worker_pid': 20116, 'plan_position': 414, 'prompt': 'P2', 'evidence_id': 'N048'}
+2026-12-10 17:29:32 generating {'worker_pid': 20116, 'plan_position': 413, 'prompt': 'P2', 'evidence_id': 'N034'}
+2026-12-10 17:30:00 generating {'worker_pid': 20116, 'plan_position': 412, 'prompt': 'P2', 'evidence_id': 'N196'}
+2026-12-10 17:30:58 generating {'worker_pid': 20116, 'plan_position': 411, 'prompt': 'P2', 'evidence_id': 'N013'}
+2026-12-10 17:31:59 generating {'worker_pid': 20116, 'plan_position': 410, 'prompt': 'P2', 'evidence_id': 'N105'}
+2026-12-10 17:32:38 generating {'worker_pid': 20116, 'plan_position': 409, 'prompt': 'P2', 'evidence_id': 'N189'}
+2026-12-10 17:33:40 generating {'worker_pid': 20116, 'plan_position': 408, 'prompt': 'P2', 'evidence_id': 'N042'}
+2026-12-10 17:34:41 generating {'worker_pid': 20116, 'plan_position': 407, 'prompt': 'P2', 'evidence_id': 'N114'}
+2026-12-10 17:35:38 generating {'worker_pid': 20116, 'plan_position': 406, 'prompt': 'P2', 'evidence_id': 'N162'}
+2026-12-10 17:36:15 generating {'worker_pid': 20116, 'plan_position': 405, 'prompt': 'P2', 'evidence_id': 'N206'}
+2026-12-10 17:36:43 generating {'worker_pid': 20116, 'plan_position': 404, 'prompt': 'P2', 'evidence_id': 'N193'}
+2026-12-10 17:37:15 generating {'worker_pid': 20116, 'plan_position': 403, 'prompt': 'P2', 'evidence_id': 'N157'}
+2026-12-10 17:37:53 generating {'worker_pid': 20116, 'plan_position': 402, 'prompt': 'P2', 'evidence_id': 'N121'}
+2026-12-10 17:38:22 generating {'worker_pid': 20116, 'plan_position': 401, 'prompt': 'P2', 'evidence_id': 'N154'}
+2026-12-10 17:38:58 generating {'worker_pid': 20116, 'plan_position': 400, 'prompt': 'P2', 'evidence_id': 'N092'}
+2026-12-10 17:39:58 generating {'worker_pid': 20116, 'plan_position': 399, 'prompt': 'P2', 'evidence_id': 'N181'}
+2026-12-10 17:40:59 generating {'worker_pid': 20116, 'plan_position': 398, 'prompt': 'P2', 'evidence_id': 'N062'}
+2026-12-10 17:41:38 generating {'worker_pid': 20116, 'plan_position': 397, 'prompt': 'P2', 'evidence_id': 'N223'}
+2026-12-10 17:42:10 generating {'worker_pid': 20116, 'plan_position': 396, 'prompt': 'P2', 'evidence_id': 'N177'}
+2026-12-10 17:43:08 generating {'worker_pid': 20116, 'plan_position': 395, 'prompt': 'P2', 'evidence_id': 'N038'}
+2026-12-10 17:43:39 generating {'worker_pid': 20116, 'plan_position': 394, 'prompt': 'P2', 'evidence_id': 'N083'}
+2026-12-10 17:44:36 generating {'worker_pid': 20116, 'plan_position': 393, 'prompt': 'P2', 'evidence_id': 'N113'}
+2026-12-10 17:45:32 generating {'worker_pid': 20116, 'plan_position': 392, 'prompt': 'P2', 'evidence_id': 'N015'}
+2026-12-10 17:46:02 generating {'worker_pid': 20116, 'plan_position': 391, 'prompt': 'P2', 'evidence_id': 'N225'}
+2026-12-10 17:46:32 generating {'worker_pid': 20116, 'plan_position': 390, 'prompt': 'P2', 'evidence_id': 'N214'}
+2026-12-10 17:47:00 generating {'worker_pid': 20116, 'plan_position': 389, 'prompt': 'P2', 'evidence_id': 'N195'}
+2026-12-10 17:48:02 generating {'worker_pid': 20116, 'plan_position': 388, 'prompt': 'P2', 'evidence_id': 'N168'}
+2026-12-10 17:48:32 generating {'worker_pid': 20116, 'plan_position': 387, 'prompt': 'P2', 'evidence_id': 'N052'}
+2026-12-10 17:49:03 GPU0_released {}
+2026-12-10 17:52:34 verified_480 {}

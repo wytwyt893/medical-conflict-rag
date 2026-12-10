@@ -1,0 +1,635 @@
+{
+  "input_tokens": 2617,
+  "output_tokens": 399,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"recommendation\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"returning participants\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Willow\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Study manual Willow\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"may consider\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"repeat measurement of fatigue score\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 6\n        },\n        \"comparator\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"effect_direction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score.\"\n        ],\n        \"population\": [\n          \"among returning participants\"\n        ],\n        \"restriction\": [\n          \"Study manual Willow\"\n        ],\n        \"subject\": [\n          \"Study manual Willow\"\n        ],\n        \"predicate\": [\n          \"may consider\"\n        ],\n        \"object\": [\n          \"repeat measurement of fatigue score\"\n        ],\n        \"polarity\": [\n          \"may consider\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 10.915597894999337,
+  "peak_GiB": 15.884664535522461,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "recommendation"
+        },
+        "population": {
+          "state": "observed",
+          "value": "returning participants"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "Study manual Willow"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Study manual Willow"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "may consider"
+        },
+        "object": {
+          "state": "observed",
+          "value": "repeat measurement of fatigue score"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 6
+        },
+        "comparator": {
+          "state": "not_reported",
+          "value": null
+        },
+        "effect_direction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "not_reported",
+          "value": null
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score."
+        ],
+        "population": [
+          "among returning participants"
+        ],
+        "restriction": [
+          "Study manual Willow"
+        ],
+        "subject": [
+          "Study manual Willow"
+        ],
+        "predicate": [
+          "may consider"
+        ],
+        "object": [
+          "repeat measurement of fatigue score"
+        ],
+        "polarity": [
+          "may consider"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N197",
+  "fingerprint": "e5310cc4a8b7f309bd1746d467f012e7fc1161bccb9e5fe2994432d6d35472b3",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N197",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "restriction": [
+              "Study manual Willow"
+            ],
+            "subject": [
+              "Study manual Willow"
+            ],
+            "predicate": [
+              "may consider"
+            ],
+            "object": [
+              "repeat measurement of fatigue score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N197_P001",
+          "evidence_id": "N197",
+          "chunk_id": "syn_chunk_N197",
+          "document_id": "syn_doc_N197",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score.",
+                  "start": 0,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 44,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 44,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 64,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of fatigue score",
+                  "start": 77,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 64,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00027504599984240485
+    },
+    "1": {
+      "evidence_id": "N197",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score."
+            ],
+            "population": [
+              "among returning participants"
+            ],
+            "restriction": [
+              "Study manual Willow"
+            ],
+            "subject": [
+              "Study manual Willow"
+            ],
+            "predicate": [
+              "may consider"
+            ],
+            "object": [
+              "repeat measurement of fatigue score"
+            ],
+            "polarity": [
+              "may consider"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N197_P001",
+          "evidence_id": "N197",
+          "chunk_id": "syn_chunk_N197",
+          "document_id": "syn_doc_N197",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "recommendation"
+            },
+            "population": {
+              "state": "observed",
+              "value": "returning participants"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Study manual Willow"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "may consider"
+            },
+            "object": {
+              "state": "observed",
+              "value": "repeat measurement of fatigue score"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 6
+            },
+            "comparator": {
+              "state": "not_reported",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "not_reported",
+              "value": null
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "In the study, among returning participants, Study manual Willow may consider repeat measurement of fatigue score.",
+                  "start": 0,
+                  "end": 113
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among returning participants",
+                  "start": 14,
+                  "end": 42
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 44,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Study manual Willow",
+                  "start": 44,
+                  "end": 63
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 64,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "repeat measurement of fatigue score",
+                  "start": 77,
+                  "end": 112
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "may consider",
+                  "start": 64,
+                  "end": 76
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 5,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0003037039996343083
+    }
+  }
+}

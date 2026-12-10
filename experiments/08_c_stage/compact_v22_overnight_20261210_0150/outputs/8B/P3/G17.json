@@ -1,0 +1,1329 @@
+{
+  "input_tokens": 2639,
+  "output_tokens": 909,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"patients younger than 65 years\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"younger than 65 years\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"reduced\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"systolic blood pressure\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"baseline\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"lower\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"12 mmHg\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years\"\n        ],\n        \"population\": [\n          \"patients younger than 65 years\"\n        ],\n        \"restriction\": [\n          \"younger than 65 years\"\n        ],\n        \"subject\": [\n          \"Drug A\"\n        ],\n        \"predicate\": [\n          \"reduced\"\n        ],\n        \"object\": [\n          \"systolic blood pressure\"\n        ],\n        \"polarity\": [\n          \"reduced\"\n        ],\n        \"comparator\": [\n          \"baseline\"\n        ],\n        \"effect_direction\": [\n          \"lower\"\n        ],\n        \"quantitative_result\": [\n          \"12 mmHg\"\n        ]\n      }\n    },\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"patients aged 65 years or older\"\n        },\n        \"restriction\": {\n          \"state\": \"observed\",\n          \"value\": \"aged 65 years or older\"\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Drug A\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"systolic blood pressure\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 2\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"baseline\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"3 mmHg\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Drug A increased it by 3 mmHg in patients aged 65 years or older\"\n        ],\n        \"population\": [\n          \"patients aged 65 years or older\"\n        ],\n        \"restriction\": [\n          \"aged 65 years or older\"\n        ],\n        \"subject\": [\n          \"Drug A\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"systolic blood pressure\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ],\n        \"comparator\": [\n          \"baseline\"\n        ],\n        \"effect_direction\": [\n          \"higher\"\n        ],\n        \"quantitative_result\": [\n          \"3 mmHg\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 24.624279870651662,
+  "peak_GiB": 15.889880180358887,
+  "peak_reserved_GiB": 17.830078125,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "patients younger than 65 years"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "younger than 65 years"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "reduced"
+        },
+        "object": {
+          "state": "observed",
+          "value": "systolic blood pressure"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "baseline"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "lower"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "12 mmHg"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years"
+        ],
+        "population": [
+          "patients younger than 65 years"
+        ],
+        "restriction": [
+          "younger than 65 years"
+        ],
+        "subject": [
+          "Drug A"
+        ],
+        "predicate": [
+          "reduced"
+        ],
+        "object": [
+          "systolic blood pressure"
+        ],
+        "polarity": [
+          "reduced"
+        ],
+        "comparator": [
+          "baseline"
+        ],
+        "effect_direction": [
+          "lower"
+        ],
+        "quantitative_result": [
+          "12 mmHg"
+        ]
+      }
+    },
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "patients aged 65 years or older"
+        },
+        "restriction": {
+          "state": "observed",
+          "value": "aged 65 years or older"
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Drug A"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "systolic blood pressure"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 2
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "baseline"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "not_reported",
+          "value": null
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "3 mmHg"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Drug A increased it by 3 mmHg in patients aged 65 years or older"
+        ],
+        "population": [
+          "patients aged 65 years or older"
+        ],
+        "restriction": [
+          "aged 65 years or older"
+        ],
+        "subject": [
+          "Drug A"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "systolic blood pressure"
+        ],
+        "polarity": [
+          "increased"
+        ],
+        "comparator": [
+          "baseline"
+        ],
+        "effect_direction": [
+          "higher"
+        ],
+        "quantitative_result": [
+          "3 mmHg"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "G17",
+  "fingerprint": "1296fedf0880ca2b2d0913f46fa60db1c8346129eb78289d068ae6dc999a33eb",
+  "model": "8B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "G17",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients younger than 65 years"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "younger than 65 years"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "12 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years"
+            ],
+            "population": [
+              "patients younger than 65 years"
+            ],
+            "restriction": [
+              "younger than 65 years"
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "comparator": [
+              "baseline"
+            ],
+            "effect_direction": [
+              "lower"
+            ],
+            "quantitative_result": [
+              "12 mmHg"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients aged 65 years or older"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "aged 65 years or older"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A increased it by 3 mmHg in patients aged 65 years or older"
+            ],
+            "population": [
+              "patients aged 65 years or older"
+            ],
+            "restriction": [
+              "aged 65 years or older"
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "baseline"
+            ],
+            "effect_direction": [
+              "higher"
+            ],
+            "quantitative_result": [
+              "3 mmHg"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G17_P001",
+          "evidence_id": "G17",
+          "chunk_id": "synthetic_chunk_G17",
+          "document_id": "synthetic_doc_G17",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients younger than 65 years"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "younger than 65 years"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "12 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years",
+                  "start": 0,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients younger than 65 years",
+                  "start": 53,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "younger than 65 years",
+                  "start": 62,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "12 mmHg",
+                  "start": 42,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G17_P002",
+          "evidence_id": "G17",
+          "chunk_id": "synthetic_chunk_G17",
+          "document_id": "synthetic_doc_G17",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients aged 65 years or older"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "aged 65 years or older"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 mmHg"
+            }
+          },
+          "source_span": {
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients aged 65 years or older",
+                  "start": 114,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "aged 65 years or older",
+                  "start": 123,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 88,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 88,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "3 mmHg",
+                  "start": 104,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0006360700353980064
+    },
+    "1": {
+      "evidence_id": "G17",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients younger than 65 years"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "younger than 65 years"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "lower"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "12 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years"
+            ],
+            "population": [
+              "patients younger than 65 years"
+            ],
+            "restriction": [
+              "younger than 65 years"
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "reduced"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "reduced"
+            ],
+            "comparator": [
+              "baseline"
+            ],
+            "effect_direction": [
+              "lower"
+            ],
+            "quantitative_result": [
+              "12 mmHg"
+            ]
+          }
+        },
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients aged 65 years or older"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "aged 65 years or older"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "baseline"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Drug A increased it by 3 mmHg in patients aged 65 years or older"
+            ],
+            "population": [
+              "patients aged 65 years or older"
+            ],
+            "restriction": [
+              "aged 65 years or older"
+            ],
+            "subject": [
+              "Drug A"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "systolic blood pressure"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "baseline"
+            ],
+            "effect_direction": [
+              "higher"
+            ],
+            "quantitative_result": [
+              "3 mmHg"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "G17_P001",
+          "evidence_id": "G17",
+          "chunk_id": "synthetic_chunk_G17",
+          "document_id": "synthetic_doc_G17",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients younger than 65 years"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "younger than 65 years"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "reduced"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "12 mmHg"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years",
+                  "start": 0,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients younger than 65 years",
+                  "start": 53,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "younger than 65 years",
+                  "start": 62,
+                  "end": 83
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "reduced",
+                  "start": 7,
+                  "end": 14
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "12 mmHg",
+                  "start": 42,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        },
+        {
+          "claim_id": "G17_P002",
+          "evidence_id": "G17",
+          "chunk_id": "synthetic_chunk_G17",
+          "document_id": "synthetic_doc_G17",
+          "fields": {
+            "statement_type": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "population": {
+              "state": "observed",
+              "value": "patients aged 65 years or older"
+            },
+            "restriction": {
+              "state": "observed",
+              "value": "aged 65 years or older"
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Drug A"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "systolic blood pressure"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 2
+            },
+            "comparator": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "effect_direction": {
+              "state": "extraction_failed",
+              "value": null
+            },
+            "statistical_status": {
+              "state": "not_reported",
+              "value": null
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "3 mmHg"
+            }
+          },
+          "source_span": {
+            "population": {
+              "candidates": [
+                {
+                  "quote": "patients aged 65 years or older",
+                  "start": 114,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "restriction": {
+              "candidates": [
+                {
+                  "quote": "aged 65 years or older",
+                  "start": 123,
+                  "end": 145
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Drug A",
+                  "start": 0,
+                  "end": 6
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 88,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "systolic blood pressure",
+                  "start": 15,
+                  "end": 38
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 88,
+                  "end": 97
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "3 mmHg",
+                  "start": 104,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "effect_direction": {
+              "reason": "source_not_locatable",
+              "raw_state": "observed",
+              "semantic_support": null
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 6,
+          "quality": "partial",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": false,
+            "conflict_feature_ready": false,
+            "population_present": true,
+            "restriction_present": true
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G17",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "G17",
+          "claim_index": 1,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ],
+      "postprocess_seconds": 0.0005225571803748608
+    }
+  }
+}

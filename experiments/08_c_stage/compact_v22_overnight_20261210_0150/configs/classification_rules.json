@@ -1,0 +1,46 @@
+{
+  "version": "classification_v1",
+  "categories": {
+    "result": {
+      "definition": "Effect, change, mechanism or explicitly reported finding.",
+      "question": "What effect, change or finding is reported?"
+    },
+    "recommendation": {
+      "definition": "Recommendation, opposition or advice about an action.",
+      "question": "What action is recommended or discouraged?"
+    },
+    "definition": {
+      "definition": "Concept definition or explicit diagnostic criterion.",
+      "question": "What is the concept and how is it defined?"
+    },
+    "condition": {
+      "definition": "The central proposition defines scope, eligibility, prerequisites or restrictions.",
+      "question": "What is the scope or condition of applicability?"
+    },
+    "method": {
+      "definition": "How a study, examination or operation is performed.",
+      "question": "How is the procedure performed?"
+    },
+    "background": {
+      "definition": "General fact, attribute, membership or background association.",
+      "question": "What general fact is stated?"
+    }
+  },
+  "boundary_rules": [
+    "Explicit findings and mechanisms belong to result.",
+    "General background associations belong to background.",
+    "Polarity alone does not determine statement_type.",
+    "A result with a restriction remains result.",
+    "A recommendation with a restriction remains recommendation.",
+    "Condition requires scope restriction as the central proposition.",
+    "Split independent propositions into separate claims.",
+    "Preserve shared conditions for each applicable claim."
+  ],
+  "semantic_mask": {
+    "enabled": true,
+    "actual_input_masking": false,
+    "extra_model_calls": false,
+    "instruction": "Mentally distinguish a scope modifier from the central proposition. Never remove restrictions from the final claim."
+  },
+  "decision_order": "not_frozen"
+}

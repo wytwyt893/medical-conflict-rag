@@ -1,0 +1,735 @@
+{
+  "input_tokens": 2933,
+  "output_tokens": 546,
+  "raw_text": "{\n  \"claims\": [\n    {\n      \"fields\": {\n        \"statement_type\": {\n          \"state\": \"observed\",\n          \"value\": \"result\"\n        },\n        \"population\": {\n          \"state\": \"observed\",\n          \"value\": \"rural residents\"\n        },\n        \"restriction\": {\n          \"state\": \"not_reported\",\n          \"value\": null\n        },\n        \"subject\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Iris\"\n        },\n        \"predicate\": {\n          \"state\": \"observed\",\n          \"value\": \"increased\"\n        },\n        \"object\": {\n          \"state\": \"observed\",\n          \"value\": \"task time\"\n        },\n        \"polarity\": {\n          \"state\": \"observed\",\n          \"value\": 8\n        },\n        \"comparator\": {\n          \"state\": \"observed\",\n          \"value\": \"Session Olive\"\n        },\n        \"effect_direction\": {\n          \"state\": \"observed\",\n          \"value\": \"higher\"\n        },\n        \"statistical_status\": {\n          \"state\": \"observed\",\n          \"value\": \"significant\"\n        },\n        \"quantitative_result\": {\n          \"state\": \"observed\",\n          \"value\": \"7 minutes, p = 0.02\"\n        }\n      },\n      \"source_span\": {\n        \"statement_type\": [\n          \"Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)\"\n        ],\n        \"population\": [\n          \"among rural residents\"\n        ],\n        \"subject\": [\n          \"Session Iris\"\n        ],\n        \"predicate\": [\n          \"increased\"\n        ],\n        \"object\": [\n          \"task time\"\n        ],\n        \"polarity\": [\n          \"increased\"\n        ],\n        \"comparator\": [\n          \"compared with Session Olive\"\n        ],\n        \"effect_direction\": [\n          \"increased task time\"\n        ],\n        \"statistical_status\": [\n          \"statistically significant\"\n        ],\n        \"quantitative_result\": [\n          \"by 7 minutes\",\n          \"p = 0.02\"\n        ]\n      }\n    }\n  ]\n}",
+  "seconds": 38.11419258100068,
+  "peak_GiB": 52.098461627960205,
+  "peak_reserved_GiB": 56.568359375,
+  "finish_reason": "stop",
+  "claims": [
+    {
+      "fields": {
+        "statement_type": {
+          "state": "observed",
+          "value": "result"
+        },
+        "population": {
+          "state": "observed",
+          "value": "rural residents"
+        },
+        "restriction": {
+          "state": "not_reported",
+          "value": null
+        },
+        "subject": {
+          "state": "observed",
+          "value": "Session Iris"
+        },
+        "predicate": {
+          "state": "observed",
+          "value": "increased"
+        },
+        "object": {
+          "state": "observed",
+          "value": "task time"
+        },
+        "polarity": {
+          "state": "observed",
+          "value": 8
+        },
+        "comparator": {
+          "state": "observed",
+          "value": "Session Olive"
+        },
+        "effect_direction": {
+          "state": "observed",
+          "value": "higher"
+        },
+        "statistical_status": {
+          "state": "observed",
+          "value": "significant"
+        },
+        "quantitative_result": {
+          "state": "observed",
+          "value": "7 minutes, p = 0.02"
+        }
+      },
+      "source_span": {
+        "statement_type": [
+          "Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)"
+        ],
+        "population": [
+          "among rural residents"
+        ],
+        "subject": [
+          "Session Iris"
+        ],
+        "predicate": [
+          "increased"
+        ],
+        "object": [
+          "task time"
+        ],
+        "polarity": [
+          "increased"
+        ],
+        "comparator": [
+          "compared with Session Olive"
+        ],
+        "effect_direction": [
+          "increased task time"
+        ],
+        "statistical_status": [
+          "statistically significant"
+        ],
+        "quantitative_result": [
+          "by 7 minutes",
+          "p = 0.02"
+        ]
+      }
+    }
+  ],
+  "parse_ok": true,
+  "evidence_id": "N032",
+  "fingerprint": "ea4053bf0128d373ae32b54ba1b7b46e4572b60df13300c11d85c6853835e07b",
+  "model": "27B",
+  "prompt": "P3",
+  "variants": {
+    "0": {
+      "evidence_id": "N032",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Olive"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "7 minutes, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)"
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "subject": [
+              "Session Iris"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Olive"
+            ],
+            "effect_direction": [
+              "increased task time"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 7 minutes",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N032_P001",
+          "evidence_id": "N032",
+          "chunk_id": "syn_chunk_N032",
+          "document_id": "syn_doc_N032",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Olive"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "7 minutes, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)",
+                  "start": 37,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Iris",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 60,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Olive",
+                  "start": 83,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased task time",
+                  "start": 50,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 112,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 7 minutes",
+                  "start": 70,
+                  "end": 82
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 139,
+                  "end": 147
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.00040607000028103357
+    },
+    "1": {
+      "evidence_id": "N032",
+      "parse_ok": true,
+      "claims": [
+        {
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Olive"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "7 minutes, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": [
+              "Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)"
+            ],
+            "population": [
+              "among rural residents"
+            ],
+            "subject": [
+              "Session Iris"
+            ],
+            "predicate": [
+              "increased"
+            ],
+            "object": [
+              "task time"
+            ],
+            "polarity": [
+              "increased"
+            ],
+            "comparator": [
+              "compared with Session Olive"
+            ],
+            "effect_direction": [
+              "increased task time"
+            ],
+            "statistical_status": [
+              "statistically significant"
+            ],
+            "quantitative_result": [
+              "by 7 minutes",
+              "p = 0.02"
+            ]
+          }
+        }
+      ],
+      "audited": [
+        {
+          "claim_id": "N032_P001",
+          "evidence_id": "N032",
+          "chunk_id": "syn_chunk_N032",
+          "document_id": "syn_doc_N032",
+          "fields": {
+            "statement_type": {
+              "state": "observed",
+              "value": "result"
+            },
+            "population": {
+              "state": "observed",
+              "value": "rural residents"
+            },
+            "restriction": {
+              "state": "not_reported",
+              "value": null
+            },
+            "subject": {
+              "state": "observed",
+              "value": "Session Iris"
+            },
+            "predicate": {
+              "state": "observed",
+              "value": "increased"
+            },
+            "object": {
+              "state": "observed",
+              "value": "task time"
+            },
+            "polarity": {
+              "state": "observed",
+              "value": 8
+            },
+            "comparator": {
+              "state": "observed",
+              "value": "Session Olive"
+            },
+            "effect_direction": {
+              "state": "observed",
+              "value": "higher"
+            },
+            "statistical_status": {
+              "state": "observed",
+              "value": "significant"
+            },
+            "quantitative_result": {
+              "state": "observed",
+              "value": "7 minutes, p = 0.02"
+            }
+          },
+          "source_span": {
+            "statement_type": {
+              "candidates": [
+                {
+                  "quote": "Session Iris increased task time by 7 minutes compared with Session Olive (statistically significant, p = 0.02)",
+                  "start": 37,
+                  "end": 148
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "population": {
+              "candidates": [
+                {
+                  "quote": "among rural residents",
+                  "start": 14,
+                  "end": 35
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "subject": {
+              "candidates": [
+                {
+                  "quote": "Session Iris",
+                  "start": 37,
+                  "end": 49
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "predicate": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "object": {
+              "candidates": [
+                {
+                  "quote": "task time",
+                  "start": 60,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "polarity": {
+              "candidates": [
+                {
+                  "quote": "increased",
+                  "start": 50,
+                  "end": 59
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "comparator": {
+              "candidates": [
+                {
+                  "quote": "compared with Session Olive",
+                  "start": 83,
+                  "end": 110
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "effect_direction": {
+              "candidates": [
+                {
+                  "quote": "increased task time",
+                  "start": 50,
+                  "end": 69
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "statistical_status": {
+              "candidates": [
+                {
+                  "quote": "statistically significant",
+                  "start": 112,
+                  "end": 137
+                }
+              ],
+              "binding_status": "not_verified"
+            },
+            "quantitative_result": {
+              "candidates": [
+                {
+                  "quote": "by 7 minutes",
+                  "start": 70,
+                  "end": 82
+                },
+                {
+                  "quote": "p = 0.02",
+                  "start": 139,
+                  "end": 147
+                }
+              ],
+              "binding_status": "not_verified"
+            }
+          },
+          "audit": {
+            "statement_type": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "population": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "restriction": {
+              "reason": null,
+              "raw_state": "not_reported",
+              "semantic_support": null
+            },
+            "subject": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "predicate": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "object": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "polarity": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "comparator": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "effect_direction": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "statistical_status": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            },
+            "quantitative_result": {
+              "reason": null,
+              "raw_state": "observed",
+              "semantic_support": "not_verified"
+            }
+          },
+          "retained": true,
+          "valid_content_fields": 8,
+          "quality": "core_complete",
+          "readiness": {
+            "core_triple": true,
+            "typed_core": true,
+            "conflict_feature_ready": true,
+            "population_present": true,
+            "restriction_present": false
+          },
+          "extra_field_keys": []
+        }
+      ],
+      "events": [],
+      "postprocess_seconds": 0.0002805659996738541
+    }
+  }
+}

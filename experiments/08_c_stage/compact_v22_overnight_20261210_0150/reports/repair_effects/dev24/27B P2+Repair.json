@@ -1,0 +1,150 @@
+{
+  "measure": "count of matched reference fields under the frozen proxy",
+  "evidence_counts": {
+    "gain": 4,
+    "unchanged": 20
+  },
+  "changed_evidence": [
+    {
+      "evidence_id": "G01",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "G01",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G01",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G06",
+      "before": 4,
+      "after": 5,
+      "changes": [
+        {
+          "rule_id": "R4",
+          "evidence_id": "G06",
+          "claim_index": 0,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "is defined as"
+          ],
+          "supporting_span": "is defined as",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G16",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G16",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G22",
+      "before": 7,
+      "after": 9,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "G22",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G22",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G22",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+========== 对照样本筛选 ==========
+condition candidates: 0
+recommendation candidates: 29
+ SELECT: N004 rank: (0, 0, 0, 'N004')
+ SELECT: N006 rank: (0, 0, 0, 'N006')
+uncertain candidates: 7
+ SELECT: N040 rank: (0, 0, 2, 'N040')
+ SELECT: N091 rank: (0, 0, 2, 'N091')
+ FALLBACK: N002 rank: (0, 0, 0, 'N002')
+ FALLBACK: N005 rank: (0, 0, 0, 'N005')
+
+========== 最终数据集 ==========
+Evidence: 50
+Claims: 91
+cross_explicit_time 14
+cross_unresolved 26
+prohibition_error 4
+control_recommendation 2
+control_uncertain 2
+control_general 2
+Locked files: 33
+REGRESSION50_PREPARED

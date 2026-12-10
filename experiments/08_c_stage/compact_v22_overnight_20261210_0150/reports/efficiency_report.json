@@ -1,0 +1,170 @@
+{
+  "dev24/8B P2": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 336.48261233093217,
+    "Mean Evidence Latency": 14.020108847122174,
+    "Mean Claim Latency": 9.896547421498004,
+    "Input Tokens": 53329,
+    "Output Tokens": 12372,
+    "Mean Output Tokens": 515.5,
+    "Peak Allocated VRAM": 15.795783996582031,
+    "Peak Reserved VRAM": 17.830078125,
+    "Throughput": 0.07132612242202843,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.016279762610793114,
+    "End-to-end Latency": 14.02078717056429
+  },
+  "dev24/8B P2+Repair": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 336.48261233093217,
+    "Mean Evidence Latency": 14.020108847122174,
+    "Mean Claim Latency": 9.896547421498004,
+    "Input Tokens": 53329,
+    "Output Tokens": 12372,
+    "Mean Output Tokens": 515.5,
+    "Peak Allocated VRAM": 15.795783996582031,
+    "Peak Reserved VRAM": 17.830078125,
+    "Throughput": 0.07132612242202843,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 10,
+    "Repair Latency": 0.020034481305629015,
+    "End-to-end Latency": 14.020943617176576
+  },
+  "dev24/8B P3": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 362.05784743558615,
+    "Mean Evidence Latency": 15.085743643149423,
+    "Mean Claim Latency": 10.344509926731034,
+    "Input Tokens": 62857,
+    "Output Tokens": 13208,
+    "Mean Output Tokens": 550.3333333333334,
+    "Peak Allocated VRAM": 15.889880180358887,
+    "Peak Reserved VRAM": 17.830078125,
+    "Throughput": 0.06628774978912685,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.011594451032578945,
+    "End-to-end Latency": 15.08622674527578
+  },
+  "dev24/8B P3+Repair": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 362.05784743558615,
+    "Mean Evidence Latency": 15.085743643149423,
+    "Mean Claim Latency": 10.344509926731034,
+    "Input Tokens": 62857,
+    "Output Tokens": 13208,
+    "Mean Output Tokens": 550.3333333333334,
+    "Peak Allocated VRAM": 15.889880180358887,
+    "Peak Reserved VRAM": 17.830078125,
+    "Throughput": 0.06628774978912685,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.009953676257282495,
+    "End-to-end Latency": 15.086158379660143
+  },
+  "dev24/27B P2": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 1024.524821501691,
+    "Mean Evidence Latency": 42.68853422923712,
+    "Mean Claim Latency": 30.13308298534385,
+    "Input Tokens": 60427,
+    "Output Tokens": 14808,
+    "Mean Output Tokens": 617.0,
+    "Peak Allocated VRAM": 51.965466022491455,
+    "Peak Reserved VRAM": 56.568359375,
+    "Throughput": 0.023425493942471936,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.0175991365686059,
+    "End-to-end Latency": 42.68926752659414
+  },
+  "dev24/27B P2+Repair": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 1024.524821501691,
+    "Mean Evidence Latency": 42.68853422923712,
+    "Mean Claim Latency": 30.13308298534385,
+    "Input Tokens": 60427,
+    "Output Tokens": 14808,
+    "Mean Output Tokens": 617.0,
+    "Peak Allocated VRAM": 51.965466022491455,
+    "Peak Reserved VRAM": 56.568359375,
+    "Throughput": 0.023425493942471936,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 7,
+    "Repair Latency": 0.01918127667158842,
+    "End-to-end Latency": 42.689333449098434
+  },
+  "dev24/27B P3": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 1066.252627835609,
+    "Mean Evidence Latency": 44.42719282648371,
+    "Mean Claim Latency": 31.360371406929676,
+    "Input Tokens": 70075,
+    "Output Tokens": 15079,
+    "Mean Output Tokens": 628.2916666666666,
+    "Peak Allocated VRAM": 52.10273599624634,
+    "Peak Reserved VRAM": 56.568359375,
+    "Throughput": 0.022508737022967726,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.012498199008405209,
+    "End-to-end Latency": 44.427713584775724
+  },
+  "dev24/27B P3+Repair": {
+    "Evidence Count": 24,
+    "Inference Calls": 24,
+    "Total Generation Time": 1066.252627835609,
+    "Mean Evidence Latency": 44.42719282648371,
+    "Mean Claim Latency": 31.360371406929676,
+    "Input Tokens": 70075,
+    "Output Tokens": 15079,
+    "Mean Output Tokens": 628.2916666666666,
+    "Peak Allocated VRAM": 52.10273599624634,
+    "Peak Reserved VRAM": 56.568359375,
+    "Throughput": 0.022508737022967726,
+    "Truncation Rate": {
+      "num": 0,
+      "den": 24,
+      "value": 0.0
+    },
+    "Repair Events": 0,
+    "Repair Latency": 0.010135900229215622,
+    "End-to-end Latency": 44.42761515565993
+  }
+}

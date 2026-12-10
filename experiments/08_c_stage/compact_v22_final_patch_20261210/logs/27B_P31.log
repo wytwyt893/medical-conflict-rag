@@ -1,0 +1,53 @@
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1184 [00:00<05:44,  3.44it/s]Loading weights:   0%|          | 2/1184 [00:00<07:31,  2.62it/s]Loading weights:   1%|          | 13/1184 [00:00<00:53, 21.80it/s]Loading weights:   2%|▏         | 21/1184 [00:00<00:36, 32.30it/s]Loading weights:   2%|▏         | 29/1184 [00:01<00:29, 39.63it/s]Loading weights:   3%|▎         | 41/1184 [00:01<00:20, 56.15it/s]Loading weights:   4%|▍         | 49/1184 [00:01<00:24, 46.72it/s]Loading weights:   5%|▌         | 61/1184 [00:01<00:18, 61.18it/s]Loading weights:   6%|▌         | 69/1184 [00:01<00:18, 58.72it/s]Loading weights:   7%|▋         | 79/1184 [00:01<00:18, 60.20it/s]Loading weights:   8%|▊         | 93/1184 [00:01<00:14, 76.12it/s]Loading weights:   9%|▊         | 102/1184 [00:02<00:18, 57.83it/s]Loading weights:  10%|▉         | 118/1184 [00:02<00:13, 77.46it/s]Loading weights:  11%|█         | 128/1184 [00:02<00:14, 73.85it/s]Loading weights:  12%|█▏        | 137/1184 [00:02<00:15, 68.22it/s]Loading weights:  12%|█▎        | 148/1184 [00:02<00:14, 70.59it/s]Loading weights:  13%|█▎        | 156/1184 [00:02<00:16, 61.60it/s]Loading weights:  14%|█▍        | 171/1184 [00:03<00:13, 77.43it/s]Loading weights:  15%|█▌        | 180/1184 [00:03<00:13, 73.77it/s]Loading weights:  16%|█▌        | 188/1184 [00:03<00:16, 61.52it/s]Loading weights:  17%|█▋        | 200/1184 [00:03<00:13, 73.33it/s]Loading weights:  18%|█▊        | 209/1184 [00:03<00:16, 60.28it/s]Loading weights:  19%|█▉        | 222/1184 [00:03<00:13, 69.87it/s]Loading weights:  19%|█▉        | 230/1184 [00:04<00:14, 67.09it/s]Loading weights:  20%|██        | 240/1184 [00:04<00:13, 69.12it/s]Loading weights:  21%|██▏       | 252/1184 [00:04<00:11, 80.62it/s]Loading weights:  22%|██▏       | 261/1184 [00:04<00:14, 62.56it/s]Loading weights:  23%|██▎       | 277/1184 [00:04<00:10, 82.49it/s]Loading weights:  24%|██▍       | 287/1184 [00:04<00:11, 79.50it/s]Loading weights:  25%|██▌       | 296/1184 [00:04<00:12, 71.41it/s]Loading weights:  26%|██▌       | 306/1184 [00:04<00:11, 77.61it/s]Loading weights:  27%|██▋       | 315/1184 [00:05<00:13, 65.76it/s]Loading weights:  28%|██▊       | 330/1184 [00:05<00:10, 82.45it/s]Loading weights:  29%|██▊       | 340/1184 [00:05<00:10, 83.89it/s]Loading weights:  30%|██▉       | 350/1184 [00:05<00:10, 78.07it/s]Loading weights:  30%|███       | 359/1184 [00:05<00:10, 78.86it/s]Loading weights:  31%|███       | 368/1184 [00:05<00:11, 72.08it/s]Loading weights:  32%|███▏      | 381/1184 [00:05<00:10, 74.59it/s]Loading weights:  34%|███▎      | 398/1184 [00:06<00:08, 88.24it/s]Loading weights:  34%|███▍      | 408/1184 [00:06<00:08, 87.40it/s]Loading weights:  35%|███▌      | 417/1184 [00:06<00:10, 76.18it/s]Loading weights:  36%|███▌      | 425/1184 [00:06<00:10, 73.14it/s]Loading weights:  37%|███▋      | 433/1184 [00:06<00:10, 70.05it/s]Loading weights:  38%|███▊      | 447/1184 [00:06<00:09, 81.61it/s]Loading weights:  39%|███▊      | 456/1184 [00:06<00:10, 71.31it/s]Loading weights:  39%|███▉      | 465/1184 [00:07<00:09, 74.77it/s]Loading weights:  40%|███▉      | 473/1184 [00:07<00:11, 59.77it/s]Loading weights:  41%|████      | 488/1184 [00:07<00:08, 78.83it/s]Loading weights:  42%|████▏     | 497/1184 [00:07<00:08, 80.11it/s]Loading weights:  43%|████▎     | 506/1184 [00:07<00:09, 69.79it/s]Loading weights:  44%|████▍     | 519/1184 [00:07<00:08, 77.97it/s]Loading weights:  45%|████▍     | 528/1184 [00:07<00:09, 72.35it/s]Loading weights:  46%|████▌     | 540/1184 [00:08<00:07, 82.92it/s]Loading weights:  46%|████▋     | 549/1184 [00:08<00:08, 79.16it/s]Loading weights:  47%|████▋     | 558/1184 [00:08<00:08, 76.15it/s]Loading weights:  48%|████▊     | 571/1184 [00:08<00:07, 85.92it/s]Loading weights:  49%|████▉     | 580/1184 [00:08<00:08, 71.54it/s]Loading weights:  50%|█████     | 596/1184 [00:08<00:06, 86.38it/s]Loading weights:  51%|█████     | 606/1184 [00:08<00:06, 89.31it/s]Loading weights:  52%|█████▏    | 616/1184 [00:08<00:07, 80.20it/s]Loading weights:  53%|█████▎    | 625/1184 [00:09<00:07, 78.48it/s]Loading weights:  54%|█████▎    | 634/1184 [00:09<00:07, 72.53it/s]Loading weights:  54%|█████▍    | 645/1184 [00:09<00:06, 81.09it/s]Loading weights:  55%|█████▌    | 654/1184 [00:09<00:06, 77.69it/s]Loading weights:  56%|█████▌    | 664/1184 [00:09<00:06, 78.68it/s]Loading weights:  57%|█████▋    | 677/1184 [00:09<00:05, 86.98it/s]Loading weights:  58%|█████▊    | 686/1184 [00:09<00:06, 71.88it/s]Loading weights:  59%|█████▉    | 702/1184 [00:10<00:05, 86.56it/s]Loading weights:  60%|██████    | 713/1184 [00:10<00:05, 90.24it/s]Loading weights:  61%|██████    | 723/1184 [00:10<00:05, 84.21it/s]Loading weights:  62%|██████▏   | 732/1184 [00:10<00:05, 75.41it/s]Loading weights:  62%|██████▎   | 740/1184 [00:10<00:05, 74.24it/s]Loading weights:  64%|██████▎   | 752/1184 [00:10<00:05, 83.44it/s]Loading weights:  64%|██████▍   | 761/1184 [00:10<00:05, 82.48it/s]Loading weights:  65%|██████▌   | 770/1184 [00:10<00:05, 80.18it/s]Loading weights:  66%|██████▌   | 783/1184 [00:11<00:04, 88.62it/s]Loading weights:  67%|██████▋   | 792/1184 [00:11<00:05, 72.31it/s]Loading weights:  68%|██████▊   | 808/1184 [00:11<00:04, 85.83it/s]Loading weights:  69%|██████▉   | 818/1184 [00:11<00:04, 84.65it/s]Loading weights:  70%|██████▉   | 827/1184 [00:11<00:04, 77.76it/s]Loading weights:  71%|███████   | 837/1184 [00:11<00:04, 76.90it/s]Loading weights:  71%|███████▏  | 845/1184 [00:11<00:04, 69.69it/s]Loading weights:  78%|███████▊  | 925/1184 [00:11<00:01, 240.83it/s]Loading weights:  88%|████████▊ | 1045/1184 [00:12<00:00, 480.86it/s]Loading weights:  99%|█████████▊| 1167/1184 [00:12<00:00, 674.74it/s]Loading weights: 100%|██████████| 1184/1184 [00:12<00:00, 96.77it/s] 
+2026-12-10 21:15:31 27B new 1 / 50 P31 N239 seconds 63.75 parsed True total 1
+2026-12-10 21:16:32 27B new 2 / 50 P31 N086 seconds 61.23 parsed True total 2
+2026-12-10 21:17:33 27B new 3 / 50 P31 N165 seconds 61.0 parsed True total 3
+2026-12-10 21:18:03 27B new 4 / 50 P31 N188 seconds 30.03 parsed True total 4
+2026-12-10 21:18:33 27B new 5 / 50 P31 N002 seconds 29.65 parsed True total 5
+2026-12-10 21:19:34 27B new 6 / 50 P31 N047 seconds 60.77 parsed True total 6
+2026-12-10 21:20:37 27B new 7 / 50 P31 N079 seconds 63.8 parsed True total 7
+2026-12-10 21:21:41 27B new 8 / 50 P31 N012 seconds 63.25 parsed True total 8
+2026-12-10 21:22:43 27B new 9 / 50 P31 N139 seconds 62.16 parsed True total 9
+2026-12-10 21:23:45 27B new 10 / 50 P31 N131 seconds 62.29 parsed True total 10
+2026-12-10 21:24:48 27B new 11 / 50 P31 N031 seconds 62.63 parsed True total 11
+2026-12-10 21:25:51 27B new 12 / 50 P31 N094 seconds 63.49 parsed True total 12
+2026-12-10 21:26:21 27B new 13 / 50 P31 N152 seconds 30.03 parsed True total 13
+2026-12-10 21:27:22 27B new 14 / 50 P31 N126 seconds 61.15 parsed True total 14
+2026-12-10 21:28:26 27B new 15 / 50 P31 N145 seconds 63.18 parsed True total 15
+2026-12-10 21:29:28 27B new 16 / 50 P31 N075 seconds 62.8 parsed True total 16
+2026-12-10 21:30:31 27B new 17 / 50 P31 N175 seconds 62.11 parsed True total 17
+2026-12-10 21:31:33 27B new 18 / 50 P31 N201 seconds 62.37 parsed True total 18
+2026-12-10 21:32:04 27B new 19 / 50 P31 N049 seconds 31.37 parsed True total 19
+2026-12-10 21:32:37 27B new 20 / 50 P31 N091 seconds 32.65 parsed True total 20
+2026-12-10 21:33:40 27B new 21 / 50 P31 N137 seconds 63.25 parsed True total 21
+2026-12-10 21:34:42 27B new 22 / 50 P31 N182 seconds 61.29 parsed True total 22
+2026-12-10 21:35:44 27B new 23 / 50 P31 N085 seconds 62.52 parsed True total 23
+2026-12-10 21:36:46 27B new 24 / 50 P31 N213 seconds 62.39 parsed True total 24
+2026-12-10 21:37:49 27B new 25 / 50 P31 N166 seconds 62.57 parsed True total 25
+2026-12-10 21:38:50 27B new 26 / 50 P31 N011 seconds 61.09 parsed True total 26
+2026-12-10 21:39:53 27B new 27 / 50 P31 N210 seconds 62.67 parsed True total 27
+2026-12-10 21:40:56 27B new 28 / 50 P31 N155 seconds 62.64 parsed True total 28
+2026-12-10 21:41:57 27B new 29 / 50 P31 N227 seconds 61.59 parsed True total 29
+2026-12-10 21:43:00 27B new 30 / 50 P31 N001 seconds 62.46 parsed True total 30
+2026-12-10 21:44:01 27B new 31 / 50 P31 N177 seconds 61.75 parsed True total 31
+2026-12-10 21:45:02 27B new 32 / 50 P31 N181 seconds 60.84 parsed True total 32
+2026-12-10 21:46:05 27B new 33 / 50 P31 N092 seconds 62.86 parsed True total 33
+2026-12-10 21:47:08 27B new 34 / 50 P31 N114 seconds 63.03 parsed True total 34
+2026-12-10 21:48:10 27B new 35 / 50 P31 N042 seconds 62.18 parsed True total 35
+2026-12-10 21:49:13 27B new 36 / 50 P31 N189 seconds 62.8 parsed True total 36
+2026-12-10 21:50:15 27B new 37 / 50 P31 N048 seconds 61.83 parsed True total 37
+2026-12-10 21:51:17 27B new 38 / 50 P31 N224 seconds 61.72 parsed True total 38
+2026-12-10 21:52:19 27B new 39 / 50 P31 N098 seconds 61.89 parsed True total 39
+2026-12-10 21:53:23 27B new 40 / 50 P31 N023 seconds 64.41 parsed True total 40
+2026-12-10 21:54:25 27B new 41 / 50 P31 N220 seconds 61.57 parsed True total 41
+2026-12-10 21:54:56 27B new 42 / 50 P31 N040 seconds 31.42 parsed True total 42
+2026-12-10 21:55:59 27B new 43 / 50 P31 N156 seconds 63.32 parsed True total 43
+2026-12-10 21:56:32 27B new 44 / 50 P31 N161 seconds 32.49 parsed True total 44
+2026-12-10 21:57:03 27B new 45 / 50 P31 N006 seconds 31.51 parsed True total 45
+2026-12-10 21:58:07 27B new 46 / 50 P31 N029 seconds 63.25 parsed True total 46
+2026-12-10 21:59:09 27B new 47 / 50 P31 N228 seconds 62.38 parsed True total 47
+2026-12-10 22:00:11 27B new 48 / 50 P31 N123 seconds 62.21 parsed True total 48
+2026-12-10 22:01:14 27B new 49 / 50 P31 N005 seconds 62.51 parsed True total 49
+2026-12-10 22:01:45 27B new 50 / 50 P31 N004 seconds 31.4 parsed True total 50
+WORKER_EXIT=0

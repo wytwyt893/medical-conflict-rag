@@ -1,0 +1,42 @@
+{"evidence_id": "G01", "claim_index": 0, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["adults with hypertension"]}
+{"evidence_id": "G01", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G02", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 10}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G02", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["inhibited"]}
+{"evidence_id": "G02", "claim_index": 0, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["inhibited"]}
+{"evidence_id": "G03", "claim_index": 0, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["strongly recommends"]}
+{"evidence_id": "G04", "claim_index": 0, "rule": "R4", "field": "restriction", "kind": "source_span", "before": null, "after": ["does not recommend"]}
+{"evidence_id": "G07", "claim_index": 0, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["patients aged 65 years or older"]}
+{"evidence_id": "G07", "claim_index": 0, "rule": "R4", "field": "restriction", "kind": "source_span", "before": null, "after": ["aged 65 years or older"]}
+{"evidence_id": "G08", "claim_index": 0, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["patients with severe renal impairment"]}
+{"evidence_id": "G11", "claim_index": 0, "rule": "R1", "field": "statement_type", "kind": "value", "before": {"state": "background", "value": "background"}, "after": {"state": "observed", "value": "background"}}
+{"evidence_id": "G14", "claim_index": 0, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G14", "claim_index": 0, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G14", "claim_index": 1, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["reduced"]}
+{"evidence_id": "G14", "claim_index": 1, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["reduced"]}
+{"evidence_id": "G15", "claim_index": 0, "rule": "R1", "field": "statement_type", "kind": "value", "before": {"state": "result", "value": "result"}, "after": {"state": "observed", "value": "result"}}
+{"evidence_id": "G15", "claim_index": 1, "rule": "R1", "field": "statement_type", "kind": "value", "before": {"state": "recommendation", "value": "recommendation"}, "after": {"state": "observed", "value": "recommendation"}}
+{"evidence_id": "G16", "claim_index": 0, "rule": "R4", "field": "object", "kind": "source_span", "before": null, "after": ["a randomized design"]}
+{"evidence_id": "G16", "claim_index": 0, "rule": "R4", "field": "predicate", "kind": "source_span", "before": null, "after": ["used"]}
+{"evidence_id": "G16", "claim_index": 1, "rule": "R4", "field": "object", "kind": "source_span", "before": null, "after": ["biomarker Q"]}
+{"evidence_id": "G16", "claim_index": 1, "rule": "R4", "field": "predicate", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G16", "claim_index": 1, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G16", "claim_index": 1, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R4", "field": "comparator", "kind": "source_span", "before": null, "after": ["by 12 mmHg"]}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["patients younger than 65 years"]}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["reduced"]}
+{"evidence_id": "G17", "claim_index": 0, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["reduced"]}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R4", "field": "comparator", "kind": "source_span", "before": null, "after": ["by 3 mmHg"]}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["patients aged 65 years or older"]}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 2}, "after": {"state": "observed", "value": 8}}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R2", "field": "polarity", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G17", "claim_index": 1, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["increased"]}
+{"evidence_id": "G19", "claim_index": 0, "rule": "R4", "field": "population", "kind": "source_span", "before": null, "after": ["Adults with condition Z"]}
+{"evidence_id": "G19", "claim_index": 0, "rule": "R4", "field": "restriction", "kind": "source_span", "before": null, "after": ["for 12 weeks"]}
+{"evidence_id": "G19", "claim_index": 0, "rule": "R2", "field": "polarity", "kind": "value", "before": {"state": "observed", "value": 8}, "after": {"state": "observed", "value": 2}}
+{"evidence_id": "G20", "claim_index": 0, "rule": "R4", "field": "restriction", "kind": "source_span", "before": null, "after": ["advises against"]}
+{"evidence_id": "G20", "claim_index": 0, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["advises against"]}
+{"evidence_id": "G23", "claim_index": 0, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["slightly decreased"]}
+{"evidence_id": "G23", "claim_index": 1, "rule": "R3", "field": "effect_direction", "kind": "source_span", "before": null, "after": ["slightly increased"]}
+{"evidence_id": "G24", "claim_index": 0, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["leans against"]}
+{"evidence_id": "G24", "claim_index": 1, "rule": "R3", "field": "polarity", "kind": "source_span", "before": null, "after": ["may be considered"]}

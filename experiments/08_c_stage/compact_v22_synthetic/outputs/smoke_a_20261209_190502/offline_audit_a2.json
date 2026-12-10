@@ -1,0 +1,2156 @@
+{
+  "8B": {
+    "field_stats": {
+      "statement_type": {
+        "total": 34,
+        "observed": 31,
+        "source_ok": 28,
+        "invalid_state": 3,
+        "non_exact_or_rewritten": 3
+      },
+      "population": {
+        "total": 34,
+        "observed": 9,
+        "missing_quote": 6,
+        "not_reported": 25,
+        "source_ok": 3
+      },
+      "restriction": {
+        "total": 34,
+        "not_reported": 24,
+        "observed": 10,
+        "source_ok": 5,
+        "missing_quote": 5
+      },
+      "subject": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 34
+      },
+      "predicate": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 31,
+        "non_exact_or_rewritten": 1,
+        "missing_quote": 2
+      },
+      "object": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 32,
+        "missing_quote": 2
+      },
+      "polarity": {
+        "total": 34,
+        "observed": 21,
+        "source_ok": 3,
+        "missing_quote": 18,
+        "not_applicable": 8,
+        "not_reported": 5
+      },
+      "comparator": {
+        "total": 34,
+        "observed": 7,
+        "source_ok": 3,
+        "not_reported": 21,
+        "not_applicable": 6,
+        "missing_quote": 4
+      },
+      "effect_direction": {
+        "total": 34,
+        "observed": 16,
+        "source_ok": 2,
+        "missing_quote": 13,
+        "not_reported": 12,
+        "not_applicable": 6,
+        "non_exact_or_rewritten": 1
+      },
+      "statistical_status": {
+        "total": 34,
+        "observed": 3,
+        "source_ok": 3,
+        "not_reported": 25,
+        "not_applicable": 6
+      },
+      "quantitative_result": {
+        "total": 34,
+        "observed": 10,
+        "source_ok": 10,
+        "not_reported": 19,
+        "not_applicable": 5
+      }
+    },
+    "errors": {
+      "source": [
+        {
+          "eid": "G01",
+          "claim": 0,
+          "field": "population",
+          "value": "adults with hypertension",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+        },
+        {
+          "eid": "G02",
+          "claim": 0,
+          "field": "polarity",
+          "value": 10,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug B completely inhibited enzyme X activity."
+        },
+        {
+          "eid": "G02",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug B completely inhibited enzyme X activity."
+        },
+        {
+          "eid": "G03",
+          "claim": 0,
+          "field": "polarity",
+          "value": 10,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2024 Guideline A strongly recommends Drug C for adults with condition X."
+        },
+        {
+          "eid": "G04",
+          "claim": 0,
+          "field": "restriction",
+          "value": "does not recommend",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2020 Guideline A does not recommend Drug C for adults with condition X."
+        },
+        {
+          "eid": "G04",
+          "claim": 0,
+          "field": "polarity",
+          "value": 0,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2020 Guideline A does not recommend Drug C for adults with condition X."
+        },
+        {
+          "eid": "G07",
+          "claim": 0,
+          "field": "population",
+          "value": "patients aged 65 years or older",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study A included only patients aged 65 years or older."
+        },
+        {
+          "eid": "G07",
+          "claim": 0,
+          "field": "restriction",
+          "value": "aged 65 years or older",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study A included only patients aged 65 years or older."
+        },
+        {
+          "eid": "G08",
+          "claim": 0,
+          "field": "population",
+          "value": "patients with severe renal impairment",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Protocol B excludes patients with severe renal impairment."
+        },
+        {
+          "eid": "G08",
+          "claim": 0,
+          "field": "restriction",
+          "value": "excluded",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Protocol B excludes patients with severe renal impairment."
+        },
+        {
+          "eid": "G13",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 0,
+          "field": "comparator",
+          "value": "baseline",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 1,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 1,
+          "field": "comparator",
+          "value": "baseline",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G14",
+          "claim": 0,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 1,
+          "field": "statement_type",
+          "value": "result",
+          "quotes": [
+            "Drug D reduced biomarker N"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 1,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 2,
+          "field": "statement_type",
+          "value": "result",
+          "quotes": [
+            "Drug D left biomarker P unchanged"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 2,
+          "field": "predicate",
+          "value": "left unchanged",
+          "quotes": [
+            "left unchanged"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 2,
+          "field": "polarity",
+          "value": 5,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G14",
+          "claim": 2,
+          "field": "effect_direction",
+          "value": "unchanged",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G16",
+          "claim": 0,
+          "field": "predicate",
+          "value": "used",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 0,
+          "field": "object",
+          "value": "a randomized design",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "predicate",
+          "value": "increased",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "object",
+          "value": "biomarker Q",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "population",
+          "value": "patients younger than 65 years",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "comparator",
+          "value": "by 12 mmHg",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "statement_type",
+          "value": "result",
+          "quotes": [
+            "Drug A increased it by 3 mmHg in patients aged 65 years or older"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "population",
+          "value": "patients aged 65 years or older",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "comparator",
+          "value": "by 3 mmHg",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G18",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "At 5 mg/day, Drug G reduced biomarker M by 4 units. At 20 mg/day, Drug G reduced biomarker M by 15 units."
+        },
+        {
+          "eid": "G18",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "At 5 mg/day, Drug G reduced biomarker M by 4 units. At 20 mg/day, Drug G reduced biomarker M by 15 units."
+        },
+        {
+          "eid": "G18",
+          "claim": 1,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "At 5 mg/day, Drug G reduced biomarker M by 4 units. At 20 mg/day, Drug G reduced biomarker M by 15 units."
+        },
+        {
+          "eid": "G18",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "At 5 mg/day, Drug G reduced biomarker M by 4 units. At 20 mg/day, Drug G reduced biomarker M by 15 units."
+        },
+        {
+          "eid": "G19",
+          "claim": 0,
+          "field": "population",
+          "value": "Adults with condition Z",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02)."
+        },
+        {
+          "eid": "G19",
+          "claim": 0,
+          "field": "restriction",
+          "value": "for 12 weeks",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02)."
+        },
+        {
+          "eid": "G20",
+          "claim": 0,
+          "field": "restriction",
+          "value": "advises against",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population."
+        },
+        {
+          "eid": "G20",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population."
+        },
+        {
+          "eid": "G21",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [
+            "lower"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug J reduced biomarker R by 2 units, but the difference was not statistically significant (p = 0.31)."
+        },
+        {
+          "eid": "G23",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+        },
+        {
+          "eid": "G23",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+        },
+        {
+          "eid": "G23",
+          "claim": 1,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+        },
+        {
+          "eid": "G23",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+        },
+        {
+          "eid": "G24",
+          "claim": 0,
+          "field": "polarity",
+          "value": 4,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2023 Guideline D leans against Drug M. The 2025 Guideline D states that Drug M may be considered."
+        },
+        {
+          "eid": "G24",
+          "claim": 1,
+          "field": "polarity",
+          "value": 6,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2023 Guideline D leans against Drug M. The 2025 Guideline D states that Drug M may be considered."
+        }
+      ],
+      "alignment": [
+        {
+          "eid": "G09",
+          "claim": 0,
+          "prediction": {
+            "fields": {
+              "statement_type": {
+                "state": "observed",
+                "value": "method"
+              },
+              "population": {
+                "state": "not_reported",
+                "value": null
+              },
+              "restriction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "subject": {
+                "state": "observed",
+                "value": "Study C"
+              },
+              "predicate": {
+                "state": "observed",
+                "value": "used"
+              },
+              "object": {
+                "state": "observed",
+                "value": "double-blind randomized controlled design"
+              },
+              "polarity": {
+                "state": "not_reported",
+                "value": null
+              },
+              "comparator": {
+                "state": "not_reported",
+                "value": null
+              },
+              "effect_direction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "statistical_status": {
+                "state": "not_reported",
+                "value": null
+              },
+              "quantitative_result": {
+                "state": "not_reported",
+                "value": null
+              }
+            },
+            "source_span": {
+              "statement_type": [
+                "Study C used a double-blind randomized controlled design."
+              ],
+              "subject": [
+                "Study C"
+              ],
+              "predicate": [
+                "used"
+              ],
+              "object": [
+                "double-blind randomized controlled design"
+              ]
+            }
+          },
+          "gold_candidates": [
+            {
+              "claim_id": "G09_C01",
+              "evidence_id": "G09",
+              "chunk_id": "synthetic_chunk_G09",
+              "document_id": "synthetic_doc_G09",
+              "fields": {
+                "statement_type": {
+                  "state": "observed",
+                  "value": "method"
+                },
+                "population": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "restriction": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "subject": {
+                  "state": "observed",
+                  "value": "Study C"
+                },
+                "predicate": {
+                  "state": "observed",
+                  "value": "used"
+                },
+                "object": {
+                  "state": "observed",
+                  "value": "a double-blind randomized controlled design"
+                },
+                "polarity": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "comparator": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "effect_direction": {
+                  "state": "not_applicable",
+                  "value": null
+                },
+                "statistical_status": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "quantitative_result": {
+                  "state": "not_reported",
+                  "value": null
+                }
+              },
+              "source_span": {
+                "statement_type": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "subject": {
+                  "candidates": [
+                    {
+                      "quote": "Study C",
+                      "start": 0,
+                      "end": 7
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "predicate": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "object": {
+                  "candidates": [
+                    {
+                      "quote": "a double-blind randomized controlled design",
+                      "start": 13,
+                      "end": 56
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "eid": "G10",
+          "claim": 0,
+          "prediction": {
+            "fields": {
+              "statement_type": {
+                "state": "observed",
+                "value": "method"
+              },
+              "population": {
+                "state": "not_reported",
+                "value": null
+              },
+              "restriction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "subject": {
+                "state": "observed",
+                "value": "Biomarker N"
+              },
+              "predicate": {
+                "state": "observed",
+                "value": "was measured"
+              },
+              "object": {
+                "state": "observed",
+                "value": "using enzyme-linked immunosorbent assay"
+              },
+              "polarity": {
+                "state": "not_reported",
+                "value": null
+              },
+              "comparator": {
+                "state": "not_reported",
+                "value": null
+              },
+              "effect_direction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "statistical_status": {
+                "state": "not_reported",
+                "value": null
+              },
+              "quantitative_result": {
+                "state": "not_reported",
+                "value": null
+              }
+            },
+            "source_span": {
+              "statement_type": [
+                "Biomarker N was measured using enzyme-linked immunosorbent assay."
+              ],
+              "subject": [
+                "Biomarker N"
+              ],
+              "predicate": [
+                "was measured"
+              ],
+              "object": [
+                "using enzyme-linked immunosorbent assay"
+              ]
+            }
+          },
+          "gold_candidates": [
+            {
+              "claim_id": "G10_C01",
+              "evidence_id": "G10",
+              "chunk_id": "synthetic_chunk_G10",
+              "document_id": "synthetic_doc_G10",
+              "fields": {
+                "statement_type": {
+                  "state": "observed",
+                  "value": "method"
+                },
+                "population": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "restriction": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "subject": {
+                  "state": "observed",
+                  "value": "Biomarker N"
+                },
+                "predicate": {
+                  "state": "observed",
+                  "value": "was measured using"
+                },
+                "object": {
+                  "state": "observed",
+                  "value": "enzyme-linked immunosorbent assay"
+                },
+                "polarity": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "comparator": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "effect_direction": {
+                  "state": "not_applicable",
+                  "value": null
+                },
+                "statistical_status": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "quantitative_result": {
+                  "state": "not_reported",
+                  "value": null
+                }
+              },
+              "source_span": {
+                "statement_type": {
+                  "candidates": [
+                    {
+                      "quote": "was measured using",
+                      "start": 12,
+                      "end": 30
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "subject": {
+                  "candidates": [
+                    {
+                      "quote": "Biomarker N",
+                      "start": 0,
+                      "end": 11
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "predicate": {
+                  "candidates": [
+                    {
+                      "quote": "was measured using",
+                      "start": 12,
+                      "end": 30
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "object": {
+                  "candidates": [
+                    {
+                      "quote": "enzyme-linked immunosorbent assay",
+                      "start": 31,
+                      "end": 64
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "format": [
+        [
+          "G11",
+          0,
+          "statement_type",
+          {
+            "state": "background",
+            "value": "background"
+          }
+        ],
+        [
+          "G15",
+          0,
+          "statement_type",
+          {
+            "state": "result",
+            "value": "result"
+          }
+        ],
+        [
+          "G15",
+          1,
+          "statement_type",
+          {
+            "state": "recommendation",
+            "value": "recommendation"
+          }
+        ]
+      ]
+    },
+    "diagnostic_differences": [
+      {
+        "eid": "G01",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": 8,
+            "gold": 2
+          },
+          "quantitative_result": {
+            "pred": "10 mmHg",
+            "gold": "10 mmHg; p = 0.01"
+          }
+        },
+        "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+      },
+      {
+        "eid": "G02",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "inhibited",
+            "gold": "completely inhibited"
+          },
+          "polarity": {
+            "pred": 10,
+            "gold": 0
+          }
+        },
+        "evidence": "Drug B completely inhibited enzyme X activity."
+      },
+      {
+        "eid": "G03",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "strongly",
+            "gold": null
+          }
+        },
+        "evidence": "The 2024 Guideline A strongly recommends Drug C for adults with condition X."
+      },
+      {
+        "eid": "G04",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "does not recommend",
+            "gold": null
+          },
+          "polarity": {
+            "pred": 0,
+            "gold": 2
+          }
+        },
+        "evidence": "The 2020 Guideline A does not recommend Drug C for adults with condition X."
+      },
+      {
+        "eid": "G06",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": null,
+            "gold": "In this protocol"
+          },
+          "predicate": {
+            "pred": "defined as",
+            "gold": "is defined as"
+          }
+        },
+        "evidence": "In this protocol, response is defined as a reduction of at least 20% in symptom score."
+      },
+      {
+        "eid": "G08",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "excluded",
+            "gold": "severe renal impairment"
+          }
+        },
+        "evidence": "Protocol B excludes patients with severe renal impairment."
+      },
+      {
+        "eid": "G11",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 8
+          }
+        },
+        "evidence": "Hypertension is an important risk factor for cardiovascular disease."
+      },
+      {
+        "eid": "G12",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 5
+          }
+        },
+        "evidence": "Enzyme X is primarily located in vascular endothelial cells."
+      },
+      {
+        "eid": "G13",
+        "claim": 0,
+        "differences": {
+          "comparator": {
+            "pred": "baseline",
+            "gold": null
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+      },
+      {
+        "eid": "G13",
+        "claim": 1,
+        "differences": {
+          "comparator": {
+            "pred": "baseline",
+            "gold": null
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+      },
+      {
+        "eid": "G15",
+        "claim": 0,
+        "differences": {
+          "statement_type": {
+            "pred": "result",
+            "gold": "background"
+          },
+          "polarity": {
+            "pred": null,
+            "gold": 5
+          }
+        },
+        "evidence": "Enzyme X is primarily located in vascular endothelial cells. The 2024 Guideline B recommends Drug E."
+      },
+      {
+        "eid": "G15",
+        "claim": 1,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 8
+          }
+        },
+        "evidence": "Enzyme X is primarily located in vascular endothelial cells. The 2024 Guideline B recommends Drug E."
+      },
+      {
+        "eid": "G17",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": 8,
+            "gold": 2
+          },
+          "comparator": {
+            "pred": "by 12 mmHg",
+            "gold": null
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+      },
+      {
+        "eid": "G17",
+        "claim": 1,
+        "differences": {
+          "polarity": {
+            "pred": 2,
+            "gold": 8
+          },
+          "comparator": {
+            "pred": "by 3 mmHg",
+            "gold": null
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+      },
+      {
+        "eid": "G19",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "for 12 weeks",
+            "gold": "12 weeks"
+          },
+          "polarity": {
+            "pred": 8,
+            "gold": 2
+          },
+          "comparator": {
+            "pred": "by 8 points",
+            "gold": null
+          },
+          "quantitative_result": {
+            "pred": "8 points",
+            "gold": "8 points; p = 0.02"
+          }
+        },
+        "evidence": "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02)."
+      },
+      {
+        "eid": "G20",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "advises against",
+            "gold": null
+          }
+        },
+        "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population."
+      },
+      {
+        "eid": "G21",
+        "claim": 0,
+        "differences": {
+          "comparator": {
+            "pred": "2 units",
+            "gold": null
+          },
+          "quantitative_result": {
+            "pred": "2 units",
+            "gold": "2 units; p = 0.31"
+          }
+        },
+        "evidence": "Drug J reduced biomarker R by 2 units, but the difference was not statistically significant (p = 0.31)."
+      },
+      {
+        "eid": "G22",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "remains uncertain",
+            "gold": "effect remains uncertain"
+          }
+        },
+        "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+      },
+      {
+        "eid": "G22",
+        "claim": 1,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 5
+          },
+          "effect_direction": {
+            "pred": null,
+            "gold": "unchanged"
+          }
+        },
+        "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+      },
+      {
+        "eid": "G23",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": 2,
+            "gold": 4
+          }
+        },
+        "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+      },
+      {
+        "eid": "G23",
+        "claim": 1,
+        "differences": {
+          "polarity": {
+            "pred": 8,
+            "gold": 6
+          }
+        },
+        "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+      }
+    ]
+  },
+  "27B": {
+    "field_stats": {
+      "statement_type": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 34
+      },
+      "population": {
+        "total": 34,
+        "observed": 9,
+        "source_ok": 9,
+        "not_reported": 25
+      },
+      "restriction": {
+        "total": 34,
+        "not_reported": 30,
+        "observed": 4,
+        "source_ok": 4
+      },
+      "subject": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 34
+      },
+      "predicate": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 31,
+        "missing_quote": 2,
+        "non_exact_or_rewritten": 1
+      },
+      "object": {
+        "total": 34,
+        "observed": 34,
+        "source_ok": 34
+      },
+      "polarity": {
+        "total": 34,
+        "observed": 23,
+        "missing_quote": 10,
+        "source_ok": 13,
+        "not_applicable": 10,
+        "not_reported": 1
+      },
+      "comparator": {
+        "total": 34,
+        "observed": 1,
+        "source_ok": 1,
+        "not_reported": 18,
+        "not_applicable": 15
+      },
+      "effect_direction": {
+        "total": 34,
+        "observed": 18,
+        "missing_quote": 9,
+        "not_applicable": 16,
+        "source_ok": 9
+      },
+      "statistical_status": {
+        "total": 34,
+        "observed": 4,
+        "source_ok": 3,
+        "not_reported": 14,
+        "not_applicable": 16,
+        "missing_quote": 1
+      },
+      "quantitative_result": {
+        "total": 34,
+        "observed": 10,
+        "source_ok": 10,
+        "not_reported": 15,
+        "not_applicable": 9
+      }
+    },
+    "errors": {
+      "source": [
+        {
+          "eid": "G01",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+        },
+        {
+          "eid": "G01",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+        },
+        {
+          "eid": "G02",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug B completely inhibited enzyme X activity."
+        },
+        {
+          "eid": "G04",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2020 Guideline A does not recommend Drug C for adults with condition X."
+        },
+        {
+          "eid": "G06",
+          "claim": 0,
+          "field": "predicate",
+          "value": "is defined as",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "In this protocol, response is defined as a reduction of at least 20% in symptom score."
+        },
+        {
+          "eid": "G13",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 1,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G13",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 10 mmHg and reduced heart rate by 5 beats/min."
+        },
+        {
+          "eid": "G14",
+          "claim": 2,
+          "field": "predicate",
+          "value": "left unchanged",
+          "quotes": [
+            "left ... unchanged"
+          ],
+          "reason": "non_exact_or_rewritten",
+          "evidence": "Drug D increased biomarker M, reduced biomarker N, and left biomarker P unchanged."
+        },
+        {
+          "eid": "G15",
+          "claim": 1,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Enzyme X is primarily located in vascular endothelial cells. The 2024 Guideline B recommends Drug E."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G16",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Study D used a randomized design. Drug F increased biomarker Q."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "lower",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "polarity",
+          "value": 8,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G17",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "higher",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+        },
+        {
+          "eid": "G20",
+          "claim": 0,
+          "field": "predicate",
+          "value": "advises against",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population."
+        },
+        {
+          "eid": "G20",
+          "claim": 0,
+          "field": "polarity",
+          "value": 2,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The 2025 Guideline C addresses adults with condition W. It advises against Drug I in this population."
+        },
+        {
+          "eid": "G22",
+          "claim": 0,
+          "field": "effect_direction",
+          "value": "no_effect_reported",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+        },
+        {
+          "eid": "G22",
+          "claim": 0,
+          "field": "statistical_status",
+          "value": "descriptive",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+        },
+        {
+          "eid": "G22",
+          "claim": 1,
+          "field": "polarity",
+          "value": 5,
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+        },
+        {
+          "eid": "G22",
+          "claim": 1,
+          "field": "effect_direction",
+          "value": "unchanged",
+          "quotes": [],
+          "reason": "missing_quote",
+          "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+        }
+      ],
+      "alignment": [
+        {
+          "eid": "G09",
+          "claim": 0,
+          "prediction": {
+            "fields": {
+              "statement_type": {
+                "state": "observed",
+                "value": "method"
+              },
+              "population": {
+                "state": "not_reported",
+                "value": null
+              },
+              "restriction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "subject": {
+                "state": "observed",
+                "value": "Study C"
+              },
+              "predicate": {
+                "state": "observed",
+                "value": "used"
+              },
+              "object": {
+                "state": "observed",
+                "value": "double-blind randomized controlled design"
+              },
+              "polarity": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "comparator": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "effect_direction": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "statistical_status": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "quantitative_result": {
+                "state": "not_applicable",
+                "value": null
+              }
+            },
+            "source_span": {
+              "statement_type": [
+                "Study C used a double-blind randomized controlled design."
+              ],
+              "subject": [
+                "Study C"
+              ],
+              "predicate": [
+                "used"
+              ],
+              "object": [
+                "double-blind randomized controlled design"
+              ]
+            }
+          },
+          "gold_candidates": [
+            {
+              "claim_id": "G09_C01",
+              "evidence_id": "G09",
+              "chunk_id": "synthetic_chunk_G09",
+              "document_id": "synthetic_doc_G09",
+              "fields": {
+                "statement_type": {
+                  "state": "observed",
+                  "value": "method"
+                },
+                "population": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "restriction": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "subject": {
+                  "state": "observed",
+                  "value": "Study C"
+                },
+                "predicate": {
+                  "state": "observed",
+                  "value": "used"
+                },
+                "object": {
+                  "state": "observed",
+                  "value": "a double-blind randomized controlled design"
+                },
+                "polarity": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "comparator": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "effect_direction": {
+                  "state": "not_applicable",
+                  "value": null
+                },
+                "statistical_status": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "quantitative_result": {
+                  "state": "not_reported",
+                  "value": null
+                }
+              },
+              "source_span": {
+                "statement_type": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "subject": {
+                  "candidates": [
+                    {
+                      "quote": "Study C",
+                      "start": 0,
+                      "end": 7
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "predicate": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "object": {
+                  "candidates": [
+                    {
+                      "quote": "a double-blind randomized controlled design",
+                      "start": 13,
+                      "end": 56
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "eid": "G16",
+          "claim": 0,
+          "prediction": {
+            "fields": {
+              "statement_type": {
+                "state": "observed",
+                "value": "method"
+              },
+              "population": {
+                "state": "not_reported",
+                "value": null
+              },
+              "restriction": {
+                "state": "not_reported",
+                "value": null
+              },
+              "subject": {
+                "state": "observed",
+                "value": "Study D"
+              },
+              "predicate": {
+                "state": "observed",
+                "value": "used"
+              },
+              "object": {
+                "state": "observed",
+                "value": "randomized design"
+              },
+              "polarity": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "comparator": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "effect_direction": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "statistical_status": {
+                "state": "not_applicable",
+                "value": null
+              },
+              "quantitative_result": {
+                "state": "not_applicable",
+                "value": null
+              }
+            },
+            "source_span": {
+              "statement_type": [
+                "Study D used a randomized design"
+              ],
+              "subject": [
+                "Study D"
+              ],
+              "predicate": [
+                "used"
+              ],
+              "object": [
+                "randomized design"
+              ]
+            }
+          },
+          "gold_candidates": [
+            {
+              "claim_id": "G16_C01",
+              "evidence_id": "G16",
+              "chunk_id": "synthetic_chunk_G16",
+              "document_id": "synthetic_doc_G16",
+              "fields": {
+                "statement_type": {
+                  "state": "observed",
+                  "value": "method"
+                },
+                "population": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "restriction": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "subject": {
+                  "state": "observed",
+                  "value": "Study D"
+                },
+                "predicate": {
+                  "state": "observed",
+                  "value": "used"
+                },
+                "object": {
+                  "state": "observed",
+                  "value": "a randomized design"
+                },
+                "polarity": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "comparator": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "effect_direction": {
+                  "state": "not_applicable",
+                  "value": null
+                },
+                "statistical_status": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "quantitative_result": {
+                  "state": "not_reported",
+                  "value": null
+                }
+              },
+              "source_span": {
+                "statement_type": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "subject": {
+                  "candidates": [
+                    {
+                      "quote": "Study D",
+                      "start": 0,
+                      "end": 7
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "predicate": {
+                  "candidates": [
+                    {
+                      "quote": "used",
+                      "start": 8,
+                      "end": 12
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "object": {
+                  "candidates": [
+                    {
+                      "quote": "a randomized design",
+                      "start": 13,
+                      "end": 32
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                }
+              }
+            },
+            {
+              "claim_id": "G16_C02",
+              "evidence_id": "G16",
+              "chunk_id": "synthetic_chunk_G16",
+              "document_id": "synthetic_doc_G16",
+              "fields": {
+                "statement_type": {
+                  "state": "observed",
+                  "value": "result"
+                },
+                "population": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "restriction": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "subject": {
+                  "state": "observed",
+                  "value": "Drug F"
+                },
+                "predicate": {
+                  "state": "observed",
+                  "value": "increased"
+                },
+                "object": {
+                  "state": "observed",
+                  "value": "biomarker Q"
+                },
+                "polarity": {
+                  "state": "observed",
+                  "value": 8
+                },
+                "comparator": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "effect_direction": {
+                  "state": "observed",
+                  "value": "higher"
+                },
+                "statistical_status": {
+                  "state": "not_reported",
+                  "value": null
+                },
+                "quantitative_result": {
+                  "state": "not_reported",
+                  "value": null
+                }
+              },
+              "source_span": {
+                "statement_type": {
+                  "candidates": [
+                    {
+                      "quote": "increased",
+                      "start": 41,
+                      "end": 50
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "subject": {
+                  "candidates": [
+                    {
+                      "quote": "Drug F",
+                      "start": 34,
+                      "end": 40
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "predicate": {
+                  "candidates": [
+                    {
+                      "quote": "increased",
+                      "start": 41,
+                      "end": 50
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "object": {
+                  "candidates": [
+                    {
+                      "quote": "biomarker Q",
+                      "start": 51,
+                      "end": 62
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "polarity": {
+                  "candidates": [
+                    {
+                      "quote": "increased",
+                      "start": 41,
+                      "end": 50
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                },
+                "effect_direction": {
+                  "candidates": [
+                    {
+                      "quote": "increased",
+                      "start": 41,
+                      "end": 50
+                    }
+                  ],
+                  "status": "candidate_offsets"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "format": []
+    },
+    "diagnostic_differences": [
+      {
+        "eid": "G01",
+        "claim": 0,
+        "differences": {
+          "quantitative_result": {
+            "pred": "10 mmHg, p = 0.01",
+            "gold": "10 mmHg; p = 0.01"
+          }
+        },
+        "evidence": "In adults with hypertension, Drug A reduced systolic blood pressure by 10 mmHg compared with placebo. The reduction was statistically significant (p = 0.01)."
+      },
+      {
+        "eid": "G02",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "inhibited",
+            "gold": "completely inhibited"
+          }
+        },
+        "evidence": "Drug B completely inhibited enzyme X activity."
+      },
+      {
+        "eid": "G06",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": null,
+            "gold": "In this protocol"
+          }
+        },
+        "evidence": "In this protocol, response is defined as a reduction of at least 20% in symptom score."
+      },
+      {
+        "eid": "G07",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "only patients aged 65 years or older",
+            "gold": "aged 65 years or older"
+          },
+          "predicate": {
+            "pred": "included",
+            "gold": "included only"
+          }
+        },
+        "evidence": "Study A included only patients aged 65 years or older."
+      },
+      {
+        "eid": "G08",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": null,
+            "gold": "severe renal impairment"
+          }
+        },
+        "evidence": "Protocol B excludes patients with severe renal impairment."
+      },
+      {
+        "eid": "G10",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "measured using",
+            "gold": "was measured using"
+          }
+        },
+        "evidence": "Biomarker N was measured using enzyme-linked immunosorbent assay."
+      },
+      {
+        "eid": "G11",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "is a risk factor for",
+            "gold": "is an important risk factor for"
+          },
+          "polarity": {
+            "pred": null,
+            "gold": 8
+          }
+        },
+        "evidence": "Hypertension is an important risk factor for cardiovascular disease."
+      },
+      {
+        "eid": "G12",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 5
+          }
+        },
+        "evidence": "Enzyme X is primarily located in vascular endothelial cells."
+      },
+      {
+        "eid": "G15",
+        "claim": 0,
+        "differences": {
+          "polarity": {
+            "pred": null,
+            "gold": 5
+          }
+        },
+        "evidence": "Enzyme X is primarily located in vascular endothelial cells. The 2024 Guideline B recommends Drug E."
+      },
+      {
+        "eid": "G17",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": null,
+            "gold": "younger than 65 years"
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+      },
+      {
+        "eid": "G17",
+        "claim": 1,
+        "differences": {
+          "restriction": {
+            "pred": null,
+            "gold": "aged 65 years or older"
+          }
+        },
+        "evidence": "Drug A reduced systolic blood pressure by 12 mmHg in patients younger than 65 years but increased it by 3 mmHg in patients aged 65 years or older."
+      },
+      {
+        "eid": "G19",
+        "claim": 0,
+        "differences": {
+          "restriction": {
+            "pred": "for 12 weeks",
+            "gold": "12 weeks"
+          },
+          "quantitative_result": {
+            "pred": "8 points, p = 0.02",
+            "gold": "8 points; p = 0.02"
+          }
+        },
+        "evidence": "Adults with condition Z received Drug H for 12 weeks. The treatment reduced symptom score by 8 points. This reduction was statistically significant (p = 0.02)."
+      },
+      {
+        "eid": "G21",
+        "claim": 0,
+        "differences": {
+          "quantitative_result": {
+            "pred": "2 units, p = 0.31",
+            "gold": "2 units; p = 0.31"
+          }
+        },
+        "evidence": "Drug J reduced biomarker R by 2 units, but the difference was not statistically significant (p = 0.31)."
+      },
+      {
+        "eid": "G22",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "has uncertain effect on",
+            "gold": "effect remains uncertain"
+          },
+          "effect_direction": {
+            "pred": "no_effect_reported",
+            "gold": null
+          },
+          "statistical_status": {
+            "pred": "descriptive",
+            "gold": null
+          }
+        },
+        "evidence": "The effect of Drug K on biomarker S remains uncertain. Drug K did not change biomarker T."
+      },
+      {
+        "eid": "G23",
+        "claim": 0,
+        "differences": {
+          "predicate": {
+            "pred": "decreased",
+            "gold": "slightly decreased"
+          }
+        },
+        "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+      },
+      {
+        "eid": "G23",
+        "claim": 1,
+        "differences": {
+          "predicate": {
+            "pred": "increased",
+            "gold": "slightly increased"
+          }
+        },
+        "evidence": "Drug L slightly decreased biomarker U and slightly increased biomarker V."
+      }
+    ]
+  }
+}

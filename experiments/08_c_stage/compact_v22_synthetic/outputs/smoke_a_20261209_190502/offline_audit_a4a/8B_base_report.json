@@ -1,0 +1,1050 @@
+{
+  "scoring_scope": "Deterministic normalized matching; not final semantic accuracy",
+  "counts": {
+    "evidence": 24,
+    "parsed": 24,
+    "gold": 34,
+    "pred": 34,
+    "retained": 34,
+    "covered": 24,
+    "matched": 28,
+    "count_over": 0,
+    "count_under": 0,
+    "polarity_gold": 26,
+    "source_total": 191,
+    "source_ok": 191,
+    "type_correct": 25,
+    "polarity_matched": 12,
+    "polarity_exact": 12,
+    "polarity_direction": 12,
+    "polarity_adjacent": 12
+  },
+  "json_parse_rate": {
+    "num": 24,
+    "den": 24,
+    "value": 1.0
+  },
+  "coverage": {
+    "num": 24,
+    "den": 24,
+    "value": 1.0
+  },
+  "retention": {
+    "num": 34,
+    "den": 34,
+    "value": 1.0
+  },
+  "claim_match_proxy": {
+    "precision": {
+      "num": 28,
+      "den": 34,
+      "value": 0.823529
+    },
+    "recall": {
+      "num": 28,
+      "den": 34,
+      "value": 0.823529
+    },
+    "f1": {
+      "num": 56,
+      "den": 68,
+      "value": 0.823529
+    }
+  },
+  "field_match_proxy": {
+    "precision": {
+      "num": 154,
+      "den": 191,
+      "value": 0.806283
+    },
+    "recall": {
+      "num": 154,
+      "den": 210,
+      "value": 0.733333
+    },
+    "f1": {
+      "num": 308,
+      "den": 401,
+      "value": 0.76808
+    }
+  },
+  "fields": {
+    "statement_type": {
+      "precision": {
+        "num": 25,
+        "den": 31,
+        "value": 0.806452
+      },
+      "recall": {
+        "num": 25,
+        "den": 34,
+        "value": 0.735294
+      },
+      "f1": {
+        "num": 50,
+        "den": 65,
+        "value": 0.769231
+      }
+    },
+    "population": {
+      "precision": {
+        "num": 9,
+        "den": 9,
+        "value": 1.0
+      },
+      "recall": {
+        "num": 9,
+        "den": 9,
+        "value": 1.0
+      },
+      "f1": {
+        "num": 18,
+        "den": 18,
+        "value": 1.0
+      }
+    },
+    "restriction": {
+      "precision": {
+        "num": 5,
+        "den": 9,
+        "value": 0.555556
+      },
+      "recall": {
+        "num": 5,
+        "den": 8,
+        "value": 0.625
+      },
+      "f1": {
+        "num": 10,
+        "den": 17,
+        "value": 0.588235
+      }
+    },
+    "subject": {
+      "precision": {
+        "num": 28,
+        "den": 34,
+        "value": 0.823529
+      },
+      "recall": {
+        "num": 28,
+        "den": 34,
+        "value": 0.823529
+      },
+      "f1": {
+        "num": 56,
+        "den": 68,
+        "value": 0.823529
+      }
+    },
+    "predicate": {
+      "precision": {
+        "num": 28,
+        "den": 33,
+        "value": 0.848485
+      },
+      "recall": {
+        "num": 28,
+        "den": 34,
+        "value": 0.823529
+      },
+      "f1": {
+        "num": 56,
+        "den": 67,
+        "value": 0.835821
+      }
+    },
+    "object": {
+      "precision": {
+        "num": 28,
+        "den": 34,
+        "value": 0.823529
+      },
+      "recall": {
+        "num": 28,
+        "den": 34,
+        "value": 0.823529
+      },
+      "f1": {
+        "num": 56,
+        "den": 68,
+        "value": 0.823529
+      }
+    },
+    "polarity": {
+      "precision": {
+        "num": 12,
+        "den": 13,
+        "value": 0.923077
+      },
+      "recall": {
+        "num": 12,
+        "den": 26,
+        "value": 0.461538
+      },
+      "f1": {
+        "num": 24,
+        "den": 39,
+        "value": 0.615385
+      }
+    },
+    "comparator": {
+      "precision": {
+        "num": 1,
+        "den": 5,
+        "value": 0.2
+      },
+      "recall": {
+        "num": 1,
+        "den": 1,
+        "value": 1.0
+      },
+      "f1": {
+        "num": 2,
+        "den": 6,
+        "value": 0.333333
+      }
+    },
+    "effect_direction": {
+      "precision": {
+        "num": 9,
+        "den": 10,
+        "value": 0.9
+      },
+      "recall": {
+        "num": 9,
+        "den": 17,
+        "value": 0.529412
+      },
+      "f1": {
+        "num": 18,
+        "den": 27,
+        "value": 0.666667
+      }
+    },
+    "statistical_status": {
+      "precision": {
+        "num": 3,
+        "den": 3,
+        "value": 1.0
+      },
+      "recall": {
+        "num": 3,
+        "den": 3,
+        "value": 1.0
+      },
+      "f1": {
+        "num": 6,
+        "den": 6,
+        "value": 1.0
+      }
+    },
+    "quantitative_result": {
+      "precision": {
+        "num": 6,
+        "den": 10,
+        "value": 0.6
+      },
+      "recall": {
+        "num": 6,
+        "den": 10,
+        "value": 0.6
+      },
+      "f1": {
+        "num": 12,
+        "den": 20,
+        "value": 0.6
+      }
+    }
+  },
+  "type_accuracy_matched": {
+    "num": 25,
+    "den": 28,
+    "value": 0.892857
+  },
+  "type_macro_f1": 0.7330065359477124,
+  "types": {
+    "result": {
+      "precision": {
+        "num": 13,
+        "den": 16,
+        "value": 0.8125
+      },
+      "recall": {
+        "num": 13,
+        "den": 18,
+        "value": 0.722222
+      },
+      "f1": {
+        "num": 26,
+        "den": 34,
+        "value": 0.764706
+      }
+    },
+    "recommendation": {
+      "precision": {
+        "num": 6,
+        "den": 6,
+        "value": 1.0
+      },
+      "recall": {
+        "num": 6,
+        "den": 6,
+        "value": 1.0
+      },
+      "f1": {
+        "num": 12,
+        "den": 12,
+        "value": 1.0
+      }
+    },
+    "definition": {
+      "precision": {
+        "num": 1,
+        "den": 2,
+        "value": 0.5
+      },
+      "recall": {
+        "num": 1,
+        "den": 2,
+        "value": 0.5
+      },
+      "f1": {
+        "num": 2,
+        "den": 4,
+        "value": 0.5
+      }
+    },
+    "condition": {
+      "precision": {
+        "num": 2,
+        "den": 2,
+        "value": 1.0
+      },
+      "recall": {
+        "num": 2,
+        "den": 2,
+        "value": 1.0
+      },
+      "f1": {
+        "num": 4,
+        "den": 4,
+        "value": 1.0
+      }
+    },
+    "method": {
+      "precision": {
+        "num": 1,
+        "den": 3,
+        "value": 0.333333
+      },
+      "recall": {
+        "num": 1,
+        "den": 3,
+        "value": 0.333333
+      },
+      "f1": {
+        "num": 2,
+        "den": 6,
+        "value": 0.333333
+      }
+    },
+    "background": {
+      "precision": {
+        "num": 2,
+        "den": 2,
+        "value": 1.0
+      },
+      "recall": {
+        "num": 2,
+        "den": 3,
+        "value": 0.666667
+      },
+      "f1": {
+        "num": 4,
+        "den": 5,
+        "value": 0.8
+      }
+    }
+  },
+  "polarity_exact_end_to_end": {
+    "num": 12,
+    "den": 26,
+    "value": 0.461538
+  },
+  "polarity_direction_end_to_end": {
+    "num": 12,
+    "den": 26,
+    "value": 0.461538
+  },
+  "polarity_adjacent_end_to_end": {
+    "num": 12,
+    "den": 26,
+    "value": 0.461538
+  },
+  "polarity_exact_matched": {
+    "num": 12,
+    "den": 12,
+    "value": 1.0
+  },
+  "source_locatability": {
+    "num": 191,
+    "den": 191,
+    "value": 1.0
+  },
+  "claim_count_over_proxy": {
+    "num": 0,
+    "den": 24,
+    "value": 0.0
+  },
+  "claim_count_under_proxy": {
+    "num": 0,
+    "den": 24,
+    "value": 0.0
+  },
+  "details": [
+    {
+      "evidence_id": "G01",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "10 mmHg; p = 0.01",
+          "pred": "10 mmHg"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G02",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G03",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "strongly"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G04",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "does not recommend"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G05",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G06",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G07",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G08",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "severe renal impairment",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G09",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G10",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G11",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G12",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G13",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G14",
+      "gold_count": 3,
+      "pred_count": 3,
+      "retained_count": 3,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        2
+      ],
+      "unmatched_pred": [
+        2
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "statement_type",
+          "gold": "result",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G15",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "statement_type",
+          "gold": "background",
+          "pred": "result"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 8,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G16",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    },
+    {
+      "evidence_id": "G17",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "comparator",
+          "gold": null,
+          "pred": "by 12 mmHg"
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "statement_type",
+          "gold": "result",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "comparator",
+          "gold": null,
+          "pred": "by 3 mmHg"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G18",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 2,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G19",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": "12 weeks",
+          "pred": "for 12 weeks"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "comparator",
+          "gold": null,
+          "pred": "by 8 points"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "8 points; p = 0.02",
+          "pred": "8 points"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G20",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "restriction",
+          "gold": null,
+          "pred": "advises against"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G21",
+      "gold_count": 1,
+      "pred_count": 1,
+      "retained_count": 1,
+      "pairs": [
+        [
+          0,
+          0
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "comparator",
+          "gold": null,
+          "pred": "2 units"
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "effect_direction",
+          "gold": "lower",
+          "pred": null
+        },
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "quantitative_result",
+          "gold": "2 units; p = 0.31",
+          "pred": "2 units"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G22",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [
+        0
+      ],
+      "unmatched_pred": [
+        0
+      ],
+      "field_mismatches": [
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 5,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "effect_direction",
+          "gold": "unchanged",
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G23",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": [
+        {
+          "gold_index": 0,
+          "pred_index": 0,
+          "field": "polarity",
+          "gold": 4,
+          "pred": null
+        },
+        {
+          "gold_index": 1,
+          "pred_index": 1,
+          "field": "polarity",
+          "gold": 6,
+          "pred": null
+        }
+      ]
+    },
+    {
+      "evidence_id": "G24",
+      "gold_count": 2,
+      "pred_count": 2,
+      "retained_count": 2,
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "unmatched_gold": [],
+      "unmatched_pred": [],
+      "field_mismatches": []
+    }
+  ]
+}

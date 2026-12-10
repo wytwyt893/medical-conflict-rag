@@ -1,0 +1,3774 @@
+{
+  "measure": "count of matched reference fields under the frozen proxy",
+  "evidence_counts": {
+    "unchanged": 158,
+    "gain": 82
+  },
+  "changed_evidence": [
+    {
+      "evidence_id": "N095",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N095",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N095",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N095",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N146",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N146",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N146",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N131",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N131",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N131",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N131",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N077",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N077",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N077",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N237",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N237",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N237",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N185",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N185",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N185",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N185",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 6
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N185",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N185",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N205",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N205",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N205",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N205",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N205",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N205",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N110",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N110",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N110",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N028",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N028",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N028",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N069",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N069",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N069",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N069",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N069",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N069",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N153",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N153",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N153",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N153",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N153",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N063",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N063",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N063",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N106",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N106",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N106",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N106",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N106",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N106",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N180",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N180",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N180",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N075",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N075",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N075",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N075",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N175",
+      "before": 9,
+      "after": 11,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N175",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N175",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N175",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N104",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N104",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N104",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N240",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N240",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N240",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N008",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N008",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N008",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N021",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N021",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N021",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N026",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N026",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N026",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N026",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N026",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N026",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N058",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N058",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N058",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N178",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N178",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N178",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N178",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N178",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N178",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N212",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N212",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N212",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N212",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N212",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N068",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N068",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N068",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N068",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N068",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N068",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N025",
+      "before": 3,
+      "after": 4,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N025",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N025",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N139",
+      "before": 9,
+      "after": 11,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N139",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N139",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N128",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N128",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N128",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N128",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N128",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N103",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N103",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N103",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N073",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N073",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N073",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N170",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N170",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N170",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N211",
+      "before": 13,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N211",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N099",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N099",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N099",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N099",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N047",
+      "before": 9,
+      "after": 11,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N047",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N047",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N238",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N238",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N238",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N176",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N176",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N236",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N236",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N236",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N236",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N236",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N236",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N037",
+      "before": 6,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "R4",
+          "evidence_id": "N037",
+          "claim_index": 0,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "N037",
+          "claim_index": 1,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N037",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N037",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N033",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N033",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N033",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N033",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N033",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N100",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N100",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N090",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N090",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N090",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N090",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 6
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N090",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N090",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N234",
+      "before": 13,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N234",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N017",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N017",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N225",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N225",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N225",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N015",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N015",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N015",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N113",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N113",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N113",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N113",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N113",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N083",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N083",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N083",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N083",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N083",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N083",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N038",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N038",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N038",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N223",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N223",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N223",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N223",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N181",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N181",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N181",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N181",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N193",
+      "before": 4,
+      "after": 5,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N193",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N193",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N114",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N114",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N114",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N114",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N111",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N111",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N111",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N111",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N111",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N111",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N042",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N042",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N042",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N042",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N042",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N196",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N196",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N196",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N196",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N196",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N196",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N119",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N119",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N119",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N098",
+      "before": 9,
+      "after": 11,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N098",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N098",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N098",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N186",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N186",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N186",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N215",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N215",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N215",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N215",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N215",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N215",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N060",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N060",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N060",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N014",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N014",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N014",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N014",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N014",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N059",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N059",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N059",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N116",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N116",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N030",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N030",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N030",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N030",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N030",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N140",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N140",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N089",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N089",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N089",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N070",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N070",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N070",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N070",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N172",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N172",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N172",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N199",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N199",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N199",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N199",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N199",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N199",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N167",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N167",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 6
+          },
+          "supporting_span": "slightly increased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N167",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N167",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N006",
+      "before": 3,
+      "after": 4,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N006",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N006",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N130",
+      "before": 10,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N130",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N130",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N078",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N078",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N078",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N235",
+      "before": 3,
+      "after": 4,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N235",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N235",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N144",
+      "before": 4,
+      "after": 5,
+      "changes": [
+        {
+          "rule_id": "R4",
+          "evidence_id": "N144",
+          "claim_index": 0,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "does not recommend"
+          ],
+          "supporting_span": "does not recommend",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N123",
+      "before": 4,
+      "after": 6,
+      "changes": [
+        {
+          "rule_id": "scope",
+          "evidence_id": "N123",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        },
+        {
+          "rule_id": "R2",
+          "evidence_id": "N123",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N123",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N123",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "reduced"
+          ],
+          "supporting_span": "reduced",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N005",
+      "before": 8,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N005",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N005",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly increased"
+          ],
+          "supporting_span": "slightly increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N087",
+      "before": 1,
+      "after": 2,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N087",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N087",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N004",
+      "before": 3,
+      "after": 4,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "N004",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "N004",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N203",
+      "before": 10,
+      "after": 14,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N203",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N203",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N203",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N203",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N203",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "did not change"
+          ],
+          "supporting_span": "did not change",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N088",
+      "before": 5,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "N088",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 2
+          },
+          "after": {
+            "state": "observed",
+            "value": 4
+          },
+          "supporting_span": "slightly decreased",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N088",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N088",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "N221",
+      "before": 8,
+      "after": 12,
+      "changes": [
+        {
+          "rule_id": "R3",
+          "evidence_id": "N221",
+          "claim_index": 0,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N221",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N221",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "N221",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "slightly decreased"
+          ],
+          "supporting_span": "slightly decreased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    }
+  ]
+}

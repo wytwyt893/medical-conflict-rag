@@ -8,6 +8,7 @@
 
 | 文档 | 内容与适用范围 |
 |---|---|
+| [Stage 1 Claim 提取 · 240 条最终验收](Stage1_Claim提取_240条最终验收-2026-12-10.md) | 8B、27B 两版 Prompt 与 Repair V2 的八组配对成绩、六类样本、成本和冻结结论 |
 | [医学 RAG 架构与成绩总表](<12.09-医学 RAG 架构消融与成绩总表.md>) | 持续更新 G1–G6 及后续架构的三数据集成绩和完成状态；后续架构成绩统一登记于此 |
 | [MedEvidence G1–G5详细对照](MedEvidence_G1-G5对照分析-2026-11-27.md) | 配置差异、配对检验、停止行为与案例；G4无该数据集完整QA，保留NA |
 | [各Benchmark正式轮次](benchmark实验记录/README.md) | TempoMed、HealthContradict、MedEvidence的原始正式实验记录 |

@@ -1,0 +1,194 @@
+{
+  "measure": "count of matched reference fields under the frozen proxy",
+  "evidence_counts": {
+    "gain": 4,
+    "unchanged": 20
+  },
+  "changed_evidence": [
+    {
+      "evidence_id": "G01",
+      "before": 7,
+      "after": 8,
+      "changes": [
+        {
+          "rule_id": "R2",
+          "evidence_id": "G01",
+          "claim_index": 0,
+          "field": "polarity",
+          "before": {
+            "state": "observed",
+            "value": 8
+          },
+          "after": {
+            "state": "observed",
+            "value": 2
+          },
+          "supporting_span": "reduced",
+          "reason": "literal qualified relation and matching effect direction",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G11",
+      "before": 3,
+      "after": 4,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "G11",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "background",
+            "value": "background"
+          },
+          "after": {
+            "state": "observed",
+            "value": "background"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "scope",
+          "evidence_id": "G11",
+          "claim_index": 0,
+          "field": null,
+          "before": null,
+          "after": null,
+          "supporting_span": null,
+          "reason": "cannot independently bind a single literal subject-predicate-object clause",
+          "deterministic_status": "repair_skipped"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G15",
+      "before": 6,
+      "after": 7,
+      "changes": [
+        {
+          "rule_id": "R1",
+          "evidence_id": "G15",
+          "claim_index": 0,
+          "field": "statement_type",
+          "before": {
+            "state": "result",
+            "value": "result"
+          },
+          "after": {
+            "state": "observed",
+            "value": "result"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R1",
+          "evidence_id": "G15",
+          "claim_index": 1,
+          "field": "statement_type",
+          "before": {
+            "state": "recommendation",
+            "value": "recommendation"
+          },
+          "after": {
+            "state": "observed",
+            "value": "recommendation"
+          },
+          "supporting_span": null,
+          "reason": "type duplicated in state",
+          "deterministic_status": "changed"
+        }
+      ]
+    },
+    {
+      "evidence_id": "G16",
+      "before": 0,
+      "after": 10,
+      "changes": [
+        {
+          "rule_id": "R4",
+          "evidence_id": "G16",
+          "claim_index": 0,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "used"
+          ],
+          "supporting_span": "used",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "G16",
+          "claim_index": 0,
+          "field": "object",
+          "before": null,
+          "after": [
+            "a randomized design"
+          ],
+          "supporting_span": "a randomized design",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "predicate",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R4",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "object",
+          "before": null,
+          "after": [
+            "biomarker Q"
+          ],
+          "supporting_span": "biomarker Q",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "effect_direction",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        },
+        {
+          "rule_id": "R3",
+          "evidence_id": "G16",
+          "claim_index": 1,
+          "field": "polarity",
+          "before": null,
+          "after": [
+            "increased"
+          ],
+          "supporting_span": "increased",
+          "reason": "exact quote in identified proposition",
+          "deterministic_status": "changed"
+        }
+      ]
+    }
+  ]
+}
