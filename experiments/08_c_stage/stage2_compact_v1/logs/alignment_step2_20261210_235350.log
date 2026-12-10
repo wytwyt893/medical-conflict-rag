@@ -1,0 +1,52 @@
+PASS: evaluator alignment
+PASS: evaluation config aligned
+========== 补充回归测试 ==========
+test_bad_references_do_not_score (__main__.Checks.test_bad_references_do_not_score) ... ok
+test_blind_inputs (__main__.Checks.test_blind_inputs) ... ok
+test_cartesian (__main__.Checks.test_cartesian) ... ok
+test_conflict_only_delivery (__main__.Checks.test_conflict_only_delivery) ... ok
+test_context_priority (__main__.Checks.test_context_priority) ... ok
+test_contradictory (__main__.Checks.test_contradictory) ... ok
+test_deferred_candidates (__main__.Checks.test_deferred_candidates) ... ok
+test_duplicates (__main__.Checks.test_duplicates) ... ok
+test_empty_missing_and_malformed (__main__.Checks.test_empty_missing_and_malformed) ... ok
+test_g14 (__main__.Checks.test_g14) ... ok
+test_g17 (__main__.Checks.test_g17) ... ok
+test_g21 (__main__.Checks.test_g21) ... ok
+test_gold_distribution (__main__.Checks.test_gold_distribution) ... ok
+test_gpu_guard (__main__.Checks.test_gpu_guard) ... ok
+test_groups (__main__.Checks.test_groups) ... ok
+test_invalid_basis (__main__.Checks.test_invalid_basis) ... ok
+test_legitimate_empty_equivalence (__main__.Checks.test_legitimate_empty_equivalence) ... ok
+test_manual_paraphrase (__main__.Checks.test_manual_paraphrase) ... ok
+test_multi_labels (__main__.Checks.test_multi_labels) ... ok
+test_no_extra (__main__.Checks.test_no_extra) ... ok
+test_original (__main__.Checks.test_original) ... ok
+test_perfect_oracle (__main__.Checks.test_perfect_oracle) ... ok
+test_positive_matrix (__main__.Checks.test_positive_matrix) ... ok
+test_positive_only_metrics (__main__.Checks.test_positive_only_metrics) ... ok
+test_positive_only_missing_conflict (__main__.Checks.test_positive_only_missing_conflict) ... ok
+test_raw_vs_accepted (__main__.Checks.test_raw_vs_accepted) ... ok
+test_rebuild (__main__.Checks.test_rebuild) ... ok
+test_role_validity_vs_gold (__main__.Checks.test_role_validity_vs_gold) ... ok
+test_same_doc (__main__.Checks.test_same_doc) ... ok
+test_same_evidence (__main__.Checks.test_same_evidence) ... ok
+test_source (__main__.Checks.test_source) ... ok
+test_uncertain (__main__.Checks.test_uncertain) ... ok
+test_unit_and_dose (__main__.Checks.test_unit_and_dose) ... ok
+test_wire (__main__.Checks.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.233s
+
+OK
+========== Gold语义审核材料 ==========
+Pairs: 100
+Conflict pairs: 45
+Non-conflict pairs: 55
+Review file: /data/wyt/medical_conflict_rag/experiments/08_c_stage/stage2_compact_v1/reports/gold_semantic_audit.jsonl
+Semantic review: PENDING
+========== STEP2_PASS ==========
+Backup: backups/alignment_step2_20261210_235350
+Log: logs/alignment_step2_20261210_235350.log
+GPU remains unauthorized.

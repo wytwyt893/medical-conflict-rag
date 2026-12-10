@@ -1,0 +1,98 @@
+{
+  "scope": "CPU tokenizer only; cost is an extrapolation",
+  "total": {
+    "evidence": 72,
+    "claims": 84,
+    "pairs": 100,
+    "positive": 45,
+    "negative": 55,
+    "same_doc": 40
+  },
+  "comparability": {
+    "direct": 52,
+    "conditional": 14,
+    "incomparable": 31,
+    "uncertain": 3
+  },
+  "conclusions": {
+    "opposition": 22,
+    "agreement": 31,
+    "degree_difference": 15,
+    "modality_difference": 9,
+    "proposition_incompatibility": 12,
+    "different_proposition": 31,
+    "null_difference": 3,
+    "uncertain": 1
+  },
+  "difference_status": {
+    "different": 201,
+    "partial_overlap": 13,
+    "missing": 18,
+    "uncertain": 4
+  },
+  "roles": {
+    "conflict": 66,
+    "other": 12,
+    "same_evidence_context": 6
+  },
+  "cost": {
+    "8B": {
+      "input": {
+        "min": 1417,
+        "median": 1541.0,
+        "max": 1866,
+        "sum": 157766
+      },
+      "oracle_output_compact": {
+        "min": 87,
+        "median": 158.0,
+        "max": 283,
+        "sum": 15434
+      },
+      "oracle_output_pretty": {
+        "min": 153,
+        "median": 261.0,
+        "max": 451,
+        "sum": 25776
+      },
+      "historical_tokens_per_sec": 36.73929882132692,
+      "estimated_generation_minutes": [
+        7.0015852666194895,
+        11.693200844394452
+      ],
+      "all_calls_at_cap_minutes": 92.90687201008627,
+      "previous_peak_allocated": 15.89438247680664,
+      "previous_peak_reserved": 17.830078125,
+      "hard_output_tokens": 204800
+    },
+    "27B": {
+      "input": {
+        "min": 1422,
+        "median": 1546.0,
+        "max": 1871,
+        "sum": 158171
+      },
+      "oracle_output_compact": {
+        "min": 87,
+        "median": 158.0,
+        "max": 280,
+        "sum": 15399
+      },
+      "oracle_output_pretty": {
+        "min": 183,
+        "median": 306.5,
+        "max": 520,
+        "sum": 30259
+      },
+      "historical_tokens_per_sec": 14.357012420591897,
+      "estimated_generation_minutes": [
+        17.876281811381137,
+        35.12685312881238
+      ],
+      "all_calls_at_cap_minutes": 237.74677024292856,
+      "previous_peak_allocated": 52.116127490997314,
+      "previous_peak_reserved": 56.568359375,
+      "hard_output_tokens": 204800
+    }
+  }
+}

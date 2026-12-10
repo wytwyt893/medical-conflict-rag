@@ -1,0 +1,30 @@
+[
+  {
+    "topic": "G01",
+    "issue": "The later heldout240 dev copy adds an explicit significance sentence and changes the anchors. Stage 2 preserves exactly standard_claims.jsonl: the original p = 0.01 is present; labelled significant is inherited."
+  },
+  {
+    "topic": "G04",
+    "issue": "does not recommend is the historical negative stance. Lack of endorsement and a contraindication need separate adjudication in real text."
+  },
+  {
+    "topic": "G11/G12",
+    "issue": "The frozen seeds assign a polarity to background; do not convert it into a treatment effect."
+  },
+  {
+    "topic": "G14/G17",
+    "issue": "Shared/elliptical predicates and outcomes use original multi-span provenance, even where normalized field text differs from a literal quote."
+  },
+  {
+    "topic": "G21",
+    "issue": "Historical quantitative_result combines magnitude and p-value. A different p-value creates a field difference without changing the substantive direction."
+  },
+  {
+    "topic": "G22",
+    "issue": "Historical uncertainty leaves direction unresolved. A known increase compared to unspecified direction cannot establish opposite directions."
+  },
+  {
+    "topic": "G24",
+    "issue": "Historical guideline strength and year are preserved. Results depend on the constructed scope across guideline versions."
+  }
+]

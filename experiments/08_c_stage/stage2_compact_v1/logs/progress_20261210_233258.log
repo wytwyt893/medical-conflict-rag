@@ -1,0 +1,105 @@
+========== 文件盘点 ==========
+
+[configs] 7 files
+  configs/cpu_envelope_v1.0.json (8467 bytes)
+  configs/evaluation_v1.0.json (3324 bytes)
+  configs/gpu_approval.json (135 bytes)
+  configs/relation_schema_v1.0.json (4623 bytes)
+  configs/rules_v1.0.json (1535 bytes)
+  configs/smoke_manifest.json (13900 bytes)
+  configs/wire_schema_v1.0.json (4043 bytes)
+
+[prompts] 1 files
+  prompts/extraction_v1.txt (2292 bytes)
+
+[data] 2 files
+  data/gold_relations.jsonl (97723 bytes)
+  data/oracle_blind.jsonl (143238 bytes)
+
+[scripts] 12 files
+  scripts/build.py (7623 bytes)
+  scripts/check_progress.sh (3023 bytes)
+  scripts/fixtures.py (6311 bytes)
+  scripts/inputs.py (955 bytes)
+  scripts/launch.sh (574 bytes)
+  scripts/monitor.py (509 bytes)
+  scripts/preflight.py (8383 bytes)
+  scripts/protocol.py (5572 bytes)
+  scripts/run_oracle.py (6615 bytes)
+  scripts/score.py (16889 bytes)
+  scripts/test_cpu.py (7930 bytes)
+  scripts/worker.sh (359 bytes)
+
+[reports] 3 files
+  reports/cpu_preflight.json (2236 bytes)
+  reports/cpu_tests.log (1702 bytes)
+  reports/seed_ambiguities.json (1319 bytes)
+
+[outputs] 0 files
+
+========== 数据检查 ==========
+cpu_envelope_v1.0.json: PASS, 4 items
+evaluation_v1.0.json: PASS, 8 items
+gpu_approval.json: PASS, 3 items
+relation_schema_v1.0.json: PASS, 4 items
+rules_v1.0.json: PASS, 13 items
+smoke_manifest.json: PASS, 10 items
+wire_schema_v1.0.json: PASS, 4 items
+gold_relations.jsonl: PASS, 24 items
+  Keys: ['topic', 'relations', 'positive_ids']
+oracle_blind.jsonl: PASS, 24 items
+  Keys: ['topic', 'evidence']
+cpu_preflight.json: PASS, 7 items
+seed_ambiguities.json: PASS, 7 items
+  Keys: ['topic', 'issue']
+
+========== Python语法检查 ==========
+build.py: PASS | 6 functions
+fixtures.py: PASS | 6 functions
+inputs.py: PASS | 4 functions
+monitor.py: PASS | 0 functions
+preflight.py: PASS | 3 functions
+protocol.py: PASS | 18 functions
+run_oracle.py: PASS | 10 functions
+score.py: PASS | 16 functions
+test_cpu.py: PASS | 32 functions
+TOTAL: 9 PASS / 0 FAIL
+
+========== Prompt核心字段检查 ==========
+extraction_v1.txt {'comparability': True, 'conclusion_relations': True, 'differences': True, 'relation_basis': True}
+
+========== 最近日志 ==========
+
+--- cpu_tests.log ---
+test_same_evidence (__main__.Checks.test_same_evidence) ... ok
+test_source (__main__.Checks.test_source) ... ok
+test_uncertain (__main__.Checks.test_uncertain) ... ok
+test_unit_and_dose (__main__.Checks.test_unit_and_dose) ... ok
+test_wire (__main__.Checks.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.142s
+
+OK
+
+--- 01_seed_inventory.log ---
+    subject: 2025 Guideline D
+    predicate: may be considered
+    object: Drug M
+    polarity: 6
+
+========== SUMMARY ==========
+Evidence: 24
+Gold Claims: 34
+Statement types: {'result': 18, 'recommendation': 6, 'definition': 2, 'condition': 2, 'method': 3, 'background': 3}
+STAGE2_SEED_INVENTORY_PASS
+========== Shell语法检查 ==========
+PASS: check_progress.sh
+PASS: launch.sh
+PASS: worker.sh
+========== GPU ==========
+index, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, 0 MiB, 81920 MiB, 0 %
+1, 0 MiB, 81920 MiB, 0 %
+========== TMUX ==========
+========== EXIT CODE: 0 ==========

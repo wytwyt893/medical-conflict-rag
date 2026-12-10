@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "comparability": [
+    "direct",
+    "conditional",
+    "uncertain",
+    "incomparable"
+  ],
+  "conclusions": [
+    "agreement",
+    "opposition",
+    "null_difference",
+    "degree_difference",
+    "modality_difference",
+    "proposition_incompatibility",
+    "different_proposition",
+    "uncertain"
+  ],
+  "difference_status": [
+    "different",
+    "partial_overlap",
+    "missing",
+    "uncertain"
+  ],
+  "fields": [
+    "statement_type",
+    "population",
+    "restriction",
+    "subject",
+    "predicate",
+    "object",
+    "polarity",
+    "comparator",
+    "effect_direction",
+    "statistical_status",
+    "quantitative_result"
+  ],
+  "trigger_labels": [
+    "degree_difference",
+    "modality_difference",
+    "null_difference",
+    "opposition",
+    "proposition_incompatibility"
+  ],
+  "exclusions": [
+    "incomparable",
+    "different_proposition"
+  ],
+  "mutually_exclusive": [
+    [
+      "agreement",
+      "opposition"
+    ]
+  ],
+  "candidate_scope": "all unordered cross-Evidence pairs within topic; including same document",
+  "roles": [
+    "conflict",
+    "same_evidence_context",
+    "other"
+  ],
+  "role_precedence": "direct endpoint first; retain all context indexes even for direct endpoints",
+  "judge_placeholders": [
+    "used_claim_ids",
+    "unused_claim_ids"
+  ],
+  "management": [
+    "relation_id",
+    "claim_a_id",
+    "claim_b_id",
+    "relation_role",
+    "conflict_relation_ids",
+    "context_relation_ids",
+    "same_evidence_context",
+    "deferred_candidate_ids"
+  ]
+}

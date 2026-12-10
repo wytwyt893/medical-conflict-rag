@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "scope": "Same scoring and gates for 8B and 27B. One attempted response per scheduled unordered cross-Evidence pair. Gold annotations include negative pairs. The conflict set is an explicitly reported projection.",
+  "L1": "Strict JSON envelope/attempts; input coverage attempted/planned pairs; declared six wire keys and four required semantic keys/possible keys; complete individually schema-valid keys/possible keys. Empty relations are valid and add no artificial field denominator. Enum, references, cross-Evidence, duplicates measured on emitted records before pruning. Claim role agreement/all input Claims; same-Evidence indexes compare exact sibling sets per relation endpoint in union of predicted/reference positive relation IDs, including empty sibling sets.",
+  "L2": "Positive Identity uses unordered pairs after the specified conflict rule; also report raw all-annotated-pair Identity independent of field validity. Count Accuracy per topic. Candidate Recall = generated candidates covering reference positive pairs / all reference positive pairs; also report all-pair coverage. No true-negative padding in F1.",
+  "L3": "All schema-accepted relation records, including negative pairs. Classification accuracy and exact multilabel match on aligned pairs; macro-F1 over classes present in truth or prediction. Label and dimension P/R/F1 micro across all pairs, with unmatched records counted in denominators. Dimension is per (pair,field); status and copied values use maximum one-to-one matching within dimension. Values compare original state and value, canonicalizing endpoint order. Difference details may be paraphrases. Strict difference requires dimension, status, endpoint values and reviewed description; independently score description fit at shared dimension. Basis unit=(endpoint,field); manual equivalence allowed within endpoint. Field micro denominator uses one unit per comparability, label, difference record and basis unit; no weights. Strict Relation requires exact pair, category, entire label set and both fully matched lists. Undecided human judgments reported as NA with matching bounds and separately labeled reproducible literal/anchor proxies. No automatic assignment of medical truth for open text. Zero denominator = NA.",
+  "E": "Per-model actual calls, sum of measured generation seconds, per answered pair and per complete topic generation time, input/output tokens, high-water allocated/reserved GiB, fraction length-stopped/attempted, CPU relation assembly/indexing seconds. No sum over projected conflict/all classifications.",
+  "gates": {
+    "JSON Parse Rate": 0.95,
+    "Input Coverage": 0.95,
+    "Required Declaration": 0.95,
+    "Enum Validity": 1,
+    "Cross-Evidence Validity": 1,
+    "Candidate Recall": 1,
+    "Identity F1": 0.8,
+    "Field Micro F1": 0.8,
+    "Conclusion Relations F1": 0.8,
+    "Difference Dimension F1": 0.8,
+    "Comparability Accuracy": 0.85,
+    "Truncation Rate": 0,
+    "Strict Relation F1": "diagnostic",
+    "Role Assignment Validity": 1,
+    "Context Index Validity": 1
+  },
+  "review": "Score once to emit review_template and pending rows. Independently adjudicate equivalence/support as boolean votes by exact review key, bind reviewer and unchanged raw hashes, then rescore to a new output directory. Absent votes stay pending. The experiment uses constructed references, not clinically adjudicated labels.",
+  "alignment_notes": {
+    "identity": "Report raw and accepted conflict identity separately.",
+    "roles": "Separate deterministic assignment validity from Gold accuracy.",
+    "context": "Separate deterministic index validity from Gold accuracy.",
+    "L3": "Report all-pair and conflict-only metrics using identical formulas.",
+    "positive_only": "Unmatched predicted and reference conflicts remain in precision/recall denominators.",
+    "gates": "Original semantic thresholds retained; deterministic role/context validity must equal 100%."
+  }
+}

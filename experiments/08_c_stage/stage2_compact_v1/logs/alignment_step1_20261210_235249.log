@@ -1,0 +1,51 @@
+========== 1. 审批状态检查 ==========
+GPU approval: false
+========== 2. 工程逻辑修复 ==========
+PASS: P3 index and conflict-only delivery
+PASS: offline/online separation
+PASS: legitimate empty-state equivalence
+PASS: three regression tests added
+========== 3. 重建Stage2参考数据 ==========
+========== 4. CPU单元测试 ==========
+test_bad_references_do_not_score (__main__.Checks.test_bad_references_do_not_score) ... ok
+test_blind_inputs (__main__.Checks.test_blind_inputs) ... ok
+test_cartesian (__main__.Checks.test_cartesian) ... ok
+test_conflict_only_delivery (__main__.Checks.test_conflict_only_delivery) ... ok
+test_context_priority (__main__.Checks.test_context_priority) ... ok
+test_contradictory (__main__.Checks.test_contradictory) ... ok
+test_deferred_candidates (__main__.Checks.test_deferred_candidates) ... ok
+test_duplicates (__main__.Checks.test_duplicates) ... ok
+test_empty_missing_and_malformed (__main__.Checks.test_empty_missing_and_malformed) ... ok
+test_g14 (__main__.Checks.test_g14) ... ok
+test_g17 (__main__.Checks.test_g17) ... ok
+test_g21 (__main__.Checks.test_g21) ... ok
+test_gold_distribution (__main__.Checks.test_gold_distribution) ... ok
+test_gpu_guard (__main__.Checks.test_gpu_guard) ... ok
+test_groups (__main__.Checks.test_groups) ... ok
+test_invalid_basis (__main__.Checks.test_invalid_basis) ... ok
+test_legitimate_empty_equivalence (__main__.Checks.test_legitimate_empty_equivalence) ... ok
+test_manual_paraphrase (__main__.Checks.test_manual_paraphrase) ... ok
+test_multi_labels (__main__.Checks.test_multi_labels) ... ok
+test_no_extra (__main__.Checks.test_no_extra) ... ok
+test_original (__main__.Checks.test_original) ... ok
+test_perfect_oracle (__main__.Checks.test_perfect_oracle) ... ok
+test_positive_matrix (__main__.Checks.test_positive_matrix) ... ok
+test_rebuild (__main__.Checks.test_rebuild) ... ok
+test_same_doc (__main__.Checks.test_same_doc) ... ok
+test_same_evidence (__main__.Checks.test_same_evidence) ... ok
+test_source (__main__.Checks.test_source) ... ok
+test_uncertain (__main__.Checks.test_uncertain) ... ok
+test_unit_and_dose (__main__.Checks.test_unit_and_dose) ... ok
+test_wire (__main__.Checks.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.113s
+
+OK
+========== 5. 修复前后数据对比 ==========
+BEFORE: {"groups": 24, "pairs": 100, "positive": 45, "differences": 236, "difference_status": {"different": 201, "partial_overlap": 13, "missing": 18, "uncertain": 4}}
+AFTER:  {"groups": 24, "pairs": 100, "positive": 45, "differences": 231, "difference_status": {"different": 201, "partial_overlap": 13, "missing": 13, "uncertain": 4}}
+PASS: Evidence and Claim inputs unchanged
+PASS: conflict labels unchanged
+PASS: 100 pairs, 45 positive, 55 negative
+========== STEP1_PASS ==========

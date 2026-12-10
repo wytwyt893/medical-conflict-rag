@@ -1,0 +1,515 @@
+========== 1. Gold最终修正 ==========
+PASS: G11 degree label corrected
+PASS: G23 polarity aligned with Stage1
+G22: conservative uncertainty retained
+========== 2. 重建Gold ==========
+========== 3. CPU回归测试 ==========
+test_bad_references_do_not_score (__main__.Checks.test_bad_references_do_not_score) ... ok
+test_blind_inputs (__main__.Checks.test_blind_inputs) ... ok
+test_cartesian (__main__.Checks.test_cartesian) ... ok
+test_conflict_only_delivery (__main__.Checks.test_conflict_only_delivery) ... ok
+test_context_priority (__main__.Checks.test_context_priority) ... ok
+test_contradictory (__main__.Checks.test_contradictory) ... ok
+test_deferred_candidates (__main__.Checks.test_deferred_candidates) ... ok
+test_duplicates (__main__.Checks.test_duplicates) ... ok
+test_empty_missing_and_malformed (__main__.Checks.test_empty_missing_and_malformed) ... ok
+test_g14 (__main__.Checks.test_g14) ... ok
+test_g17 (__main__.Checks.test_g17) ... ok
+test_g21 (__main__.Checks.test_g21) ... ok
+test_gold_distribution (__main__.Checks.test_gold_distribution) ... ok
+test_gpu_guard (__main__.Checks.test_gpu_guard) ... ok
+test_groups (__main__.Checks.test_groups) ... ok
+test_invalid_basis (__main__.Checks.test_invalid_basis) ... ok
+test_legitimate_empty_equivalence (__main__.Checks.test_legitimate_empty_equivalence) ... ok
+test_manual_paraphrase (__main__.Checks.test_manual_paraphrase) ... ok
+test_multi_labels (__main__.Checks.test_multi_labels) ... ok
+test_no_extra (__main__.Checks.test_no_extra) ... ok
+test_original (__main__.Checks.test_original) ... ok
+test_perfect_oracle (__main__.Checks.test_perfect_oracle) ... ok
+test_positive_matrix (__main__.Checks.test_positive_matrix) ... ok
+test_positive_only_metrics (__main__.Checks.test_positive_only_metrics) ... ok
+test_positive_only_missing_conflict (__main__.Checks.test_positive_only_missing_conflict) ... ok
+test_raw_vs_accepted (__main__.Checks.test_raw_vs_accepted) ... ok
+test_rebuild (__main__.Checks.test_rebuild) ... ok
+test_role_validity_vs_gold (__main__.Checks.test_role_validity_vs_gold) ... ok
+test_same_doc (__main__.Checks.test_same_doc) ... ok
+test_same_evidence (__main__.Checks.test_same_evidence) ... ok
+test_source (__main__.Checks.test_source) ... ok
+test_uncertain (__main__.Checks.test_uncertain) ... ok
+test_unit_and_dose (__main__.Checks.test_unit_and_dose) ... ok
+test_wire (__main__.Checks.test_wire) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.231s
+
+OK
+========== 4. CPU预检及Manifest冻结 ==========
+{"total": {"evidence": 72, "claims": 84, "pairs": 100, "positive": 45, "negative": 55, "same_doc": 40}, "roles": {"conflict": 66, "other": 12, "same_evidence_context": 6}, "cost": {"8B": {"input": {"min": 1417, "median": 1541.0, "max": 1866, "sum": 157760}, "oracle_output_compact": {"min": 87, "median": 158.0, "max": 283, "sum": 15296}, "oracle_output_pretty": {"min": 153, "median": 261.0, "max": 451, "sum": 25569}, "historical_tokens_per_sec": 36.73929882132692, "estimated_generation_minutes": [6.938982003253318, 11.599295949345194], "all_calls_at_cap_minutes": 92.90687201008627, "previous_peak_allocated": 15.89438247680664, "previous_peak_reserved": 17.830078125, "hard_output_tokens": 204800}, "27B": {"input": {"min": 1422, "median": 1546.0, "max": 1871, "sum": 158165}, "oracle_output_compact": {"min": 87, "median": 158.0, "max": 280, "sum": 15261}, "oracle_output_pretty": {"min": 183, "median": 306.5, "max": 520, "sum": 30025}, "historical_tokens_per_sec": 14.357012420591897, "estimated_generation_minutes": [17.716081350963538, 34.85520886984341], "all_calls_at_cap_minutes": 237.74677024292856, "previous_peak_allocated": 52.116127490997314, "previous_peak_reserved": 56.568359375, "hard_output_tokens": 204800}}}
+========== 5. 最终一致性检查 ==========
+PASS: 24 groups / 72 Evidence / 84 Claims
+PASS: 100 pairs / 45 conflicts / 55 non-conflicts
+PASS: manifest hashes
+PASS: GPU remains unauthorized
+
+========== CPU PREFLIGHT ==========
+{
+  "scope": "CPU tokenizer only; cost is an extrapolation",
+  "total": {
+    "evidence": 72,
+    "claims": 84,
+    "pairs": 100,
+    "positive": 45,
+    "negative": 55,
+    "same_doc": 40
+  },
+  "comparability": {
+    "direct": 52,
+    "conditional": 14,
+    "incomparable": 31,
+    "uncertain": 3
+  },
+  "conclusions": {
+    "opposition": 22,
+    "agreement": 31,
+    "degree_difference": 13,
+    "modality_difference": 9,
+    "proposition_incompatibility": 12,
+    "different_proposition": 31,
+    "null_difference": 3,
+    "uncertain": 1
+  },
+  "difference_status": {
+    "different": 201,
+    "partial_overlap": 13,
+    "missing": 13,
+    "uncertain": 4
+  },
+  "roles": {
+    "conflict": 66,
+    "other": 12,
+    "same_evidence_context": 6
+  },
+  "cost": {
+    "8B": {
+      "input": {
+        "min": 1417,
+        "median": 1541.0,
+        "max": 1866,
+        "sum": 157760
+      },
+      "oracle_output_compact": {
+        "min": 87,
+        "median": 158.0,
+        "max": 283,
+        "sum": 15296
+      },
+      "oracle_output_pretty": {
+        "min": 153,
+        "median": 261.0,
+        "max": 451,
+        "sum": 25569
+      },
+      "historical_tokens_per_sec": 36.73929882132692,
+      "estimated_generation_minutes": [
+        6.938982003253318,
+        11.599295949345194
+      ],
+      "all_calls_at_cap_minutes": 92.90687201008627,
+      "previous_peak_allocated": 15.89438247680664,
+      "previous_peak_reserved": 17.830078125,
+      "hard_output_tokens": 204800
+    },
+    "27B": {
+      "input": {
+        "min": 1422,
+        "median": 1546.0,
+        "max": 1871,
+        "sum": 158165
+      },
+      "oracle_output_compact": {
+        "min": 87,
+        "median": 158.0,
+        "max": 280,
+        "sum": 15261
+      },
+      "oracle_output_pretty": {
+        "min": 183,
+        "median": 306.5,
+        "max": 520,
+        "sum": 30025
+      },
+      "historical_tokens_per_sec": 14.357012420591897,
+      "estimated_generation_minutes": [
+        17.716081350963538,
+        34.85520886984341
+      ],
+      "all_calls_at_cap_minutes": 237.74677024292856,
+      "previous_peak_allocated": 52.116127490997314,
+      "previous_peak_reserved": 56.568359375,
+      "hard_output_tokens": 204800
+    }
+  }
+}
+
+========== ACTUAL MANIFEST PARAMETERS ==========
+{
+  "protocol": "Compact Relation V1.0",
+  "models": {
+    "8B": {
+      "path": "/data/setr_repro/models/Qwen3-8B",
+      "repo": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "python": "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python"
+    },
+    "27B": {
+      "path": "/data/wyt/medical_conflict_rag/artifacts/models/qwen3_8_27b/37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "repo": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "python": "/data/wyt/medical_conflict_rag/artifacts/envs/treerag_qwen38/bin/python"
+    }
+  },
+  "pair_ids": [
+    "R/G01B_C01/G01C_C01",
+    "R/G01B_C01/G01_C01",
+    "R/G01C_C01/G01_C01",
+    "R/G02B_C01/G02C_C01",
+    "R/G02B_C01/G02_C01",
+    "R/G02C_C01/G02_C01",
+    "R/G03B_C01/G03C_C01",
+    "R/G03B_C01/G03_C01",
+    "R/G03C_C01/G03_C01",
+    "R/G04B_C01/G04C_C01",
+    "R/G04B_C01/G04_C01",
+    "R/G04C_C01/G04_C01",
+    "R/G05B_C01/G05C_C01",
+    "R/G05B_C01/G05_C01",
+    "R/G05C_C01/G05_C01",
+    "R/G06B_C01/G06C_C01",
+    "R/G06B_C01/G06_C01",
+    "R/G06C_C01/G06_C01",
+    "R/G07B_C01/G07C_C01",
+    "R/G07B_C01/G07_C01",
+    "R/G07C_C01/G07_C01",
+    "R/G08B_C01/G08C_C01",
+    "R/G08B_C01/G08_C01",
+    "R/G08C_C01/G08_C01",
+    "R/G09B_C01/G09C_C01",
+    "R/G09B_C01/G09_C01",
+    "R/G09C_C01/G09_C01",
+    "R/G10B_C01/G10C_C01",
+    "R/G10B_C01/G10_C01",
+    "R/G10C_C01/G10_C01",
+    "R/G11B_C01/G11C_C01",
+    "R/G11B_C01/G11_C01",
+    "R/G11C_C01/G11_C01",
+    "R/G12B_C01/G12C_C01",
+    "R/G12B_C01/G12_C01",
+    "R/G12C_C01/G12_C01",
+    "R/G13B_C01/G13C_C01",
+    "R/G13B_C01/G13_C01",
+    "R/G13B_C01/G13_C02",
+    "R/G13C_C01/G13_C01",
+    "R/G13C_C01/G13_C02",
+    "R/G14B_C01/G14C_C01",
+    "R/G14B_C01/G14_C01",
+    "R/G14B_C01/G14_C02",
+    "R/G14B_C01/G14_C03",
+    "R/G14B_C02/G14C_C01",
+    "R/G14B_C02/G14_C01",
+    "R/G14B_C02/G14_C02",
+    "R/G14B_C02/G14_C03",
+    "R/G14B_C03/G14C_C01",
+    "R/G14B_C03/G14_C01",
+    "R/G14B_C03/G14_C02",
+    "R/G14B_C03/G14_C03",
+    "R/G14C_C01/G14_C01",
+    "R/G14C_C01/G14_C02",
+    "R/G14C_C01/G14_C03",
+    "R/G15B_C01/G15C_C01",
+    "R/G15B_C01/G15_C01",
+    "R/G15B_C01/G15_C02",
+    "R/G15C_C01/G15_C01",
+    "R/G15C_C01/G15_C02",
+    "R/G16B_C01/G16C_C01",
+    "R/G16B_C01/G16_C01",
+    "R/G16B_C01/G16_C02",
+    "R/G16C_C01/G16_C01",
+    "R/G16C_C01/G16_C02",
+    "R/G17B_C01/G17C_C01",
+    "R/G17B_C01/G17_C01",
+    "R/G17B_C01/G17_C02",
+    "R/G17C_C01/G17_C01",
+    "R/G17C_C01/G17_C02",
+    "R/G18B_C01/G18C_C01",
+    "R/G18B_C01/G18_C01",
+    "R/G18B_C01/G18_C02",
+    "R/G18C_C01/G18_C01",
+    "R/G18C_C01/G18_C02",
+    "R/G19B_C01/G19C_C01",
+    "R/G19B_C01/G19_C01",
+    "R/G19C_C01/G19_C01",
+    "R/G20B_C01/G20C_C01",
+    "R/G20B_C01/G20_C01",
+    "R/G20C_C01/G20_C01",
+    "R/G21B_C01/G21C_C01",
+    "R/G21B_C01/G21_C01",
+    "R/G21C_C01/G21_C01",
+    "R/G22B_C01/G22C_C01",
+    "R/G22B_C01/G22_C01",
+    "R/G22B_C01/G22_C02",
+    "R/G22C_C01/G22_C01",
+    "R/G22C_C01/G22_C02",
+    "R/G23B_C01/G23C_C01",
+    "R/G23B_C01/G23_C01",
+    "R/G23B_C01/G23_C02",
+    "R/G23C_C01/G23_C01",
+    "R/G23C_C01/G23_C02",
+    "R/G24B_C01/G24C_C01",
+    "R/G24B_C01/G24_C01",
+    "R/G24B_C01/G24_C02",
+    "R/G24C_C01/G24_C01",
+    "R/G24C_C01/G24_C02"
+  ],
+  "input_lengths": {
+    "8B": {
+      "R/G01B_C01/G01C_C01": 1859,
+      "R/G01B_C01/G01_C01": 1865,
+      "R/G01C_C01/G01_C01": 1863,
+      "R/G02B_C01/G02C_C01": 1523,
+      "R/G02B_C01/G02_C01": 1517,
+      "R/G02C_C01/G02_C01": 1517,
+      "R/G03B_C01/G03C_C01": 1587,
+      "R/G03B_C01/G03_C01": 1582,
+      "R/G03C_C01/G03_C01": 1578,
+      "R/G04B_C01/G04C_C01": 1582,
+      "R/G04B_C01/G04_C01": 1579,
+      "R/G04C_C01/G04_C01": 1576,
+      "R/G05B_C01/G05C_C01": 1436,
+      "R/G05B_C01/G05_C01": 1441,
+      "R/G05C_C01/G05_C01": 1432,
+      "R/G06B_C01/G06C_C01": 1608,
+      "R/G06B_C01/G06_C01": 1604,
+      "R/G06C_C01/G06_C01": 1603,
+      "R/G07B_C01/G07C_C01": 1585,
+      "R/G07B_C01/G07_C01": 1580,
+      "R/G07C_C01/G07_C01": 1584,
+      "R/G08B_C01/G08C_C01": 1549,
+      "R/G08B_C01/G08_C01": 1544,
+      "R/G08C_C01/G08_C01": 1546,
+      "R/G09B_C01/G09C_C01": 1422,
+      "R/G09B_C01/G09_C01": 1419,
+      "R/G09C_C01/G09_C01": 1418,
+      "R/G10B_C01/G10C_C01": 1432,
+      "R/G10B_C01/G10_C01": 1444,
+      "R/G10C_C01/G10_C01": 1443,
+      "R/G11B_C01/G11C_C01": 1524,
+      "R/G11B_C01/G11_C01": 1520,
+      "R/G11C_C01/G11_C01": 1519,
+      "R/G12B_C01/G12C_C01": 1492,
+      "R/G12B_C01/G12_C01": 1492,
+      "R/G12C_C01/G12_C01": 1491,
+      "R/G13B_C01/G13C_C01": 1592,
+      "R/G13B_C01/G13_C01": 1653,
+      "R/G13B_C01/G13_C02": 1643,
+      "R/G13C_C01/G13_C01": 1666,
+      "R/G13C_C01/G13_C02": 1656,
+      "R/G14B_C01/G14C_C01": 1528,
+      "R/G14B_C01/G14_C01": 1535,
+      "R/G14B_C01/G14_C02": 1539,
+      "R/G14B_C01/G14_C03": 1552,
+      "R/G14B_C02/G14C_C01": 1534,
+      "R/G14B_C02/G14_C01": 1541,
+      "R/G14B_C02/G14_C02": 1545,
+      "R/G14B_C02/G14_C03": 1558,
+      "R/G14B_C03/G14C_C01": 1534,
+      "R/G14B_C03/G14_C01": 1541,
+      "R/G14B_C03/G14_C02": 1545,
+      "R/G14B_C03/G14_C03": 1558,
+      "R/G14C_C01/G14_C01": 1520,
+      "R/G14C_C01/G14_C02": 1524,
+      "R/G14C_C01/G14_C03": 1537,
+      "R/G15B_C01/G15C_C01": 1458,
+      "R/G15B_C01/G15_C01": 1515,
+      "R/G15B_C01/G15_C02": 1519,
+      "R/G15C_C01/G15_C01": 1460,
+      "R/G15C_C01/G15_C02": 1464,
+      "R/G16B_C01/G16C_C01": 1468,
+      "R/G16B_C01/G16_C01": 1417,
+      "R/G16B_C01/G16_C02": 1476,
+      "R/G16C_C01/G16_C01": 1462,
+      "R/G16C_C01/G16_C02": 1521,
+      "R/G17B_C01/G17C_C01": 1779,
+      "R/G17B_C01/G17_C01": 1774,
+      "R/G17B_C01/G17_C02": 1801,
+      "R/G17C_C01/G17_C01": 1786,
+      "R/G17C_C01/G17_C02": 1813,
+      "R/G18B_C01/G18C_C01": 1667,
+      "R/G18B_C01/G18_C01": 1761,
+      "R/G18B_C01/G18_C02": 1767,
+      "R/G18C_C01/G18_C01": 1769,
+      "R/G18C_C01/G18_C02": 1775,
+      "R/G19B_C01/G19C_C01": 1804,
+      "R/G19B_C01/G19_C01": 1866,
+      "R/G19C_C01/G19_C01": 1829,
+      "R/G20B_C01/G20C_C01": 1585,
+      "R/G20B_C01/G20_C01": 1600,
+      "R/G20C_C01/G20_C01": 1604,
+      "R/G21B_C01/G21C_C01": 1645,
+      "R/G21B_C01/G21_C01": 1704,
+      "R/G21C_C01/G21_C01": 1656,
+      "R/G22B_C01/G22C_C01": 1522,
+      "R/G22B_C01/G22_C01": 1507,
+      "R/G22B_C01/G22_C02": 1550,
+      "R/G22C_C01/G22_C01": 1514,
+      "R/G22C_C01/G22_C02": 1557,
+      "R/G23B_C01/G23C_C01": 1532,
+      "R/G23B_C01/G23_C01": 1532,
+      "R/G23B_C01/G23_C02": 1536,
+      "R/G23C_C01/G23_C01": 1527,
+      "R/G23C_C01/G23_C02": 1531,
+      "R/G24B_C01/G24C_C01": 1508,
+      "R/G24B_C01/G24_C01": 1531,
+      "R/G24B_C01/G24_C02": 1539,
+      "R/G24C_C01/G24_C01": 1532,
+      "R/G24C_C01/G24_C02": 1540
+    },
+    "27B": {
+      "R/G01B_C01/G01C_C01": 1858,
+      "R/G01B_C01/G01_C01": 1864,
+      "R/G01C_C01/G01_C01": 1862,
+      "R/G02B_C01/G02C_C01": 1528,
+      "R/G02B_C01/G02_C01": 1522,
+      "R/G02C_C01/G02_C01": 1522,
+      "R/G03B_C01/G03C_C01": 1592,
+      "R/G03B_C01/G03_C01": 1587,
+      "R/G03C_C01/G03_C01": 1583,
+      "R/G04B_C01/G04C_C01": 1587,
+      "R/G04B_C01/G04_C01": 1584,
+      "R/G04C_C01/G04_C01": 1581,
+      "R/G05B_C01/G05C_C01": 1441,
+      "R/G05B_C01/G05_C01": 1446,
+      "R/G05C_C01/G05_C01": 1437,
+      "R/G06B_C01/G06C_C01": 1613,
+      "R/G06B_C01/G06_C01": 1609,
+      "R/G06C_C01/G06_C01": 1608,
+      "R/G07B_C01/G07C_C01": 1590,
+      "R/G07B_C01/G07_C01": 1585,
+      "R/G07C_C01/G07_C01": 1589,
+      "R/G08B_C01/G08C_C01": 1554,
+      "R/G08B_C01/G08_C01": 1549,
+      "R/G08C_C01/G08_C01": 1551,
+      "R/G09B_C01/G09C_C01": 1427,
+      "R/G09B_C01/G09_C01": 1424,
+      "R/G09C_C01/G09_C01": 1423,
+      "R/G10B_C01/G10C_C01": 1437,
+      "R/G10B_C01/G10_C01": 1449,
+      "R/G10C_C01/G10_C01": 1448,
+      "R/G11B_C01/G11C_C01": 1529,
+      "R/G11B_C01/G11_C01": 1525,
+      "R/G11C_C01/G11_C01": 1524,
+      "R/G12B_C01/G12C_C01": 1491,
+      "R/G12B_C01/G12_C01": 1491,
+      "R/G12C_C01/G12_C01": 1490,
+      "R/G13B_C01/G13C_C01": 1594,
+      "R/G13B_C01/G13_C01": 1655,
+      "R/G13B_C01/G13_C02": 1647,
+      "R/G13C_C01/G13_C01": 1665,
+      "R/G13C_C01/G13_C02": 1657,
+      "R/G14B_C01/G14C_C01": 1533,
+      "R/G14B_C01/G14_C01": 1540,
+      "R/G14B_C01/G14_C02": 1544,
+      "R/G14B_C01/G14_C03": 1557,
+      "R/G14B_C02/G14C_C01": 1539,
+      "R/G14B_C02/G14_C01": 1546,
+      "R/G14B_C02/G14_C02": 1550,
+      "R/G14B_C02/G14_C03": 1563,
+      "R/G14B_C03/G14C_C01": 1539,
+      "R/G14B_C03/G14_C01": 1546,
+      "R/G14B_C03/G14_C02": 1550,
+      "R/G14B_C03/G14_C03": 1563,
+      "R/G14C_C01/G14_C01": 1525,
+      "R/G14C_C01/G14_C02": 1529,
+      "R/G14C_C01/G14_C03": 1542,
+      "R/G15B_C01/G15C_C01": 1463,
+      "R/G15B_C01/G15_C01": 1517,
+      "R/G15B_C01/G15_C02": 1523,
+      "R/G15C_C01/G15_C01": 1462,
+      "R/G15C_C01/G15_C02": 1468,
+      "R/G16B_C01/G16C_C01": 1473,
+      "R/G16B_C01/G16_C01": 1422,
+      "R/G16B_C01/G16_C02": 1481,
+      "R/G16C_C01/G16_C01": 1467,
+      "R/G16C_C01/G16_C02": 1526,
+      "R/G17B_C01/G17C_C01": 1778,
+      "R/G17B_C01/G17_C01": 1772,
+      "R/G17B_C01/G17_C02": 1799,
+      "R/G17C_C01/G17_C01": 1784,
+      "R/G17C_C01/G17_C02": 1811,
+      "R/G18B_C01/G18C_C01": 1672,
+      "R/G18B_C01/G18_C01": 1766,
+      "R/G18B_C01/G18_C02": 1772,
+      "R/G18C_C01/G18_C01": 1774,
+      "R/G18C_C01/G18_C02": 1780,
+      "R/G19B_C01/G19C_C01": 1809,
+      "R/G19B_C01/G19_C01": 1871,
+      "R/G19C_C01/G19_C01": 1834,
+      "R/G20B_C01/G20C_C01": 1590,
+      "R/G20B_C01/G20_C01": 1605,
+      "R/G20C_C01/G20_C01": 1609,
+      "R/G21B_C01/G21C_C01": 1650,
+      "R/G21B_C01/G21_C01": 1709,
+      "R/G21C_C01/G21_C01": 1661,
+      "R/G22B_C01/G22C_C01": 1527,
+      "R/G22B_C01/G22_C01": 1512,
+      "R/G22B_C01/G22_C02": 1555,
+      "R/G22C_C01/G22_C01": 1519,
+      "R/G22C_C01/G22_C02": 1562,
+      "R/G23B_C01/G23C_C01": 1537,
+      "R/G23B_C01/G23_C01": 1537,
+      "R/G23B_C01/G23_C02": 1541,
+      "R/G23C_C01/G23_C01": 1532,
+      "R/G23C_C01/G23_C02": 1536,
+      "R/G24B_C01/G24C_C01": 1513,
+      "R/G24B_C01/G24_C01": 1536,
+      "R/G24B_C01/G24_C02": 1544,
+      "R/G24C_C01/G24_C01": 1537,
+      "R/G24C_C01/G24_C02": 1545
+    }
+  },
+  "generation": {
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "batch_size": 1,
+    "do_sample": false,
+    "num_beams": 1,
+    "enable_thinking": false,
+    "quantization": null,
+    "truncation": false,
+    "automatic_retries": 0
+  },
+  "budget": {
+    "input_limit": 16384,
+    "context_limit": 20480,
+    "max_new_tokens": 2048
+  },
+  "per_call_seconds": 600,
+  "worker_time_limit_s": {
+    "8B": 7200,
+    "27B": 18000
+  },
+  "max_calls_per_model": 100
+}
+
+========== GPU APPROVAL ==========
+{
+  "approved": false,
+  "manifest_sha256": "f97475b798d0373e9808dc2f93f6ac853978e8c7d0d90000044f0ee1fe6b2960",
+  "gpu_by_model": {}
+}
+========== 6. GPU当前资源 ==========
+index, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, NVIDIA A100-SXM4-80GB, 0 MiB, 81920 MiB, 0 %
+1, NVIDIA A100-SXM4-80GB, 0 MiB, 81920 MiB, 0 %
+========== FINAL_CPU_PASS ==========
+Backup: backups/final_alignment_20261210_235702
+Log: logs/final_alignment_20261210_235702.log

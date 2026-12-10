@@ -1,0 +1,323 @@
+{
+  "type": "object",
+  "properties": {
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "claim_a_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim_b_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "comparability": {
+            "type": "string",
+            "enum": [
+              "direct",
+              "conditional",
+              "uncertain",
+              "incomparable"
+            ]
+          },
+          "conclusion_relations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "agreement",
+                "opposition",
+                "null_difference",
+                "degree_difference",
+                "modality_difference",
+                "proposition_incompatibility",
+                "different_proposition",
+                "uncertain"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "differences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "statement_type",
+                    "population",
+                    "restriction",
+                    "subject",
+                    "predicate",
+                    "object",
+                    "polarity",
+                    "comparator",
+                    "effect_direction",
+                    "statistical_status",
+                    "quantitative_result"
+                  ]
+                },
+                "comparison_status": {
+                  "type": "string",
+                  "enum": [
+                    "different",
+                    "partial_overlap",
+                    "missing",
+                    "uncertain"
+                  ]
+                },
+                "difference_detail": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "claim_a_value": {
+                  "type": "object",
+                  "properties": {
+                    "state": {
+                      "type": "string",
+                      "enum": [
+                        "observed",
+                        "uncertain",
+                        "not_reported",
+                        "not_applicable",
+                        "extraction_failed",
+                        "undeclared"
+                      ]
+                    },
+                    "value": {
+                      "type": [
+                        "string",
+                        "number",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "state",
+                    "value"
+                  ],
+                  "additionalProperties": false
+                },
+                "claim_b_value": {
+                  "type": "object",
+                  "properties": {
+                    "state": {
+                      "type": "string",
+                      "enum": [
+                        "observed",
+                        "uncertain",
+                        "not_reported",
+                        "not_applicable",
+                        "extraction_failed",
+                        "undeclared"
+                      ]
+                    },
+                    "value": {
+                      "type": [
+                        "string",
+                        "number",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "state",
+                    "value"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "field",
+                "comparison_status",
+                "difference_detail",
+                "claim_a_value",
+                "claim_b_value"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          },
+          "relation_basis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "claim_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "fields": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "statement_type",
+                      "population",
+                      "restriction",
+                      "subject",
+                      "predicate",
+                      "object",
+                      "polarity",
+                      "comparator",
+                      "effect_direction",
+                      "statistical_status",
+                      "quantitative_result"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "claim_id",
+                "fields"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "uniqueItems": false
+          },
+          "relation_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "claim_a_id",
+          "claim_b_id",
+          "comparability",
+          "conclusion_relations",
+          "differences",
+          "relation_basis",
+          "relation_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "claims": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "claim_roles": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "relation_role": {
+            "type": "string",
+            "enum": [
+              "conflict",
+              "same_evidence_context",
+              "other"
+            ]
+          },
+          "conflict_relation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "context_relation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "relation_role",
+          "conflict_relation_ids",
+          "context_relation_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "same_evidence_context": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "basis_lookup": {
+      "type": "object"
+    },
+    "deferred_candidate_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "judge_interface": {
+      "type": "object",
+      "properties": {
+        "used_claim_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unused_claim_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "used_claim_ids",
+        "unused_claim_ids"
+      ],
+      "additionalProperties": false
+    },
+    "errors": {
+      "type": "array"
+    },
+    "postprocess_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "relations",
+    "claims",
+    "claim_roles",
+    "same_evidence_context",
+    "basis_lookup",
+    "deferred_candidate_ids",
+    "judge_interface",
+    "errors",
+    "postprocess_seconds"
+  ],
+  "additionalProperties": false
+}
